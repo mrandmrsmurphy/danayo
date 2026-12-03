@@ -304,6 +304,7 @@ Terms of grammatical description. Dan'a'yo itself may not have every feature the
 - <ruby>[書契](../words/書契.md)<rt>ㄙ⼄·ㄎㄝㄧ</rt></ruby>: writing system, written records, the invention of writing
 - <ruby>[漢字](../words/漢字.md)<rt>ㄏㄚㄋㄐㄧ</rt></ruby>: Chinese character
 - <ruby>[漢文](../words/漢文.md)<rt>ㄏㄚㄋㄇㄨㄋ</rt></ruby>: Chinese literature, anything written in Chinese
+- <ruby>[漢文訓読](../words/漢文訓読.md)<rt>ㄏㄚㄋㄇㄨㄋㄏㄨㄋㄉㄛㄎ</rt></ruby>: Read Literary Chinese in another language by marking reading order and supplying grammar. The term also applies to Dan’a’yo’s early calligraphic reading conventions.
 - <ruby>[漢蔵](../words/漢蔵.md)<rt>ㄏㄚㄋㄑㄚㄫ</rt></ruby>: Sino-Tibetan
 - <ruby>[繁体字](../words/繁体字.md)<rt>ㄆㄚㄋㄊㄝㄧㄐㄧ</rt></ruby>: traditional Chinese characters
 - <ruby>[簡体字](../words/簡体字.md)<rt>ㄍㄚㄋㄊㄝㄧㄐㄧ</rt></ruby>: simplified Chinese characters

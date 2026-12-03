@@ -2,6 +2,10 @@
 
 Changes to the vault, newest first. History lives here and nowhere else — pages hold only the working content. Older entries are in the archive files beside this one (`Log/log YYYY-MM-DD to YYYY-MM-DD.md`); the log rolls over to a new file at about 300 KB.
 
+## 2026-11-30
+
+- **New word 漢文訓読 (user: add 漢文訓讀 as a hallmark of Dan’a’yo and its history)** — added `words/漢文訓読` (ㄏㄚㄋㄇㄨㄋㄏㄨㄋㄉㄛㄎ), with 漢文訓讀 and 汉文训读 as aliases. Linked its four constituent characters, `lexipedia/Grammar`, and the alternate history in `grammar/Linguistics Features`. The entry draws on the vault’s calligraphy record and Japanese, Taiwanese, and Korean sources. The Cantonese reading is compositional, and the Vietnamese field awaits attestation.
+
 ## 2026-11-25
 
 - **218 Sentences #15 (user approved)** — entered 小猫 上向 跳躍已。 in `lexipedia/218 Sentences.md` and explained the directional phrase 上向 and the perfective suffix.

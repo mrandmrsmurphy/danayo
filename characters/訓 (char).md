@@ -61,6 +61,7 @@ date-last-perfect: 2026-11-08
 Simplified Chinese form of 訓. SKIP 1-2-3 (computed: EDRDG does not list it); 5 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
+- <ruby>[[漢文訓読]]<rt>ㄏㄚㄋㄇㄨㄋㄏㄨㄋㄉㄛㄎ</rt></ruby> "kanbun kundoku"
 - <ruby>[[訓]]<rt>ㄏㄨㄋ</rt></ruby> "interpret; translate; explicate" (stand-in for 訓)
 - <ruby>[[訓民正音]]<rt>ㄏㄨㄋㄇㄧㄋㄐㄧㄫㄨㄇ</rt></ruby> "Hunminjeongeum, the 1446 proclamation introducing the Korean script"
 - <ruby>[[音訓標]]<rt>ㄨㄇㄏㄨㄋㄅ⼄</rt></ruby> "ruby, phonetic ruby line"

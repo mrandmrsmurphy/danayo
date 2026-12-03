@@ -352,13 +352,15 @@ Compact typological label:
 >[!note] A thought experiment, not the design record
 > This section and the one after it ask how a language like Dan'a'yo could have arisen in an alternate history. It is a hypothesis about the language's character, not a claim about its actual history. The real design rationale (Old Korean phonology, Japanese orthography, Classical Chinese grammar, and the aim of a simple auxiliary language) is in [[文法 - 01序文]].
 
+The historical model for this thought experiment is [[漢文訓読]] (*kanbun kundoku*). Dan’a’yo’s vertical calligraphy used a reading-order convention of its own, as in the sources for [[道徳経 (book)]] and [[論語 (book) - 01学而]].
+
 _"What alternate history would let a living literary language actually drift from late medieval Sinitic into Dan’a’yo under continuous use?”_
 
 The key is not ordinary sound change alone. The key is a long-lived **supranational written standard** that is read aloud, taught, glossed, reordered, and lightly vernacularized for a thousand years by elites whose native grammars are increasingly Korean-, Japanese-, Cantonese-, and Vietnamese-like. In that setting, the language does not simply descend from spoken Middle Chinese. It is continuously bent by the habits of its readers.
 
 The best model is not “Latin becoming French.” It is more like a fusion of:
 - Medieval written Latin under non-native readers
-- Kanbun kundoku as a permanent reading technology
+- [[漢文訓読]] (*kanbun kundoku*) as a lasting way to read Literary Chinese through the grammar of another language
 - Buddhist/Taoist/Confucian Sinitic as a transregional prestige code
 - Classical Chinese surviving long enough to be grammatically regularized by second-language use
 
