@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-16
 
+- **半導体 audited [AI]:** checked the oldest eligible semiconductor entry against Wiktionary. Added the traditional and simplified aliases 半導體 and 半导体, verified the half-conducting-substance explanation and Vietnamese chất bán dẫn, and confirmed all three character backlinks. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed.
+
+- **刀鞘 audited [AI]:** checked the oldest eligible scabbard entry against Wiktionary and Vietnamese usage. Added the required stand-in note for bound 鞘 and modern Vietnamese `vỏ kiếm` to `words/刀鞘`, and verified its Japanese さや craft tradition, Korean 도초/칼집 distinction, and both character backlinks. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, and homophone checks passed.
+
 - **冊子 audited [AI]:** checked the oldest eligible book entry against Wiktionary. Verified its general book-versus-小冊子 distinction, bamboo-slip etymology, Japanese and Korean usage, simplified alias 册子, and both constituent-character backlinks. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed; no content correction was needed.
 
 - **加州金 and 利佛素 audited [AI]:** checked the oldest element pair against RSC, LLNL, Wiktionary, and CJKV naming data. Rewrote both Notes to remove changelog labels and added the missing character glosses for 加, 利, and 佛. Documented californium's California/Berkeley naming and 1950 synthesis, the standard 锎/鐦 and Vietnamese `Californi` fields, livermorium's Lawrence Livermore naming, the direct 利佛 versus avoided 鉝 readings, and `Livermori`. Re-stamped both after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, and homophone checks passed.
