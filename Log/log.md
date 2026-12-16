@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-16
 
+- **加州金 and 利佛素 audited [AI]:** checked the oldest element pair against RSC, LLNL, Wiktionary, and CJKV naming data. Rewrote both Notes to remove changelog labels and added the missing character glosses for 加, 利, and 佛. Documented californium's California/Berkeley naming and 1950 synthesis, the standard 锎/鐦 and Vietnamese `Californi` fields, livermorium's Lawrence Livermore naming, the direct 利佛 versus avoided 鉝 readings, and `Livermori`. Re-stamped both after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, and homophone checks passed.
+
 - **剣道 and 割断 audited [AI]:** checked the oldest cutting pair against Wiktionary, Kotobank, and Hán Nôm dictionaries. Verified 剣道's martial-art description and aliases. Corrected `words/割断`'s compound-specific Cantonese reading to `got3 tyun5`, added attested Japanese `かつだん` and Sino-Vietnamese `cát đoạn`, and clarified the complete-severance sense while preserving the character-derived Dan'a'yo reading and 断 stand-in note. Re-stamped both after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, and homophone checks passed.
 
 - **刪除 and 制御 audited [AI]:** checked the oldest technical-action pair against Wiktionary and CJKV dictionaries. Added modern Vietnamese `xóa` to `words/刪除`, documented its Chinese computing and Korean 刪除/削除 register contrast, and verified the existing 删除 alias and all character backlinks. Verified 制御's control-within-bounds sense and 制禦/制馭 aliases and re-stamped both after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, and homophone checks passed.
