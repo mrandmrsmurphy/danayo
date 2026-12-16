@@ -4,6 +4,12 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-16
 
+- **別人 audited [AI]:** checked the oldest eligible other-person entry against Wiktionary and CJKV usage. Removed blank `swadesh`, replaced `kwin` and unverified-field commentary with the Korean 별인/다른 사람 and Vietnamese người khác distinctions, and clarified singular versus plural use. Left Vietnamese omitted because no fixed 別人 compound reading was verified. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed.
+
+- **勾引 audited [AI]:** checked the oldest eligible seduction entry against Wiktionary and Hán Nôm dictionaries. Added attested Vietnamese `câu dẫn` to `words/勾引`, documented its entice/seduce/arouse range alongside the existing Chinese illicit senses and Japanese/Korean compelled-appearance legal senses, and verified the 勾 stand-in note and both character backlinks. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, and homophone checks passed.
+
+- **出 audited [AI]:** checked the oldest common exit entry against Wiktionary and CJKV usage. Removed the duplicate Movement backlink and the “corpus noise” aside, preserved the etymology and compound overview, and verified `kwin: true` under the vault rule that final ㄹ counts as ㄷ. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, backlink-count, and homophone checks passed.
+
 - **勅令 audited [AI]:** checked the oldest eligible imperial-decree entry against Wiktionary and CJKV usage. Repaired the 令 constituent link's missing `../` prefix, verified the 勅 stand-in note, 敕 alias, historical legal usage, and both character backlinks, and re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed.
 
 - **凌駕 audited [AI]:** checked the oldest eligible surpass/override entry against Wiktionary and CJKV usage. Added the attested variants 淩駕 and Japanese 陵駕 to the existing simplified alias 凌驾, verified the stand-in note for bound 凌, legal-political usage, Korean and Japanese naturalness, and both character backlinks. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed.
