@@ -187,7 +187,7 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 
 - <ruby>[内閣](../words/内閣.md)<rt>ㄋㄛㄧㄍㄚㄎ</rt></ruby>: the cabinet (government).
 - <ruby>[省](../words/省.md)<rt>ㄙ⼶ㄫ</rt></ruby>: a government ministry.
-- <ruby>[公邸](../words/公邸.md)<rt>ㄍㄛㄫㄉㄝㄧ</rt></ruby>, <ruby>[公館](../words/公館.md)<rt>ㄍㄛㄫㄍ⺢ㄋ</rt></ruby>: an official residence.
+- <ruby>[公邸](../words/公邸.md)<rt>ㄍㄛㄫㄉㄝㄧ</rt></ruby>: an officeholder's official residence, distinct from the working office; <ruby>[公館](../words/公館.md)<rt>ㄍㄛㄫㄍ⺢ㄋ</rt></ruby>: the larger official residence or building.
 - <ruby>[部署](../words/部署.md)<rt>ㄅㄛㄨㄙ⼄</rt></ruby>: a government office, department.
 - <ruby>[支部](../words/支部.md)<rt>ㄐㄝㄅㄛㄨ</rt></ruby>: a branch, chapter.
 - <ruby>[机関](../words/机関.md)<rt>ㄍㄧㄜㄍ⺢ㄇ</rt></ruby>: an organ, agency, organization; a machine.
