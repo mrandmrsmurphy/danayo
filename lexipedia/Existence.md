@@ -48,9 +48,9 @@ Existence vocabulary covers the abstract verbs and nouns of being, becoming and 
 
 ### All & Every
 
-- <ruby>[一切](../words/一切.md)<rt>ㄧㄊㄑㄝㄊ</rt></ruby>: everything, the whole, entirety — a general totality quantifier ("all of X, without exception"), more abstract than [[萬物]]'s specific "all existing things"; a near-synonym of [[全体]]/[[全部]], both of which lean toward a concrete whole made of counted parts where 一切 stays inclusive/abstract.
-- <ruby>[全体](../words/全体.md)<rt>ㄐ⼔ㄋㄊㄝㄧ</rt></ruby>: the whole, entirety.
-- <ruby>[全部](../words/全部.md)<rt>ㄐ⼔ㄋㄅㄛㄨ</rt></ruby>: everything, the entirety.
+- <ruby>[一切](../words/一切.md)<rt>ㄧㄊㄑㄝㄊ</rt></ruby>: everything, the whole, entirety — a general totality quantifier ("all of X, without exception"), more abstract than [[萬物]]'s specific "all existing things" and than [[全体]]'s collective body or [[全部]]'s aggregate of parts.
+- <ruby>[全体](../words/全体.md)<rt>ㄐ⼔ㄋㄊㄝㄧ</rt></ruby>: the whole, entirety — a group or collective viewed as one body.
+- <ruby>[全部](../words/全部.md)<rt>ㄐ⼔ㄋㄅㄛㄨ</rt></ruby>: everything, the entirety — the sum of every constituent part or item.
 - <ruby>[各種](../words/各種.md)<rt>ㄍㄚㄎㄐㄛㄫ</rt></ruby>: every kind, all kinds, the full range.
 
 ## Intermediate (B1–B2)
@@ -302,7 +302,7 @@ The most consequential feature of this domain is that Dan'a'yo, following Chines
 
 **Being, reality and the unreal are four different questions.** [[存在]] says only that a thing is; [[実在]] says that it is really so, in fact and not only in thought; [[現存]] says that it has survived and is still there now; [[実体]] names the substance that underlies how a thing appears ([[現象]]). [[現実]] is reality as the actual state of affairs, and [[不在]] is not being here, where [[無]] is not being anywhere. The unreal has its own pair: [[虚構]] stresses that a thing was constructed (a fiction, a fabrication), [[架空]] says that it exists only in an idea or a story, and both are the opposite of 実在. [[虚]] is the philosophical noun for emptiness itself; the pure fantasy word [[幻想]] lives on [[Mind]].
 
-**Totality is a ladder of words, not one word.** [[萬物]] and [[万物]] are the plain "myriad things" — two distinct words in the vault's 萬/万 convention, not one word with an alias. [[万象]] leans toward natural phenomena, and [[事物]] is the academic register that pairs concrete 物 with abstract 事. [[一切]] is the abstract "all, without exception"; [[全体]] and [[全部]] lean toward a concrete whole made of counted parts, and [[各種]] means "every kind" rather than "every one."
+**Totality is a ladder of words, not one word.** [[萬物]] and [[万物]] are the plain "myriad things" — two distinct words in the vault's 萬/万 convention, not one word with an alias. [[万象]] leans toward natural phenomena, and [[事物]] is the academic register that pairs concrete 物 with abstract 事. [[一切]] is the abstract "all, without exception"; [[全体]] presents a concrete group or collective as one body, while [[全部]] aggregates every constituent part or item. [[各種]] means "every kind" rather than "every one."
 
 English "present" is a genuine polysemy trap that Dan'a'yo does **not** collapse into one word: the temporal sense ([[現在]], "now"; [[現]] as the adjective; [[目前]]/[[眼前]], "before one's eyes"), the attendance sense ([[出席]], "present at"), the display/verb sense ([[提示]], "to present, show"), and the gift-noun sense ([[礼物]], "a present") are all separate, unrelated words. [[現状]] is the present state of affairs, and [[現実]] the present reality. A learner reaching for "present" in English needs to first decide which of these senses is meant before choosing a Dan'a'yo word.
 

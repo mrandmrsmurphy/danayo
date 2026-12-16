@@ -172,7 +172,7 @@ Degree and limiting words — "only," "very," "also" — measuring the force of 
 
 **大 vs. 大量 vs. 大小 vs. 規模 — big, a lot, size, scale**: [[大]] is the plain adjective "big." [[大量]] is a large amount, [[大小]] names size, the large and the small together, and [[規模]] is the scale or scope of an undertaking.
 
-**全/全体/全部/一切/皆/各/毎 — whole, all, each, every**: [[全]] is the totalizing quantifier. [[全体]], [[全部]] and [[一切]] name the whole, and [[皆]] is "all, every." [[各]] and [[毎]] are distributive, "each" and "every."
+**全/全体/全部/一切/皆/各/毎 — whole, all, each, every**: [[全]] is the totalizing quantifier. [[全体]] views a group or collective as one body, [[全部]] aggregates every part or item, and [[一切]] is the abstract "all, without exception." [[皆]] is "all, every." [[各]] and [[毎]] are distributive, "each" and "every."
 
 **幾乎 — almost**: [[幾乎]] is Chinese 幾乎 and Vietnamese cơ hồ. The Japanese word for "almost" is written with the single character 殆, which Dan'a'yo keeps bound inside [[危殆]].
 
