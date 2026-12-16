@@ -2,6 +2,12 @@
 
 Changes to the vault, newest first. History lives here and nowhere else — pages hold only the working content. Older entries are in the archive files beside this one (`Log/log YYYY-MM-DD to YYYY-MM-DD.md`); the log rolls over to a new file at about 300 KB.
 
+## 2026-12-16
+
+- **鼠世桃源 primary-source audit [AI]:** checked `chengyu/鼠世桃源` against the 箋註陶淵明集 text of 桃花源記 on Wikisource and Calhoun's original 1973 paper, *Death Squared*. Restored the source's 鷄犬相聞 wording, separated the four literal character glosses and repaired their relative links, and removed the unverified c. 421 dating. Corrected Universe 25's nesting-site capacity to 3,840, aligned the growth timeline and beautiful-ones description with the paper, and replaced the undocumented final-extinction statement with the reported 27 survivors and Calhoun's projected endpoint. Re-stamped after `lint_chengyu.py` reported 0 of 247 leaves defective and `lint_chengyu_groups.py` passed all three grouping pages.
+
+- **飲食歓楽 source and form audit [AI]:** verified the contiguous wording 「可安然飲食歡樂」 in `chengyu/飲食歓楽` against Luke 12:19 in the 施約瑟淺文理譯本 on Bible.com, and checked the Isaiah 22:13, 1 Corinthians 15:32, and Luke 12:19 KJV passages against Wikisource plus the two Chinese Union Version wordings against Biblia. Added the direct Easy Wenli source and its warning context, documented traditional and simplified aliases under Standard Form, restored canonical section order, and corrected the Isaiah example's CUV quotation. Re-stamped after `lint_chengyu.py` reported 0 of 247 leaves defective and `lint_chengyu_groups.py` verified all three grouping pages, including this page's four character backlinks.
+
 ## 2026-11-30
 
 - **New word 漢文訓読 (user: add 漢文訓讀 as a hallmark of Dan’a’yo and its history)** — added `words/漢文訓読` (ㄏㄚㄋㄇㄨㄋㄏㄨㄋㄉㄛㄎ), with 漢文訓讀 and 汉文训读 as aliases. Linked its four constituent characters, `lexipedia/Grammar`, and the alternate history in `grammar/Linguistics Features`. The entry draws on the vault’s calligraphy record and Japanese, Taiwanese, and Korean sources. The Cantonese reading is compositional, and the Vietnamese field awaits attestation.
