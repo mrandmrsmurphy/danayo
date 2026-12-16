@@ -91,6 +91,7 @@ Tools vocabulary covers implements, machines, and the parts that make them work 
 - <ruby>[電脳](../words/電脳.md)<rt>ㄉㄝㄋㄋㄚㄨ</rt></ruby>: a computer.
 - <ruby>[中央処理器](../words/中央処理器.md)<rt>ㄐㄨㄫ⼘ㄫㄑㄛㄌㄧ·ㄎㄧㄜ</rt></ruby>: a CPU, the central processor of a computer.
 - <ruby>[半導体](../words/半導体.md)<rt>ㄅㄚㄋㄉㄚㄨㄊㄝㄧ</rt></ruby>: a semiconductor — "half-conducting body."
+- <ruby>[協議](../words/協議.md)<rt>ㄏㄝㄆㄜㄧ</rt></ruby>: an agreement; a communications protocol — the agreed rules governing communication or data exchange between systems; for negotiation and diplomacy, see [Geography](../lexipedia/Geography.md).
 - <ruby>[充電](../words/充電.md)<rt>ㄑㄨㄫㄉㄝㄋ</rt></ruby>: to recharge, to charge a battery — to fill (充) a battery or device with electricity (電); a modern compound of old characters, transparent in every language of the sphere.
 - <ruby>[主頁](../words/主頁.md)<rt>ㄐㄨㄏㄝㄊ</rt></ruby>: a website's main page, homepage.
 - <ruby>[設備](../words/設備.md)<rt>ㄙㄝㄊㄅㄧㄜ</rt></ruby>: to equip, finish, provide. See [Work](../lexipedia/Work.md) and [Events](../lexipedia/Events.md) for their own citations there.
