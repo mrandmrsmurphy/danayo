@@ -440,7 +440,7 @@ Rosenfelder's "cynical" is a distinctly Greek philosophical evolution (from the 
 - <ruby>[嬉遊](../words/嬉遊.md)<rt>ㄏㄧ⼜ㄛ</rt></ruby>: to play, frolic, enjoy oneself.
 - <ruby>[競走](../words/競走.md)<rt>ㄍ⼶ㄫㄙㄛㄨ</rt></ruby>: a race.
 - <ruby>[運動](../words/運動.md)<rt>ㄨㄋㄉㄛㄫ</rt></ruby>: sport, exercise, movement.
-- <ruby>[台球](../words/台球.md)<rt>ㄉㄚㄧㄍ⼜</rt></ruby>: billiards, pool — the Mainland Mandarin name.
+- <ruby>[台球](../words/台球.md)<rt>ㄉㄚㄧㄍ⼜</rt></ruby>: billiards, pool — the Mainland Mandarin name, traditionally 臺球; distinct from [[桌球]] (table tennis).
 - <ruby>[撞球](../words/撞球.md)<rt>ㄊ⺢ㄫㄍ⼜</rt></ruby>: billiards.
 - <ruby>[排球](../words/排球.md)<rt>ㄆㄚㄧㄍ⼜</rt></ruby>: volleyball.
 - <ruby>[捕手](../words/捕手.md)<rt>ㄅㄛㄙ⼜</rt></ruby>: a catcher (baseball).
