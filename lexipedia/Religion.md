@@ -71,7 +71,7 @@ The broader fate/destiny/luck cluster ([[命運]], [[運命]], [[運数]]) is pr
 - <ruby>[供養](../words/供養.md)<rt>ㄍ⼄ㄫ⼘ㄫ</rt></ruby>: a religious offering — food, incense or prayer given to the Buddha, to monks or to the dead; also, in Chinese, to support one's parents.
 - <ruby>[冒涜](../words/冒涜.md)<rt>ㄇㄚㄨㄉㄛㄎ</rt></ruby>: blasphemy, profanation — insulting what is held sacred.
 - <ruby>[法術](../words/法術.md)<rt>ㄈㄚㄆㄙㄨㄊ</rt></ruby>: magic, magic arts — the Daoist ritual register, distinct from [[巫術]]'s shamanic one.
-- <ruby>[占卜](../words/占卜.md)<rt>ㄐㄝㄇㄅㄛㄎ</rt></ruby>: to divine, tell fortunes.
+- <ruby>[占卜](../words/占卜.md)<rt>ㄐㄝㄇㄅㄛㄎ</rt></ruby>: to divine, tell fortunes — divination in general, as distinct from particular methods such as 占卦 (“casting lots”).
 - <ruby>[呪文](../words/呪文.md)<rt>ㄐㄨㄛㄇㄨㄋ</rt></ruby>: an incantation, spell — the recited or written formula itself.
 - <ruby>[唵](../words/唵.md)<rt>ㄛㄇ</rt></ruby>: Om, Aum (ॐ) — the sacred Sanskrit syllable opening most Buddhist and Hindu mantras (唵嘛呢叭咪吽, "Om mani padme hum").
 - <ruby>[唄](../words/唄.md)<rt>ㄅㄚㄧ</rt></ruby>: a Buddhist chant, hymn — survives only bound in 梵唄 ("voice of Brahmā"), never as an independent word.
