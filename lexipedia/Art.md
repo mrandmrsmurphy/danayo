@@ -167,8 +167,8 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 
 - <ruby>[文学](../words/文学.md)<rt>ㄇㄨㄋㄏㄚㄎ</rt></ruby>: literature (as a body of written work and an academic discipline). See Semantic Range Notes.
 - <ruby>[古典](../words/古典.md)<rt>ㄍㄛㄉㄝㄋ</rt></ruby>: a classic; classical.
-- <ruby>[古文](../words/古文.md)<rt>ㄍㄛ·ㄇㄨㄋ</rt></ruby>: Classical Chinese, ancient text — the written language of the Zhou through Han periods in which the classics were composed; distinct from [[文言]], the more conservative literary register of later periods.
-- <ruby>[文言](../words/文言.md)<rt>ㄇㄨㄋ·ㄝㄋ</rt></ruby>: Literary Chinese, literary language — the conservative written register used from the end of the Han onward, broader than [[古文]], the language of the pre-Han classics; in Japanese and Korean also "wording", the phrasing of a text.
+- <ruby>[古文](../words/古文.md)<rt>ㄍㄛ·ㄇㄨㄋ</rt></ruby>: Classical or Literary Chinese, ancient texts, classical literature — also ancient scripts in palaeography; a broad term overlapping [[文言]], not a cleanly separate chronological stage.
+- <ruby>[文言](../words/文言.md)<rt>ㄇㄨㄋ·ㄝㄋ</rt></ruby>: Literary Chinese, literary language — the conservative written register modeled on the early classics and used across later periods, overlapping [[古文]] in modern Chinese; in Japanese and Korean also "wording", the phrasing of a text.
 - <ruby>[文献](../words/文献.md)<rt>ㄇㄨㄋㄏㄝㄋ</rt></ruby>: literature (scholarly/historical documents, references). See Semantic Range Notes.
 - <ruby>[着作](../words/着作.md)<rt>ㄐ⺢ㄎㄐㄚㄎ</rt></ruby>: written work, writings, to write a book.
 - <ruby>[文芸](../words/文芸.md)<rt>ㄇㄨㄋ·ㄝ</rt></ruby>: literature and art, art and culture.
