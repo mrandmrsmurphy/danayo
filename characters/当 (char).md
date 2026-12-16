@@ -81,7 +81,7 @@ Simplified Chinese form of 襠 (衤 + 当). SKIP 1-5-6 (computed: EDRDG does not
 - <ruby>[[当月]]<rt>ㄉㄚㄫ⼔ㄊ</rt></ruby> "the current month"
 - <ruby>[[当週]]<rt>ㄉㄚㄫㄐㄨㄛ</rt></ruby> "the current week"
 - <ruby>[[当世紀]]<rt>ㄉㄚㄫㄙㄝㄍㄧ</rt></ruby> "that century"
-- <ruby>[[充当]]<rt>ㄑㄨㄫㄉㄚㄫ</rt></ruby> "to allocate; to assign; to apply (funds) toward"
+- <ruby>[[充当]]<rt>ㄑㄨㄫㄉㄚㄫ</rt></ruby> "to serve as, act as; to allocate funds or resources"
 - <ruby>[[相当]]<rt>ㄙㄚㄫㄉㄚㄫ</rt></ruby> "equivalent (to); considerable; quite, fairly"
 - <ruby>[[不当]]<rt>ㄅㄛㄊㄉㄚㄫ</rt></ruby> "unjust; unfair"
 - <ruby>[[妥当]]<rt>ㄊㄚㄉㄚㄫ</rt></ruby> "appropriate; proper"
