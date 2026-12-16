@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-16
 
+- **単色 audited [AI]:** checked the oldest eligible monochrome entry against Wiktionary and CJKV usage. Verified its monochrome-versus-polychrome distinction, printing and optics terminology, aesthetic treatment, aliases 單色 and 单色, and both constituent-character backlinks. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed; no content correction was needed.
+
 - **南非 and 印尼 audited [AI]:** checked the oldest country pair against Wiktionary and Vietnamese naming data. Added the attested regional sense “Southern Africa” to `words/南非`, expanded its one-line Notes to distinguish country from region, and updated both constituent-character backlinks. Added standard Vietnamese `Inđônêxia` to `words/印尼` and clarified its clipped relationship to 印度尼西亜 and regular on-reading いんに. Re-stamped both after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, and homophone checks passed.
 
 - **十分 audited [AI]:** checked the oldest eligible intensifier and time entry against Wiktionary and CJKV usage. Replaced `kwin` and changelog prose with Notes on the full-ten-parts and ten-minute senses, corrected the Vietnamese distinction to thập phần versus mười phút, preserved the Japanese じゅうぶん versus じっぷん/じゅっぷん distinction, and added `lexipedia/Time` alongside Dimensions. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, cross-domain-citation, and homophone checks passed.
