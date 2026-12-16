@@ -66,7 +66,7 @@ The Chinese simplified form of 時. SKIP 1-4-3 (computed: EDRDG does not list it
 - <ruby>[[時間]]<rt>ㄙㄧㄍㄚㄋ</rt></ruby> "time"
 - <ruby>[[時候]]<rt>ㄙㄧㄏㄛㄨ</rt></ruby> "time, moment, when (Mandarin/Cantonese); season (Japanese)"
 - <ruby>[[時代]]<rt>ㄙㄧㄉㄚㄧ</rt></ruby> "time; age; epoch"
-- <ruby>[[同時]]<rt>ㄉㄛㄫㄙㄧ</rt></ruby> "simultaneous"
+- <ruby>[[同時]]<rt>ㄉㄛㄫㄙㄧ</rt></ruby> "simultaneous; at the same time"
 - <ruby>[[当時]]<rt>ㄉㄚㄫㄙㄧ</rt></ruby> "then; that other time"
 - <ruby>[[此時]]<rt>ㄑㄜㄙㄧ</rt></ruby> "now; at this time"
 - <ruby>[[其時]]<rt>ㄍㄜㄙㄧ</rt></ruby> "then; at that time"
