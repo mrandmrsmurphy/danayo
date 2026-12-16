@@ -71,7 +71,7 @@ The Japanese extended shinjitai form of 儼 (亻 + 厳); a rare glyph, kept as a
 
 ## Words
 - <ruby>[[厳]]<rt>⼄ㄇ</rt></ruby> "strict; rigorous; rigid; stern" (stand-in for 厳)
-- <ruby>[[厳然]]<rt>⼄ㄇㄋ⼶ㄋ</rt></ruby> "solemn; dignified" (alias: 儼然)
+- <ruby>[[厳然]]<rt>⼄ㄇㄋ⼶ㄋ</rt></ruby> "solemn; dignified; evident, unmistakable" (alias: 儼然)
 - <ruby>[[厳粛]]<rt>⼄ㄇㄙㄨㄎ</rt></ruby> "solemn; austere; grave"
 - <ruby>[[厳重]]<rt>⼄ㄇㄑㄛㄫ</rt></ruby> "serious, rigorous"
 - <ruby>[[厳禁]]<rt>⼄ㄇㄍㄧㄇ</rt></ruby> "strictly forbidden; strictly prohibit"

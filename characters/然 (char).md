@@ -67,7 +67,7 @@ boundedness: 90
 - <ruby>[[無然]]<rt>ㄇㄜ·ㄋ⼶ㄋ</rt></ruby> "disappointed; in low spirits"
 - <ruby>[[瞭然]]<rt>ㄌ⼘ㄨㄋ⼶ㄋ</rt></ruby> "clear; evident"
 - <ruby>[[毅然]]<rt>ㄧㄜㄋ⼶ㄋ</rt></ruby> "resolutely; firmly"
-- <ruby>[[厳然]]<rt>⼄ㄇㄋ⼶ㄋ</rt></ruby> "solemn; dignified"
+- <ruby>[[厳然]]<rt>⼄ㄇㄋ⼶ㄋ</rt></ruby> "solemn; dignified; evident, unmistakable"
 - <ruby>[[昂然]]<rt>ㄚㄫㄋ⼶ㄋ</rt></ruby> "bold; elated"
 - <ruby>[[宛然]]<rt>ㄛㄋㄋ⼶ㄋ</rt></ruby> "as if; just like"
 - <ruby>[[斐然]]<rt>ㄈㄨㄧㄋ⼶ㄋ</rt></ruby> "remarkable; brilliant; splendid"
