@@ -54,7 +54,7 @@ boundedness: 90
 - <ruby>[[非常]]<rt>ㄈㄧㄙ⼘ㄫ</rt></ruby> "extreme, unusual"
 - <ruby>[[非洲]]<rt>ㄈㄧㄐㄨㄛ</rt></ruby> "Africa"
 - <ruby>[[非志]]<rt>ㄈㄧㄐㄧ</rt></ruby> "Fiji"
-- <ruby>[[南非]]<rt>ㄋㄚㄇㄈㄧ</rt></ruby> "South Africa"
+- <ruby>[[南非]]<rt>ㄋㄚㄇㄈㄧ</rt></ruby> "South Africa; Southern Africa (region)"
 - <ruby>[[非番]]<rt>ㄈㄧㄈㄚㄋ</rt></ruby> "off duty"
 - <ruby>[[除非]]<rt>ㄐㄝㄧㄈㄧ</rt></ruby> "unless"
 
