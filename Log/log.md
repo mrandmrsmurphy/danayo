@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-16
 
+- **剣道 and 割断 audited [AI]:** checked the oldest cutting pair against Wiktionary, Kotobank, and Hán Nôm dictionaries. Verified 剣道's martial-art description and aliases. Corrected `words/割断`'s compound-specific Cantonese reading to `got3 tyun5`, added attested Japanese `かつだん` and Sino-Vietnamese `cát đoạn`, and clarified the complete-severance sense while preserving the character-derived Dan'a'yo reading and 断 stand-in note. Re-stamped both after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, and homophone checks passed.
+
+- **刪除 and 制御 audited [AI]:** checked the oldest technical-action pair against Wiktionary and CJKV dictionaries. Added modern Vietnamese `xóa` to `words/刪除`, documented its Chinese computing and Korean 刪除/削除 register contrast, and verified the existing 删除 alias and all character backlinks. Verified 制御's control-within-bounds sense and 制禦/制馭 aliases and re-stamped both after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, and homophone checks passed.
+
 - **卒業 audited [AI]:** checked the oldest eligible graduation entry against Wiktionary and CJKV dictionaries. Converted scalar `english` to a YAML list, added Vietnamese `tốt nghiệp`, and added aliases 卒业 and 卆業 while keeping 毕业 and 畢業 as synonyms rather than orthographic variants. Verified both character backlinks and re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed.
 
 - **分娩 audited [AI]:** checked the oldest eligible single page against Wiktionary and Vietnamese dictionaries. Added modern Vietnamese `sinh đẻ` to `words/分娩`, documented its formal and clinical childbirth sense, and verified the 娩 stand-in note and reciprocal 憤満 homophone callout. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, and homophone checks passed.
