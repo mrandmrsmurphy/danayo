@@ -37,7 +37,7 @@ Mind vocabulary covers the mental faculties and their ordinary operation — tho
 - <ruby>[心](../words/心.md)<rt>ㄙㄧㄇ</rt></ruby>: heart, mind — the abstract seat of thought, feeling, and intention, in deliberate contrast to [[心臓]]'s physical organ sense.
 - <ruby>[心理](../words/心理.md)<rt>ㄙㄧㄇㄌㄧ</rt></ruby>: mentality, psychology.
 - <ruby>[心緒](../words/心緒.md)<rt>ㄙㄧㄇㄙ⼄</rt></ruby>: feelings, state of mind.
-- <ruby>[内心](../words/内心.md)<rt>ㄋㄛㄧㄙㄧㄇ</rt></ruby>: inner heart, intention, thought — 内 "inside" + 心 "heart."
+- <ruby>[内心](../words/内心.md)<rt>ㄋㄛㄧㄙㄧㄇ</rt></ruby>: inner heart, intention, thought — 内 "inside" + 心 "heart"; for the geometric incenter, see [Numbers](../lexipedia/Numbers.md).
 - <ruby>[内省](../words/内省.md)<rt>ㄋㄛㄧㄙ⼶ㄫ</rt></ruby>: to reflect, introspect, examine oneself.
 - <ruby>[意味](../words/意味.md)<rt>ㄜ·ㄇㄨㄧ</rt></ruby>: to signify, mean.
 - <ruby>[重要](../words/重要.md)<rt>ㄑㄛㄫ⼄ㄨ</rt></ruby>: important.

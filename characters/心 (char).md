@@ -67,7 +67,7 @@ boundedness: 90
 - <ruby>[[心理]]<rt>ㄙㄧㄇㄌㄧ</rt></ruby> "mentality; psychology"
 - <ruby>[[心理学]]<rt>ㄙㄧㄇㄌㄧㄏㄚㄎ</rt></ruby> "psychology"
 - <ruby>[[心臓]]<rt>ㄙㄧㄇㄐㄚㄫ</rt></ruby> "heart (organ)"
-- <ruby>[[内心]]<rt>ㄋㄛㄧㄙㄧㄇ</rt></ruby> "thought; intention; heart"
+- <ruby>[[内心]]<rt>ㄋㄛㄧㄙㄧㄇ</rt></ruby> "thought; intention; heart; incenter (geometry)"
 - <ruby>[[点心]]<rt>ㄉㄝㄇㄙㄧㄇ</rt></ruby> "snack, dim sum (Mandarin/Cantonese/Japanese); lunch (Korean)"
 - <ruby>[[初心]]<rt>ㄑㄛㄙㄧㄇ</rt></ruby> "beginner's mind; novice, newcomer"
 - <ruby>[[誠心]]<rt>ㄙㄧㄫㄙㄧㄇ</rt></ruby> "sincere; devout"
