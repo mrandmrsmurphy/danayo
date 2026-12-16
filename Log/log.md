@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-16
 
+- **反対 audited [AI]:** checked the oldest eligible opposition entry against Wiktionary and CJKV usage. Removed blank `swadesh`, added simplified alias 反对, replaced `kwin`/audit commentary with the opposition-and-objection senses, preserved the 対 stand-in note, and verified character and domain backlinks. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed.
+
 - **別人 audited [AI]:** checked the oldest eligible other-person entry against Wiktionary and CJKV usage. Removed blank `swadesh`, replaced `kwin` and unverified-field commentary with the Korean 별인/다른 사람 and Vietnamese người khác distinctions, and clarified singular versus plural use. Left Vietnamese omitted because no fixed 別人 compound reading was verified. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed.
 
 - **勾引 audited [AI]:** checked the oldest eligible seduction entry against Wiktionary and Hán Nôm dictionaries. Added attested Vietnamese `câu dẫn` to `words/勾引`, documented its entice/seduce/arouse range alongside the existing Chinese illicit senses and Japanese/Korean compelled-appearance legal senses, and verified the 勾 stand-in note and both character backlinks. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, and homophone checks passed.
