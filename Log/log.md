@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-16
 
+- **凌駕 audited [AI]:** checked the oldest eligible surpass/override entry against Wiktionary and CJKV usage. Added the attested variants 淩駕 and Japanese 陵駕 to the existing simplified alias 凌驾, verified the stand-in note for bound 凌, legal-political usage, Korean and Japanese naturalness, and both character backlinks. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed.
+
+- **利用 audited [AI]:** checked the oldest eligible use entry against Wiktionary and CJKV usage. Normalized its gloss to “use; utilize; exploit,” replaced `kwin` commentary with the neutral/purposive/derogatory distinction, and updated `lexipedia/Tools` and both constituent-character backlinks. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, and homophone checks passed.
+
 - **占卜 audited [AI]:** checked the oldest eligible divination entry against Wiktionary and CJKV usage. Replaced correction and `kwin` history with the semantic distinction between general divination and particular methods, normalized the English gloss to “tell fortunes,” and updated `lexipedia/Religion` and both constituent-character backlinks. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed.
 
 - **単色 audited [AI]:** checked the oldest eligible monochrome entry against Wiktionary and CJKV usage. Verified its monochrome-versus-polychrome distinction, printing and optics terminology, aesthetic treatment, aliases 單色 and 单色, and both constituent-character backlinks. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed; no content correction was needed.

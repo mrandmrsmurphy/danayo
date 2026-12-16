@@ -29,7 +29,7 @@ Tools vocabulary covers implements, machines, and the parts that make them work 
 - <ruby>[故障](../words/故障.md)<rt>ㄍㄛㄐㄚㄫ</rt></ruby>: a breakdown, malfunction, bug.
 - <ruby>[回路](../words/回路.md)<rt>ㄏㄛㄧㄌㄛ</rt></ruby>: a circuit, loop; the way back.
 - <ruby>[開関](../words/開関.md)<rt>ㄎㄚㄧㄍ⺢ㄇ</rt></ruby>: a switch.
-- <ruby>[利用](../words/利用.md)<rt>ㄌㄧㄜ⼄ㄫ</rt></ruby>: to use, utilise — "use for profit," more purposeful than 使用.
+- <ruby>[利用](../words/利用.md)<rt>ㄌㄧㄜ⼄ㄫ</rt></ruby>: to use, utilize, exploit — "use for profit," more purposeful than 使用; context determines whether it is neutral or derogatory.
 - <ruby>[浪費](../words/浪費.md)<rt>ㄌㄚㄫㄈㄚㄧ</rt></ruby>: to waste, squander.
 - <ruby>[善用](../words/善用.md)<rt>ㄙ·⼶ㄋ·⼄ㄫ</rt></ruby>: to put to good use.
 - <ruby>[準備](../words/準備.md)<rt>ㄐㄨㄋㄅㄧㄜ</rt></ruby>: to prepare. See [Mind](../lexipedia/Mind.md) for its own citation there.
