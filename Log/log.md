@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-16
 
+- **卒業 audited [AI]:** checked the oldest eligible graduation entry against Wiktionary and CJKV dictionaries. Converted scalar `english` to a YAML list, added Vietnamese `tốt nghiệp`, and added aliases 卒业 and 卆業 while keeping 毕业 and 畢業 as synonyms rather than orthographic variants. Verified both character backlinks and re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed.
+
 - **分娩 audited [AI]:** checked the oldest eligible single page against Wiktionary and Vietnamese dictionaries. Added modern Vietnamese `sinh đẻ` to `words/分娩`, documented its formal and clinical childbirth sense, and verified the 娩 stand-in note and reciprocal 憤満 homophone callout. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, and homophone checks passed.
 
 - **冒険 audited; 危険 deliberately left alone [AI]:** checked the oldest risk entries against Wiktionary and CJKV dictionaries. Added attested Vietnamese `mạo hiểm` and simplified alias 冒险 to `words/冒険`, and documented its shared adventurous-exploration and deliberate risk-taking senses. Left `words/危険` untouched because its stored second Mandarin reading remains unverified and resolving it would require a user ruling. Re-stamped 冒険 after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed.
