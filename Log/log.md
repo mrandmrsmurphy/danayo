@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-16
 
+- **北部 audited [AI]:** checked the oldest eligible northern-region entry against Wiktionary. Added Vietnamese `bắc bộ` to `words/北部`, including its conventional use for Northern Vietnam, and replaced former-error and homophone-history commentary with the distinctions between 北部, 北方, 北端, and 南部. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, relative-link, and homophone checks passed.
+
 - **協議 audited [AI]:** checked the oldest eligible agreement entry against Wiktionary and CJKV dictionaries. Added simplified alias 协议 and Vietnamese `hiệp nghị`, expanded the one-line Notes to distinguish negotiation from the resulting accord, and added the attested Mainland computing sense “protocol” with a `lexipedia/Tools` entry alongside Geography. Updated both constituent-character backlinks and re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, cached-Lexipedia-reading, and homophone checks passed.
 
 - **半導体 audited [AI]:** checked the oldest eligible semiconductor entry against Wiktionary. Added the traditional and simplified aliases 半導體 and 半导体, verified the half-conducting-substance explanation and Vietnamese chất bán dẫn, and confirmed all three character backlinks. Re-stamped after `lint_words.py --no-stamp` passed all checks and derived-reading, `kwin`, alias, relative-link, and homophone checks passed.
