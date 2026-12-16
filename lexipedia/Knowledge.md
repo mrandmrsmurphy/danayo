@@ -285,7 +285,7 @@ A deliberately coined epistemic-modality gradient — see Semantic Range Notes f
 - <ruby>[社会科](../words/社会科.md)<rt>ㄙ⼘ㄏ⼔·ㄎ⺢</rt></ruby>: social studies.
 - <ruby>[社会科学](../words/社会科学.md)<rt>ㄙ⼘ㄏ⼔·ㄎ⺢ㄏㄚㄎ</rt></ruby>: social science.
 - <ruby>[哲学](../words/哲学.md)<rt>ㄐㄝㄊㄏㄚㄎ</rt></ruby>: philosophy.
-- <ruby>[史学](../words/史学.md)<rt>ㄙㄧㄏㄚㄎ</rt></ruby>: historiography, history as an academic discipline.
+- <ruby>[史学](../words/史学.md)<rt>ㄙㄧㄏㄚㄎ</rt></ruby>: historiography, history as an academic discipline — distinct from [[歴史]], the past events being studied.
 - <ruby>[人類学](../words/人類学.md)<rt>ㄋㄧㄋㄌㄨㄧㄏㄚㄎ</rt></ruby>: anthropology, the study of humankind.
 - <ruby>[律学](../words/律学.md)<rt>ㄌㄨㄊㄏㄚㄎ</rt></ruby>: jurisprudence, the study of law (the discipline, distinct from Law's own substantive vocabulary).
 - <ruby>[老人学](../words/老人学.md)<rt>ㄌㄚㄨㄋㄧㄋㄏㄚㄎ</rt></ruby>: gerontology — the study of ageing.
