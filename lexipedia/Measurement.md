@@ -98,7 +98,7 @@ Measurement vocabulary covers the general acts of measuring, counting, and calcu
 - <ruby>[速度](../words/速度.md)<rt>ㄙㄛㄎㄉㄛ</rt></ruby>: speed, velocity — how fast something moves.
 - <ruby>[速](../words/速.md)<rt>ㄙㄛㄎ</rt></ruby>: quick, fast — see [[Movement]] for its own citation there.
 - <ruby>[角度](../words/角度.md)<rt>ㄍㄛㄎㄉㄛ</rt></ruby>: an angle — the size of an angle.
-- <ruby>[密度](../words/密度.md)<rt>ㄇㄧㄊㄉㄛ</rt></ruby>: density — see [[Geography]] for its own citation there.
+- <ruby>[密度](../words/密度.md)<rt>ㄇㄧㄊㄉㄛ</rt></ruby>: density — mass per unit volume in physics, or a quantity per unit area or volume in other fields; distinct from [[濃度]], the concentration of a component in a mixture. See [[Geography]] for population density and [[Physics]] for physical density.
 - <ruby>[濃度](../words/濃度.md)<rt>ㄋㄛㄫㄉㄛ</rt></ruby>: concentration — how concentrated a solution or mixture is.
 - <ruby>[強度](../words/強度.md)<rt>ㄍ⼘ㄫㄉㄛ</rt></ruby>: strength, intensity — how strong something is, as a measured quantity.
 - <ruby>[硬度](../words/硬度.md)<rt>ㄚㄫㄉㄛ</rt></ruby>: hardness — see [[Metals]] for its own citation there.
