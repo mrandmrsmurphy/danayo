@@ -432,7 +432,7 @@ Rosenfelder's "cynical" is a distinctly Greek philosophical evolution (from the 
 ### Games & Recreation
 
 - <ruby>[遊戯](../words/遊戯.md)<rt>⼜ㄛㄏㄨㄧ</rt></ruby>: a game.
-- <ruby>[将棋](../words/将棋.md)<rt>ㄐ⺢ㄫㄍㄧ</rt></ruby>: shogi, Japanese chess.
+- <ruby>[将棋](../words/将棋.md)<rt>ㄐ⺢ㄫㄍㄧ</rt></ruby>: chess and chess-like strategy games, including shogi, xiangqi, janggi, and other variants; Japanese shogi specifically is 日本将棋.
 - <ruby>[囲棋](../words/囲棋.md)<rt>ㄨㄧㄍㄧ</rt></ruby>: Go, the board game.
 - <ruby>[囲碁](../words/囲碁.md)<rt>ㄨㄧㄍㄧ</rt></ruby>: Go, the board game.
 - <ruby>[昇級](../words/昇級.md)<rt>ㄙㄨㄫㄍㄧㄆ</rt></ruby>: Shengji, the Tractor card game; also "to be promoted."

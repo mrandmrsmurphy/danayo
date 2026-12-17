@@ -79,7 +79,7 @@ The simplified Chinese form of 漿 (将 over 水); not linked to 将 on Wiktiona
 - <ruby>[[将兵]]<rt>ㄐ⺢ㄫㄅ⼶ㄫ</rt></ruby> "army"
 - <ruby>[[将然]]<rt>ㄐ⺢ㄫㄋ⼶ㄋ</rt></ruby> "prospective (aspect); about-to-happen"
 - <ruby>[[武将]]<rt>ㄇㄨㄐ⺢ㄫ</rt></ruby> "general; commander"
-- <ruby>[[将棋]]<rt>ㄐ⺢ㄫㄍㄧ</rt></ruby> "chess"
+- <ruby>[[将棋]]<rt>ㄐ⺢ㄫㄍㄧ</rt></ruby> "chess; shogi"
 - <ruby>[[将校]]<rt>ㄐ⺢ㄫㄏ⼘ㄨ</rt></ruby> "commissioned officer"
 - <ruby>[[将帥]]<rt>ㄐ⺢ㄫㄙㄨㄧ</rt></ruby> "general; marshall; commander"
 
