@@ -57,6 +57,7 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 - <ruby>[王位](../words/王位.md)<rt>⺢ㄫ⼔ㄧ</rt></ruby>: the throne.
 - <ruby>[帝位](../words/帝位.md)<rt>ㄊㄝㄧ⼔ㄧ</rt></ruby>: the imperial throne — beside [[王位]], the throne of a king.
 - <ruby>[君主](../words/君主.md)<rt>ㄍㄨㄋㄐㄨ</rt></ruby>: a monarch.
+- <ruby>[国主](../words/国主.md)<rt>ㄍㄛㄎㄐㄨ</rt></ruby>: a sovereign, the ruler of a state — emphasizing the territory over which supreme authority is held.
 - <ruby>[冠冕](../words/冠冕.md)<rt>ㄍ⺢ㄋㄇ⼶ㄋ</rt></ruby>: a crown, an official's hat — more literary than [[王冠]], the plain word for a monarch's crown.
 - <ruby>[王朝](../words/王朝.md)<rt>⺢ㄫㄐㄚㄨ</rt></ruby>: a dynasty, reign, court.
 - <ruby>[朝廷](../words/朝廷.md)<rt>ㄐㄚㄨㄉㄝㄫ</rt></ruby>: the imperial or royal court, the government of the throne — distinct from [[宮廷]], housed on [Buildings](../lexipedia/Buildings.md), and from [[王朝]], a dynasty.
