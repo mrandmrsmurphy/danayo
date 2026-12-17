@@ -189,7 +189,7 @@ These terms are insulting or historically condescending. They are listed for rec
 - <ruby>[庶民](../words/庶民.md)<rt>ㄙ⼄·ㄇㄧㄋ</rt></ruby>: a commoner, ordinary citizen.
 - <ruby>[翁](../words/翁.md)<rt>ㄛㄫ</rt></ruby>: a venerable old man, elder — literary and honorific.
 - <ruby>[賎人](../words/賎人.md)<rt>ㄐㄝㄋㄋㄧㄋ</rt></ruby>: a plebeian, lowly person — derogatory, distinct from the neutral [[庶民]].
-- <ruby>[奴家](../words/奴家.md)<rt>ㄋㄛㄍㄚ</rt></ruby>: a house of slavery, bondage — Dan'a'yo fixes this older, compositional sense (the Exodus "house of bondage"), not the Ming–Qing vernacular "I" used by women; its use is in the Biblical chengyu 引出奴家.
+- <ruby>[奴家](../words/奴家.md)<rt>ㄋㄛㄍㄚ</rt></ruby>: a house of slavery, bondage — a Dan'a'yo compositional coinage for the Exodus "house of bondage", distinct from the early-vernacular Chinese female self-reference; its use is in the Biblical chengyu 引出奴家.
 - <ruby>[奴隷](../words/奴隷.md)<rt>ㄋㄛㄌㄝㄧ</rt></ruby>: a slave.
 - <ruby>[卑](../words/卑.md)<rt>ㄅㄝ</rt></ruby>: lowly, inferior — the quality itself (自卑, "to feel inferior"; the self-deprecating classical register of 卑職, "this humble official").
 - <ruby>[地位](../words/地位.md)<rt>ㄉㄧㄜ⼔ㄧ</rt></ruby>: status, social standing — a person's, nation's or institution's place in a hierarchy; the word also covers position or location more generally, while this domain highlights its social sense.
