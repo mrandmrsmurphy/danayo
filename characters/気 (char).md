@@ -75,7 +75,7 @@ The Kangxi radical 84 and the original form of 気, "air". SKIP 2-2-2; 4 strokes
 - <ruby>[[電気]]<rt>ㄉㄝㄋㄎㄧㄜ</rt></ruby> "electricity; electrify"
 - <ruby>[[香気]]<rt>ㄏ⼘ㄫㄎㄧㄜ</rt></ruby> "fragrance; aroma; incense"
 - <ruby>[[大気圏]]<rt>ㄉㄚㄧㄎㄧㄜㄍ⼔ㄋ</rt></ruby> "atmosphere"
-- <ruby>[[客気]]<rt>ㄎㄚㄎㄎㄧㄜ</rt></ruby> "polite (Mandarin); reckless bravado (Japanese/Korean)"
+- <ruby>[[客気]]<rt>ㄎㄚㄎㄎㄧㄜ</rt></ruby> "polite; ceremonious; impetuosity; reckless bravado"
 - <ruby>[[送気]]<rt>ㄙㄛㄫ·ㄎㄧㄜ</rt></ruby> "aspiration"
 - <ruby>[[人気]]<rt>ㄋㄧㄋㄎㄧㄜ</rt></ruby> "popularity; popular"
 - <ruby>[[気体]]<rt>ㄎㄧㄜㄊㄝㄧ</rt></ruby> "gas"

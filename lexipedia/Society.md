@@ -406,7 +406,7 @@ Rosenfelder's "cynical" is a distinctly Greek philosophical evolution (from the 
 - <ruby>[恭遜](../words/恭遜.md)<rt>ㄍ⼄ㄫㄙㄛㄋ</rt></ruby>: politeness, courteousness, civility — Rosenfelder's "polite," deliberately not [[客気]]; see Semantic Range Notes.
 - <ruby>[恭喜](../words/恭喜.md)<rt>ㄍ⼄ㄫㄏㄧ</rt></ruby>: congratulations.
 - <ruby>[歓喜](../words/歓喜.md)<rt>ㄏ⺢ㄋㄏㄧ</rt></ruby>: happy, pleased. See Semantic Range Notes.
-- <ruby>[客気](../words/客気.md)<rt>ㄎㄚㄎㄎㄧㄜ</rt></ruby>: "guestness" — a Sinosphere auto-antonym: polite and reserved in Chinese and Vietnamese, reckless bravado in Japanese and Korean; use with caution.
+- <ruby>[客気](../words/客気.md)<rt>ㄎㄚㄎㄎㄧㄜ</rt></ruby>: polite or ceremonious in Chinese and Vietnamese, but impetuosity or reckless bravado in Japanese and Korean — a cross-language semantic split; [[恭遜]] is the unambiguous general word for politeness.
 - <ruby>[武侠](../words/武侠.md)<rt>ㄇㄨㄏㄝㄆ</rt></ruby>: chivalry (also names the wuxia literary genre). See Semantic Range Notes.
 - <ruby>[江湖](../words/江湖.md)<rt>ㄍㄚㄫㄏㄛㄨ</rt></ruby>: the itinerant world outside settled society, the criminal underworld (as in wuxia fiction), or a reclusive life — the "world" [[武侠]]'s wandering swordsmen move through; literally "rivers and lakes," see [Geography](../lexipedia/Geography.md) for that literal sense (reserved, out of scope here).
 
@@ -499,7 +499,7 @@ Rosenfelder's "cynical" is a distinctly Greek philosophical evolution (from the 
 
 **"Glory" has no exact noun match**: [[光栄]] covers the adjective "glorious, honorable" well, but Dan'a'yo has no dedicated abstract noun "glory" distinct from [[名誉]]'s own "honor, reputation."
 
-**客気 is a genuine Sinosphere auto-antonym, not used for "polite" here**: "guest" + "disposition" names the unstable psychological position of not being the grounded, authoritative host — and the Sinosphere resolved that instability in two opposite directions rather than one. Mandarin/Cantonese/Vietnamese develop "deferential restraint" (shrinking the self to respect boundaries, i.e. "polite, reserved"); Japanese/Korean instead develop "ungrounded bravado" (puffing up the self to mask the outsider's lack of substance, i.e. "reckless, foolhardy"). This vault generally advises against reaching for [[客気]] in Dan'a'yo composition at all — see its own page for the full writeup, including a documented path (拘客氣/浮客氣) if a disambiguated form is ever genuinely needed. "Polite" itself is now resolved cleanly by [[恭遜]] instead — a real, well-attested word (Mandarin gōngxùn, Japanese きょうそん, and especially Korean 공손, an everyday common word) with no auto-antonym risk at all.
+**客気 has a cross-language semantic split, and is not the default word for "polite" here**: Mandarin/Cantonese use it for courtesy or standing on ceremony, and Vietnamese khách khí for excessive politeness or ceremony; Japanese かっき and Korean 객기 instead mean impetuosity, superficial courage, or reckless bravado. These are attested lexical meanings, not opposite senses that every speaker must negotiate at once. [[恭遜]] supplies the unambiguous general concept of politeness (Mandarin gōngxùn, Japanese きょうそん, Korean 공손), while 客気 remains documented with its source-language divergence.
 
 **武侠 is genre vocabulary as much as a virtue word**: in living usage it names the wuxia genre of martial-heroic fiction/film at least as often as it names the abstract quality "chivalry" itself. Listed here for lack of a more general word, with the caveat stated rather than hidden.
 
