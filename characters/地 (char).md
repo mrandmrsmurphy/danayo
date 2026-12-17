@@ -58,7 +58,7 @@ boundedness: 90
 - <ruby>[[地図学]]<rt>ㄉㄧㄜㄉㄛㄏㄚㄎ</rt></ruby> "cartography"
 - <ruby>[[地図冊]]<rt>ㄉㄧㄜㄉㄛㄑㄚㄎ</rt></ruby> "atlas"
 - <ruby>[[地平線]]<rt>ㄉㄧㄜㄅ⼶ㄫㄙ⼶ㄋ</rt></ruby> "horizon"
-- <ruby>[[地位]]<rt>ㄉㄧㄜ⼔ㄧ</rt></ruby> "status"
+- <ruby>[[地位]]<rt>ㄉㄧㄜ⼔ㄧ</rt></ruby> "status; position; location"
 - <ruby>[[地形]]<rt>ㄉㄧㄜㄏㄝㄫ</rt></ruby> "terrain; topography; landform"
 - <ruby>[[地理]]<rt>ㄉㄧㄜㄌㄧ</rt></ruby> "geography; topography"
 - <ruby>[[地理学]]<rt>ㄉㄧㄜㄌㄧㄏㄚㄎ</rt></ruby> "geography"

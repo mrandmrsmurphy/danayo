@@ -192,7 +192,7 @@ These terms are insulting or historically condescending. They are listed for rec
 - <ruby>[奴家](../words/奴家.md)<rt>ㄋㄛㄍㄚ</rt></ruby>: a house of slavery, bondage — Dan'a'yo fixes this older, compositional sense (the Exodus "house of bondage"), not the Ming–Qing vernacular "I" used by women; its use is in the Biblical chengyu 引出奴家.
 - <ruby>[奴隷](../words/奴隷.md)<rt>ㄋㄛㄌㄝㄧ</rt></ruby>: a slave.
 - <ruby>[卑](../words/卑.md)<rt>ㄅㄝ</rt></ruby>: lowly, inferior — the quality itself (自卑, "to feel inferior"; the self-deprecating classical register of 卑職, "this humble official").
-- <ruby>[地位](../words/地位.md)<rt>ㄉㄧㄜ⼔ㄧ</rt></ruby>: status, social standing — a person's, nation's or institution's place in a hierarchy, the figurative "ground" one stands on; the position itself, where [[卑]] is the lowly quality.
+- <ruby>[地位](../words/地位.md)<rt>ㄉㄧㄜ⼔ㄧ</rt></ruby>: status, social standing — a person's, nation's or institution's place in a hierarchy; the word also covers position or location more generally, while this domain highlights its social sense.
 - <ruby>[烝民](../words/烝民.md)<rt>ㄙㄧㄫㄇㄧㄋ</rt></ruby>: the common people, the masses.
 - <ruby>[国士](../words/国士.md)<rt>ㄍㄛㄎㄙㄚㄧ</rt></ruby>: a gentleman, patriot.
 - <ruby>[紳士](../words/紳士.md)<rt>ㄙㄧㄋㄙㄚㄧ</rt></ruby>: a gentleman.
