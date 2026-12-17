@@ -23,7 +23,7 @@ Efforts vocabulary covers trying, exerting oneself, and controlling outcomes —
 - <ruby>[努力](../words/努力.md)<rt>ㄋㄛㄌㄧㄎ</rt></ruby>: to strive, endeavor.
 - <ruby>[困難](../words/困難.md)<rt>ㄎㄛㄋㄋㄚㄋ</rt></ruby>: difficult, hard.
 - <ruby>[艱難](../words/艱難.md)<rt>ㄍㄚㄋㄋㄚㄋ</rt></ruby>: arduous, hard — gruelling, sustained difficulty, hardship borne over time (艱難汝を玉にす, "adversity makes a jewel of you"); a literary doubling of two words for hard, heavier than [[困難]]'s plain difficult, and about the struggle rather than the suffering of [[苦難]].
-- <ruby>[容易](../words/容易.md)<rt>⼄ㄫ⼶ㄎ</rt></ruby>: easy, simple — the difficulty judgment.
+- <ruby>[容易](../words/容易.md)<rt>⼄ㄫ⼶ㄎ</rt></ruby>: easy, simple; also likely or prone in Chinese — a difficulty or likelihood judgment, distinct from structural simplicity in [[簡単]] and stripped-down simplicity in [[簡易]].
 - <ruby>[簡単](../words/簡単.md)<rt>ㄍㄚㄋㄉㄚㄋ</rt></ruby>: simple, easy — cross-listed from Valuation.
 - <ruby>[簡易](../words/簡易.md)<rt>ㄍㄚㄋ·⼶ㄎ</rt></ruby>: simplified, easy — cross-listed from Valuation.
 - <ruby>[危険](../words/危険.md)<rt>⼔ㄧㄏㄝㄇ</rt></ruby>: dangerous, risky, perilous — 危 "dangerous" + 険 "precipitous."

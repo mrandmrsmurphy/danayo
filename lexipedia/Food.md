@@ -52,7 +52,7 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 - <ruby>[晩餐](../words/晩餐.md)<rt>ㄇㄛㄋㄑㄚㄋ</rt></ruby>: supper.
 - <ruby>[膳食](../words/膳食.md)<rt>ㄙ⼶ㄋㄙㄧㄎ</rt></ruby>: a meal, diet, food.
 - <ruby>[点心](../words/点心.md)<rt>ㄉㄝㄇㄙㄧㄇ</rt></ruby>: a snack, dim sum, light dish. See Semantic Range Notes.
-- <ruby>[宴会](../words/宴会.md)<rt>ㄝㄋㄏ⼔</rt></ruby>: a banquet, feast.
+- <ruby>[宴会](../words/宴会.md)<rt>ㄝㄋㄏ⼔</rt></ruby>: a banquet, dinner party, feast — the general social gathering; [[饗宴]] is more elevated and ceremonial.
 - <ruby>[饗宴](../words/饗宴.md)<rt>ㄏ⼘ㄫㄝㄋ</rt></ruby>: a banquet, feast — a grand formal meal, a state or ceremonial dinner; elevated in register compared with an ordinary [[膳食]] meal.
 
 ### Dishes
