@@ -59,7 +59,7 @@ The Japanese kyūjitai form of 尚 (the 向 inside has a closed top); Wiktionary
 
 ## Words
 - <ruby>[[尚]]<rt>ㄙ⼘ㄫ</rt></ruby> "still; even more" (stand-in for 尚)
-- <ruby>[[尚書]]<rt>ㄙ⼘ㄫㄙ⼄</rt></ruby> "the Book of Documents (older name); Secretary / Minister"
+- <ruby>[[尚書]]<rt>ㄙ⼘ㄫㄙ⼄</rt></ruby> "Book of Documents; Classic of History; imperial secretary; minister"
 - <ruby>[[和尚]]<rt>ㄏ⺢ㄙ⼘ㄫ</rt></ruby> "abbott; monk"
 - <ruby>[[慶尚]]<rt>ㄎ⼶ㄫㄙ⼘ㄫ</rt></ruby> "Gyeongsang"
 
