@@ -50,7 +50,7 @@ boundedness: 90
 ## Words
 - <ruby>[[地]]<rt>ㄉㄧㄜ</rt></ruby> "land" (stand-in for 地)
 - <ruby>[[土地]]<rt>ㄊㄛㄉㄧㄜ</rt></ruby> "ground; land; soil"
-- <ruby>[[地方]]<rt>ㄉㄧㄜㄈㄚㄫ</rt></ruby> "region; territory"
+- <ruby>[[地方]]<rt>ㄉㄧㄜㄈㄚㄫ</rt></ruby> "region; place; locality"
 - <ruby>[[地域]]<rt>ㄉㄧㄜㄨㄧㄎ</rt></ruby> "district; region; locality"
 - <ruby>[[地球]]<rt>ㄉㄧㄜㄍ⼜</rt></ruby> "earth; globe; world"
 - <ruby>[[地球儀]]<rt>ㄉㄧㄜㄍ⼜ㄜㄧ</rt></ruby> "globe; model earth"

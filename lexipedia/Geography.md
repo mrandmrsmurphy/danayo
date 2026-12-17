@@ -88,7 +88,7 @@ Borders and areas:
 - <ruby>[辺疆](../words/辺疆.md)<rt>ㄅㄝㄋㄍ⼘ㄋ</rt></ruby>: frontier
 - <ruby>[域内](../words/域内.md)<rt>ㄨㄧㄎㄋㄛㄧ</rt></ruby>: within the region
 - <ruby>[広域](../words/広域.md)<rt>ㄍ⺢ㄫㄨㄧㄎ</rt></ruby>: wide area
-- <ruby>[地方](../words/地方.md)<rt>ㄉㄧㄜㄈㄚㄫ</rt></ruby>: region
+- <ruby>[地方](../words/地方.md)<rt>ㄉㄧㄜㄈㄚㄫ</rt></ruby>: a place, region, or locality.
 
 ## Words about countries
 - <ruby>[国家](../words/国家.md)<rt>ㄍㄛㄎㄍㄚ</rt></ruby>: country
