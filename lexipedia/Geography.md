@@ -229,7 +229,7 @@ The countries of Central America have no words yet; see "Not yet coined" below.
 - <ruby>[関島](../words/関島.md)<rt>ㄍ⺢ㄇㄊㄚㄨ</rt></ruby>: Guam
 
 ## Maps, routes and patterns
-- <ruby>[地図学](../words/地図学.md)<rt>ㄉㄧㄜㄉㄛㄏㄚㄎ</rt></ruby>: cartography, the study and making of maps.
+- <ruby>[地図学](../words/地図学.md)<rt>ㄉㄧㄜㄉㄛㄏㄚㄎ</rt></ruby>: cartography, the art, science, and technology of making and using maps.
 - <ruby>[航路](../words/航路.md)<rt>ㄏㄚㄫㄌㄛ</rt></ruby>: sea route, shipping lane; also an air route.
 - <ruby>[環状](../words/環状.md)<rt>ㄏ⺢ㄋㄐ⺢ㄫ</rt></ruby>: ring-shaped, annular, as in a ring road.
 - <ruby>[密度](../words/密度.md)<rt>ㄇㄧㄊㄉㄛ</rt></ruby>: density, as in population density.
