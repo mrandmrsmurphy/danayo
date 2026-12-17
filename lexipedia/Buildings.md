@@ -24,7 +24,7 @@ Buildings vocabulary covers the city, the structures in it and the house, with i
 - large building, high-rise - <ruby>[大廈](../words/大廈.md)<rt>ㄉㄚㄧㄏㄚ</rt></ruby> (a big multi-storey building, a mansion or tower block; in Japanese now mostly literary, ビル being the everyday word)
 - city/town - <ruby>[都市](../words/都市.md)<rt>ㄉㄛㄙㄧ</rt></ruby>
 - <ruby>[市鎮](../words/市鎮.md)<rt>ㄙㄧㄑㄧㄋ</rt></ruby>: a town.
-- <ruby>[城市](../words/城市.md)<rt>ㄙㄧㄫㄙㄧ</rt></ruby>: a walled city.
+- <ruby>[城市](../words/城市.md)<rt>ㄙㄧㄫㄙㄧ</rt></ruby>: a walled or fortified city, distinct from generic [[都市]].
 - settlement, village - <ruby>[聚落](../words/聚落.md)<rt>ㄑㄨㄧㄌㄚㄎ</rt></ruby> (the standard Mandarin and Korean word, preferred here over Japan's more common 集落)
 - suburbs, outskirts - <ruby>[近郊](../words/近郊.md)<rt>ㄍㄧㄋㄍ⼄ㄨ</rt></ruby> (the areas just outside a city, between it and the countryside)
 - capital city, metropolis - <ruby>[京城](../words/京城.md)<rt>ㄍ⼶ㄫㄙㄧㄫ</rt></ruby> (the plain compositional meaning only — not the specific historical toponym for colonial-era Seoul, which also used this spelling)
