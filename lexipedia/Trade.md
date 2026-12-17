@@ -125,6 +125,7 @@ Trade vocabulary covers buying, selling, wealth, and the institutions of commerc
 
 - <ruby>[貨幣](../words/貨幣.md)<rt>ㄏ⺢·ㄆㄝ</rt></ruby>: money, currency.
 - <ruby>[現金](../words/現金.md)<rt>ㄏ⼶ㄋㄍㄧㄇ</rt></ruby>: cash — money in notes and coins, as against a cheque, card or debt.
+- <ruby>[基金](../words/基金.md)<rt>ㄍㄧㄍㄧㄇ</rt></ruby>: a fund — money set aside for a specific purpose, as in a trust fund, investment fund, or the International Monetary Fund.
 - <ruby>[外貨](../words/外貨.md)<rt>⺢ㄧㄏ⺢</rt></ruby>: foreign goods, foreign currency.
 - <ruby>[通貨](../words/通貨.md)<rt>ㄊㄛㄫㄏ⺢</rt></ruby>: currency, money in circulation — the Dan'a'yo word for a country's money in use, where [[貨幣]] is money as a medium of exchange.
 - <ruby>[幣](../words/幣.md)<rt>ㄆㄝ</rt></ruby>: cash — the bound root behind [[貨幣]] above.
