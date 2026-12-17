@@ -91,7 +91,7 @@ Efforts vocabulary covers trying, exerting oneself, and controlling outcomes —
 - <ruby>[奮発](../words/奮発.md)<rt>ㄈㄨㄋㄈㄚㄊ</rt></ruby>, <ruby>[尽力](../words/尽力.md)<rt>ㄐㄧㄋㄌㄧㄎ</rt></ruby>: to exert oneself, make a special effort.
 - <ruby>[率先](../words/率先.md)<rt>ㄌㄨㄊㄙㄝㄋ</rt></ruby>: to take the lead, be the first to act.
 - <ruby>[労動](../words/労動.md)<rt>ㄌㄚㄨㄉㄛㄫ</rt></ruby>: labor, toil.
-- <ruby>[実践](../words/実践.md)<rt>ㄙㄧㄊㄐㄝㄋ</rt></ruby>: to practise, put into practice — 実 "true" + 践 "tread."
+- <ruby>[実践](../words/実践.md)<rt>ㄙㄧㄊㄐㄝㄋ</rt></ruby>: practice as opposed to theory; to put ideas into action — unlike [[練習]], repeated training to develop a skill.
 - <ruby>[執行](../words/執行.md)<rt>ㄐㄧㄆㄏㄚㄫ</rt></ruby>: to execute, carry out.
 - <ruby>[施行](../words/施行.md)<rt>ㄙㄝㄏㄚㄫ</rt></ruby>: to execute, carry out.
 - <ruby>[刻苦](../words/刻苦.md)<rt>ㄎㄨㄎㄎㄛ</rt></ruby>: assiduous, working hard through hardship — an austere, self-denying diligence, stricter than plain [[努力]].
