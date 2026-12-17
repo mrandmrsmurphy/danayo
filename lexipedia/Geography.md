@@ -166,7 +166,7 @@ Historically, <ruby>[帝国](../words/帝国.md)<rt>ㄊㄝㄧㄍㄛㄎ</rt></rub
 - <ruby>[不丹](../words/不丹.md)<rt>ㄅㄛㄊㄉㄚㄋ</rt></ruby>: Bhutan
 
 #### <ruby>[西亜](../words/西亜.md)<rt>ㄙㄝㄧㄚ</rt></ruby>
-<ruby>[西亜](../words/西亜.md)<rt>ㄙㄝㄧㄚ</rt></ruby> historically connected Asia, Africa and Europe through trade corridors. <ruby>[波斯](../words/波斯.md)<rt>ㄅㄚㄙㄧ</rt></ruby> is the older name of Iran, and <ruby>[奥斯曼](../words/奥斯曼.md)<rt>ㄨㄎㄙㄧ·ㄇㄚㄋ</rt></ruby> the empire that became Turkey.
+<ruby>[西亜](../words/西亜.md)<rt>ㄙㄝㄧㄚ</rt></ruby> historically connected Asia, Africa and Europe through trade corridors. <ruby>[波斯](../words/波斯.md)<rt>ㄅㄚㄙㄧ</rt></ruby> is the older name of Iran, and <ruby>[奥斯曼](../words/奥斯曼.md)<rt>ㄨㄎㄙㄧ·ㄇㄚㄋ</rt></ruby> names the Ottoman dynasty and empire; the Republic of Turkey emerged from its Anatolian core after the empire was partitioned and the sultanate abolished.
 
 #### <ruby>[中亜](../words/中亜.md)<rt>ㄐㄨㄫㄚ</rt></ruby>
 <ruby>[中亜](../words/中亜.md)<rt>ㄐㄨㄫㄚ</rt></ruby> contains steppe, historically associated with nomadic peoples. <ruby>[突厥](../words/突厥.md)<rt>ㄊㄛㄊㄎㄨㄊ</rt></ruby> names the Turks.
