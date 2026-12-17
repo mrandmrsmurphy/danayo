@@ -156,7 +156,7 @@ Existence vocabulary covers the abstract verbs and nouns of being, becoming and 
 - <ruby>[元凶](../words/元凶.md)<rt>⼔ㄋㄏ⼜ㄫ</rt></ruby>: chief culprit, ringleader — also "root cause," the sense that ties it to this cluster.
 - <ruby>[追遡](../words/追遡.md)<rt>ㄊㄨㄧㄙㄛ</rt></ruby> / <ruby>[遡及](../words/遡及.md)<rt>ㄙㄛㄍㄨㄆ</rt></ruby>: to trace back, investigate origins — 遡及 also carries the specifically legal sense "retroactivity, to apply retroactively."
 - <ruby>[基盤](../words/基盤.md)<rt>ㄍㄧㄅㄚㄋ</rt></ruby> / <ruby>[根本](../words/根本.md)<rt>ㄍㄜㄋㄅㄛㄋ</rt></ruby> / <ruby>[本](../words/本.md)<rt>ㄅㄛㄋ</rt></ruby>: foundation, basis, base — a near-synonym cluster from the concrete (基盤) to the bare abstract root (本).
-- <ruby>[基本](../words/基本.md)<rt>ㄍㄧㄅㄛㄋ</rt></ruby>: foundation, base, standard.
+- <ruby>[基本](../words/基本.md)<rt>ㄍㄧㄅㄛㄋ</rt></ruby>: foundation, base, fundamental standard — what is fundamental, rather than a prescribed criterion ([[基準]]) or norm ([[標準]]).
 - <ruby>[以前](../words/以前.md)<rt>ㄧㄐㄝㄋ</rt></ruby> / <ruby>[従前](../words/従前.md)<rt>ㄐㄛㄫㄐㄝㄋ</rt></ruby>: before, formerly, previously (also <ruby>[従来](../words/従来.md)<rt>ㄐㄛㄫㄌㄚㄧ</rt></ruby>, "hitherto, conventional, existing" — the same temporal root extended to "the way things have always been").
 - <ruby>[縁故](../words/縁故.md)<rt>⼶ㄋㄍㄛ</rt></ruby>: reason, cause, the why of something — the stand-in for 故, which cannot appear independently (alias 緣故).
 - <ruby>[要因](../words/要因.md)<rt>⼄ㄨ·ㄧㄋ</rt></ruby>: a factor, key cause — one of the causes that together produce a result.
