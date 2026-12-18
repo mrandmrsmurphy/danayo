@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-17
 
+- **梨 audited [AI]:** oldest stamp (2026-10-06). Corrected the `korean` field from South Korean 이 to North Korean 리 (matching the character page); added the stand-in note to the opening bullet; fixed the broken character link in the tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **柏 audited [AI]:** oldest stamp (2026-10-06). Added the stand-in note to the opening bullet; fixed the broken character link in the tip callout; named the Korean tree 측백나무 (側柏, oriental arborvitae); corrected the claim that Korean uses 柏林 for Berlin (it writes 베를린 in Hangul). Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **未 audited [AI]:** oldest stamp (2026-10-06). Moved the stand-in note to the opening bullet and removed the self-linking sentence; removed `kwin` prose; fixed the broken character link in the tip callout; added the earthly-branch sense that justifies the Astronomy placement. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **時 audited [AI]:** oldest stamp (2026-10-06). Moved the stand-in note to the opening bullet and removed the self-linking `[[時]]` sentence; removed `kwin` prose; fixed the broken character link in the tip callout; corrected the Vietnamese note so thời, not thì, is the standard Sino-Vietnamese reading. Re-stamped after `lint_words.py --no-stamp` passed.
