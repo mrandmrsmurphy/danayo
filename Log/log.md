@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **暴風 audited [AI]:** oldest stamp (2026-10-06). Replaced the "corrects the original entry" process remark with Wiktionary's senses for 暴風 and 風暴 (cited); removed the dubious sun+water+rice analysis of 暴 and the uncorroborated 暴風域; added the missing tip callout. Korean/Vietnamese remarks carried over. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **暗影 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese (shadow; gloom; umbra), Japanese and Vietnamese ám ảnh senses against Wiktionary (cited); removed a figurative "ghost of the original meaning" flourish; added the missing tip callout. The Japanese 暗翳 (an'ei) alternate-spelling claim carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **暗中 audited [AI]:** oldest stamp (2026-10-06). Replaced the `kwin` prose and the "body of the original file" remark with Wiktionary's Chinese and Japanese senses (cited), linked 暗暗, fixed a romanization typo (anchū); added the missing tip callout. The 於 grammar note and Korean/Vietnamese usage carried over. Re-stamped after `lint_words.py --no-stamp` passed.
