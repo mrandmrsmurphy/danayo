@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-17
 
+- **冠冕 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary and listed its senses; added the missing tip callout and `japanese: かんべん` (bound readings from the character pages). Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **六楽 audited [AI]:** oldest stamp (2026-10-06). Checked the six suites against Chinese Wikipedia's 六樂 and fixed the list (大咸 and 大韶/大磬 were conflated; attributions to Yellow Emperor, Yao, Shun, Yu, Tang and King Wu now given); confirmed the civil/martial split; removed a self-link and added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **兗州 audited [AI]:** oldest stamp (2026-10-06). Added the missing tip callout; expanded the one-line Notes from Wikipedia's Yan Province and Wiktionary (the *Shang Shu* tribute account, Han extent, modern Yanzhou, 兖州) and added character glosses. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **僕射 audited [AI]:** oldest stamp (2026-10-06). Verified the Notes against Wiktionary (Qin archers, Han assistant to the Minister Steward, Tang rivalry with the Chancellor, yè exception, Japanese ぼくや, Korean 복야) and cited it; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
