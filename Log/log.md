@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **恍惚 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary and added its Chinese adjective, adverb and Japanese noun senses with a citation; added the missing tip callout. Korean 황홀 "ecstatic" nuance carried over unverified. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **怨望 audited [AI]:** oldest stamp (2026-10-06). Removed the process-commentary paragraph (注音 "correction" and `kwin` explanation); checked the Chinese sense against Wiktionary (literary "to resent; to hold a grudge"; no Japanese or Korean entry found there, so those usage claims and the Shijing and Lisao remarks stay unverified); fixed a missing space; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **急遽 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese literary adverb and Japanese "in a hurry" senses against Wiktionary and cited it; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **思考 audited [AI]:** oldest stamp (2026-10-06). Replaced process-commentary Notes ("small fix," "richest homophone cluster found this sweep") with sense and homophone content; Chinese verb and Japanese noun senses checked against Wiktionary, Korean and Japanese homophone lists carried over from the old page and not re-verified; removed the red link in the stand-in note; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
