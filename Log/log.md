@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **書契 audited [AI]:** oldest stamp (2026-10-06). Checked the quotations against Wikisource (cited): the Xici text now includes its closing 蓋取諸夬; the Huainanzi line corrected to 昔者蒼頡作書，而天雨粟; the Shuowen preface quote completed and its 初造書契 wording confirmed; added Wiktionary's archaic senses; added the missing tip callout. Edo-period Tsushima–Joseon usage and Vietnamese note carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **曖昧 audited [AI]:** oldest stamp (2026-10-06). Expanded the one-sentence Notes with Wiktionary's Chinese senses (vague; shady/illicit; flirtatious; verb) and Japanese sense (cited), kept the existing decision not to carry the romantic connotation into Dan'a'yo; removed the speculative "homophony with 愛" origin claim, which Wiktionary does not support; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **暴風 audited [AI]:** oldest stamp (2026-10-06). Replaced the "corrects the original entry" process remark with Wiktionary's senses for 暴風 and 風暴 (cited); removed the dubious sun+water+rice analysis of 暴 and the uncorroborated 暴風域; added the missing tip callout. Korean/Vietnamese remarks carried over. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **暗影 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese (shadow; gloom; umbra), Japanese and Vietnamese ám ảnh senses against Wiktionary (cited); removed a figurative "ghost of the original meaning" flourish; added the missing tip callout. The Japanese 暗翳 (an'ei) alternate-spelling claim carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
