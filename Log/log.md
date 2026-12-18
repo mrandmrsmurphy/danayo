@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **才媛 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Japanese sense (and synonym 才女) against Wiktionary, which has no Chinese entry, so the Chinese-tradition claims (Li Qingzhao, Yu Xuanji) stay unverified; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **扁平 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese sense against Wiktionary and cited it; reduced the stand-in note to the standard form; added the missing tip callout. Japanese and Korean usage carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **所有 audited [AI]:** oldest stamp (2026-10-06). Removed `kwin` prose and the "retroactive fix" process note; shortened the `english` entries to bare glosses; kept the all-versus-ownership divergence, checked against Wiktionary (adjective "all", noun "possessions") and cited; added the missing tip callout. Japanese, Korean and Vietnamese ownership notes carried over. Re-stamped after `lint_words.py --no-stamp` passed.
