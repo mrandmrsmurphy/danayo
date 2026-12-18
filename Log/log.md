@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **斬豪 audited [AI]:** oldest stamp (2026-10-06). Confirmed the trench sense in Chinese, Japanese and Korean against Wiktionary's 塹壕 entry and cited it; removed the unsupported claim that the compound became standard through the First World War; added the missing tip callout. Alias reasoning carried over. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **斐然 audited [AI]:** oldest stamp (2026-10-06). Confirmed the literary Chinese senses against Wiktionary and cited it; added `japanese: ひぜん` (already in the Notes); standardized the stand-in note; added the missing tip callout. Analects 5.22 allusion carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **文言 audited [AI]:** oldest stamp (2026-10-06). Corrected the Japanese note: ぶんげん means both "wording" and Classical Chinese (the "wording" sense is also もんごん), per Wiktionary, cited; the Korean 문언 "wording" claim carried over, not re-verified; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **教室 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "left blank rather than fabricated" remark) with the sense and comparison (Chinese noun and measure word checked against Wiktionary; Vietnamese native-term note carried over), linked 学校 and 授業; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
