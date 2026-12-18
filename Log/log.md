@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **持続 audited [AI]:** oldest stamp (2026-10-06). The Notes were a single bullet; added the Chinese and Japanese senses and examples from Wiktionary with citations, the simplified alias 持续, a 継続 contrast (own judgement, not sourced), and the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **拡散 audited [AI]:** oldest stamp (2026-10-06). The Notes were a single bullet; added the Chinese senses (spread, scientific diffusion, tumour metastasis) and Korean gloss from Wiktionary with citation, the simplified alias 扩散, and the missing tip callout. Japanese and Vietnamese usage not covered. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **招手 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese sense against Wiktionary and cited it; named the *Xunzi* chapter (勸學) for the 登高而招 quotation (from own knowledge, not re-checked); removed the red link to `words/招`; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **拙劣 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese and Japanese senses against Wiktionary and cited it; removed the red link to `words/拙` and standardized the stand-in note; added the missing tip callout. Korean usage and the 拙著 remark carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
