@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **急遽 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese literary adverb and Japanese "in a hurry" senses against Wiktionary and cited it; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **思考 audited [AI]:** oldest stamp (2026-10-06). Replaced process-commentary Notes ("small fix," "richest homophone cluster found this sweep") with sense and homophone content; Chinese verb and Japanese noun senses checked against Wiktionary, Korean and Japanese homophone lists carried over from the old page and not re-verified; removed the red link in the stand-in note; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **忠誠 audited [AI]:** oldest stamp (2026-10-06). Removed the `kwin` paragraph; corrected "Zhengzi" to Zengzi (曾子) and the Analects 1.4 reference to its actual content (忠 in planning for others); added the missing tip callout. Rest of the Notes not re-verified against a source this pass. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **必須 audited [AI]:** oldest stamp (2026-10-06). The Notes held only the opening bullet; added the auxiliary-verb sense (checked against Wiktionary), Japanese and Korean stative uses (own knowledge, not re-verified), contrasts with 必要, 必備 and 必然, and the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
