@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **書経 audited [AI]:** oldest stamp (2026-10-06). Checked the transmission history against Wikipedia (cited): corrected the name "Yan Ruoju" to Yan Ruoqu and dated his argument to the 17th century, added Mei Zhuo's earlier 16th-century argument, confirmed Fu Sheng (29 chapters), the wall of Confucius's estate, the four sections and Mei Ze's 317 AD presentation; added the missing tip callout. Chapter-count "28 or 29" kept as in the old page. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **書契 audited [AI]:** oldest stamp (2026-10-06). Checked the quotations against Wikisource (cited): the Xici text now includes its closing 蓋取諸夬; the Huainanzi line corrected to 昔者蒼頡作書，而天雨粟; the Shuowen preface quote completed and its 初造書契 wording confirmed; added Wiktionary's archaic senses; added the missing tip callout. Edo-period Tsushima–Joseon usage and Vietnamese note carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **曖昧 audited [AI]:** oldest stamp (2026-10-06). Expanded the one-sentence Notes with Wiktionary's Chinese senses (vague; shady/illicit; flirtatious; verb) and Japanese sense (cited), kept the existing decision not to carry the romantic connotation into Dan'a'yo; removed the speculative "homophony with 愛" origin claim, which Wiktionary does not support; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
