@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **文言 audited [AI]:** oldest stamp (2026-10-06). Corrected the Japanese note: ぶんげん means both "wording" and Classical Chinese (the "wording" sense is also もんごん), per Wiktionary, cited; the Korean 문언 "wording" claim carried over, not re-verified; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **教室 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "left blank rather than fabricated" remark) with the sense and comparison (Chinese noun and measure word checked against Wiktionary; Vietnamese native-term note carried over), linked 学校 and 授業; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **教唆 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese verb and Japanese legal-noun senses against Wiktionary and cited it; removed the red link to `words/唆`; added the missing tip callout. Korean criminal-law and homophone remarks carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **敏捷 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese adjective senses against Wiktionary and cited it; removed the red link to `words/捷` (a different word, 捷族, exists but is unrelated); added the missing tip callout. Japanese びんしょう and Korean usage carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
