@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **捏造 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese verb and Japanese noun senses against Wiktionary and cited it; added `japanese: ねつぞう` (already discussed in the Notes); standardized the stand-in note; added the missing tip callout. Korean 날조 usage carried over. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **挺身 audited [AI]:** oldest stamp (2026-10-06). Added `japanese: ていしん` (the Notes already discussed it), the Wiktionary gloss with citation, a more accurate description of 정신대 as a wartime euphemism for conscripted labour units (own knowledge, not re-verified), the standard stand-in note, and the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **持続 audited [AI]:** oldest stamp (2026-10-06). The Notes were a single bullet; added the Chinese and Japanese senses and examples from Wiktionary with citations, the simplified alias 持续, a 継続 contrast (own judgement, not sourced), and the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **拡散 audited [AI]:** oldest stamp (2026-10-06). The Notes were a single bullet; added the Chinese senses (spread, scientific diffusion, tumour metastasis) and Korean gloss from Wiktionary with citation, the simplified alias 扩散, and the missing tip callout. Japanese and Vietnamese usage not covered. Re-stamped after `lint_words.py --no-stamp` passed.
