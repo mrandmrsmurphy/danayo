@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-17
 
+- **工業 audited [AI]:** oldest stamp (2026-10-06). Quoted `hsk_level`, indented the `characters` list; added the missing tip callout; replaced the process-commentary Notes (`kwin` prose, "bug fixed" remark) with the sense and cross-linguistic content checked against Wiktionary, linking 農業, 商業 and 工場. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **工人 audited [AI]:** oldest stamp (2026-10-06). Removed the blank `swadesh:` and `aliases:` keys, quoted `hsk_level`, and indented the `characters` list; added the missing tip callout; replaced the process-commentary Notes (`kwin` prose, "already correct" remarks) with sense and cross-linguistic content checked against Wiktionary, including the Hong Kong/Singapore domestic-helper sense. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **巡回 audited [AI]:** oldest stamp (2026-10-06). Checked the senses against Wiktionary (going around; a guard's patrol; a doctor's round); removed the red link in the stand-in note (no `words/巡` exists) and added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **夢嫌 audited [AI]:** oldest stamp (2026-10-06). Added the missing tip callout and a sentence stating which languages' fields hold the 魘 form versus the ordinary word for "nightmare." Left the field convention itself unchanged (open question for the user: should `japanese`/`korean`/`vietnamese` hold bound readings むけん/몽혐 instead?). Re-stamped after `lint_words.py --no-stamp` passed.
