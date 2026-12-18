@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-17
 
+- **玄 audited [AI]:** oldest stamp (2026-10-06). Removed process commentary (character-sweep flag, homophone-discovery paragraph) and `kwin` prose; fixed the broken character link in the tip callout; added the Korean native 검을. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **煤 audited [AI]:** oldest stamp (2026-10-06). Added the missing opening character bullet with the stand-in note; made `characters` a proper list; fixed the broken character link in the tip callout; rewrote the homophone callout to the standard form (it had listed 煤 as its own homophone). Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **汝 audited [AI]:** oldest stamp (2026-10-06). Added the stand-in note to the opening bullet; removed the `kwin` paragraph; fixed the broken character link in the tip callout; added the Japanese なんじ and Korean 너 native counterparts. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **梨 audited [AI]:** oldest stamp (2026-10-06). Corrected the `korean` field from South Korean 이 to North Korean 리 (matching the character page); added the stand-in note to the opening bullet; fixed the broken character link in the tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
