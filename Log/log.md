@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **日暮 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese sense against Wiktionary (cited; its Japanese section had no usable gloss); removed the red link to `words/暮`, the unsupported 朝氣蓬勃 "opposite" and the "throughout the Tang" overstatement; added the missing tip callout. Japanese にちぼ/ひぐれ, Korean and Vietnamese usage notes and the 日暮途窮 idiom carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **方面 audited [AI]:** oldest stamp (2026-10-06). Added Wiktionary's Chinese (aspect/side/facet; archaic direction and post), Japanese and Vietnamese senses with citations; removed the unsupported "fully grammaticalised" and "fully alive in formal Vietnamese" claims; added the missing tip callout. 北方面軍 and the 方向 contrast carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **方舟 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary (cited): confirmed ark and Japanese "boxy watercraft" senses, added the Classical "two boats joined" sense and softened the "rectangular" etymology; removed the unsupported Ark of the Covenant usage, the "converged independently" claim, the buoyancy-optimization claim and the conservation-programme claim; added the missing tip callout. Hebrew tēvāh remark carried over. Vietnamese field `tàu` (ship) left unchanged, flagged. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **方便 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "documented rather than forced") with Wiktionary-checked senses (cited); corrected the claim that the Buddhist upāya sense was Korean/Japanese only (Chinese has it too) and the toilet euphemism is now marked Mandarin; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
