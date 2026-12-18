@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **教唆 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese verb and Japanese legal-noun senses against Wiktionary and cited it; removed the red link to `words/唆`; added the missing tip callout. Korean criminal-law and homophone remarks carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **敏捷 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese adjective senses against Wiktionary and cited it; removed the red link to `words/捷` (a different word, 捷族, exists but is unrelated); added the missing tip callout. Japanese びんしょう and Korean usage carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **放蕩 audited [AI]:** oldest stamp (2026-10-06). Confirmed both Chinese senses (unrestrained; licentious) against Wiktionary and cited it; standardized the stand-in note; added the missing tip callout. Japanese and Korean usage carried over. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **改革 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese sense (reform; Classical "to change") against Wiktionary and cited it; removed the red link to `words/革` and the "cross-linked from" bookkeeping phrases; added the missing tip callout. Etymology paragraphs carried over unverified. Re-stamped after `lint_words.py --no-stamp` passed.
