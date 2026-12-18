@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **招手 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese sense against Wiktionary and cited it; named the *Xunzi* chapter (勸學) for the 登高而招 quotation (from own knowledge, not re-checked); removed the red link to `words/招`; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **拙劣 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese and Japanese senses against Wiktionary and cited it; removed the red link to `words/拙` and standardized the stand-in note; added the missing tip callout. Korean usage and the 拙著 remark carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **担任 audited [AI]:** oldest stamp (2026-10-06). Fixed an internal contradiction (the school sense was said not to carry into Korean, then described as the Korean usage); confirmed against Wiktionary the Chinese general sense and the Japanese being-in-charge, homeroom and homeroom-teacher senses; added the missing tip callout. Korean 담임 usage carried over. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **折線 audited [AI]:** oldest stamp (2026-10-06). Confirmed the mathematical sense against Wiktionary and cited it; replaced the Japanese chart term with the usual 折れ線グラフ (from own knowledge; 折れ線 is not on Wiktionary); added the missing tip callout. Rest of the Notes carried over unverified. Re-stamped after `lint_words.py --no-stamp` passed.
