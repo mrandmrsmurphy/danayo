@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-17
 
+- **巫女 audited [AI]:** oldest stamp (2026-10-06). The Notes held only the stand-in bullet; added the sense (Shinto shrine maiden and oracle medium, per Wiktionary), the jukujikun note on みこ, Chinese 女巫 versus loaned 巫女, Korean 무녀/무당, links to 巫術 and 神道, and the missing tip callout; made the stand-in note's link to nonexistent `words/巫` plain text. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **巧言 audited [AI]:** oldest stamp (2026-10-06). Corrected the citation: 足恭 appears at Analects 5.25 (with 17.17 repeating the 1.3 saying), added the Analects 4.24 contrast with 訥, removed an unsupported Aristotle comparison, made `english` a list, and added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **工業 audited [AI]:** oldest stamp (2026-10-06). Quoted `hsk_level`, indented the `characters` list; added the missing tip callout; replaced the process-commentary Notes (`kwin` prose, "bug fixed" remark) with the sense and cross-linguistic content checked against Wiktionary, linking 農業, 商業 and 工場. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **工人 audited [AI]:** oldest stamp (2026-10-06). Removed the blank `swadesh:` and `aliases:` keys, quoted `hsk_level`, and indented the `characters` list; added the missing tip callout; replaced the process-commentary Notes (`kwin` prose, "already correct" remarks) with sense and cross-linguistic content checked against Wiktionary, including the Hong Kong/Singapore domestic-helper sense. Re-stamped after `lint_words.py --no-stamp` passed.
