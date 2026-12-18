@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **影響 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "filled a blank field" remark) with the shadow-and-echo etymology and senses checked against Wiktionary; quoted `hsk_level`, expanded flow-style `characters` and `aliases`; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **引出 audited [AI]:** oldest stamp (2026-10-06). Removed the incorrect claim that on'yomi いんしゅつ surfaces in 引出物 (that compound is the kun-read ひきでもの); corrected Korean romanization incul to inchul; added the missing tip callout. Rest of the Notes not re-verified against a source this pass. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **広範 audited [AI]:** oldest stamp (2026-10-06). Notes already sound (alias table, postwar 汎 to 範 rewriting, Korean 광범위); added the missing tip callout only. The 1956 rewriting claim was not re-verified against a source this pass. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **広土 audited [AI]:** oldest stamp (2026-10-06). Confirmed the *Mencius* 盡心上 quotation on Wikisource and cited it; replaced the unsupported claim that 広土 is a standalone Japanese word (Wiktionary was unreachable and no entry was found) with a neutral statement; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
