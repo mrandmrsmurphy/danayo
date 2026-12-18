@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **意見 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "verified via search" remarks) with the senses (suggestion and objection senses checked against Wiktionary; Japanese 意見する and Korean/Vietnamese from the old page, not re-verified); linked 意思; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **情況 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "verified via search" remarks, alias-policy aside) with the sense, examples (checked against Wiktionary) and the 情況/状況 contrast (own knowledge, not re-verified); linked 情勢; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **恣肆 audited [AI]:** oldest stamp (2026-10-06). Confirmed both Chinese senses (unrestrained; free and natural in writing) against Wiktionary and cited it; removed the red link in the stand-in note (no `words/肆.md`); added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **恍惚 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary and added its Chinese adjective, adverb and Japanese noun senses with a citation; added the missing tip callout. Korean 황홀 "ecstatic" nuance carried over unverified. Re-stamped after `lint_words.py --no-stamp` passed.
