@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **所属 audited [AI]:** oldest stamp (2026-10-06). Corrected the Chinese note to Wiktionary's attributive "belonging to; subordinate" (and cited it); removed the red link to `words/属`; reformatted the stand-in note; added the missing tip callout. Japanese and Korean compounds carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **截取 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese sense against Wiktionary; removed the unsupported Japanese 截取地域 example and the red link to `words/截`; reformatted the stand-in note; added the missing tip callout. Japanese and Korean usage notes remain unverified. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **成績 audited [AI]:** oldest stamp (2026-10-06). Removed `kwin` prose from the opening bullet, kept the stand-in note for 績 in standard form; added the missing tip callout and a Wiktionary citation. Sense comparison across languages carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **態度 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose) with the sense and examples checked against Wiktionary, kept the stand-in note for 態; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
