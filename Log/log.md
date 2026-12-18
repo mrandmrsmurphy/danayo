@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **恣肆 audited [AI]:** oldest stamp (2026-10-06). Confirmed both Chinese senses (unrestrained; free and natural in writing) against Wiktionary and cited it; removed the red link in the stand-in note (no `words/肆.md`); added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **恍惚 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary and added its Chinese adjective, adverb and Japanese noun senses with a citation; added the missing tip callout. Korean 황홀 "ecstatic" nuance carried over unverified. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **怨望 audited [AI]:** oldest stamp (2026-10-06). Removed the process-commentary paragraph (注音 "correction" and `kwin` explanation); checked the Chinese sense against Wiktionary (literary "to resent; to hold a grudge"; no Japanese or Korean entry found there, so those usage claims and the Shijing and Lisao remarks stay unverified); fixed a missing space; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
