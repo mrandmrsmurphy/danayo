@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-17
 
+- **未 audited [AI]:** oldest stamp (2026-10-06). Moved the stand-in note to the opening bullet and removed the self-linking sentence; removed `kwin` prose; fixed the broken character link in the tip callout; added the earthly-branch sense that justifies the Astronomy placement. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **時 audited [AI]:** oldest stamp (2026-10-06). Moved the stand-in note to the opening bullet and removed the self-linking `[[時]]` sentence; removed `kwin` prose; fixed the broken character link in the tip callout; corrected the Vietnamese note so thời, not thì, is the standard Sino-Vietnamese reading. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **斗 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary's 斗 entry. Replaced the false claim that Japanese has no native reading with the attested kun ます/ひしゃく, kan'on とう and kan'yō-on と, and the ~18 L Japanese measure; added Chinese dipper-shaped compounds and Korean native 말. Removed `kwin` and homophone prose, fixed the broken character link in the tip callout, and re-stamped after `lint_words.py --no-stamp` passed.
 
 - **撞 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary's 撞 entry. Added the required stand-in note for 撞 to the opening bullet and split the Notes into sense, Chinese extensions (撞名, Cantonese 撞咗時間 and 撞密碼), and CJKV distribution, adding Korean 撞着 당착 / 撞球 당구 and noting Vietnamese chàng as chữ Nôm only. Verified Conflict placement, derived readings, `kwin`, and resolving links, then re-stamped after `lint_words.py --no-stamp` passed.
