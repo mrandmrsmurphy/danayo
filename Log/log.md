@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-17
 
+- **兗州 audited [AI]:** oldest stamp (2026-10-06). Added the missing tip callout; expanded the one-line Notes from Wikipedia's Yan Province and Wiktionary (the *Shang Shu* tribute account, Han extent, modern Yanzhou, 兖州) and added character glosses. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **僕射 audited [AI]:** oldest stamp (2026-10-06). Verified the Notes against Wiktionary (Qin archers, Han assistant to the Minister Steward, Tang rivalry with the Chancellor, yè exception, Japanese ぼくや, Korean 복야) and cited it; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **霜 audited [AI]:** oldest stamp (2026-10-06). Corrected `japanese` from しょう to そう (matching the character page and the Notes); added the stand-in note; qualified the Vietnamese sương note (mostly dew/mist, frost in compounds). Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **零 audited [AI]:** oldest stamp (2026-10-06). Moved the stand-in note to the opening bullet and removed the self-link; removed `kwin` prose; fixed the broken character link in the tip callout; framed Korean 령 as the North Korean form (South 영). Re-stamped after `lint_words.py --no-stamp` passed.
