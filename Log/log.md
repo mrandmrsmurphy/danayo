@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **忠誠 audited [AI]:** oldest stamp (2026-10-06). Removed the `kwin` paragraph; corrected "Zhengzi" to Zengzi (曾子) and the Analects 1.4 reference to its actual content (忠 in planning for others); added the missing tip callout. Rest of the Notes not re-verified against a source this pass. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **必須 audited [AI]:** oldest stamp (2026-10-06). The Notes held only the opening bullet; added the auxiliary-verb sense (checked against Wiktionary), Japanese and Korean stative uses (own knowledge, not re-verified), contrasts with 必要, 必備 and 必然, and the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **必備 audited [AI]:** oldest stamp (2026-10-06). Replaced the blank `japanese`, `korean` and `vietnamese` keys with the regular bound readings (ひつび, 필비, tất bị) the Notes already described; checked the sense against Wiktionary; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **徳川 audited [AI]:** oldest stamp (2026-10-06). Checked against Wikipedia's Tokugawa clan and Tokugawa Ieyasu articles (1567 name adoption confirmed); added the place-name origin (Tokugawa in Kōzuke, via Nitta Yoshisue) and the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
