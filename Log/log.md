@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **愛媛 audited [AI]:** oldest stamp (2026-10-06). Corrected the name's origin to the *Kojiki* country-birth myth naming Iyo "Ehime" (Wikipedia, Ehime Prefecture) in place of an unsourced "poetic epithet"; turned the 四国 link into a wikilink; added the missing tip callout. Mandarin and Spirited Away claims left unverified. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **愛人 audited [AI]:** oldest stamp (2026-10-06). Removed `kwin` prose, "verified via search" remarks and the dated history line from the Notes; kept the cross-linguistic divergence and the fiat "lover" sense, checked the Chinese senses against Wiktionary (spouse in mainland usage, sweetheart/lover, literary lovable person); added the missing tip callout. Japanese mistress narrowing carried over unverified. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **意見 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "verified via search" remarks) with the senses (suggestion and objection senses checked against Wiktionary; Japanese 意見する and Korean/Vietnamese from the old page, not re-verified); linked 意思; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **情況 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "verified via search" remarks, alias-policy aside) with the sense, examples (checked against Wiktionary) and the 情況/状況 contrast (own knowledge, not re-verified); linked 情勢; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
