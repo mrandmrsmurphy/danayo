@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-17
 
+- **巡回 audited [AI]:** oldest stamp (2026-10-06). Checked the senses against Wiktionary (going around; a guard's patrol; a doctor's round); removed the red link in the stand-in note (no `words/巡` exists) and added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **夢嫌 audited [AI]:** oldest stamp (2026-10-06). Added the missing tip callout and a sentence stating which languages' fields hold the 魘 form versus the ordinary word for "nightmare." Left the field convention itself unchanged (open question for the user: should `japanese`/`korean`/`vietnamese` hold bound readings むけん/몽혐 instead?). Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **噌噌 audited [AI]:** oldest stamp (2026-10-06). Removed the stand-in note's red link to a nonexistent `words/噌`; replaced the doubtful claim that 曾 carries a scolding sense with the 形声 analysis (口 + phonetic 曾) and Wiktionary's attested senses; added the missing tip callout. Left `mandarin: chēngchēng` as the character page reads it (Wiktionary gives onomatopoeic cēng/zēng). Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **危険 audited [AI]:** oldest stamp (2026-10-06). Resolved the open wéixiǎn question (Wiktionary records both wēixiǎn and wéixiǎn, so both stay); removed the `kwin` prose and the unresolved-flag note; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
