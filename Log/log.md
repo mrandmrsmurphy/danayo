@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **捕獲 audited [AI]:** oldest stamp (2026-10-06). Removed the sweep-style remarks about other stored Vietnamese candidates and a dropped reading (history belongs in the log); added Wiktionary's Chinese senses with citation, including the Cantonese celebrity-sighting neologism. Vietnamese bộ hoạch discussion kept as written. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **捏造 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese verb and Japanese noun senses against Wiktionary and cited it; added `japanese: ねつぞう` (already discussed in the Notes); standardized the stand-in note; added the missing tip callout. Korean 날조 usage carried over. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **挺身 audited [AI]:** oldest stamp (2026-10-06). Added `japanese: ていしん` (the Notes already discussed it), the Wiktionary gloss with citation, a more accurate description of 정신대 as a wartime euphemism for conscripted labour units (own knowledge, not re-verified), the standard stand-in note, and the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
