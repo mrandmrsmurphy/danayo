@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **平凡 audited [AI]:** oldest stamp (2026-10-06). Replaced the unsupported "flat tray or basin" origin of 凡 with Wiktionary's "origin unknown" and its listed senses; removed `kwin` prose and the red link in the stand-in note; added `vietnamese: bình phàm` and the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **常常 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "verified via search" remarks) with the adverb's sense and cross-linguistic comparison checked against Wiktionary; dropped the duplicate 常 in `characters`; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **帝位 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary ("imperial throne; the title of emperor") and added the title sense plus Japanese/Korean glosses; replaced the "in this list" process phrase; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **巻耳 audited [AI]:** oldest stamp (2026-10-06). Removed the `kwin` paragraph, softened the unsupported claim that Xanthium was absent from pre-Qin China to a scholarly suggestion, and corrected "kundoku on'yomi" to on'yomi. Substantive Shijing and botanical discussion left as written; not re-verified against a source this pass. Re-stamped after `lint_words.py --no-stamp` passed.
