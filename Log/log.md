@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **改変 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "verified via search") with the intransitive and transitive Chinese senses and the Japanese noun and verb senses (Wiktionary, cited), linked 変化 and 改革; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **擬詞 audited [AI]:** oldest stamp (2026-10-06). Neologism page; removed the `kwin` explanation, kept the Korean 의사 homophone caution as plain content; added the missing tip callout. Grammar and terminology discussion carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **操作 audited [AI]:** oldest stamp (2026-10-06). Added Wiktionary's further Chinese senses and the Korean 조작 (造作) fabrication sense with citation; removed the dubious Korean "操作 시스템" example and the red link to `words/操`; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **携帯 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Japanese senses (holding, portable, colloquial cell phone, verb carry) against Wiktionary and cited it; removed the unsupported claim that the phone sense spread into Korean, and a doubtful "objects rather than people" remark on Chinese; removed the red link to `words/携`; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
