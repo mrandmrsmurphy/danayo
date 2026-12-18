@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-17
 
+- **霜 audited [AI]:** oldest stamp (2026-10-06). Corrected `japanese` from しょう to そう (matching the character page and the Notes); added the stand-in note; qualified the Vietnamese sương note (mostly dew/mist, frost in compounds). Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **零 audited [AI]:** oldest stamp (2026-10-06). Moved the stand-in note to the opening bullet and removed the self-link; removed `kwin` prose; fixed the broken character link in the tip callout; framed Korean 령 as the North Korean form (South 영). Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **雖 audited [AI]:** oldest stamp (2026-10-06). Added the stand-in note and alias 虽; removed `kwin` prose and the reconstruction digest; corrected the etymology from 口 + 虫 to 虫 + phonetic 唯 (per the character page); fixed the broken character link in the tip callout; added Japanese いえども and Korean 비록. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **被 audited [AI]:** oldest stamp (2026-10-06). Moved the stand-in note to the opening bullet and removed the self-link; removed `kwin` prose; fixed the broken character link in the tip callout; added Japanese 被る (kōmuru). Re-stamped after `lint_words.py --no-stamp` passed.
