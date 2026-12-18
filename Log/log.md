@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **放蕩 audited [AI]:** oldest stamp (2026-10-06). Confirmed both Chinese senses (unrestrained; licentious) against Wiktionary and cited it; standardized the stand-in note; added the missing tip callout. Japanese and Korean usage carried over. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **改革 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese sense (reform; Classical "to change") against Wiktionary and cited it; removed the red link to `words/革` and the "cross-linked from" bookkeeping phrases; added the missing tip callout. Etymology paragraphs carried over unverified. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **改竄 audited [AI]:** oldest stamp (2026-10-06). Added Wiktionary's finding that the Chinese verb is obsolete and the Japanese noun and verb senses, with citation; removed the red link to `words/竄`; added the missing tip callout. Korean dictionary gloss carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **改変 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "verified via search") with the intransitive and transitive Chinese senses and the Japanese noun and verb senses (Wiktionary, cited), linked 変化 and 改革; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
