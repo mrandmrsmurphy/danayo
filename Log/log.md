@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **折畳 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese verb sense against Wiktionary's 折疊 entry, added the protein-folding and foldable-phone usages, removed the red link to `words/折` and a speculative "not coincidentally" aside; added the missing tip callout. Japanese and Korean usage carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **批評 audited [AI]:** oldest stamp (2026-10-06). The Notes held only the opening bullet; added the two senses (evaluation and censure) with examples checked against Wiktionary, links to 批判, 評論 and 評価, and the missing tip callout. The distinctions from those three words are not spelled out and not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **才媛 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Japanese sense (and synonym 才女) against Wiktionary, which has no Chinese entry, so the Chinese-tradition claims (Li Qingzhao, Yu Xuanji) stay unverified; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **扁平 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese sense against Wiktionary and cited it; reduced the stand-in note to the standard form; added the missing tip callout. Japanese and Korean usage carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
