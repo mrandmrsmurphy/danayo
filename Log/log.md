@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **昆布 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese and Japanese senses against Wiktionary (cited); removed the blank `vietnamese:` key and the "no Vietnamese attestation found" process remark; removed the unverified claim that 곤포 is recorded in the Donguibogam (Wiktionary's 곤포 page was unreadable); added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **早飯 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "documented rather than forced", "verified via search"); corrected the claim that Japanese はやめし does not mean "breakfast at all" (Wiktionary lists "early meal, breakfast" as a sense; cited); Korean 조반 (hanja 早飯) confirmed; linked 朝食; added the missing tip callout. "Likelier to hear" is my inference. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **日語 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "verified via search") with Wiktionary's senses (Chinese and Japanese "Japanese language", obsolete Chinese "Spanish language"; cited); dropped the unsupported "rare, dialectal/academic" characterization of にちご; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **日用 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese attributive-adjective and noun (daily expenses) senses against Wiktionary and cited it; added the missing tip callout. 日用品/日用語 examples and the Japanese, Korean and Vietnamese attestation carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
