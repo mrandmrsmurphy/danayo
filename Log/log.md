@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **感詞 audited [AI]:** oldest stamp (2026-10-06). Neologism page; removed the `kwin` explanation but kept the Korean 감사 homophone caution (感謝 and 監査) as plain content; added the missing tip callout. Grammar discussion left as written, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **感冒 audited [AI]:** oldest stamp (2026-10-06). Corrected the Korean claim (감기 is 感氣, not a displaced reading of 感冒) and the figurative senses (mainland "interested," Taiwan "loathe," Qing leave pretext) against Wiktionary; removed `kwin` prose; added the missing tip callout. The traditional-medicine paragraph left as written, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **愛媛 audited [AI]:** oldest stamp (2026-10-06). Corrected the name's origin to the *Kojiki* country-birth myth naming Iyo "Ehime" (Wikipedia, Ehime Prefecture) in place of an unsourced "poetic epithet"; turned the 四国 link into a wikilink; added the missing tip callout. Mandarin and Spirited Away claims left unverified. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **愛人 audited [AI]:** oldest stamp (2026-10-06). Removed `kwin` prose, "verified via search" remarks and the dated history line from the Notes; kept the cross-linguistic divergence and the fiat "lover" sense, checked the Chinese senses against Wiktionary (spouse in mainland usage, sweetheart/lover, literary lovable person); added the missing tip callout. Japanese mistress narrowing carried over unverified. Re-stamped after `lint_words.py --no-stamp` passed.
