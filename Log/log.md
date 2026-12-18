@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-17
 
+- **衢 audited [AI]:** oldest stamp (2026-10-06). Added the missing tip callout; set `japanese` to the bound ぐ (was the native みち); added the stand-in note; replaced the inventory-style phonetic remark with the 形声 analysis; added Japanese on/kun readings and Korean 네거리 (checked against Wiktionary). Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **肯 audited [AI]:** oldest stamp (2026-10-06). Added the missing opening character bullet with the stand-in note and `vietnamese: khẳng`; corrected Japanese 肯じない to 肯んじない; fixed the broken character link in the tip callout; added the 肯定 compound across CJKV. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **而 audited [AI]:** oldest stamp (2026-10-06). Moved the stand-in note to the opening bullet and removed the self-link; removed `kwin` and homophone-discovery prose; fixed the broken character link in the tip callout; added the 象形 beard origin. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **翁 audited [AI]:** oldest stamp (2026-10-06). Corrected `羅馬字` from ong to 'ong and `japanese` from おきな to the bound おう, matching the character page; added the stand-in note; removed `kwin` prose; fixed the broken character link in the tip callout; replaced the white-hair folk etymology with the 形声 analysis (羽 + phonetic 公). Re-stamped after `lint_words.py --no-stamp` passed.
