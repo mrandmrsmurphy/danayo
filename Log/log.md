@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **扁平 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese sense against Wiktionary and cited it; reduced the stand-in note to the standard form; added the missing tip callout. Japanese and Korean usage carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **所有 audited [AI]:** oldest stamp (2026-10-06). Removed `kwin` prose and the "retroactive fix" process note; shortened the `english` entries to bare glosses; kept the all-versus-ownership divergence, checked against Wiktionary (adjective "all", noun "possessions") and cited; added the missing tip callout. Japanese, Korean and Vietnamese ownership notes carried over. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **所属 audited [AI]:** oldest stamp (2026-10-06). Corrected the Chinese note to Wiktionary's attributive "belonging to; subordinate" (and cited it); removed the red link to `words/属`; reformatted the stand-in note; added the missing tip callout. Japanese and Korean compounds carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **截取 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese sense against Wiktionary; removed the unsupported Japanese 截取地域 example and the red link to `words/截`; reformatted the stand-in note; added the missing tip callout. Japanese and Korean usage notes remain unverified. Re-stamped after `lint_words.py --no-stamp` passed.
