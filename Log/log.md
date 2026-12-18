@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **新聞 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "verified via search") with the news/newspaper divergence confirmed against Wiktionary (cited; adds archaic Chinese and Japanese senses), linked 報道; added the missing tip callout. Mandarin 报纸/Cantonese bou3 zi2 and Japanese ニュース carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **新羅 audited [AI]:** oldest stamp (2026-10-06). Corrected the year Jijeung fixed the name 新羅 from 503 to 504 per Wikipedia (cited, which also confirms 57 BCE–935 CE and the 660/668 conquests); added the missing tip callout. The 676 expulsion of Tang, bone-rank and Gyeongju details carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **斬豪 audited [AI]:** oldest stamp (2026-10-06). Confirmed the trench sense in Chinese, Japanese and Korean against Wiktionary's 塹壕 entry and cited it; removed the unsupported claim that the compound became standard through the First World War; added the missing tip callout. Alias reasoning carried over. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **斐然 audited [AI]:** oldest stamp (2026-10-06). Confirmed the literary Chinese senses against Wiktionary and cited it; added `japanese: ひぜん` (already in the Notes); standardized the stand-in note; added the missing tip callout. Analects 5.22 allusion carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
