@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **幻想 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary (noun and verb senses); removed the red link in the stand-in note (no `words/幻.md`); added `vietnamese: ảo tưởng`, the 抱有幻想 usage and the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **平方 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary; replaced the "fully interchangeable" claim about Japanese 二乗 with the attested 1886 usage, added the Chinese classifier sense and the *Mengxi Bitan* 開平方 attestation, and added the missing tip callout. Korean 제곱 versus 평방 discussion left as written (not re-verified). Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **平凡 audited [AI]:** oldest stamp (2026-10-06). Replaced the unsupported "flat tray or basin" origin of 凡 with Wiktionary's "origin unknown" and its listed senses; removed `kwin` prose and the red link in the stand-in note; added `vietnamese: bình phàm` and the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **常常 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "verified via search" remarks) with the adverb's sense and cross-linguistic comparison checked against Wiktionary; dropped the duplicate 常 in `characters`; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
