@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-17
 
+- **冥王 audited [AI]:** oldest stamp (2026-10-06). Added the missing tip callout and cleaned the duplicated lexipedia bullets at the end of the Notes into one Religion and one Astronomy line. Substantive Notes left as written (they pass the mythology and cross-linguistic checks). Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **冠冕 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary and listed its senses; added the missing tip callout and `japanese: かんべん` (bound readings from the character pages). Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **六楽 audited [AI]:** oldest stamp (2026-10-06). Checked the six suites against Chinese Wikipedia's 六樂 and fixed the list (大咸 and 大韶/大磬 were conflated; attributions to Yellow Emperor, Yao, Shun, Yu, Tang and King Wu now given); confirmed the civil/martial split; removed a self-link and added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
