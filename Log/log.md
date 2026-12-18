@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **改竄 audited [AI]:** oldest stamp (2026-10-06). Added Wiktionary's finding that the Chinese verb is obsolete and the Japanese noun and verb senses, with citation; removed the red link to `words/竄`; added the missing tip callout. Korean dictionary gloss carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **改変 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "verified via search") with the intransitive and transitive Chinese senses and the Japanese noun and verb senses (Wiktionary, cited), linked 変化 and 改革; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **擬詞 audited [AI]:** oldest stamp (2026-10-06). Neologism page; removed the `kwin` explanation, kept the Korean 의사 homophone caution as plain content; added the missing tip callout. Grammar and terminology discussion carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
