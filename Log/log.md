@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **暖簾 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Japanese senses (shop curtain; goodwill; trade-name clipping) against Wiktionary and noted the Chinese sense (quilted door curtain), cited; standardized the stand-in note; added the missing tip callout. Korean 노렌, 暖簾分け and 暖簾に傷がつく examples carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **昼夜 audited [AI]:** oldest stamp (2026-10-06). Confirmed Chinese, Japanese and Korean senses against Wiktionary and filled the blank `vietnamese` field with trú dạ from hvdic (both cited); added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **昆布 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese and Japanese senses against Wiktionary (cited); removed the blank `vietnamese:` key and the "no Vietnamese attestation found" process remark; removed the unverified claim that 곤포 is recorded in the Donguibogam (Wiktionary's 곤포 page was unreadable); added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **早飯 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "documented rather than forced", "verified via search"); corrected the claim that Japanese はやめし does not mean "breakfast at all" (Wiktionary lists "early meal, breakfast" as a sense; cited); Korean 조반 (hanja 早飯) confirmed; linked 朝食; added the missing tip callout. "Likelier to hear" is my inference. Re-stamped after `lint_words.py --no-stamp` passed.
