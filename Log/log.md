@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **広範 audited [AI]:** oldest stamp (2026-10-06). Notes already sound (alias table, postwar 汎 to 範 rewriting, Korean 광범위); added the missing tip callout only. The 1956 rewriting claim was not re-verified against a source this pass. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **広土 audited [AI]:** oldest stamp (2026-10-06). Confirmed the *Mencius* 盡心上 quotation on Wikisource and cited it; replaced the unsupported claim that 広土 is a standalone Japanese word (Wiktionary was unreachable and no entry was found) with a neutral statement; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **幻想 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary (noun and verb senses); removed the red link in the stand-in note (no `words/幻.md`); added `vietnamese: ảo tưởng`, the 抱有幻想 usage and the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **平方 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary; replaced the "fully interchangeable" claim about Japanese 二乗 with the attested 1886 usage, added the Chinese classifier sense and the *Mengxi Bitan* 開平方 attestation, and added the missing tip callout. Korean 제곱 versus 평방 discussion left as written (not re-verified). Re-stamped after `lint_words.py --no-stamp` passed.
