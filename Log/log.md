@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **操作 audited [AI]:** oldest stamp (2026-10-06). Added Wiktionary's further Chinese senses and the Korean 조작 (造作) fabrication sense with citation; removed the dubious Korean "操作 시스템" example and the red link to `words/操`; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **携帯 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Japanese senses (holding, portable, colloquial cell phone, verb carry) against Wiktionary and cited it; removed the unsupported claim that the phone sense spread into Korean, and a doubtful "objects rather than people" remark on Chinese; removed the red link to `words/携`; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **提督 audited [AI]:** oldest stamp (2026-10-06). Replaced the unsupported claim that the title entered Qing and Korean naval terminology in the 19th century with Wiktionary's account (historical Chinese provincial military commander; Japanese admiral); removed a self-link and "earlier in this project" phrasing; added the missing tip callout. Korean 제독 usage carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **提琴 audited [AI]:** oldest stamp (2026-10-06). Corrected the instrument description to the tiqin of the huqin family (Wiktionary, cited; the old text said 二胡-family), added the Japanese ていきん senses, marked the playing-posture etymology as a folk etymology; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
