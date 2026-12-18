@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-17
 
+- **噌噌 audited [AI]:** oldest stamp (2026-10-06). Removed the stand-in note's red link to a nonexistent `words/噌`; replaced the doubtful claim that 曾 carries a scolding sense with the 形声 analysis (口 + phonetic 曾) and Wiktionary's attested senses; added the missing tip callout. Left `mandarin: chēngchēng` as the character page reads it (Wiktionary gives onomatopoeic cēng/zēng). Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **危険 audited [AI]:** oldest stamp (2026-10-06). Resolved the open wéixiǎn question (Wiktionary records both wēixiǎn and wéixiǎn, so both stay); removed the `kwin` prose and the unresolved-flag note; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **冥王 audited [AI]:** oldest stamp (2026-10-06). Added the missing tip callout and cleaned the duplicated lexipedia bullets at the end of the Notes into one Religion and one Astronomy line. Substantive Notes left as written (they pass the mythology and cross-linguistic checks). Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **冠冕 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary and listed its senses; added the missing tip callout and `japanese: かんべん` (bound readings from the character pages). Re-stamped after `lint_words.py --no-stamp` passed.
