@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **暗影 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese (shadow; gloom; umbra), Japanese and Vietnamese ám ảnh senses against Wiktionary (cited); removed a figurative "ghost of the original meaning" flourish; added the missing tip callout. The Japanese 暗翳 (an'ei) alternate-spelling claim carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **暗中 audited [AI]:** oldest stamp (2026-10-06). Replaced the `kwin` prose and the "body of the original file" remark with Wiktionary's Chinese and Japanese senses (cited), linked 暗暗, fixed a romanization typo (anchū); added the missing tip callout. The 於 grammar note and Korean/Vietnamese usage carried over. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **暖簾 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Japanese senses (shop curtain; goodwill; trade-name clipping) against Wiktionary and noted the Chinese sense (quilted door curtain), cited; standardized the stand-in note; added the missing tip callout. Korean 노렌, 暖簾分け and 暖簾に傷がつく examples carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **昼夜 audited [AI]:** oldest stamp (2026-10-06). Confirmed Chinese, Japanese and Korean senses against Wiktionary and filled the blank `vietnamese` field with trú dạ from hvdic (both cited); added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
