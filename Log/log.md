@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-17
 
+- **翁 audited [AI]:** oldest stamp (2026-10-06). Corrected `羅馬字` from ong to 'ong and `japanese` from おきな to the bound おう, matching the character page; added the stand-in note; removed `kwin` prose; fixed the broken character link in the tip callout; replaced the white-hair folk etymology with the 形声 analysis (羽 + phonetic 公). Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **繭 audited [AI]:** oldest stamp (2026-10-06). Added the missing opening character bullet with the stand-in note, `japanese: けん` and alias 茧; made `characters` a list; fixed the broken character link in the tip callout; added Korean native 고치 and the 会意 composition. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **立 audited [AI]:** oldest stamp (2026-10-06). Added `japanese: りつ` (bound reading, per the character page); standardized the stand-in note; fixed the broken character link in the tip callout; added the 象形 etymology, extended senses and Swadesh note, and replaced the muddled Japanese sentence. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **玉 audited [AI]:** oldest stamp (2026-10-06). Removed process commentary ("flagged here," "earlier in this sweep") and `kwin` prose; fixed the broken character link in the tip callout; replaced the speculative onion-sheen etymology with a plain note that Japanese extends 玉 to round things, linking 玉葱; added Japanese native たま and Korean 구슬. Left the character page's `japanese_native: ø` untouched (standing issue, ask first). Re-stamped after `lint_words.py --no-stamp` passed.
