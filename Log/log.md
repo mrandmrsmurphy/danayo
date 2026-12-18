@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **成績 audited [AI]:** oldest stamp (2026-10-06). Removed `kwin` prose from the opening bullet, kept the stand-in note for 績 in standard form; added the missing tip callout and a Wiktionary citation. Sense comparison across languages carried over, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **態度 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose) with the sense and examples checked against Wiktionary, kept the stand-in note for 態; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **感詞 audited [AI]:** oldest stamp (2026-10-06). Neologism page; removed the `kwin` explanation but kept the Korean 감사 homophone caution (感謝 and 監査) as plain content; added the missing tip callout. Grammar discussion left as written, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **感冒 audited [AI]:** oldest stamp (2026-10-06). Corrected the Korean claim (감기 is 感氣, not a displaced reading of 感冒) and the figurative senses (mainland "interested," Taiwan "loathe," Qing leave pretext) against Wiktionary; removed `kwin` prose; added the missing tip callout. The traditional-medicine paragraph left as written, not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
