@@ -2,6 +2,12 @@
 
 Changes to the vault, newest first. History lives here and nowhere else — pages hold only the working content. Older entries are in the archive files beside this one (`Log/log YYYY-MM-DD to YYYY-MM-DD.md`); the log rolls over to a new file at about 300 KB.
 
+## 2026-12-18
+
+- **巻耳 audited [AI]:** oldest stamp (2026-10-06). Removed the `kwin` paragraph, softened the unsupported claim that Xanthium was absent from pre-Qin China to a scholarly suggestion, and corrected "kundoku on'yomi" to on'yomi. Substantive Shijing and botanical discussion left as written; not re-verified against a source this pass. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **差異 audited [AI]:** oldest stamp (2026-10-06). Checked against Wiktionary (plain "difference" in Chinese, Japanese and Korean) and cited it; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 ## 2026-12-17
 
 - **巫女 audited [AI]:** oldest stamp (2026-10-06). The Notes held only the stand-in bullet; added the sense (Shinto shrine maiden and oracle medium, per Wiktionary), the jukujikun note on みこ, Chinese 女巫 versus loaned 巫女, Korean 무녀/무당, links to 巫術 and 神道, and the missing tip callout; made the stand-in note's link to nonexistent `words/巫` plain text. Re-stamped after `lint_words.py --no-stamp` passed.
