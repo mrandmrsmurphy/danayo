@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **徘徊 audited [AI]:** oldest stamp (2026-10-06). Replaced the opening bullet's links to nonexistent `words/徘` and `words/徊` with character-page links and glosses; added Wiktionary's senses and the *Chuci* attestation; added the missing tip callout. Rest of the Notes not re-verified. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **往往 audited [AI]:** oldest stamp (2026-10-06). Fixed `kwin` from false to true (諺文 왕왕 equals the Korean 왕왕; the old prose already said true), reduced the `korean` field from a list with native alternates to the single reading 왕왕 (이따금 and 가끔 remain in Notes), removed `kwin` prose, de-duplicated `characters`, added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **彷彿 audited [AI]:** oldest stamp (2026-10-06). Added alias 仿佛 (the form the Notes call more common in Mandarin), `vietnamese: phảng phất` and the missing tip callout. Notes otherwise left as written; not re-verified against a source this pass. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **影響 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "filled a blank field" remark) with the shadow-and-echo etymology and senses checked against Wiktionary; quoted `hsk_level`, expanded flow-style `characters` and `aliases`; added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
