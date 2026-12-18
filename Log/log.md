@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-18
 
+- **排球 audited [AI]:** oldest stamp (2026-10-06). Replaced the process-commentary Notes (`kwin` prose, "verified via search" remarks) with the game and ball senses (Wiktionary, cited), the Japanese バレーボール note and the Vietnamese native-term note (own knowledge, not re-verified); added the missing tip callout. Re-stamped after `lint_words.py --no-stamp` passed.
+
+- **掌管 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese verb sense against Wiktionary and cited it (also the store-manager noun); removed the batch-order phrase "the next word in this batch"; added the missing tip callout. Etymology paragraphs carried over unverified. Re-stamped after `lint_words.py --no-stamp` passed.
+
 - **捕獲 audited [AI]:** oldest stamp (2026-10-06). Removed the sweep-style remarks about other stored Vietnamese candidates and a dropped reading (history belongs in the log); added Wiktionary's Chinese senses with citation, including the Cantonese celebrity-sighting neologism. Vietnamese bộ hoạch discussion kept as written. Re-stamped after `lint_words.py --no-stamp` passed.
 
 - **捏造 audited [AI]:** oldest stamp (2026-10-06). Confirmed the Chinese verb and Japanese noun senses against Wiktionary and cited it; added `japanese: ねつぞう` (already discussed in the Notes); standardized the stand-in note; added the missing tip callout. Korean 날조 usage carried over. Re-stamped after `lint_words.py --no-stamp` passed.
