@@ -107,7 +107,7 @@ Plants vocabulary covers the botanical world — trees, grasses, flowers, and cr
 - <ruby>[木棒](../words/木棒.md)<rt>ㄇㄛㄎㄅㄚㄫ</rt></ruby>: a stick, a plain wooden rod — see Shape.
 - <ruby>[雑草](../words/雑草.md)<rt>ㄐㄚㄆㄑㄚㄨ</rt></ruby>: a weed — a plant growing where it is not wanted.
 - <ruby>[花卉](../words/花卉.md)<rt>ㄏ⺢ㄏㄨㄧ</rt></ruby>: flowers and plants, collectively.
-- <ruby>[盆栽](../words/盆栽.md)<rt>ㄆㄨㄋㄐㄚㄧ</rt></ruby>: bonsai, a potted dwarf tree — the art of growing miniature trees in shallow trays; the Chinese penzai is the historical source of the Japanese loanword "bonsai", attested across Mandarin, Cantonese, Japanese and Korean.
+- <ruby>[盆栽](../words/盆栽.md)<rt>ㄆㄨㄋㄐㄚㄧ</rt></ruby>: bonsai, a potted dwarf tree — the art of growing miniature trees in shallow trays; Japanese ぼんさい is an orthographic borrowing from Chinese 盆栽, and English "bonsai" comes from Japanese.
 
 ### Medicinal & Dye Plants
 
