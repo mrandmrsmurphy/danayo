@@ -310,8 +310,8 @@ Terms of grammatical description. Dan'a'yo itself may not have every feature the
 - <ruby>[簡体字](../words/簡体字.md)<rt>ㄍㄚㄋㄊㄝㄧㄐㄧ</rt></ruby>: simplified Chinese characters
 - <ruby>[減字](../words/減字.md)<rt>ㄍㄚㄇㄐㄧ</rt></ruby>: character reduction
 - <ruby>[篆書](../words/篆書.md)<rt>ㄐ⼔ㄋㄙ⼄</rt></ruby>: seal script
-- <ruby>[旧字体](../words/旧字体.md)<rt>ㄍ⼜ㄛㄐㄧ·ㄊㄝㄧ</rt></ruby>: traditional character forms, kyūjitai
-- <ruby>[新字体](../words/新字体.md)<rt>ㄙㄧㄋㄐㄧ·ㄊㄝㄧ</rt></ruby>: shinjitai, the simplified character forms standardized in Japan from 1946
+- <ruby>[旧字体](../words/旧字体.md)<rt>ㄍ⼜ㄛㄐㄧ·ㄊㄝㄧ</rt></ruby>: kyūjitai, Japanese character forms predating the postwar reforms; related to but not identical with Chinese 繁体字
+- <ruby>[新字体](../words/新字体.md)<rt>ㄙㄧㄋㄐㄧ·ㄊㄝㄧ</rt></ruby>: shinjitai, Japan's postwar standard character forms, canonically adopted by Dan'a'yo
 - <ruby>[正体](../words/正体.md)<rt>ㄐㄧㄫㄊㄝㄧ</rt></ruby>: standard form of a character; true form, real identity
 - <ruby>[正体字](../words/正体字.md)<rt>ㄐㄧㄫㄊㄝㄧㄐㄧ</rt></ruby>: a character in its standard form
 - <ruby>[正字](../words/正字.md)<rt>ㄐㄧㄫㄐㄧ</rt></ruby>: correct character
