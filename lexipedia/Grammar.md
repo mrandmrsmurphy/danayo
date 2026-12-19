@@ -237,7 +237,7 @@ Terms of grammatical description. Dan'a'yo itself may not have every feature the
 - <ruby>[単詞](../words/単詞.md)<rt>ㄉㄚㄋㄙㄚ</rt></ruby>: word (a single word)
 - <ruby>[動詞](../words/動詞.md)<rt>ㄉㄛㄫㄙㄚ</rt></ruby>: verb
 - <ruby>[形容詞](../words/形容詞.md)<rt>ㄏㄝㄫ⼄ㄫㄙㄚ</rt></ruby>: adjective
-- <ruby>[用言](../words/用言.md)<rt>⼄ㄫㄝㄋ</rt></ruby>: declinable word (Japanese school grammar term: verbs, adjectives)
+- <ruby>[用言](../words/用言.md)<rt>⼄ㄫㄝㄋ</rt></ruby>: declinable word — an inflecting independent word in Japanese or Korean grammar: Japanese verbs, adjectives and adjectival verbs; Korean verbs and adjectives.
 	- transitive <ruby>[他動詞](../words/他動詞.md)<rt>ㄊㄜㄉㄛㄫㄙㄚ</rt></ruby>
 	- intransitive <ruby>[自動詞](../words/自動詞.md)<rt>ㄐㄧㄜㄉㄛㄫㄙㄚ</rt></ruby>
 - <ruby>[性詞](../words/性詞.md)<rt>ㄙㄧㄫㄙㄚ</rt></ruby>: adjective, stative word

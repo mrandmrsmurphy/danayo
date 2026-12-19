@@ -51,7 +51,7 @@ date-last-perfect: 2026-10-20
 
 ## Words
 - <ruby>[[屈]]<rt>ㄎㄨㄊ</rt></ruby> "bend; flex; crouch" (stand-in for 屈)
-- <ruby>[[理屈]]<rt>ㄌㄧ·ㄎㄨㄊ</rt></ruby> "reasoning; logic; argument"
+- <ruby>[[理屈]]<rt>ㄌㄧ·ㄎㄨㄊ</rt></ruby> "defeated argument; reasoning exhausted; reasoning; logic (secondary)"
 - <ruby>[[屈辱]]<rt>ㄎㄨㄊㄋㄛㄎ</rt></ruby> "humiliation, to demean"
 - <ruby>[[屈折]]<rt>ㄎㄨㄊㄐㄝㄊ</rt></ruby> "inflection"
 
