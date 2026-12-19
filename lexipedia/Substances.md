@@ -80,7 +80,7 @@ Substances vocabulary covers raw physical matter — stone, sand, paper, glass, 
 - <ruby>[麻薬](../words/麻薬.md)<rt>ㄇㄚ⼘ㄎ</rt></ruby>: drugs, narcotics.
 - <ruby>[香煙](../words/香煙.md)<rt>ㄏ⼘ㄫㄝㄋ</rt></ruby>: a cigarette.
 - <ruby>[汽油](../words/汽油.md)<rt>ㄎㄧㄜ⼜</rt></ruby>: gasoline — a manufactured liquid fuel, cited here for lack of any dedicated automotive/petrochemical domain elsewhere in this vault.
-- <ruby>[液晶](../words/液晶.md)<rt>⼶ㄎㄐㄧㄫ</rt></ruby>: liquid crystal — as in LCD displays (液晶顯示器, 액정 디스플레이); attested in Mandarin, Cantonese, Japanese and Korean, with no Vietnamese attestation found.
+- <ruby>[液晶](../words/液晶.md)<rt>⼶ㄎㄐㄧㄫ</rt></ruby>: liquid crystal — a flowing mesophase with some crystalline order, used in LCD displays; Vietnamese tinh thể lỏng.
 - <ruby>[樟脳](../words/樟脳.md)<rt>ㄐㄚㄫㄋㄚㄨ</rt></ruby>: camphor, the aromatic crystalline substance from the camphor tree.
 
 ### Additional Vocabulary (backfilled 2026-10-10)

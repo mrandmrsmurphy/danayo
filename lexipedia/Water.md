@@ -28,7 +28,7 @@ Water vocabulary in Dan'a'yo covers the substance itself and its everyday states
 - <ruby>[氷水](../words/氷水.md)<rt>ㄅㄧㄫㄙㄨ</rt></ruby>: ice.
   - **Note**: literally "ice water" — [[氷]] ("ice") is now a word of its own; 氷水 is the compound of ice and water.
 - <ruby>[液体](../words/液体.md)<rt>⼶ㄎㄊㄝㄧ</rt></ruby>: liquid.
-- <ruby>[液化](../words/液化.md)<rt>⼶ㄎㄏ⺢</rt></ruby>: to liquefy, liquefaction — to turn into a liquid, from [[液体]]; attested in Mandarin, Cantonese, Japanese and Korean, with Vietnamese using a descriptive phrase (sự hoá lỏng).
+- <ruby>[液化](../words/液化.md)<rt>⼶ㄎㄏ⺢</rt></ruby>: to liquefy, liquefaction — to turn into a liquid, from [[液体]]; attested in Mandarin, Cantonese, Japanese and Korean, with Vietnamese hóa lỏng.
 - <ruby>[気体](../words/気体.md)<rt>ㄎㄧㄜㄊㄝㄧ</rt></ruby>: gas — with [[液体]] and [[固体]], the three ordinary states of matter.
 - <ruby>[固体](../words/固体.md)<rt>ㄍㄛ·ㄊㄝㄧ</rt></ruby>: solid.
 - <ruby>[蒸汽](../words/蒸汽.md)<rt>ㄐㄧㄫㄎㄧㄜ</rt></ruby>: steam, vapor.
