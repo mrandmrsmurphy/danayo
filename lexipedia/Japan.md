@@ -47,7 +47,7 @@ All 47 prefectures, grouped by region: one 都 (Tokyo), one 道 (Hokkaido), two 
 
 #### Kantō
 - <ruby>[茨城](../words/茨城.md)<rt>ㄐㄧㄜㄙㄧㄫ</rt></ruby>: Ibaraki, a prefecture of the Kantō region north-east of Tokyo; its capital is Mito.
-- <ruby>[栃木](../words/栃木.md)<rt>ㄌㄝㄎㄇㄛㄎ</rt></ruby>: Tochigi, a prefecture of [日本](../words/日本.md) in the Kantō region north of Tokyo, whose capital is Utsunomiya and which contains Nikkō; named for the horse-chestnut tree (栃) written with a Japan-made character.
+- <ruby>[栃木](../words/栃木.md)<rt>ㄌㄝㄎㄇㄛㄎ</rt></ruby>: Tochigi, a prefecture of [日本](../words/日本.md) in the Kantō region north of Tokyo, whose capital is Utsunomiya and which contains Nikkō; its name is written with the Japan-made character 栃, officially standardized in 1879, although the place name's origin is uncertain.
 - <ruby>[群馬](../words/群馬.md)<rt>ㄍㄨㄋㄇㄚ</rt></ruby>: Gunma, an inland prefecture of the Kantō region; its capital is Maebashi.
 - <ruby>[埼玉](../words/埼玉.md)<rt>ㄎㄧㄜ⼄ㄎ</rt></ruby>: Saitama, a prefecture of the Kantō region just north of Tokyo; its capital is Saitama, formed in 2001 from Urawa, Ōmiya and Yono.
 - <ruby>[千葉](../words/千葉.md)<rt>ㄑㄝㄋ·⼄ㄆ</rt></ruby>: Chiba, a prefecture of the Kantō region on the eastern side of Tokyo Bay; its capital is Chiba.
