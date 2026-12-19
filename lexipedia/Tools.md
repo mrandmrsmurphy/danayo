@@ -20,7 +20,7 @@ Tools vocabulary covers implements, machines, and the parts that make them work 
 
 - <ruby>[車](../words/車.md)<rt>ㄑ⺢</rt></ruby>: a car.
 - <ruby>[汽車](../words/汽車.md)<rt>ㄎㄧㄜㄑ⺢</rt></ruby>: a steam train, locomotive.
-- <ruby>[火車](../words/火車.md)<rt>ㄏ⺢ㄑ⺢</rt></ruby>: a "fire cart," train (hwacha).
+- <ruby>[火車](../words/火車.md)<rt>ㄏ⺢ㄑ⺢</rt></ruby>: hwacha — the fifteenth-century Joseon rocket/arrow-launching weapons platform; [[列車]] is the ordinary train.
 - <ruby>[列車](../words/列車.md)<rt>ㄌㄝㄊㄑ⺢</rt></ruby>: a train — the railway vehicle, the plain word.
 - <ruby>[机器](../words/机器.md)<rt>ㄍㄧㄜㄎㄧㄜ</rt></ruby>: a machine.
 - <ruby>[輪](../words/輪.md)<rt>ㄌㄨㄋ</rt></ruby>: a wheel. See [Shape](../lexipedia/Shape.md) for its own citation there.
@@ -191,7 +191,7 @@ Tools vocabulary covers implements, machines, and the parts that make them work 
 
 **"Scale" has a tempting but wrong candidate.** [[規模]], which also glosses "scale," means scale or scope in the sense of extent/magnitude (already housed on [Measurement](../lexipedia/Measurement.md)), not a weighing device — the physical scale is <ruby>[[天称]]<rt>ㄊㄝㄋㄑㄧㄫ</rt></ruby>, written 天秤 in Chinese and Japanese (秤 is an alias of 称).
 
-**"Train" is a real split, not an invented one.** [[養成]] means to train a person or skill (the verb), already well-documented; the noun "a train" is <ruby>[[列車]]<rt>ㄌㄝㄊㄑ⺢</rt></ruby>, the railway vehicle, with <ruby>[[火車]]<rt>ㄏ⺢ㄑ⺢</rt></ruby> and <ruby>[[汽車]]<rt>ㄎㄧㄜㄑ⺢</rt></ruby> the older "fire cart" and "steam train" words; "train station" is <ruby>[[駅]]<rt>⼶ㄎ</rt></ruby>.
+**"Train" is a real split.** [[養成]] means to train a person or skill (the verb); the noun "a train" is <ruby>[[列車]]<rt>ㄌㄝㄊㄑ⺢</rt></ruby>, the railway vehicle. <ruby>[[火車]]<rt>ㄏ⺢ㄑ⺢</rt></ruby> is the Joseon hwacha weapons platform, and <ruby>[[汽車]]<rt>ㄎㄧㄜㄑ⺢</rt></ruby> is a steam locomotive; "train station" is <ruby>[[駅]]<rt>⼶ㄎ</rt></ruby>.
 
 **Two pairs of overlapping words in this domain**: <ruby>[[梳]]<rt>ㄙㄛ</rt></ruby> and <ruby>[[櫛]]<rt>ㄐㄜㄊ</rt></ruby> both mean "comb" with no recorded difference in meaning; <ruby>[[机器]]<rt>ㄍㄧㄜㄎㄧㄜ</rt></ruby> is the broad word for a machine or device of any kind, while <ruby>[[机械]]<rt>ㄍㄧㄜㄏ⼶</rt></ruby> leans toward machinery in the more mechanical, industrial sense, with moving parts.
 
