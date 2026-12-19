@@ -2,6 +2,10 @@
 
 Changes to the vault, newest first. History lives here and nowhere else — pages hold only the working content. Older entries are in the archive files beside this one (`Log/log YYYY-MM-DD to YYYY-MM-DD.md`); the log rolls over to a new file at about 300 KB.
 
+## 2026-12-19
+
+- **治世 and 法家 audited [AI]:** oldest eligible government/philosophy pair (2026-10-06). Checked 治世 against Wiktionary and Legalism against Indiana University and Britannica (cited). Added Japanese じせい and Vietnamese trị thế to `words/治世`, documented the peaceful-era/reign and 在位 distinction, and added the missing tip callout. Expanded `words/法家` with sourced Shang Yang and Han Feizi accounts and preserved its long administrative legacy without reducing it to punitive rule. Re-stamped both pages. Final `lint_words.py --no-stamp` passed all checks, including derived readings, `kwin`, aliases, character backlinks, Government/Society placement, links and homophones; `git diff --check` is clean.
+
 ## 2026-12-18
 
 - **汚穢, 汽車 and 沈淀 audited [AI]:** oldest eligible general-vocabulary trio after skipping nonexistent 氷山 and proper-name 江戸. Checked Japanese sanitation usage against Jisho and RomajiDesu, Vietnamese ô uế against CJKV Dict, 汽車 against Wiktionary, and 沈殿 against Wiktionary (cited). Added `vietnamese: tàu hỏa` and `japanese: ちんでん` plus `vietnamese: trầm tích`, documented the Japanese night-soil sense and 沈殿's precipitation/settlement grammar, and removed 汽車's quota note and `kwin` commentary. Preserved the established steam-train restriction, 穢 and 淀 stand-ins, and 渣 distinction. Added all missing tip callouts and re-stamped. Final `lint_words.py --no-stamp` passed all checks, including derived readings, `kwin`, aliases, character backlinks, Substances/Tools placement, links and homophones; `git diff --check` is clean.
