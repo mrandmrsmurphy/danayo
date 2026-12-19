@@ -307,8 +307,8 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 ### Fishing
 
 - <ruby>[漁業](../words/漁業.md)<rt>⼄ㄝㄆ</rt></ruby>: the fishing industry, fishery.
-- <ruby>[漁夫](../words/漁夫.md)<rt>⼄ㄈㄜ</rt></ruby>: a fisherman — the individual who fishes; attested in Mandarin, Cantonese, Japanese and Korean, beside [[漁民]] for the fishing population as a whole.
-- <ruby>[漁民](../words/漁民.md)<rt>⼄·ㄇㄧㄋ</rt></ruby>: fisherfolk, fishing people — the fishing population collectively, beside [[漁夫]] (a fisherman) and [[漁業]] (the industry).
+- <ruby>[漁夫](../words/漁夫.md)<rt>⼄ㄈㄜ</rt></ruby>: a fisherman — the individual who fishes; Vietnamese literary ngư phủ, beside [[漁民]] for the fishing population as a whole.
+- <ruby>[漁民](../words/漁民.md)<rt>⼄·ㄇㄧㄋ</rt></ruby>: fisherfolk, fishing people — the fishing population collectively; Vietnamese ngư dân, beside [[漁夫]] (a fisherman) and [[漁業]] (the industry).
 - <ruby>[漁船](../words/漁船.md)<rt>⼄ㄙ⼔ㄇ</rt></ruby>: a fishing boat.
 - <ruby>[禁漁](../words/禁漁.md)<rt>ㄍㄧㄇ·⼄</rt></ruby>: a fishing ban.
 - <ruby>[釣漁](../words/釣漁.md)<rt>ㄑㄛㄨ⼄</rt></ruby>: to fish, angling.
