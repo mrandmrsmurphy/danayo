@@ -71,7 +71,7 @@ All 47 prefectures, grouped by region: one 都 (Tokyo), one 道 (Hokkaido), two 
 - <ruby>[京都](../words/京都.md)<rt>ㄍ⼶ㄫㄉㄛ</rt></ruby>: Kyoto, a prefecture of the Kansai region; its capital is Kyoto, the imperial capital until 1868.
 - <ruby>[大坂](../words/大坂.md)<rt>ㄉㄚㄧㄅㄛㄋ</rt></ruby>: Osaka, an "urban prefecture" (府) of the Kansai region and the commercial centre of western Japan; the city of Osaka is its capital.
 - <ruby>[兵庫](../words/兵庫.md)<rt>ㄅ⼶ㄫㄎㄛ</rt></ruby>: Hyōgo, a prefecture of the Kansai region on both the Sea of Japan and the Seto Inland Sea; its capital is Kobe.
-- <ruby>[奈良](../words/奈良.md)<rt>ㄋ⼘ㄧㄌ⼘ㄫ</rt></ruby>: Nara, a prefecture of the Kansai region; its capital is Nara, the first permanent capital of Japan (710–794).
+- <ruby>[奈良](../words/奈良.md)<rt>ㄋ⼘ㄧㄌ⼘ㄫ</rt></ruby>: Nara, a prefecture of the Kansai region; its capital is Nara, the first permanent capital of Japan (710–784; the Nara period runs to 794).
 - <ruby>[和歌山](../words/和歌山.md)<rt>ㄏ⺢ㄍㄜㄙㄚㄋ</rt></ruby>: Wakayama, a prefecture on the Kii Peninsula; its capital is Wakayama.
 
 #### Chūgoku

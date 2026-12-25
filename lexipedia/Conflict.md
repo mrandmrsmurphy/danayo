@@ -211,7 +211,7 @@ Conflict vocabulary runs from quarrel to war: enmity and dispute, violence and c
 - <ruby>[康寧](../words/康寧.md)<rt>ㄎㄚㄫㄋㄝㄫ</rt></ruby>: tranquility and peace.
 - <ruby>[安慰](../words/安慰.md)<rt>ㄚㄋ·ㄛㄧ</rt></ruby>: to comfort, console. See Semantic Range Notes.
 - <ruby>[慰安](../words/慰安.md)<rt>ㄛㄧㄚㄋ</rt></ruby>: to comfort, console — the reverse-order sibling of [[安慰]]. See Semantic Range Notes.
-- <ruby>[安逸](../words/安逸.md)<rt>ㄚㄋ·ㄧㄊ</rt></ruby>: ease, comfort, complacent.
+- <ruby>[安逸](../words/安逸.md)<rt>ㄚㄋ·ㄧㄊ</rt></ruby>: ease, comfort.
 
 ### Defense & Protection
 
