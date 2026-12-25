@@ -84,7 +84,7 @@ The broader fate/destiny/luck cluster ([[命運]], [[運命]], [[運数]]) is pr
 - <ruby>[忌諱](../words/忌諱.md)<rt>ㄍㄧㄏㄨㄧ</rt></ruby>: a taboo — a subject too sensitive to mention, the social/interpersonal register.
 - <ruby>[諱](../words/諱.md)<rt>ㄏㄨㄧ</rt></ruby>: to shun, avoid saying the name of — the bound root behind [[忌諱]] above, and the classical East Asian name-avoidance custom (避諱) of not writing or speaking an emperor's or ancestor's personal name.
 - <ruby>[禁忌](../words/禁忌.md)<rt>ㄍㄧㄇㄍㄧ</rt></ruby>: a taboo, forbidden thing — the religious/cultural register (also, in medicine, "contraindication"), distinct from [[忌諱]]'s social-etiquette sense.
-- <ruby>[風水](../words/風水.md)<rt>ㄈㄨㄫㄙㄨ</rt></ruby>: feng shui, the geomantic practice of siting buildings and graves (homophone of [[楓樹]]).
+- <ruby>[風水](../words/風水.md)<rt>ㄈㄨㄫㄙㄨ</rt></ruby>: feng shui, the geomantic practice of siting buildings and graves (homophone of [楓樹](../words/楓樹.md)).
 
 "Offer" (making a religious offering) is <ruby>[[供養]]<rt>ㄍ⼄ㄫ⼘ㄫ</rt></ruby>; <ruby>[[献上]]<rt>ㄏㄝㄋㄙ⼘ㄫ</rt></ruby>, which also glosses "offer," means presenting tribute upward to a human superior, a secular register distinct from religious offering, and <ruby>[[祭祀]]<rt>ㄐㄝㄙㄜ</rt></ruby> and <ruby>[[犠牲]]<rt>ㄏㄨㄧㄙㄚㄫ</rt></ruby> name the sacrifice ritual and its object. "Enchant" (to cast a magical spell on) is <ruby>[[魔法]]<rt>ㄇㄚㄈㄚㄆ</rt></ruby>; <ruby>[[魅惑]]<rt>ㄇㄧㄜㄏㄛㄎ</rt></ruby>, which also glosses "enchant," means to charm or captivate a person romantically or socially, not to work magic.
 
