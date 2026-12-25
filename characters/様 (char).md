@@ -1,6 +1,6 @@
 ---
 mandarin: yàng
-cantonese: joeng4
+cantonese: joeng6
 korean: 양
 korean_native: 모양
 japanese:

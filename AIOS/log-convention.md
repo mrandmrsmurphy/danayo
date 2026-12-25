@@ -18,7 +18,7 @@ The vault's change history is **`Log/log.md`**: one append-mostly file where eve
 
 ## Rolling over
 
-Standing rule (user, 2026-11-13): keep each log file to about 300 KB. When `Log/log.md` approaches that size, move the oldest whole date sections into an archive file beside it, named `Log/log YYYY-MM-DD to YYYY-MM-DD.md` (first and last date it holds, same newest-first order, a short header that points back to `Log/log.md`), and leave the newest dates in `Log/log.md`. Cut only at a date heading, never inside a day. Check the size (`ls -l Log`) at the start of any session that writes the log.
+Standing rule (user, 2026-11-13): keep each log file to about 300 KB. When `Log/log.md` approaches that size, move the oldest whole date sections into an archive file beside it, named `Log/log YYYY-MM-DD to YYYY-MM-DD.md` (first and last date it holds, same newest-first order, a short header that points back to `Log/log.md`), and leave the newest dates in `Log/log.md`. Cut at a date heading. Exception (user, 2026-12-24): a single day that alone passes about 300 KB is split at entry boundaries into `Log/log YYYY-MM-DD to YYYY-MM-DD (part N).md` files (part 1 oldest), and `Log/log.md` keeps the newest entries under that day's heading with a pointer to the parts. Check the size (`ls -l Log`) at the start of any session that writes the log.
 
 ## Entry format
 

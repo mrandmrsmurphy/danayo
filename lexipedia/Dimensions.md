@@ -99,6 +99,7 @@ Degree and limiting words — "only," "very," "also" — measuring the force of 
 - <ruby>[崇高](../words/崇高.md)<rt>ㄐㄨㄫㄍㄚㄨ</rt></ruby>: lofty, supreme, sublime, high (figurative).
 - <ruby>[博大](../words/博大.md)<rt>ㄅㄚㄎㄉㄚㄧ</rt></ruby>, <ruby>[広範](../words/広範.md)<rt>ㄍ⺢ㄫㄈㄚㄇ</rt></ruby>, <ruby>[闊](../words/闊.md)<rt>ㄎ⺢ㄊ</rt></ruby>: broad, wide.
 - <ruby>[広](../words/広.md)<rt>ㄍ⺢ㄫ</rt></ruby>: wide, broad — the bound root behind [[広範]] above (also [[広場]] "plaza," [[広野]] "wilderness").
+- <ruby>[広野](../words/広野.md)<rt>ㄍ⺢ㄫ⼘</rt></ruby>: wilderness; wide plain.
 - <ruby>[寛大](../words/寛大.md)<rt>ㄎ⺢ㄋㄉㄚㄧ</rt></ruby>: magnanimous, lenient — figurative "broad" (of character, not physical space).
 - <ruby>[闊葉](../words/闊葉.md)<rt>ㄎ⺢ㄊ⼄ㄆ</rt></ruby>: broad-leaf.
 - <ruby>[低下](../words/低下.md)<rt>ㄉㄝㄧㄏㄚ</rt></ruby>: to lower, drop, droop, bow; also "low" (of height), the opposite of [[高]] — the bare character 低 is bound, so 低下 carries the adjective (as in 低下母音, the low vowel).

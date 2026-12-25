@@ -90,6 +90,7 @@ Time vocabulary covers the qualitative and abstract side of time — age, durati
 - <ruby>[姑息](../words/姑息.md)<rt>ㄍㄛㄙㄧㄎ</rt></ruby>: makeshift, a temporary expedient, stopgap.
 - <ruby>[久](../words/久.md)<rt>ㄍ⼜</rt></ruby>: a long time, long-lasting — the basic root behind the whole duration family below ([[悠久]], [[恒久]]/[[永久]]).
 - <ruby>[恒久](../words/恒久.md)<rt>ㄏㄨㄫㄍ⼜</rt></ruby>: permanent, perpetual.
+- <ruby>[悠久](../words/悠久.md)<rt>⼜ㄛㄍ⼜</rt></ruby>: long-lasting, time-honoured.
 - <ruby>[永遠](../words/永遠.md)<rt>ㄨㄧㄫㄛㄋ</rt></ruby>: perpetual, eternal.
 - <ruby>[永久](../words/永久.md)<rt>ㄨㄧㄫㄍ⼜</rt></ruby>: eternal, perpetual, permanent — bridges [[恒久]]'s and [[永遠]]'s senses rather than being a strict duplicate of either.
 - <ruby>[千年](../words/千年.md)<rt>ㄑㄝㄋㄋㄝㄋ</rt></ruby>: a thousand years, millennium — a plain duration, not the counted unit [[千年紀]] (see [Calendar](../lexipedia/Calendar.md)).

@@ -1,5 +1,5 @@
 ---
-mandarin: "shān"
+mandarin: "zhà"
 cantonese: caak3
 korean: "책"
 korean_native: "울타리"

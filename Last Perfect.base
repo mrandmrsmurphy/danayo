@@ -14,10 +14,10 @@ views:
       - file.size
       - size
     sort:
+      - property: file.mtime
+        direction: ASC
       - property: date-last-perfect
         direction: ASC
-      - property: file.mtime
-        direction: DESC
       - property: file.size
         direction: ASC
       - property: joyo_level

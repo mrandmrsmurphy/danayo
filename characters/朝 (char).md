@@ -1,6 +1,6 @@
 ---
-mandarin: "cháo"
-cantonese: "ciu4"
+mandarin: "zhāo"
+cantonese: "ziu1"
 korean: "조"
 korean_native: 아침
 japanese:

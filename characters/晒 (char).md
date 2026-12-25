@@ -4,8 +4,8 @@ cantonese: "saai3"
 korean: "쇄"
 korean_native: 쬘
 japanese:
-  - SE
   - SAI
+  - SE
 japanese_native:
   - さら-す
   - さらし
