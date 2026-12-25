@@ -6,6 +6,22 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 Earlier entries of this day are in the archive files `Log/log 2026-12-24 to 2026-12-24 (part 2).md` and `(part 1).md`.
 
+- **文武 audited [AI]:** `words/文武.md` perfected and stamped 2026-12-24. Added the tip callout and an Etymology section, rewrote the Notes (removed the unsourced "standard, fully compositional" and no-homophones claims), and cited Wiktionary, Jisho and the Hán Việt Dictionary. Unique 注音 confirmed by grep. Korean 문무 left as a composed reading.
+
+- **整理 audited [AI]:** `words/整理.md` perfected and stamped 2026-12-24. Added the tip callout and an Etymology section, rewrote the Notes (removed the "Fixed real bugs" changelog prose and the duplicated Mind line), and cited Wiktionary, Jisho and the Hán Việt Dictionary. Unique 注音 confirmed by grep. All five readings attested.
+
+- **整斉 audited [AI]:** `words/整斉.md` perfected and stamped 2026-12-24. Added the tip callout and an Etymology section, rewrote the Notes (removed the unsourced "standard, fully compositional" and no-homophones claims), and cited Wiktionary (整齊), Jisho (整斉) and the Hán Việt Dictionary (整齊). Unique 注音 confirmed by grep. All five readings attested.
+
+- **数量 audited [AI]:** `words/数量.md` perfected and stamped 2026-12-24. Added the tip callout and an Etymology section, rewrote the Notes (removed the unsourced "standard, fully compositional" and no-homophones claims), and cited Wiktionary (数量 and 數量), Jisho and the Hán Việt Dictionary. Unique 注音 confirmed by grep. All five readings attested.
+
+- **敬語 audited [AI]:** `words/敬語.md` perfected and stamped 2026-12-24. Added the tip callout and an Etymology section, rewrote the Notes (removed the unsourced grammar-book prose about the suffix 公 and the false "敬意 not yet created" remark, since 敬意 has a page), and cited Wiktionary, Jisho and the Hán Việt Dictionary (no entry). Homophone 鯨魚 confirmed by grep. All five readings attested.
+
+- **敦厚 audited [AI]:** `words/敦厚.md` perfected and stamped 2026-12-24. Added the tip callout and an Etymology section, rewrote the Notes (removed the changelog prose and the unsourced "standard, fully compositional" and no-homophones claims), and cited Wiktionary, Jisho and the Hán Việt Dictionary (no entry). Unique 注音 confirmed by grep. Korean and Vietnamese are composed and unchanged.
+
+- **散布 audited [AI]:** `words/散布.md` perfected and stamped 2026-12-24. Added the tip callout and an Etymology section, rewrote the Notes (removed the changelog prose, the "standard, fully compositional" claim and the duplicated Movement line), and cited Wiktionary, Jisho and the Hán Việt Dictionary (no entry). Homophone 散歩 confirmed by grep. Korean and Vietnamese are composed and unchanged.
+
+- **敢為 audited [AI]:** `words/敢為.md` perfected and stamped 2026-12-24. Added the tip callout and an Etymology section, rewrote the Notes (removed the unsourced "standard, fully compositional" and no-homophones claims), and cited Jisho, the Hán Việt Dictionary (no entry) and Wiktionary (no entry). Only the Japanese reading is attested; the others are composed and unchanged. Unique 注音 confirmed by grep.
+
 - **教材 audited [AI]:** `words/教材.md` perfected and stamped 2026-12-24. Added the tip callout and an Etymology section, rewrote the Notes (removed the "Real bug found and fixed" changelog prose and the kwin explanation), and cited Wiktionary, Jisho and the Hán Việt Dictionary (no entry). Homophone 交叉 confirmed by grep. Vietnamese giáo tài left as a composed reading.
 
 - **教員 audited [AI]:** oldest date-last-perfect item (2026-10-07). Checked readings against the 教 and 員 pages (教's stand-in 教授, 員's stand-in 人員, words exist; 教 `kwin: false`, 員 `kwin: true`, so the word's `kwin: false` stands); the word's real Korean 교원 differs from the 員 page's 운, kept and noted; no other word has the 注音, so no Homophones callout. All five readings attested (Wiktionary, Jisho, hvdic). Added the tip callout and an Etymology section; replaced the Notes, removing the "Fixed real bug" changelog prose and the unsourced "standard, fully compositional" and no-homophones prose. The Knowledge lexipedia line matches. Sources opened (full): Wiktionary, Jisho, hvdic.
