@@ -178,6 +178,7 @@ Historically, <ruby>[帝国](../words/帝国.md)<rt>ㄊㄝㄧㄍㄛㄎ</rt></rub
 - <ruby>[英国](../words/英国.md)<rt>ㄝㄫㄍㄛㄎ</rt></ruby> + <ruby>[蘇格蘭](../words/蘇格蘭.md)<rt>ㄙㄛㄍㄚㄎㄌㄚㄋ</rt></ruby> + <ruby>[欽婁](../words/欽婁.md)<rt>ㄎㄨㄇㄌㄨ</rt></ruby> + <ruby>[北](../characters/北.md)<rt>ㄅㄨㄎ</rt></ruby> <ruby>[愛爾蘭](../words/愛爾蘭.md)<rt>ㄚㄧㄋㄝㄌㄚㄋ</rt></ruby> = <ruby>[連合王国](../words/連合王国.md)<rt>ㄌ⼶ㄋㄍㄛㄆ⺢ㄫㄍㄛㄎ</rt></ruby>, not <ruby>[大不列顚](../words/大不列顚.md)<rt>ㄉㄚㄧㄅㄛㄊㄌㄝㄊㄉㄝㄋ</rt></ruby>
   - <ruby>[英格蘭](../words/英格蘭.md)<rt>ㄝㄫㄍㄚㄎㄌㄚㄋ</rt></ruby>: England, the Chinese transliteration of "England" (distinct from <ruby>[英国](../words/英国.md)<rt>ㄝㄫㄍㄛㄎ</rt></ruby>, the whole UK, though the distinction is rarely observed in speech).
   - <ruby>[英吉利](../words/英吉利.md)<rt>ㄝㄫㄍㄧㄊㄌㄧㄜ</rt></ruby>: the older form.
+- <ruby>[大不列顚](../words/大不列顚.md)<rt>ㄉㄚㄧㄅㄛㄊㄌㄝㄊㄉㄝㄋ</rt></ruby>: Great Britain, the island of England, Scotland and Wales (not the whole United Kingdom, which is <ruby>[連合王国](../words/連合王国.md)<rt>ㄌ⼶ㄋㄍㄛㄆ⺢ㄫㄍㄛㄎ</rt></ruby>).
 - <ruby>[愛爾蘭](../words/愛爾蘭.md)<rt>ㄚㄧㄋㄝㄌㄚㄋ</rt></ruby> <ruby>[共和国](../words/共和国.md)<rt>ㄍ⼄ㄫㄏ⺢ㄍㄛㄎ</rt></ruby>: the Republic of Ireland
 - <ruby>[法国](../words/法国.md)<rt>ㄈㄚㄆㄍㄛㄎ</rt></ruby>: France
 - <ruby>[高盧](../words/高盧.md)<rt>ㄍㄚㄨㄌㄛ</rt></ruby>: Gaul, the ancient Celtic region, historical, not the modern state of <ruby>[法国](../words/法国.md)<rt>ㄈㄚㄆㄍㄛㄎ</rt></ruby>.
