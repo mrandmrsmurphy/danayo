@@ -62,7 +62,7 @@ Time vocabulary covers the qualitative and abstract side of time — age, durati
 - <ruby>[予様](../words/予様.md)<rt>⼄·⼘ㄫ</rt></ruby>: beforehand, in advance — [[後]]'s temporal counterpart; a Dan'a'yo-internal coinage, since each daughter language reaches for its own real native/Sino word rather than a shared calque of these two characters.
 - <ruby>[然後](../words/然後.md)<rt>ㄋ⼶ㄋㄏㄨㄛ</rt></ruby>: then, after, afterwards — the dominant sense is "then"; also usable for "after."
 - <ruby>[既往](../words/既往.md)<rt>ㄍㄧㄜ⺢ㄫ</rt></ruby>: the past — a more literary/classical register than [[過去]].
-- <ruby>[既以](../words/既以.md)<rt>ㄍㄧㄜ·ㄧ</rt></ruby>: already; too late.
+- <ruby>[既以](../words/既以.md)<rt>ㄍㄧㄜ·ㄧ</rt></ruby>: already.
 - <ruby>[最後](../words/最後.md)<rt>ㄐ⼔ㄏㄨㄛ</rt></ruby>: final, last.
 - <ruby>[最初](../words/最初.md)<rt>ㄐ⼔ㄑㄛ</rt></ruby>: first, initial.
 - <ruby>[畢竟](../words/畢竟.md)<rt>ㄆㄧㄊㄍ⼶ㄫ</rt></ruby>: after all, in the end — when everything has been considered or has run its course; a conclusion-marking adverb for the final outcome or the underlying fact, rather than [[最後]]'s "final, last" in a sequence.
