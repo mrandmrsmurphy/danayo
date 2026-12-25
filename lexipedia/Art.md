@@ -187,7 +187,7 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 - <ruby>[訓](../words/訓.md)<rt>ㄏㄨㄋ</rt></ruby>: to interpret, translate, explicate.
 - <ruby>[記録](../words/記録.md)<rt>ㄍㄧㄌㄛㄎ</rt></ruby>: to write; record, note, document.
 - <ruby>[日記](../words/日記.md)<rt>ㄋㄧㄊㄍㄧ</rt></ruby>: a diary, journal, annal.
-- <ruby>[書籍](../words/書籍.md)<rt>ㄙ⼄ㄐㄝㄎ</rt></ruby>: books, a register, a list.
+- <ruby>[書籍](../words/書籍.md)<rt>ㄙ⼄ㄐㄝㄎ</rt></ruby>: books, publications.
 - <ruby>[記載](../words/記載.md)<rt>ㄍㄧㄐㄚㄧ</rt></ruby>: to record, write down.
 - <ruby>[載](../words/載.md)<rt>ㄐㄚㄧ</rt></ruby>: to record — the bound root behind [[記載]] above (also 転載, "to reprint"); in a separate, unrelated sense, also "to carry, transport" (physical cargo, 搭載).
 - <ruby>[擱筆](../words/擱筆.md)<rt>ㄍㄚㄎㄆㄨㄊ</rt></ruby>: to lay down the pen, stop writing.

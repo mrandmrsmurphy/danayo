@@ -148,6 +148,7 @@ Degree and limiting words — "only," "very," "also" — measuring the force of 
 - <ruby>[偉大](../words/偉大.md)<rt>ㄨㄧㄉㄚㄧ</rt></ruby>: great, extraordinary — greatness of character or achievement (a great leader, a great civilization), distinct from the cluster above's physical bigness.
 - <ruby>[巨人](../words/巨人.md)<rt>ㄍ⼄·ㄋㄧㄋ</rt></ruby>: a giant, titan.
 - <ruby>[微小](../words/微小.md)<rt>ㄇㄨㄧㄙㄛ</rt></ruby>: tiny, minute, microscopic.
+- <ruby>[杪小](../words/杪小.md)<rt>ㄇ⼄ㄙㄛ</rt></ruby>: tiny, minute, insignificant — a variant of 渺小; the stand-in word that legitimizes 杪.
 - <ruby>[魏峨](../words/魏峨.md)<rt>ㄝㄚ</rt></ruby>: towering; majestic; lofty.
 - <ruby>[茫茫](../words/茫茫.md)<rt>ㄇㄚㄫㄇㄚㄫ</rt></ruby>: vast, boundless; hazy, indistinct.
 - <ruby>[至極](../words/至極.md)<rt>ㄐㄧㄜㄍㄧㄎ</rt></ruby>: height, extremity, enormity — a doubled reinforcement of the same "extreme" concept.
