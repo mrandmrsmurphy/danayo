@@ -76,7 +76,7 @@ Answered 2026-12-28: mixed Japanese readings (leave them); 海粛 (かいしょ�
 - 誇 (word): pos is 性詞 but the meaning (boast, exaggerate) is a verb; change to 事詞?
 - 玻璃版 and 玻璃: korean 유리판 / 유리 writes the reading of 琉璃; under 'compose, do not borrow' they would be 파리판 / 파리. Change?
 - 大象: japanese is ゾウ (the reading of 象 alone); compose as たいぞう (or だいぞう)?
-- 今日安: its mandarin, cantonese, japanese, korean and vietnamese fields hold each language's 'hello' (nǐhǎo is 你好, another spelling); keep these greetings, or compose from 今日安 (jīnrì'ān ...)? Page left unstamped.
+- 今日安: its mandarin, cantonese, japanese, korean and vietnamese fields hold each language's 'hello' (nǐhǎo is 你好, another spelling); keep these greetings, or compose from 今日安 (jīnrì'ān ...)? Page left unstamped. The same choice covers 今夜安 (good night) and 今晩安 (good evening), also left unstamped.
 - 烏龍麺: japanese うどん and korean 우동 are the reading of 饂飩, another spelling; keep them as loan names, or compose from the characters (うりゅうめん, 오룡면)? Page left unstamped.
 - 釈珈文尼: mandarin, cantonese, korean (석가모니) and vietnamese read 釈迦牟尼, while this spelling composes as Shìjiāwénní, 석가문니 (Wiktionary lists 釋迦文尼 as an alternative form). Keep the usual name, or compose? Page left unstamped.
 - 杜選: the fields read 杜撰 (dùzhuàn, dou6 zaan6, ずさん, 두찬, đỗ soạn), but the page says 撰 is read with 選's sound. Compose (dùxuǎn, dou6 syun2, とせん, 두선, đỗ tuyển) or keep? Page left unstamped.

@@ -4,6 +4,12 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-28
 
+- **Loop section 8, batch 8.034 [AI]:** 18 word pages given meaning Notes from opened entries and stamped; readings composed from the word's own characters on 作坊, 代表之, 大麦茶, 始作, 且爵, 周魚, 四分之一, 嗚咽 and 咳漱; 大夫 mandarin dàfū (word follows sense); 大麦茶 alias 大麥 corrected to 大麥茶; 周魚 aliases with the forbidden 鯛 removed; 今夜安 and 今晩安 held for the greetings question.
+- **Loop section 8, batch 8.033 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 嘉賓 japanese かひん (was ゲスト); 令圄 read by its own characters (lìngyǔ, ling6 jyu5); 官僚主義 japanese in modern kana (かんりょうしゅぎ); unsourced remarks removed.
+- **Loop section 8, batch 8.032 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; readings composed from the word's own characters on 鎧球 (kǎiqiú, hoi2 kau4, 개구) and 命運 (vietnamese mệnh vận), also 報応 from batch 8.029 (ほうおう, 보응); cantonese matched to the character pages on 姥姥 (mou5 mou5) and 伺候 (zi6 hau6); 宗派 vietnamese made a list; unsourced remarks removed.
+- **Loop section 8, batch 8.031 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; readings composed from the word's own characters on 鏡鑑 (jìngjiàn), 玄暈 (xuányūn, jyun4 wan4, 현운, huyền vựng), 女女 (nǚnǚ, neoi5 neoi5) and 娃娃 (와와); working remarks removed.
+- **Loop section 8, batch 8.030 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; readings composed from the word's own characters on 侍奉 (じほう), 句号 (くごう, 구호) and 四十 (しじゅう); 宗教 vietnamese made a list; working remarks removed.
+- **Loop section 8, batch 8.029 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 包子 korean 포자 (was 만두, the reading of 饅頭); 以便 japanese いべん and korean 이편 (were native phrases); 雴霫 note corrected (Wiktionary has both characters); working remarks removed.
 - **Loop section 8, batch 8.028 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; unsupported reasons and working remarks removed.
 - **Loop section 8, batch 8.027 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; duplicated and broken Notes block on 男優 rebuilt; working remarks removed (解, 銹, 会社 and others).
 - **Loop section 8, batch 8.026 [AI]:** 19 word pages given meaning Notes from opened entries and stamped; 地龍 korean 지룡 (was native 지렁이); stale reading remark removed from 仲媒; 杜選 held for a decision.
