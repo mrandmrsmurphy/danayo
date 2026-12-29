@@ -16,6 +16,10 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[意味深長]]: literary term of appreciation; 耐人尋味 as the everyday near-synonym
 - [ ] [[波乱万丈]]: more literary than 跌宕起伏 in modern Chinese
 - [ ] [[朽木糞牆]]: sharp classical-register insult; 朽木不可雕 quoted more often
+- [ ] [[一長一短]]: that the figurative "pros and cons" four-character form is a modern idiom built on the 楚辭 idea
+- [ ] [[舎本逐末]]: that the four-character form crystallized later from the root-and-branch vocabulary
+- [ ] [[空中楼閣]]: that the "baseless" sense developed after the Song and was common in Qing fiction and prose
+- [ ] [[断章取義]]: that 断章取義 is a later condensation of the 左傳 line
 
 ## Japanese
 
@@ -66,6 +70,7 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[茫然自失]]: the context of the 列子 story before the quoted line, to be re-read
 - [ ] [[重文軽武]]: Song-dynasty usage by historians; the parallels with Greek and Biblical thought; a better text of 二刻拍案驚奇 卷十七
 - [ ] [[自給自足]]: that the four-character form appears only in modern texts
+- [ ] [[愛偕者神]]: that observant Jews recite the Shema twice daily
 
 ## Pages with no note yet for a language
 
@@ -98,3 +103,12 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[心性意力]]: Chinese, Japanese, Korean, Vietnamese
 - [ ] [[天地不仁]]: Chinese, Japanese, Korean, Vietnamese
 - [ ] [[創反救成]]: Chinese, Japanese, Korean, Vietnamese
+- [ ] [[一長一短]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[舎本逐末]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[守株待兎]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[空中楼閣]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[一字千金]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[国士無双]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[戦戦恐恐]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[五風十雨]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[断章取義]]: no note on how any of the four languages uses it (only which dictionary entries exist)
