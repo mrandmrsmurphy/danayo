@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-29
 
+- **Decision by the user: Jeonnam-Gwangju.** [[lexipedia/Korea]] and [[全羅]] updated: South Jeolla and Gwangju merged into 全南光州統合特別市 on 1 July 2026 (Korean Wikipedia).
+
 - **From-memory notes and working remarks (sections 15–16).** Section 15 had no from-memory notes left (the two matches are the sense "recite from memory"). Reworded or removed the remaining working remarks on the section 16 pages and stamped them.
 
 - **Decision by the user.** [[藷]] keeps Korean 저.

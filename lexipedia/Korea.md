@@ -52,7 +52,7 @@ A province is a bare name plus <ruby>[道](../words/道.md)<rt>ㄉㄚㄨ</rt></r
 - <ruby>[京畿](../words/京畿.md)<rt>ㄍ⼶ㄫㄍㄧㄜ</rt></ruby><ruby>道<rt>ㄉㄚㄨ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 경기도) — Gyeonggi
 - <ruby>[忠淸](../words/忠清.md)<rt>ㄊㄨㄫㄑㄧㄫ</rt></ruby><ruby>北<rt>ㄅㄨㄎ</rt></ruby><ruby>道<rt>ㄉㄚㄨ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 충청북도) — North Chungcheong
 - <ruby>忠淸<rt>ㄊㄨㄫㄑㄧㄫ</rt></ruby><ruby>南<rt>ㄋㄚㄇ</rt></ruby><ruby>道<rt>ㄉㄚㄨ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 충청남도) — South Chungcheong
-- <ruby>[全羅](../words/全羅.md)<rt>ㄐ⼔ㄋㄌㄛ</rt></ruby><ruby>南<rt>ㄋㄚㄇ</rt></ruby><ruby>道<rt>ㄉㄚㄨ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 전라남도) — South Jeolla
+- <ruby>[全](../words/全.md)<rt>ㄐ⼔ㄋ</rt></ruby><ruby>南<rt>ㄋㄚㄇ</rt></ruby><ruby>[光州](../words/光州.md)<rt>ㄎ⺢ㄫㄐㄨㄛ</rt></ruby><ruby>統合<rt>ㄊㄛㄫㄍㄛㄆ</rt></ruby><ruby>[特別](../words/特別.md)<rt>ㄉㄜㄎㄅㄝㄊ</rt></ruby><ruby>市<rt>ㄙㄧ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 전남광주통합특별시) — Jeonnam-Gwangju, formed on 1 July 2026 from <ruby>全羅<rt>ㄐ⼔ㄋㄌㄛ</rt></ruby><ruby>南<rt>ㄋㄚㄇ</rt></ruby><ruby>道<rt>ㄉㄚㄨ</rt></ruby> (South Jeolla) and <ruby>光州<rt>ㄎ⺢ㄫㄐㄨㄛ</rt></ruby><ruby>廣域<rt>ㄍ⺢ㄫㄨㄧㄎ</rt></ruby><ruby>市<rt>ㄙㄧ</rt></ruby> (Gwangju) ([위키백과](https://ko.wikipedia.org/wiki/%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%ED%86%B5%ED%95%A9%ED%8A%B9%EB%B3%84%EC%8B%9C))
 - <ruby>[慶尙](../words/慶尚.md)<rt>ㄎ⼶ㄫㄙ⼘ㄫ</rt></ruby><ruby>北<rt>ㄅㄨㄎ</rt></ruby><ruby>道<rt>ㄉㄚㄨ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 경상북도) — North Gyeongsang
 - <ruby>慶尙<rt>ㄎ⼶ㄫㄙ⼘ㄫ</rt></ruby><ruby>南<rt>ㄋㄚㄇ</rt></ruby><ruby>道<rt>ㄉㄚㄨ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 경상남도) — South Gyeongsang
 - <ruby>[江原](../words/江原.md)<rt>ㄍㄚㄫ⼔ㄋ</rt></ruby><ruby>[特別](../words/特別.md)<rt>ㄉㄜㄎㄅㄝㄊ</rt></ruby><ruby>[自治](../words/自治.md)<rt>ㄐㄧㄜㄑㄧ</rt></ruby><ruby>道<rt>ㄉㄚㄨ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 강원특별자치도) — Gangwon
@@ -75,13 +75,12 @@ North Korea has nine provinces, named in the same way. <ruby>[平安](../words/�
 - <ruby>両江<rt>ㄌ⼘ㄫㄍㄚㄫ</rt></ruby><ruby>道<rt>ㄉㄚㄨ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 량강도) — Ryanggang, where Mount Paektu stands (English Wikipedia's [Mount Paektu](https://en.wikipedia.org/w/index.php?title=Mount_Paektu&action=raw) places it in Samjiyon, Ryanggang)
 
 ## Cities
-Seven cities of South Korea have a status of their own. Six of them are <ruby>[廣域](../words/広域.md)<rt>ㄍ⺢ㄫㄨㄧㄎ</rt></ruby><ruby>[市](../characters/市.md)<rt>ㄙㄧ</rt></ruby> "metropolitan cities" (a title built from <ruby>廣域<rt>ㄍ⺢ㄫㄨㄧㄎ</rt></ruby> "wide region" and <ruby>市<rt>ㄙㄧ</rt></ruby> "city"), and the seventh is a <ruby>特別<rt>ㄉㄜㄎㄅㄝㄊ</rt></ruby><ruby>自治<rt>ㄐㄧㄜㄑㄧ</rt></ruby><ruby>市<rt>ㄙㄧ</rt></ruby> "special self-governing city". The capital, <ruby>[漢城](../words/漢城.md)<rt>ㄏㄚㄋㄙㄧㄫ</rt></ruby>, has its own status and is covered under [Geography](Geography.md).
+Six cities of South Korea have a status of their own. Five of them are <ruby>[廣域](../words/広域.md)<rt>ㄍ⺢ㄫㄨㄧㄎ</rt></ruby><ruby>[市](../characters/市.md)<rt>ㄙㄧ</rt></ruby> "metropolitan cities" (a title built from <ruby>廣域<rt>ㄍ⺢ㄫㄨㄧㄎ</rt></ruby> "wide region" and <ruby>市<rt>ㄙㄧ</rt></ruby> "city"), and the sixth is a <ruby>特別<rt>ㄉㄜㄎㄅㄝㄊ</rt></ruby><ruby>自治<rt>ㄐㄧㄜㄑㄧ</rt></ruby><ruby>市<rt>ㄙㄧ</rt></ruby> "special self-governing city". The capital, <ruby>[漢城](../words/漢城.md)<rt>ㄏㄚㄋㄙㄧㄫ</rt></ruby>, has its own status and is covered under [Geography](Geography.md).
 
 ### Metropolitan cities
 - <ruby>[釜山](../words/釜山.md)<rt>ㄅㄨㄙㄚㄋ</rt></ruby><ruby>廣域<rt>ㄍ⺢ㄫㄨㄧㄎ</rt></ruby><ruby>市<rt>ㄙㄧ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 부산광역시) — Busan
 - <ruby>[大邱](../words/大邱.md)<rt>ㄉㄚㄧㄍㄨ</rt></ruby><ruby>廣域<rt>ㄍ⺢ㄫㄨㄧㄎ</rt></ruby><ruby>市<rt>ㄙㄧ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 대구광역시) — Daegu
 - <ruby>[仁川](../words/仁川.md)<rt>ㄋㄧㄋㄑ⺢ㄋ</rt></ruby><ruby>廣域<rt>ㄍ⺢ㄫㄨㄧㄎ</rt></ruby><ruby>市<rt>ㄙㄧ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 인천광역시) — Incheon
-- <ruby>[光州](../words/光州.md)<rt>ㄎ⺢ㄫㄐㄨㄛ</rt></ruby><ruby>廣域<rt>ㄍ⺢ㄫㄨㄧㄎ</rt></ruby><ruby>市<rt>ㄙㄧ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 광주광역시) — Gwangju
 - <ruby>[大田](../words/大田.md)<rt>ㄉㄚㄧㄉㄝㄋ</rt></ruby><ruby>廣域<rt>ㄍ⺢ㄫㄨㄧㄎ</rt></ruby><ruby>市<rt>ㄙㄧ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 대전광역시) — Daejeon
 - <ruby>[蔚山](../words/蔚山.md)<rt>ㄨㄊㄙㄚㄋ</rt></ruby><ruby>廣域<rt>ㄍ⺢ㄫㄨㄧㄎ</rt></ruby><ruby>市<rt>ㄙㄧ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 울산광역시) — Ulsan
 - <ruby>[世宗](../words/世宗.md)<rt>ㄙㄝㄐㄛㄫ</rt></ruby><ruby>特別<rt>ㄉㄜㄎㄅㄝㄊ</rt></ruby><ruby>自治<rt>ㄐㄧㄜㄑㄧ</rt></ruby><ruby>市<rt>ㄙㄧ</rt></ruby> (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 세종특별자치시) — Sejong, the administrative capital, named for the king

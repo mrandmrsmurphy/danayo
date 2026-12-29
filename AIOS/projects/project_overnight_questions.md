@@ -69,4 +69,3 @@ Answered 2026-12-28: mixed Japanese readings (leave them); 海粛 (かいしょ�
 
 
 Answered 2026-12-29 (chengyu Cultural Notes): keep the claims, stamp the pages, and list what needs a source, by language, in `chengyu/Sources Needed - Chengyu.md` (the user owns several books on chengyu). Apply to every chengyu pass from here.
-- `words/全羅` / Korea lexipedia: the line lists South Jeolla (全羅 + 南道), which Korean and Japanese Wikipedia say was abolished on 2026-07-01 and merged with Gwangju into 全南光州統合特別市. Update the Korea page line, or keep it? (Recommend: update.)
