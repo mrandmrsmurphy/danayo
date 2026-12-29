@@ -4,6 +4,7 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-28
 
+- **Reading decisions (user) [AI]:** [[words/棍棒|棍棒]] Vietnamese côn búng → côn bổng; 腰骨 keeps the gloss "hip bone"; 虚 효, 員 운 and 唇 진 kept.
 - **Loop tier 7, batch 7.261 [AI]:** 7 word pages rewritten from opened entries and stamped, completing tier 7; 穹蒼 readings now those of its own characters (蒼穹 readings dropped); its false claim that 穹蒼 is the standard Chinese rendering in Genesis 1 replaced by the checked Psalm 19 one.
 - **Loop tier 7, batch 7.260 [AI]:** 20 word pages rewritten from opened entries and stamped.
 - **Loop tier 7, batch 7.259 [AI]:** 20 word pages rewritten from opened entries and stamped.
