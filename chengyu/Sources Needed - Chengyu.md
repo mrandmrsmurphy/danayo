@@ -38,6 +38,17 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[不遠千里]]: register and use across the four languages
 - [ ] [[嬴書燕説]]: usage in essays and reading discussion; pairing with 牽強附會
 - [ ] [[世仇宿敵]]: ordinary usage of 世仇 and 宿敵
+- [ ] [[因果報応]]: usage and tone in Chinese
+- [ ] [[不共戴天]]: when the four-character form first appears; use across the four languages
+- [ ] [[四面楚歌]]: when the four-character form first appears; use across the four languages
+- [ ] [[一触即発]]: the 原性堂記 quotation (check in 《李中麓閒居集》); later use across the region
+- [ ] [[呉牛喘月]]: current register in Mandarin, Cantonese and Korean; extended sense of oppressive heat
+- [ ] [[千山萬水]]: register across the languages; 宋之問's exile circumstances
+- [ ] [[一網打尽]]: use across the four languages today
+- [ ] [[傍若無人]]: usage and register across the languages today
+- [ ] [[孤軍奮闘]]: Chinese usage; when 孤軍奮戰 / 孤軍奮鬥 first appear
+- [ ] [[魑魅罔両]]: the shamanic, Daoist and Confucian readings and the Chinese figurative use
+- [ ] [[不言不語]]: Chinese register and the 不X不X pattern
 
 ## Japanese
 
@@ -58,6 +69,15 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[光明正大]]: that Japanese uses it in formal contexts of public conduct
 - [ ] [[画虎類犬]]: that 画虎類犬 is a literary borrowing, with plain 虎を描いて犬に類す
 - [ ] [[嬴書燕説]]: that Japanese (えいしょえんせつ) knows it in the learned register
+- [ ] [[因果報応]]: that 因果応報 is used religiously and secularly, sometimes fatalistically
+- [ ] [[一期一会]]: check 山上宗二記, 南方録 and 茶湯一会集 in print; that 南方録 is an Edo-period compilation; modern usage
+- [ ] [[剣生剣死]]: that Japanese titles the saying 剣を取る者は剣によって滅ぶ
+- [ ] [[呉牛喘月]]: current register in Japanese prose
+- [ ] [[孤軍奮闘]]: that 孤軍奮闘 is common in sports and political commentary
+- [ ] [[鶏鳴狗盗]]: that 鶏鳴狗盗 appears in essays as a moral warning
+- [ ] [[魑魅罔両]]: Japanese use in folklore and yōkai literature
+- [ ] [[不言不語]]: ふげんふご usage
+- [ ] [[安心立命]]: 安心 in Pure Land usage and the Japanese register
 
 ## Korean
 
@@ -79,6 +99,12 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[光明正大]]: that 광명정대 means honest and beyond reproach
 - [ ] [[画虎類犬]]: that 화호류견 is a literary borrowing
 - [ ] [[嬴書燕説]]: that Korean (영서연설) knows it in the learned register
+- [ ] [[因果報応]]: that 인과응보 is common in Buddhist teaching and everyday commentary
+- [ ] [[孤軍奮闘]]: Korean 고군분투 usage
+- [ ] [[鶏鳴狗盗]]: that 계명구도 is well known, sometimes self-deprecating
+- [ ] [[魑魅罔両]]: Korean reading (치매망량 or 이매망량) and register
+- [ ] [[不言不語]]: 불언불어 usage
+- [ ] [[安心立命]]: 안심입명 usage
 
 ## Vietnamese
 
@@ -90,6 +116,12 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[芒刺在背]]: that Vietnamese knows it through the same story, mainly in writing
 - [ ] [[画虎類犬]]: that hoạ hổ loại khuyển is the Sino-Vietnamese form
 - [ ] [[嬴書燕説]]: that Vietnamese (dĩnh thư yên thuyết) knows it in the learned register
+- [ ] [[呉牛喘月]]: that Ngô ngưu suyễn nguyệt is a literary borrowing
+- [ ] [[孤軍奮闘]]: Vietnamese cô quân phấn đấu usage
+- [ ] [[鶏鳴狗盗]]: that kê minh cẩu đạo means crafty, small-minded people
+- [ ] [[魑魅罔両]]: that si mị vọng lượng appears in translations of 山海經 / 左傳
+- [ ] [[不言不語]]: bất ngôn bất ngữ usage
+- [ ] [[安心立命]]: an tâm lập mệnh usage
 
 ## Other (history, religion, general)
 
@@ -126,6 +158,8 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[孝親天賜]]: Paul universalising the land promise
 - [ ] [[帰塵帰土]]: the Book of Common Prayer burial formula and its relation to Genesis 3:19
 - [ ] [[世仇宿敵]]: the protoevangelium reading
+- [ ] [[血誓盟約]]: the Sinai and Last Supper typology
+- [ ] [[金銀銅鉄]]: the two identifications of the four kingdoms
 
 ## Pages with no note yet for a language
 

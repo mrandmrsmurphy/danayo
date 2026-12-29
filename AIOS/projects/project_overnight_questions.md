@@ -10,6 +10,7 @@ The unattended loop does not stop to ask. It records each question here (batch, 
 
 ## Open
 
+- **`characters/魑` Korean:** the page gives 치, so `chengyu/魑魅罔両` reads 치매망량; https://en.wiktionary.org/wiki/魑魅魍魎 gives 이매망량 (치매 is also the word for dementia). Change the character to 리, or keep 치? The chengyu is stamped with 치.
 - **`chengyu/修飾先行`:** says Mandarin commonly postposes relative clauses; believed wrong, not yet checked against a source.
 - **`chengyu/文音共決` vs `chengyu/声形和決`:** the first makes ruby mandatory without exception, the second lets it be dropped under constraint. Which is the rule?
 - **Batch 1.001, `characters/麗`:** the page classes it 会意; https://en.wiktionary.org/wiki/麗 calls it a pictogram (a deer with antlers). Also `RI` / `うら` were not found in that page's Japanese readings (らい, れい only). Change the classification and readings, or keep? Page left unstamped (its alias 丽 stroke count was fixed).

@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-29
 
+- **Chengyu, citations without links (batch 11.005; section complete).** Linked and stamped [[傍若無人]], [[孤軍奮闘]], [[金銀銅鉄]], [[鶏鳴狗盗]], [[魑魅罔両]], [[不言不語]], [[安心立命]]. [[魑魅罔両]]: the 西京賦 line reads 螭魅魍魎 in the 文選, not 魑魅; noted that Wiktionary gives the Korean as 이매망량. [[安心立命]]: removed "after a long silence", which is not in the quoted Chinese.
+
+- **Chengyu, citations without links (batch 11.004, second half).** Linked and stamped [[因果報応]], [[不共戴天]], [[四面楚歌]], [[血誓盟約]], [[一触即発]], [[一期一会]], [[剣生剣死]], [[呉牛喘月]], [[千山萬水]], [[一網打尽]]. [[一網打尽]]: dropped the statement that the Taiwan 成語典 cites 東軒筆録 (its opened entry does not show it) and confirmed the 呂氏春秋 story in the text itself. The 原性堂記 quotation on [[一触即発]] is not confirmed and is on the sources list. Removed first-person and verification remarks.
+
 - **Chengyu, citations without links (batch 11.004, first half).** Linked and stamped [[飲食歓楽]], [[数数衡分]], [[嬴書燕説]], [[石山盈界]], [[六作一止]], [[世間罪盛]], [[孝親天賜]], [[帰塵帰土]], [[世仇宿敵]], [[臨渇掘井]]. Removed first-person and verification remarks.
 
 - **Chengyu, citations without links (batch 11.003, second half).** Linked and stamped [[豹斑改乎]], [[周章狼狽]], [[勿貪隣物]], [[十人不滅]], [[塩地光世]], [[刻舟求剣]], [[一刀両断]], [[画虎類犬]], [[不遠千里]], [[主宰万物]]. Removed first-person and verification remarks.
