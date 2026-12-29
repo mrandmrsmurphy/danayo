@@ -4,6 +4,12 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-28
 
+- **Loop section 8, batch 8.028 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; unsupported reasons and working remarks removed.
+- **Loop section 8, batch 8.027 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; duplicated and broken Notes block on 男優 rebuilt; working remarks removed (解, 銹, 会社 and others).
+- **Loop section 8, batch 8.026 [AI]:** 19 word pages given meaning Notes from opened entries and stamped; 地龍 korean 지룡 (was native 지렁이); stale reading remark removed from 仲媒; 杜選 held for a decision.
+- **Loop section 8, batch 8.025 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; working remarks removed (衝, 鈴 and others).
+- **Loop section 8, batch 8.024 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 今朝 korean 금조 (was native 오늘아침); 狐猿 mandarin húyuán, cantonese wu4 jyun4, korean 호원 (the fields had read 狐猴 or the native word, against the reading of 猿); working remarks removed.
+- **Loop section 8, batch 8.023 [AI]:** 19 word pages given meaning Notes from opened entries and stamped; 桧木 blank mandarin, cantonese and vietnamese filled from the character readings; unchecked claim that 회목 is an established Korean name removed; 釈珈文尼 held for a decision.
 - **Loop section 8, batch 8.022 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 今夜 readings now compose its own characters (jīnyè, gam1 je6, 금야), replacing those of 今晚 and the native 오늘밤; 空 vietnamese reduced to không.
 - **Loop section 8, batch 8.021 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 余波 japanese reduced to よは (なごり is the native reading, now in Notes); working remarks removed (針, 視).
 - **Empty source lines removed [AI]:** 85 pages carried a blank "Source: Wiktionary, ." line left by the batch scripts; the line is removed (their inline source links are untouched).
