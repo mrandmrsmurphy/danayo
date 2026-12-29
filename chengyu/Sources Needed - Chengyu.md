@@ -20,6 +20,12 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[舎本逐末]]: that the four-character form crystallized later from the root-and-branch vocabulary
 - [ ] [[空中楼閣]]: that the "baseless" sense developed after the Song and was common in Qing fiction and prose
 - [ ] [[断章取義]]: that 断章取義 is a later condensation of the 左傳 line
+- [ ] [[喜怒哀楽]]: that the 中庸 passage is what made the four terms a fixed formula
+- [ ] [[春秋鼎盛]]: that reading 鼎 as the sovereign's cauldron is a later picture
+- [ ] [[跳梁跋扈]]: that the compound is applied to rebels and warlords in Ming and Qing prose
+- [ ] [[兎死狐悲]]: usage in newspaper commentary with a faint sneer; contrast with 物傷其類 and 唇亡齒寒; the 宋史 page on Wikisource is only 25% proofread, so check the quotation in print
+- [ ] [[枯木生花]]: the Chan reading of the dead tree, and later use for revival and unexpected good fortune
+- [ ] [[緑林豪客]]: the outlaw as stock figure from 水滸傳 on; modern neutral or jocular use
 
 ## Japanese
 
@@ -34,6 +40,8 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[意味深長]]: formal full form; colloquial short form 意味深 (いみしん)
 - [ ] [[波乱万丈]]: very high frequency, 波乱万丈の人生
 - [ ] [[朽木糞牆]]: mainly classical studies; 朽木は彫るべからず as the more natural form
+- [ ] [[枯木生花]]: that 枯木に花 and the 花咲爺 story are related images
+- [ ] [[緑林豪客]]: that 緑林 is read りょくりん with the same meaning
 
 ## Korean
 
@@ -48,12 +56,17 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[意味深長]]: formal and literary; 뜻깊다 as the everyday word
 - [ ] [[波乱万丈]]: 파란만장 standard in biography (파란만장한 삶을 살았다)
 - [ ] [[朽木糞牆]]: 후목분장 literary vocabulary in Analects commentary
+- [ ] [[兎死狐悲]]: that 토사호비 (also 토사호읍) is the usual Korean form
+- [ ] [[枯木生花]]: that 고목생화 is the standard form
+- [ ] [[緑林豪客]]: that 록림 (녹림) means a band of outlaws
 
 ## Vietnamese
 
 - [ ] [[茫然自失]]: somewhat written or formal
 - [ ] [[意味深長]]: ý vị thâm trường literary, in poetry commentary and scholarly prose
 - [ ] [[波乱万丈]]: literary; thăng trầm and sóng gió cuộc đời more common
+- [ ] [[兎死狐悲]]: that thố tử hồ bi is the usual Vietnamese form
+- [ ] [[枯木生花]]: that khô mộc sinh hoa is the standard form
 
 ## Other (history, religion, general)
 
@@ -112,3 +125,10 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[戦戦恐恐]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[五風十雨]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[断章取義]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[喜怒哀楽]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[春秋鼎盛]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[澈頭澈尾]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[跳梁跋扈]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[盛者必衰]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[優柔不断]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[温故知新]]: no note on how any of the four languages uses it (only which dictionary entries exist)
