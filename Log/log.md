@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-29
 
+- **Chengyu, citations without links (batch 11.003, first half).** Linked and stamped [[多召少選]], [[勿妄称名]], [[引出奴家]], [[一朝一夕]], [[家分不立]], [[哀鴻遍野]], [[尊敬父母]], [[指記二碑]], [[事事皆旧]], [[光明正大]]. [[哀鴻遍野]] corrected: the four-character form is already in 藍鼎元's 1724 letter (平臺紀略), not first in the late Qing. [[家分不立]] notes the 分爭 reading. Removed first-person and verification remarks.
+
+- **Chengyu, citations without links (batch 11.002, second half).** Linked and stamped [[一衣帯水]], [[切磋琢磨]], [[天長地久]], [[唇亡歯寒]], [[開天辟地]], [[五臓六府]], [[芒刺在背]], [[千編一律]], [[有備無患]], [[財愛悪根]]. Removed verification and first-person remarks; [[天長地久]] no longer claims a 緜緜 variant (only 盡 for 絶 was found).
+
 - **Chengyu, citations without links (batch 11.002, first half).** Linked and stamped [[喜怒哀楽]], [[春秋鼎盛]], [[兎死狐悲]], [[澈頭澈尾]], [[跳梁跋扈]], [[枯木生花]], [[盛者必衰]], [[優柔不断]], [[温故知新]], [[緑林豪客]]. Corrected against the opened pages: [[温故知新]] had a later commentator's gloss as Zhu Xi's (now the 論語集注 wording); [[跳梁跋扈]] 章懷 gloss reads 強梁 (通鑑胡注 卷53), 西京賦 writes 拔扈; [[盛者必衰]] Japanese readings and 平家物語 wording now match Wiktionary. Removed verification remarks from the pages.
 
 - **Chengyu, citations without links (batch 11.001).** Linked passages and dictionary entries to opened pages and stamped [[時代錯誤]], [[上下無偶]], [[神経衰弱]], [[腹行食塵]], [[心性意力]], [[落花流水]], [[天地不仁]], [[虎視耽耽]], [[創反救成]], [[自給自足]], [[一長一短]], [[舎本逐末]], [[守株待兎]], [[空中楼閣]], [[一字千金]], [[国士無双]], [[戦戦恐恐]], [[愛偕者神]], [[五風十雨]], [[断章取義]]. Fixes: [[空中楼閣]] now quotes the 夢溪筆談 (juan 21) itself; [[国士無双]] places the 漢書 line in the 漢書 (juan 34), not its commentary; [[一長一短]] and [[舎本逐末]] lost first-person and verification remarks. Unsourced claims listed in chengyu/Sources Needed - Chengyu.md.

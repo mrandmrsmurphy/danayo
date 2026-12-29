@@ -26,6 +26,12 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[兎死狐悲]]: usage in newspaper commentary with a faint sneer; contrast with 物傷其類 and 唇亡齒寒; the 宋史 page on Wikisource is only 25% proofread, so check the quotation in print
 - [ ] [[枯木生花]]: the Chan reading of the dead tree, and later use for revival and unexpected good fortune
 - [ ] [[緑林豪客]]: the outlaw as stock figure from 水滸傳 on; modern neutral or jocular use
+- [ ] [[一衣帯水]]: that the line is often loosely attributed to the 隋書
+- [ ] [[五臓六府]]: that 素問 uses 五藏六府 throughout
+- [ ] [[千編一律]]: that the phrase crystallized as a critics' set phrase in the Ming and Qing
+- [ ] [[芒刺在背]]: usage for the pressure of being watched; the 漢書 page on Wikisource is only partly proofread, so check the quotation in print
+- [ ] [[一朝一夕]]: that it is naturalised across the four languages, mostly in the negative
+- [ ] [[光明正大]]: Chinese usage, and the contrast with 公明正大
 
 ## Japanese
 
@@ -42,6 +48,8 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[朽木糞牆]]: mainly classical studies; 朽木は彫るべからず as the more natural form
 - [ ] [[枯木生花]]: that 枯木に花 and the 花咲爺 story are related images
 - [ ] [[緑林豪客]]: that 緑林 is read りょくりん with the same meaning
+- [ ] [[芒刺在背]]: that Japanese knows it through the same story, mainly in writing
+- [ ] [[光明正大]]: that Japanese uses it in formal contexts of public conduct
 
 ## Korean
 
@@ -59,6 +67,8 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[兎死狐悲]]: that 토사호비 (also 토사호읍) is the usual Korean form
 - [ ] [[枯木生花]]: that 고목생화 is the standard form
 - [ ] [[緑林豪客]]: that 록림 (녹림) means a band of outlaws
+- [ ] [[芒刺在背]]: that Korean knows it through the same story, mainly in writing
+- [ ] [[光明正大]]: that 광명정대 means honest and beyond reproach
 
 ## Vietnamese
 
@@ -67,6 +77,7 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[波乱万丈]]: literary; thăng trầm and sóng gió cuộc đời more common
 - [ ] [[兎死狐悲]]: that thố tử hồ bi is the usual Vietnamese form
 - [ ] [[枯木生花]]: that khô mộc sinh hoa is the standard form
+- [ ] [[芒刺在背]]: that Vietnamese knows it through the same story, mainly in writing
 
 ## Other (history, religion, general)
 
@@ -84,6 +95,12 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[重文軽武]]: Song-dynasty usage by historians; the parallels with Greek and Biblical thought; a better text of 二刻拍案驚奇 卷十七
 - [ ] [[自給自足]]: that the four-character form appears only in modern texts
 - [ ] [[愛偕者神]]: that observant Jews recite the Shema twice daily
+- [ ] [[財愛悪根]]: the Buddhist 貪 and Confucian 見利忘義 background
+- [ ] [[多召少選]]: the theological reading of the verse (election and calling)
+- [ ] [[勿妄称名]]: Jewish avoidance of the Tetragrammaton and the Christian broadening of the commandment
+- [ ] [[引出奴家]]: Exodus 20:2 as a covenant preamble and the Exodus as a type of salvation
+- [ ] [[尊敬父母]]: that Hebrew kabbēd means "to give weight to"; first commandment with a promise
+- [ ] [[事事皆旧]]: the reading of the verse against East Asian cyclical views of history
 
 ## Pages with no note yet for a language
 
@@ -132,3 +149,11 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[盛者必衰]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[優柔不断]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[温故知新]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[切磋琢磨]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[天長地久]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[唇亡歯寒]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[開天辟地]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[五臓六府]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[千編一律]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[有備無患]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[哀鴻遍野]]: no note on how any of the four languages uses it (only which dictionary entries exist)
