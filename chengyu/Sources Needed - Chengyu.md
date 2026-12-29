@@ -49,6 +49,84 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[孤軍奮闘]]: Chinese usage; when 孤軍奮戰 / 孤軍奮鬥 first appear
 - [ ] [[魑魅罔両]]: the shamanic, Daoist and Confucian readings and the Chinese figurative use
 - [ ] [[不言不語]]: Chinese register and the 不X不X pattern
+- [ ] [[臥虎蔵龍]]: earliest use of 臥虎藏龍 / 藏龍臥虎; the 《永慶昇平前傳》 and 《清稗類鈔》 occurrences
+- [ ] [[海闊天空]]: Beyond's 1993 song 《海闊天空》
+- [ ] [[鰥寡孤独]]: how the order 鰥寡孤獨 became fixed
+- [ ] [[一日三秋]]: earliest text with the fixed form 一日三秋
+- [ ] [[羊頭狗肉]]: whether an earlier Chan text than 《無門關》 has the saying
+- [ ] [[李下瓜田]]: date of the 古辭
+- [ ] [[一攫千金]]: earliest text with 一攫千金; whether the 《史記》 has it
+- [ ] [[羊衣餓狼]]: 聖經新譯本 wording; also the KJV and Greek text quoted
+- [ ] [[孤立無援]]: the 《史記》 uses of 孤立 and 無援; earlier occurrences of 孤立無援
+- [ ] [[乾坤一擲]]: Zhang Liang and Chen Ping as persuaders; first fixed use; circumstances of the poem
+- [ ] [[荊棘荻蓬]]: 聖經新譯本 wording and the ESV text
+- [ ] [[千差万別]]: date of the 《指月錄》 line; earlier Buddhist uses
+- [ ] [[電光石火]]: earliest use of the order 電光石火
+- [ ] [[乳蜜流地]]: history of 魚米之鄉
+- [ ] [[轄魚鳥牲]]: 聖經新譯本 wording and the KJV text
+- [ ] [[造人像形]]: 現代標點和合本 and 聖經新譯本 wording; the KJV text
+- [ ] [[一帆風順]]: the Qing fiction quotations; the Ministry attribution and Meng Jiao lines
+- [ ] [[厚顔無恥]]: earliest use of 厚顔無恥; links for 巧言 and 北山移文
+- [ ] [[邪心常悪]]: 聖經新譯本 wording and the KJV text
+- [ ] [[起死回生]]: earliest use of the four characters 起死回生
+- [ ] [[対牛弾琴]]: date of 《牟子理惑論》; first use of 對牛彈琴; later Buddhist adoption
+- [ ] [[万物生長]]: an early text with the string 萬物生長; origin of 萬物生長靠太陽
+- [ ] [[詛地哀食]]: 聖經新譯本 wording and the KJV text
+- [ ] [[呵呵大笑]]: use of 呵呵大笑 before the 景德傳燈錄
+- [ ] [[招災引禍]]: 招災惹禍 in Li Yu's 《巧團圓》
+- [ ] [[貪官汚吏]]: the Ministry of Education 典源 entry itself
+- [ ] [[百聞不如一見]]: whether an earlier use exists
+- [ ] [[言行一致]]: 《元城語録》, 《仕學規範》, 《自警編》; an earlier occurrence
+- [ ] [[東奔西走]]: the 《青崖集》 poem title; the 西遊記 passage in the primary text
+- [ ] [[種瓜得瓜]]: the source passage and fascicle; earliest use
+- [ ] [[玩世不恭]]: the text of 《雪蓑道人傳》
+- [ ] [[生机勃勃]]: early 生機 and Ming–Qing uses of the pairing; modern Christian writers' use
+- [ ] [[盛衰栄辱]]: Zdic entry, the 《文會疏》 and Mao uses, first joining of the four characters
+- [ ] [[人山人海]]: the Hangzhou 瓦子 reading; clauses before the 水滸傳 line; uses in other novels; earlier occurrences
+- [ ] [[金科玉律]]: earliest occurrence of 金科玉律
+- [ ] [[日月星辰]]: the early cosmology account and the Buddhist reading
+- [ ] [[不可思議]]: the Lotus Sūtra passages
+- [ ] [[公明正大]]: earlier occurrences; 陳確《翠薄山房帖》
+- [ ] [[道活墨殺]]: 聖經新譯本 and 中文標準譯本 wordings, KJV and Greek
+- [ ] [[粉骨砕身]]: the account of Yu Qian's unjust execution
+- [ ] [[成家立業]]: the dictionary quotations against their texts; 《禮記·昏義》 line
+- [ ] [[論功行賞]]: the 《史記·蕭相國世家》 and 《三國志》 uses; earliest use
+- [ ] [[三綱五常]]: the 白虎通義 and 春秋繁露 quotations in the texts; order of 君、夫、父
+- [ ] [[鏡花水月]]: earliest use of 鏡花水月
+- [ ] [[白頭偕老]]: 〈女曰雞鳴〉 occurrence; earliest merger of the two halves
+- [ ] [[画蛇添足]]: middle sentences and the Zhao Yang framing against the text; first use as a set phrase
+- [ ] [[春夏秋冬]]: 春秋冬夏 order and the two-season account; 《詩經·出車》 line; 春秋代序
+- [ ] [[不打不成器]]: earliest written occurrence
+- [ ] [[少即是多]]: Browning's poem line and how much Mies owed to it
+- [ ] [[涅盤寂静]]: the 寂靜涅槃 wording in 《根本說一切有部毘奈耶》
+- [ ] [[無為而治]]: 文景之治 described as 無為而治
+- [ ] [[呉越同舟]]: the 孫子 passage in the text itself
+- [ ] [[禍延子孫]]: 聖經新譯本 wording and the KJV text
+- [ ] [[天圓地方]]: 《周髀算經》 and 晉書 account; first use; 上圓下方
+- [ ] [[弱不禁風]]: date of 陸游's poem; 紅樓夢 remaining 20 chapters
+- [ ] [[結髪夫妻]]: earliest use of 結髮夫妻; the attribution of 〈留別妻〉; the poem's ending
+- [ ] [[単刀直入]]: uses earlier than 961
+- [ ] [[因小失大]]: earliest occurrence
+- [ ] [[天衣無縫]]: author of 《靈怪集》; earliest use of 天衣無縫
+- [ ] [[空前絶後]]: source of the phrase
+- [ ] [[暴飲暴食]]: earlier 暴飲 / 暴食; first use of the compound
+- [ ] [[大同小異]]: earliest occurrence; register and frequency remarks
+- [ ] [[森羅万象]]: the 法句經 line in a primary text; earliest occurrence
+- [ ] [[沈魚落雁]]: source text of the Four Beauties pairing
+- [ ] [[焚琴煮鶴]]: the attribution; when 焚 replaced 燒
+- [ ] [[尊王攘夷]]: earliest occurrence; the 論語 passage link
+- [ ] [[自業自得]]: earliest occurrence
+- [ ] [[大器晩成]]: the Han–Tang–Song sense shift
+- [ ] [[臥薪嘗胆]]: earlier occurrences
+- [ ] [[焚書坑儒]]: first appearance of the compound
+- [ ] [[色即是空]]: Kumārajīva's earlier translation and the 649 CE date
+- [ ] [[海闊天空]]: the poem in 《庾子山集注》; the listed later uses; earlier uses
+- [ ] [[招災引禍]]: 招災惹禍 in 《巧團圓》
+- [ ] [[糟糠之妻]]: the 其意 / 竭 variant in another edition
+- [ ] [[無為而治]]: 文景之治 described as 無為而治
+- [ ] [[尊王攘夷]]: earliest occurrence; the 論語 passage link
+- [ ] [[臥薪嘗胆]]: earlier occurrences
+- [ ] [[空中楼閣]]: a Buddhist source for the image
 
 ## Japanese
 
@@ -78,6 +156,12 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[魑魅罔両]]: Japanese use in folklore and yōkai literature
 - [ ] [[不言不語]]: ふげんふご usage
 - [ ] [[安心立命]]: 安心 in Pure Land usage and the Japanese register
+- [ ] [[古今東西]]: Nakamura Masanao's 「古今東西一致道徳の説」 (1889) and the classical derivation
+- [ ] [[佳人薄命]]: Edo-period origin of the Japanese use; first fixed use of 佳人薄命
+- [ ] [[一石二鳥]]: first Japanese coinage and earliest Chinese use
+- [ ] [[阿鼻叫喚]]: earliest occurrence; whether it is in the 往生要集
+- [ ] [[少即是多]]: native phrasings such as 少ないことは多いこと
+- [ ] [[八紘一宇]]: the 日本書紀 line; the year of the coinage (1903 or about 1913)
 
 ## Korean
 
@@ -105,6 +189,9 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[魑魅罔両]]: register of 리매망량
 - [ ] [[不言不語]]: 불언불어 usage
 - [ ] [[安心立命]]: 안심입명 usage
+- [ ] [[荊棘荻蓬]]: Korean 형극 "severe hardship"
+- [ ] [[貪官汚吏]]: 탐관오리 in Korean history writing
+- [ ] [[少即是多]]: 적을수록 많다
 
 ## Vietnamese
 
@@ -122,6 +209,8 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[魑魅罔両]]: that si mị vọng lượng appears in translations of 山海經 / 左傳
 - [ ] [[不言不語]]: bất ngôn bất ngữ usage
 - [ ] [[安心立命]]: an tâm lập mệnh usage
+- [ ] [[佳人薄命]]: use of giai nhân bạc mệnh for Kiều
+- [ ] [[対牛弾琴]]: đàn gảy tai trâu
 
 ## Other (history, religion, general)
 
@@ -160,6 +249,7 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[世仇宿敵]]: the protoevangelium reading
 - [ ] [[血誓盟約]]: the Sinai and Last Supper typology
 - [ ] [[金銀銅鉄]]: the two identifications of the four kingdoms
+- [ ] [[加哀痛産]]: the Hebrew "emphatic doubling" reading
 
 ## Pages with no note yet for a language
 

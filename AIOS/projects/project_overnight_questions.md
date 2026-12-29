@@ -33,13 +33,10 @@ The unattended loop does not stop to ask. It records each question here (batch, 
 - **`characters/雷`:** classed 会意, but https://en.wiktionary.org/wiki/雷 gives the original 靁 as phono-semantic (雨 + phonetic 畾), and the note now says 会意. Change `graphemic_classification` to 畾? I recommend yes. Unstamped.
 - **`words/檸檬`:** `vietnamese` is `chanh`, which Wiktionary glosses "lime"; the lemon is chanh vàng or chanh tây (https://vi.wikipedia.org/wiki/Chanh_vàng). Change the field to `chanh vàng`? I recommend yes. Unstamped.
 - **`words/荷蘭`:** `korean` is 네덜란드, which Wiktionary marks as South Korean, while the field normally holds North Korean readings (화란 is the hanja-based name Wiktionary also lists). Keep 네덜란드? Unstamped.
-- **`words/歯齦`:** its Korean field is 치간, built from `characters/齦`'s 간 (the "to gnaw" reading). The real Korean word for gum is 치은 (齒齦), and Wiktionary gives 齦 은 for "gum" and 간 for "to bite" ([Wiktionary 齦](https://en.wiktionary.org/wiki/%E9%BD%A6), [Korean Wikipedia 잇몸](https://ko.wikipedia.org/wiki/%EC%9E%87%EB%AA%B8)). Change the character page to 은 (and check its 諺文 칸 / 注音), or keep 간? Recommend 은. Unstamped this round.
 - `沙悟浄`: vietnamese field is "Sa Ngộ Tĩnh", while Wikipedia Sha Wujing gives "Sa Ngộ Tịnh". Follow the 浄 character page, or change both to Tịnh? (Recommend: tịnh, if the character page allows.)
-- `邪心`: english lists "selfish motive", but Korean 사심 "selfish motive" is the different word 私心 (Daum); 邪心 is only "wicked heart". Drop the gloss? (Recommend: drop.)
 - **Characters still held (reading, 81):** `娃` `笭` `脆` `蹠` `霫` `柿` `妊 (char)` `潗` `虻` `竿` `䏜` `皀` `檬` `汎 (char)` `妥` `劭` `翏` `䒦` `例` `朮` `特` `尼` `嫡 (char)` `院` `印` `品 (char)` `䍃` `金 (char)` `浣` `嵐` `凍` `賄` `錆` `檸` `楊` `軋` `蹲 (char)` `紗` `賃 (char)` `諾 (char)` `嘱` `姫 (char)` `胆` `茎 (char)` `戻` `穂 (char)` `貝` `灯 (char)` `桌 (char)` `橙` `虚 (char)` `𦚖 (char)` `駄 (char)` `瀕` `曽 (char)` `第 (char)` `仮` `番 (char)` `杴` `鹸 (char)` `純` `駅 (char)` `廠` `缶` `喀` `諌` `瀧` `凄` `犠` `屿` `薬 (char)` `汚 (char)` `蛇 (char)` `辺` `𡈼` `𡿺` `鶏 (char)` `尽` `芸` `員` `豊`
 - **Characters still held (Korean gloss, 2):** `妠` `唵 (char)`
 - **Characters still held (component, 18):** `尖` `企` `阜` `垂` `或 (char)` `行 (char)` `朶` `須` `岳` `眉 (char)` `頁 (char)` `温` `畳 (char)` `覚` `南` `拿` `予` `用`
-- `索引`: korean is 삭인, composed from 索 삭, but the real Korean word is 색인 ([Wiktionary 색인](https://en.wiktionary.org/wiki/%EC%83%89%EC%9D%B8)). Keep 삭인 and mention 색인, or give 索 the reading 색 for this word? Unstamped.
 - `海粛` (tsunami): 粛 stands in for 嘯, so its Mandarin and Cantonese follow 海嘯 while the japanese field is blank and Korean is 해일. Fill japanese with かいしょう (the reading of 海嘯), and give 嘯 its own character page instead of using 粛? Unstamped.
 - `万乗`: Wiktionary reads 萬乘 wànshèng in Mandarin (乘 as "chariot" is shèng), while the page has wànchéng from 乗. Keep wànchéng, or change it? Unstamped.
 - `灯`: the character page reads Korean 정, while the alias 燈 and ordinary Korean use 등. Keep 정 or change to 등? Unstamped.
@@ -72,3 +69,4 @@ Answered 2026-12-28: mixed Japanese readings (leave them); 海粛 (かいしょ�
 
 
 Answered 2026-12-29 (chengyu Cultural Notes): keep the claims, stamp the pages, and list what needs a source, by language, in `chengyu/Sources Needed - Chengyu.md` (the user owns several books on chengyu). Apply to every chengyu pass from here.
+- `words/全羅` / Korea lexipedia: the line lists South Jeolla (全羅 + 南道), which Korean and Japanese Wikipedia say was abolished on 2026-07-01 and merged with Gwangju into 全南光州統合特別市. Update the Korea page line, or keep it? (Recommend: update.)

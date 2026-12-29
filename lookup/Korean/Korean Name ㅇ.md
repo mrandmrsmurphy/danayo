@@ -170,7 +170,7 @@ All have been checked for redirects.
 [融 (char)](characters/融%20(char).md) [戎](characters/戎.md) [[瀜]] [絨](characters/絨.md)
 
 ### 은 
-[[垠]] [殷](characters/殷.md) [[誾]] [[溵]] [[珢]] [[慇]] [[濦]] [[㒚]] [听](../../characters/聴%20(char).md) [[𤨒]] [[圻]] [[蘟]] [[檼]] [[檃]] [[欣|訢]] [[蒑]] [[泿]] [[蒽]] [[憖]] [[誾]] ([[𨶡]])
+[[垠]] [殷](characters/殷.md) [[誾]] [[溵]] [[珢]] [[慇]] [[濦]] [[㒚]] [听](../../characters/聴%20(char).md) [[𤨒]] [[圻]] [[蘟]] [[檼]] [[檃]] [[欣|訢]] [[蒑]] [[泿]] [[蒽]] [[憖]] [[誾]] ([[𨶡]]) [齦](characters/齦.md)
 
 ### 을 
 [[圪]]

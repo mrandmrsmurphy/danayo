@@ -4,6 +4,16 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-29
 
+- **From-memory notes and working remarks (sections 15–16).** Section 15 had no from-memory notes left (the two matches are the sense "recite from memory"). Reworded or removed the remaining working remarks on the section 16 pages and stamped them.
+
+- **Decision by the user.** [[藷]] keeps Korean 저.
+
+- **Chengyu marked unverified (section 14, all 113).** Removed first-person and verification-history remarks, rewriting them as plain statements, and stamped the pages. Open claims are listed by language in [[chengyu/Sources Needed - Chengyu]].
+
+- **Characters marked unverified (section 13).** Sourced and stamped [[噫]], [[characters/誦 (char)|誦]], [[虜]], [[藷]], [[㐬]], [[雍]]. Removed history remarks. Confirmed at Daum that 사탕수수 저 is a standard gloss of 藷; asked whether its Korean should be 서.
+
+- **Three decisions by the user.** [[邪心]]: dropped the gloss "selfish motive" (a sense of 私心). [[齦]] and [[歯齦]]: Korean changed from 간 / 치간 to 은 / 치은, the reading of the "gum" sense; 齦 moved from Korean Name ㄱ to ㅇ. [[索引]]: Korean changed from 삭인 to 색인, `kwin` now false.
+
 - **Words marked unverified (batches 12.009–12.010, section 12 done).** Sourced and stamped [[意義]], [[懶惰]], [[豚井]], [[鋒芒]], [[赦免]], [[瘋顚]], [[接頭辞]], [[論理]], [[法律]], [[放腐]], [[石灰]], [[賢淑]], [[弓道]]. Removed unsourced claims, including the NBA-tanking and Taiwan-usage accounts of 摆烂, the Zhang Shizhao story on 論理, and the early lime uses on 石灰.
 
 - **Words marked unverified (batch 12.008).** Sourced and stamped [[運動]], [[草地]], [[鉦鼓]], [[輪回]], [[茫茫]], [[檳榔屿]], [[金門]], [[苹果]], [[臘八節]], [[洞穴]], [[急速]]. Confirmed きんもん (Japanese Wikipedia) and the saying 過了臘八就是年. Removed history, homophone and kwin remarks and unsourced usage claims; replaced commercial dictionary links on 運動.
