@@ -4,6 +4,9 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-28
 
+- **Loop section 8, batch 8.011 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 豚肉 japanese とんにく (composed reading, ぶたにく moved to Notes).
+- **Loop section 8, batch 8.010 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 薬丸 readings now those of its own order (やくがん, 약환, dược hoàn; kwin true), 蚕箔 korean 잠박 (reading of the 蚕 page; kwin true).
+- **Loop section 8, batch 8.009 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 出血 mandarin chūxuè (reading of the 血 page), 博士 japanese はくし (reading for the PhD sense).
 - **Loop section 8, batch 8.008 [AI]:** 19 word pages given meaning Notes from opened entries and stamped; 今日安 held for a decision.
 - **Loop section 8, batch 8.007 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 蘭花 japanese らんか and 芦葦 japanese ろい (composed readings, native words moved to Notes).
 - **Loop section 8, batch 8.006 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 蚊帳 korean 문장 (Sino reading, 모기장 moved to Notes).
