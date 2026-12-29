@@ -4,6 +4,16 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-29
 
+- **Words marked unverified (batch 12.005).** Sourced and stamped [[観音]], [[史学者]], [[衛生]], [[辞職]], [[家禽]], [[仮定]], [[賠償]], [[軍事]], [[交友]], [[邁金]], [[列車]], [[達金]]. Removed unchecked remarks; replaced HanziHero, Trainchinese and How To Say Guide links with Wiktionary; corrected the 交友 Middle Chinese claim (友 is 云母, not 以母, per Wiktionary).
+
+- **Words marked unverified (batch 12.004).** Sourced and stamped [[膨大]], [[透析]], [[萎蕤]], [[長上]], [[斯文]], [[贖罪]], [[辟歴]], [[錐子]]. Confirmed Korean 위유 (萎蕤) and 사문 (斯文, Confucian) in Daum, and the Analects line at Wikisource. Replaced Cambridge, JLearn, Linguee and OMG Chinese links with Wiktionary; corrected the 膨大 Chinese gloss.
+
+- **Words marked unverified (batch 12.003).** Sourced and stamped [[資源]], [[女蘿]], [[威脅]], [[翻飛]], [[来客]], [[正体]], [[跳高]], [[金色]], [[初代]], [[肺府]], [[安排]], [[遜色]], [[清涼]]. Replaced commercial dictionary links with Wiktionary (資源, 跳高, 遜色); removed unchecked remarks (金色 こんじき usage, 初代 Mandarin guesses); noted Vietnamese uy hiếp on 威脅; linked Genesis 1:2 and Deuteronomy 32:11 at Sefaria on 翻飛.
+
+- **Words marked unverified (batches 12.001–12.002).** Checked, sourced and stamped [[次女]], [[継子]], [[末子]], [[罷工]], [[面接]], [[季子]], [[啓示]], [[社長]], [[部下]], [[非番]], [[一夫一妻]], [[嫁資]], [[日番]], [[閃光]], [[番次]], [[夜番]], [[銀色]], [[勤番]], [[聘金]], [[縫製]], [[交代制]], [[瑞士]], [[水色]]. Added sourced fields: 次女 (Cantonese, Vietnamese), 継子 (Japanese けいし), 部下 (Cantonese). Removed claims not found in the sources (部下 synonyms; 縫工 phùng công as attested; unsourced forms on 番次). 交代制 Japanese こうたいせい and the 瑞士 line in 海國圖志 (juan 47) are now confirmed.
+
+- **魑 Korean (user decision).** [[魑]] 치 → 리 (Daum hanja lists both 리 and 치, and 리매망량 as the North Korean form), kwin false; [[魑魅]] 이매 → 리매; [[魑魅罔両]] 치매망량 → 리매망량; moved in the Korean name index.
+
 - **Chengyu, citations without links (batch 11.005; section complete).** Linked and stamped [[傍若無人]], [[孤軍奮闘]], [[金銀銅鉄]], [[鶏鳴狗盗]], [[魑魅罔両]], [[不言不語]], [[安心立命]]. [[魑魅罔両]]: the 西京賦 line reads 螭魅魍魎 in the 文選, not 魑魅; noted that Wiktionary gives the Korean as 이매망량. [[安心立命]]: removed "after a long silence", which is not in the quoted Chinese.
 
 - **Chengyu, citations without links (batch 11.004, second half).** Linked and stamped [[因果報応]], [[不共戴天]], [[四面楚歌]], [[血誓盟約]], [[一触即発]], [[一期一会]], [[剣生剣死]], [[呉牛喘月]], [[千山萬水]], [[一網打尽]]. [[一網打尽]]: dropped the statement that the Taiwan 成語典 cites 東軒筆録 (its opened entry does not show it) and confirmed the 呂氏春秋 story in the text itself. The 原性堂記 quotation on [[一触即発]] is not confirmed and is on the sources list. Removed first-person and verification remarks.

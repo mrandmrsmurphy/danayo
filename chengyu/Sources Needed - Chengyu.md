@@ -102,7 +102,7 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[因果報応]]: that 인과응보 is common in Buddhist teaching and everyday commentary
 - [ ] [[孤軍奮闘]]: Korean 고군분투 usage
 - [ ] [[鶏鳴狗盗]]: that 계명구도 is well known, sometimes self-deprecating
-- [ ] [[魑魅罔両]]: Korean reading (치매망량 or 이매망량) and register
+- [ ] [[魑魅罔両]]: register of 리매망량
 - [ ] [[不言不語]]: 불언불어 usage
 - [ ] [[安心立命]]: 안심입명 usage
 
