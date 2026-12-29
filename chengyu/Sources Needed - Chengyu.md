@@ -65,6 +65,7 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[画龍点睛]]: when the four-character form first appears
 - [ ] [[茫然自失]]: the context of the 列子 story before the quoted line, to be re-read
 - [ ] [[重文軽武]]: Song-dynasty usage by historians; the parallels with Greek and Biblical thought; a better text of 二刻拍案驚奇 卷十七
+- [ ] [[自給自足]]: that the four-character form appears only in modern texts
 
 ## Pages with no note yet for a language
 
@@ -87,3 +88,13 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[旗幟鮮明]]: Vietnamese
 - [ ] [[重文軽武]]: each language separately
 - [ ] [[朽木糞牆]]: Vietnamese
+- [ ] [[時代錯誤]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[神経衰弱]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[落花流水]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[虎視耽耽]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[自給自足]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[上下無偶]]: Chinese, Japanese, Korean, Vietnamese
+- [ ] [[腹行食塵]]: Chinese, Japanese, Korean, Vietnamese
+- [ ] [[心性意力]]: Chinese, Japanese, Korean, Vietnamese
+- [ ] [[天地不仁]]: Chinese, Japanese, Korean, Vietnamese
+- [ ] [[創反救成]]: Chinese, Japanese, Korean, Vietnamese
