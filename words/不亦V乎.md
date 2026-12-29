@@ -30,6 +30,4 @@ lexipedia:
 
 不亦……乎 is a frame around a verb or adjective that asks in order to assert, "is it not ...?", as in the [Analects](https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%B8%E8%80%8C%E7%AC%AC%E4%B8%80): 學而時習之，不亦說乎, is it not a joy to learn and to practise it? The V in the title stands for the word set inside. It is Mandarin bùyì ... hū. See [Grammar](../lexipedia/Grammar.md).
 
-Source: Wiktionary, .
-
 - See [Grammar](../lexipedia/Grammar.md).

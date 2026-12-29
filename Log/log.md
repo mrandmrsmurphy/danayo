@@ -4,6 +4,13 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-28
 
+- **Loop section 8, batch 8.022 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 今夜 readings now compose its own characters (jīnyè, gam1 je6, 금야), replacing those of 今晚 and the native 오늘밤; 空 vietnamese reduced to không.
+- **Loop section 8, batch 8.021 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 余波 japanese reduced to よは (なごり is the native reading, now in Notes); working remarks removed (針, 視).
+- **Empty source lines removed [AI]:** 85 pages carried a blank "Source: Wiktionary, ." line left by the batch scripts; the line is removed (their inline source links are untouched).
+- **Loop section 8, batch 8.020 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; working remarks removed (鉛筆 and others).
+- **Loop section 8, batch 8.019 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 分子 vietnamese reduced to phân tử (phần tử means a set element; numerator is tử số, per Wiktionary); working remarks removed.
+- **Loop section 8, batch 8.018 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 八百 japanese はっぴゃく (Wiktionary) and 犀牛 japanese さいぎゅう (was サイ, the reading of 犀 alone); working remarks removed.
+- **Loop section 8, batch 8.017 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; working remarks removed (蝎, 赤道, 企図, 赴).
 - **Loop section 8, batch 8.016 [AI]:** 19 word pages given meaning Notes from opened entries and stamped; 麦茶 japanese ばくちゃ and korean 맥다 (readings of its characters); unsourced remarks removed from 佐理 and 貳; 烏龍麺 held for a decision.
 - **Loop section 8, batch 8.015 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 十一 japanese corrected from じゅうい to じゅういち; working remarks removed from 丹麦.
 - **Loop section 8, batch 8.014 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 佛教 vietnamese field cleaned to Phật giáo, 佛敎 added as an alias.
