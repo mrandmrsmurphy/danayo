@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-29
 
+- **Chengyu, citations without links (batch 11.004, first half).** Linked and stamped [[飲食歓楽]], [[数数衡分]], [[嬴書燕説]], [[石山盈界]], [[六作一止]], [[世間罪盛]], [[孝親天賜]], [[帰塵帰土]], [[世仇宿敵]], [[臨渇掘井]]. Removed first-person and verification remarks.
+
+- **Chengyu, citations without links (batch 11.003, second half).** Linked and stamped [[豹斑改乎]], [[周章狼狽]], [[勿貪隣物]], [[十人不滅]], [[塩地光世]], [[刻舟求剣]], [[一刀両断]], [[画虎類犬]], [[不遠千里]], [[主宰万物]]. Removed first-person and verification remarks.
+
 - **Chengyu, citations without links (batch 11.003, first half).** Linked and stamped [[多召少選]], [[勿妄称名]], [[引出奴家]], [[一朝一夕]], [[家分不立]], [[哀鴻遍野]], [[尊敬父母]], [[指記二碑]], [[事事皆旧]], [[光明正大]]. [[哀鴻遍野]] corrected: the four-character form is already in 藍鼎元's 1724 letter (平臺紀略), not first in the late Qing. [[家分不立]] notes the 分爭 reading. Removed first-person and verification remarks.
 
 - **Chengyu, citations without links (batch 11.002, second half).** Linked and stamped [[一衣帯水]], [[切磋琢磨]], [[天長地久]], [[唇亡歯寒]], [[開天辟地]], [[五臓六府]], [[芒刺在背]], [[千編一律]], [[有備無患]], [[財愛悪根]]. Removed verification and first-person remarks; [[天長地久]] no longer claims a 緜緜 variant (only 盡 for 絶 was found).

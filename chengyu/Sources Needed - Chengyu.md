@@ -32,6 +32,12 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[芒刺在背]]: usage for the pressure of being watched; the 漢書 page on Wikisource is only partly proofread, so check the quotation in print
 - [ ] [[一朝一夕]]: that it is naturalised across the four languages, mostly in the negative
 - [ ] [[光明正大]]: Chinese usage, and the contrast with 公明正大
+- [ ] [[周章狼狽]]: that 周章 came to mean flustered movement from the older sense of roaming
+- [ ] [[刻舟求剣]]: when 刻舟求劍 first appears as a set phrase; its use in the four languages today
+- [ ] [[一刀両断]]: the 《繡襦記》 use of 一刀兩斷
+- [ ] [[不遠千里]]: register and use across the four languages
+- [ ] [[嬴書燕説]]: usage in essays and reading discussion; pairing with 牽強附會
+- [ ] [[世仇宿敵]]: ordinary usage of 世仇 and 宿敵
 
 ## Japanese
 
@@ -50,6 +56,8 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[緑林豪客]]: that 緑林 is read りょくりん with the same meaning
 - [ ] [[芒刺在背]]: that Japanese knows it through the same story, mainly in writing
 - [ ] [[光明正大]]: that Japanese uses it in formal contexts of public conduct
+- [ ] [[画虎類犬]]: that 画虎類犬 is a literary borrowing, with plain 虎を描いて犬に類す
+- [ ] [[嬴書燕説]]: that Japanese (えいしょえんせつ) knows it in the learned register
 
 ## Korean
 
@@ -69,6 +77,8 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[緑林豪客]]: that 록림 (녹림) means a band of outlaws
 - [ ] [[芒刺在背]]: that Korean knows it through the same story, mainly in writing
 - [ ] [[光明正大]]: that 광명정대 means honest and beyond reproach
+- [ ] [[画虎類犬]]: that 화호류견 is a literary borrowing
+- [ ] [[嬴書燕説]]: that Korean (영서연설) knows it in the learned register
 
 ## Vietnamese
 
@@ -78,6 +88,8 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[兎死狐悲]]: that thố tử hồ bi is the usual Vietnamese form
 - [ ] [[枯木生花]]: that khô mộc sinh hoa is the standard form
 - [ ] [[芒刺在背]]: that Vietnamese knows it through the same story, mainly in writing
+- [ ] [[画虎類犬]]: that hoạ hổ loại khuyển is the Sino-Vietnamese form
+- [ ] [[嬴書燕説]]: that Vietnamese (dĩnh thư yên thuyết) knows it in the learned register
 
 ## Other (history, religion, general)
 
@@ -101,6 +113,19 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[引出奴家]]: Exodus 20:2 as a covenant preamble and the Exodus as a type of salvation
 - [ ] [[尊敬父母]]: that Hebrew kabbēd means "to give weight to"; first commandment with a promise
 - [ ] [[事事皆旧]]: the reading of the verse against East Asian cyclical views of history
+- [ ] [[豹斑改乎]]: that the image is widely intuitive across cultures
+- [ ] [[勿貪隣物]]: the Christian and Pauline reading of the commandment
+- [ ] [[十人不滅]]: the minyan connection and the Christian reading of the passage
+- [ ] [[塩地光世]]: salt and light symbolism in the ancient world
+- [ ] [[主宰万物]]: 主宰 in East Asian philosophical debate compared with the Christian sense
+- [ ] [[飲食歓楽]]: the Epicurean parallel and the Christian reading
+- [ ] [[数数衡分]]: that "the writing on the wall" is proverbial in English
+- [ ] [[石山盈界]]: the Christian messianic reading of the stone
+- [ ] [[六作一止]]: Jewish and Christian Sabbath practice; the work-life balance citation
+- [ ] [[世間罪盛]]: the Buddhist resonance of 世間
+- [ ] [[孝親天賜]]: Paul universalising the land promise
+- [ ] [[帰塵帰土]]: the Book of Common Prayer burial formula and its relation to Genesis 3:19
+- [ ] [[世仇宿敵]]: the protoevangelium reading
 
 ## Pages with no note yet for a language
 
@@ -157,3 +182,5 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[千編一律]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[有備無患]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[哀鴻遍野]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[周章狼狽]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[臨渇掘井]]: no note on how any of the four languages uses it (only which dictionary entries exist)
