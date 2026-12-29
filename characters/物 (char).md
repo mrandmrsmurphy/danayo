@@ -30,7 +30,7 @@ mc_id: 156
 graphemic_classification: 勿
 stand_in: 物
 注音: ㄇㄨㄊ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 50
 ```
 
 ## Notes
-- 形声 (OC \*mɯd): semantic [[Radical 093|牛]] ("cow; ox") + phonetic [[勿 (char)|勿]] (OC \*mɯd).
+- 形声 (OC \*mɯd): semantic [[Radical 093|牛]] ("cow; ox") + phonetic [[勿 (char)|勿]] (OC \*mɯd). ([Wiktionary: 物](https://en.wiktionary.org/wiki/物); Korean gloss [Daum hanja 物](https://dic.daum.net/search.do?dic=hanja&q=%E7%89%A9)).
 - [SKIP-1-4-4](../lookup/SKIP/SKIP-1/SKIP-1-4-4.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 156th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 微|ɱ]] + [[Lookup/CC/finals/韻 物|ɨut]] → [ㄇㄨㄊ](../syllables/ㄇㄨㄊ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

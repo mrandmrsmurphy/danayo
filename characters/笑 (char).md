@@ -21,7 +21,7 @@ english:
   - smile
 羅馬字: syou
 諺文: "숏"
-joyo_level: "高等"
+joyo_level: "4"
 hsk_level: "1"
 hanmun_edu_level: "中"
 danayo_id: 2191
@@ -31,7 +31,7 @@ stand_in: "笑"
 aliases:
   - 咲
 注音: "ㄙ⼄ㄨ"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,10 +45,10 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*sqʰows): semantic [[Radical 118|竹]] ("bamboo") + phonetic 夭 — as bamboo sways in the wind: the body shaking with laughter.
+- 形声 (OC \*sqʰows): semantic [[Radical 118|竹]] ("bamboo") + phonetic 夭 — as bamboo sways in the wind: the body shaking with laughter. ([Wiktionary: 笑](https://en.wiktionary.org/wiki/笑); [Wiktionary: 咲](https://en.wiktionary.org/wiki/咲); Korean gloss [Daum hanja 笑](https://dic.daum.net/search.do?dic=hanja&q=%E7%AC%91)).
 - [SKIP-2-6-4](../lookup/SKIP/SKIP-2/SKIP-2-6-4.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 882nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 宵A|iᴇu]] → [ㄙ⼄ㄨ](../syllables/ㄙ⼄ㄨ.md)
-- [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
+- [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
 
 ## Aliases
 

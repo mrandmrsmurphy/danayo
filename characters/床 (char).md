@@ -39,7 +39,7 @@ graphemic_classification: 会意
 stand_in: "床"
 注音: "ㄙ⼘ㄇ"
 kwin: false
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 80
@@ -52,7 +52,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 会意: [[Radical 053|广]] ("house") + [[木 (char)|木]] ("wood") — a wooden furniture item (a bed) in a house. Originally an unorthodox variant of 牀.
+- 会意: [[Radical 053|广]] ("house") + [[木 (char)|木]] ("wood") — a wooden furniture item (a bed) in a house. Originally an unorthodox variant of 牀. ([Wiktionary: 床](https://en.wiktionary.org/wiki/床); Vietnamese [hvdic](https://hvdic.thivien.net/whv/床)).
 - [SKIP-3-3-4](../lookup/SKIP/SKIP-3/SKIP-3-3-4.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 1828th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 崇|d͡ʒ]] + [[Lookup/CC/finals/韻 陽開|ɨɐŋ]] → [ㄙ⼘ㄇ](../syllables/ㄙ⼘ㄇ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 1](../lookup/HSK/Old%20HSK%201.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

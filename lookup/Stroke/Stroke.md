@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-04
+date-last-perfect: 2026-12-26
 tags: [lookup]
 ---
 ## 【[[永]]】<ruby>[[字]]<rt>ㄐㄧ</rt></ruby><ruby>[[八]]<rt>ㄅㄚㄊ</rt></ruby><ruby>[[法]]<rt>ㄈㄚㄆ</rt></ruby>

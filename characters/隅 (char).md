@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 隅.
 >For the word, see [隅](../words/隅.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲 (OC \*ŋo): semantic [[Radical 170|阜]] ("mound") + phonetic [[禺]] (OC \*ŋo/\*ŋos, an exact match) — a corner, a nook, a remote place; an edge, a border.
+- 形聲 (OC \*ŋo): semantic [[Radical 170|阜]] ("mound") + phonetic [[禺]] (OC \*ŋo/\*ŋos, an exact match) — a corner, a nook, a remote place; an edge, a border. ([Wiktionary: 隅](https://en.wiktionary.org/wiki/隅); Vietnamese [hvdic](https://hvdic.thivien.net/whv/隅); Korean gloss [Daum hanja 隅](https://dic.daum.net/search.do?dic=hanja&q=%E9%9A%85)).
 - [SKIP-1-3-9](../lookup/SKIP/SKIP-1/SKIP-1-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 1815th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 虞|ɨo]] → [ㄨㄛ](../syllables/ㄨㄛ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

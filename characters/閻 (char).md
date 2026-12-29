@@ -36,7 +36,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 閻.
 >For the word, see [閻](../words/閻.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲 (OC \*lom): semantic [[Radical 169|門]] ("gate") + phonetic 臽 (OC \*ɡroːms/\*kʰloːmʔ, an irregular but attested phonetic-series match, pageless in this vault) — the gate of a village or lane; also a surname.
+- 形聲 (OC \*lom): semantic [[Radical 169|門]] ("gate") + phonetic 臽 (OC \*ɡroːms/\*kʰloːmʔ, an irregular but attested phonetic-series match) — the gate of a village or lane; also a surname. ([Wiktionary: 閻](https://en.wiktionary.org/wiki/閻); [Wiktionary: 阎](https://en.wiktionary.org/wiki/阎); [Wiktionary: 閆](https://en.wiktionary.org/wiki/閆); [Wiktionary: 闫](https://en.wiktionary.org/wiki/闫); Korean gloss [Daum hanja 閻](https://dic.daum.net/search.do?dic=hanja&q=%E9%96%BB)).
 - [SKIP-1-8-8](../lookup/SKIP/SKIP-1/SKIP-1-8-8.md) ([Stroke 16](../lookup/Stroke/Stroke%2016.md))
 - 2251st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 鹽A三|iᴇm]] → [⼶ㄇ](../syllables/⼶ㄇ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

@@ -31,7 +31,7 @@ mc_id: 482
 graphemic_classification: 畐
 stand_in: 福
 注音: ㄈㄨㄎ
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC *pɯɡ): semantic [[Radical 113|示]] ("altar, ritual") + phonetic [[畐]] (OC *pɯɡ, an exact match) — blessing, happiness, good fortune.
+- 形声 (OC *pɯɡ): semantic [[Radical 113|示]] ("altar, ritual") + phonetic [[畐]] (OC *pɯɡ, an exact match) — blessing, happiness, good fortune. ([Wiktionary: 福](https://en.wiktionary.org/wiki/福)).
 - [SKIP-1-4-9](../lookup/SKIP/SKIP-1/SKIP-1-4-9.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 482nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 非|f]] + [[Lookup/CC/finals/韻 屋三|ɨuk]] → [ㄈㄨㄎ](../syllables/ㄈㄨㄎ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

@@ -37,7 +37,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 崩.
 >For the word, see [崩](../words/崩.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲 (OC \*pɯːŋ): semantic [[Radical 046|山]] ("mountain") + phonetic [[朋]] (OC \*bɯːŋ) — "a mountain collapsing; to crumble; to disintegrate."
+- 形聲 (OC \*pɯːŋ): semantic [[Radical 046|山]] ("mountain") + phonetic [[朋]] (OC \*bɯːŋ) — "a mountain collapsing; to crumble; to disintegrate." ([Wiktionary: 崩](https://en.wiktionary.org/wiki/崩); Korean gloss [Daum hanja 崩](https://dic.daum.net/search.do?dic=hanja&q=%E5%B4%A9)).
 - [SKIP-2-3-8](../lookup/SKIP/SKIP-2/SKIP-2-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 726th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 幫|p]] + [[Lookup/CC/finals/韻 登開|əŋ]] → [ㄅㄨㄫ](../syllables/ㄅㄨㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

@@ -30,7 +30,7 @@ aliases:
   - 㕦
   - 靝
 注音: ㄊㄝㄋ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +43,8 @@ boundedness: 80
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a person (大) with a stroke marking the top — heaven, the sky above.
+- [List of 象形](../lookup/List%20of%20象形.md): a person (大) with a stroke marking the top — heaven, the sky above. ([Wiktionary: 天](https://en.wiktionary.org/wiki/天); [Wiktionary: 㕦](https://en.wiktionary.org/wiki/㕦); [Wiktionary: 靝](https://en.wiktionary.org/wiki/靝)).
+- Wiktionary analyses the character as phono-semantic, with 大 giving the meaning and 丁 the sound.
 - [SKIP-4-4-1](../lookup/SKIP/SKIP-4/SKIP-4-4-1.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 20th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 先開|en]] → [ㄊㄝㄋ](../syllables/ㄊㄝㄋ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -64,10 +65,10 @@ boundedness: 80
 ## Aliases
 
 ### 㕦
-"Loud sound, clamor"; kept as an alias of 天. SKIP 1-3-3 (computed: EDRDG does not list it); 6 strokes. Radical 030 口. It has no rank of its own in the Classical Chinese lists.
+"Loud sound, clamor". SKIP 1-3-3 (computed: EDRDG does not list it); 6 strokes. Radical 030 口. It has no rank of its own in the Classical Chinese lists.
 
 ### 靝
-"Heaven" (Taoist term); a variant of 天 and kept as an alias. SKIP 1-8-10 (computed: EDRDG does not list it); 18 strokes. Radical 174 靑. It has no rank of its own in the Classical Chinese lists.
+"Heaven" (Taoist term); a variant of 天. SKIP 1-8-10 (computed: EDRDG does not list it); 18 strokes. Radical 174 靑. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[天]]<rt>ㄊㄝㄋ</rt></ruby> "sky, heaven" (stand-in for 天)

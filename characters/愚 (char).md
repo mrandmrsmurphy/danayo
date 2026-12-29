@@ -27,7 +27,7 @@ mc_id: 725
 graphemic_classification: "禺"
 stand_in: "愚"
 注音: "ㄨ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -41,7 +41,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*ŋo, \*ŋos): semantic [[Radical 061|心]] ("heart") + phonetic [[禺]] — "foolish, stupid."
+- 形声 (OC \*ŋo, \*ŋos): semantic [[Radical 061|心]] ("heart") + phonetic [[禺]] — "foolish, stupid." ([Wiktionary: 愚](https://en.wiktionary.org/wiki/愚); Vietnamese [hvdic](https://hvdic.thivien.net/whv/愚); Korean gloss [Daum hanja 愚](https://dic.daum.net/search.do?dic=hanja&q=%E6%84%9A)).
 - [SKIP-2-9-4](../lookup/SKIP/SKIP-2/SKIP-2-9-4.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 725th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 虞|ɨo]] → [ㄨ](../syllables/ㄨ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

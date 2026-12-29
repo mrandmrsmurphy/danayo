@@ -36,7 +36,7 @@ kwin: true
 tags:
   - character
 boundedness: 50
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 映.
 >For the word, see [映](../words/映.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲 (OC \*qaːŋʔ/\*qraŋs): semantic [[Radical 072|日]] ("sun") + phonetic [[央]] (OC \*qaŋ) — "to reflect; to project; to shine."
+- 形聲 (OC \*qaːŋʔ/\*qraŋs): semantic [[Radical 072|日]] ("sun") + phonetic [[央]] (OC \*qaŋ) — "to reflect; to project; to shine." ([Wiktionary: 映](https://en.wiktionary.org/wiki/映)).
 - [SKIP-1-4-5](../lookup/SKIP/SKIP-1/SKIP-1-4-5.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - Not among the top ~4000 most-used characters in Classical Chinese tracked by this vault's `CC 0000`–`CC 3000` lookup lists (`mc_id: 6913`, not independently verifiable against a lookup page). Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 庚三開|ɣiæŋ]] → [⼶ㄫ](../syllables/⼶ㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

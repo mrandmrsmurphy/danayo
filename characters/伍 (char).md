@@ -31,7 +31,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 伍.
 >For the word, see [伍](../words/伍.md)
@@ -41,7 +41,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC *ŋaːʔ): semantic [[Radical 009|人]] ("person") + phonetic [[五 (char)|五]] — a file of five soldiers; troops; also the dedicated anti-forgery financial-numeral variant of 五.
+- 形声 (OC *ŋaːʔ): semantic [[Radical 009|人]] ("person") + phonetic [[五 (char)|五]] — a file of five soldiers; troops; also the dedicated anti-forgery financial-numeral variant of 五. ([Wiktionary: 伍](https://en.wiktionary.org/wiki/伍); Vietnamese [hvdic](https://hvdic.thivien.net/whv/伍)).
 - [SKIP-1-2-4](../lookup/SKIP/SKIP-1/SKIP-1-2-4.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 1160th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 模|uo]] → [ㄛ](../syllables/ㄛ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

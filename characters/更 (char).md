@@ -29,7 +29,7 @@ mc_id: 399
 graphemic_classification: 会意
 stand_in: 更
 注音: ㄍㄚㄫ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,8 @@ aliases:
 ```
 
 ## Notes
-- 会意 (original form): two chariots, [[丙 (char)|丙]]+丙 (⿰丙丙). Later Shuowen-era orthography reanalyzed the character as 形声 — [[Radical 066|攴]] ("action, to strike") as semantic + an abbreviated 丙 as phonetic, the leftover second 丙 stroke corrupting into what looks like 一/雨 in the modern glyph. "Change, replace," hence "more, again."
+- 会意 (original form): two chariots, [[丙 (char)|丙]]+丙 (⿰丙丙). Later Shuowen-era orthography reanalyzed the character as 形声 — [[Radical 066|攴]] ("action, to strike") as semantic + an abbreviated 丙 as phonetic, the leftover second 丙 stroke corrupting into what looks like 一/雨 in the modern glyph. "Change, replace," hence "more, again." ([Wiktionary: 更](https://en.wiktionary.org/wiki/更); [Wiktionary: 粳](https://en.wiktionary.org/wiki/粳)).
+- Wiktionary analyses the character as phono-semantic, with 攴 giving the meaning and 𰀒 the sound.
 - [SKIP-4-7-1](../lookup/SKIP/SKIP-4/SKIP-4-7-1.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 399th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 庚二開|ɣæŋ]] → [ㄍㄚㄫ](../syllables/ㄍㄚㄫ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -53,7 +54,7 @@ aliases:
 ## Aliases
 
 ### 粳
-米 + 更, "non-glutinous rice"; a separate character kept as an alias of 更 for search. SKIP 1-6-7; 13 strokes. Radical 119 米. It has no rank of its own in the Classical Chinese lists.
+米 + 更, "non-glutinous rice"; a separate character. SKIP 1-6-7; 13 strokes. Radical 119 米. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[更]]<rt>ㄍㄚㄫ</rt></ruby> "more" (stand-in for 更)

@@ -33,7 +33,7 @@ mc_id: 1211
 graphemic_classification: 衣
 stand_in: 依
 注音: ㄧㄜ
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 tags:
   - character
 kwin: true
@@ -47,7 +47,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声: semantic [[Radical 009|亻]] ("person") + phonetic [[Radical 145|衣]] — to lean on, to rely on.
+- 形声: semantic [[Radical 009|亻]] ("person") + phonetic [[Radical 145|衣]] — to lean on, to rely on. ([Wiktionary: 依](https://en.wiktionary.org/wiki/依); Korean gloss [Daum hanja 依](https://dic.daum.net/search.do?dic=hanja&q=%E4%BE%9D)).
 - [SKIP-1-2-6](../lookup/SKIP/SKIP-1/SKIP-1-2-6.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 1211th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 微開|ɨi]] → [ㄧㄜ](../syllables/ㄧㄜ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

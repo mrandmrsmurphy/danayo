@@ -39,7 +39,7 @@ aliases:
   - 䳟
   - 眀
 注音: ㄇ⼶ㄫ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -52,7 +52,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 会意 of [[日 (char)|日]] ("sun") + [[月 (char)|月]] ("moon") — the sun just rising and the moon not yet set – dawn (天明 (tiānmíng)).
+- 会意 of [[日 (char)|日]] ("sun") + [[月 (char)|月]] ("moon") — the sun just rising and the moon not yet set – dawn (天明 (tiānmíng)). ([Wiktionary: 明](https://en.wiktionary.org/wiki/明); [Wiktionary: 奛](https://en.wiktionary.org/wiki/奛); [Wiktionary: 䳟](https://en.wiktionary.org/wiki/䳟); [Wiktionary: 眀](https://en.wiktionary.org/wiki/眀)).
 - [SKIP-1-4-4](../lookup/SKIP/SKIP-1/SKIP-1-4-4.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 83rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 庚三開|ɣiæŋ]] → [ㄇ⼶ㄫ](../syllables/ㄇ⼶ㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

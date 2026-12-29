@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 70
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 摂.
 >For the word, see [摂](../words/摂.md)
@@ -43,7 +43,8 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic [[Radical 064|手]] ("hand") + phonetic [[耳 (char)|耳]] (a Japanese shinjitai simplification of the traditional phonetic 聶, itself three 耳 stacked, no vault page) — "to hold, grasp; to act on behalf of, vicariously." 攝 is the traditional form.
+- 形声: semantic [[Radical 064|手]] ("hand") + phonetic [[耳 (char)|耳]] (a Japanese shinjitai simplification of the traditional phonetic 聶, itself three 耳 stacked) — "to hold, grasp; to act on behalf of, vicariously." 攝 is the traditional form. ([Wiktionary: 摂](https://en.wiktionary.org/wiki/摂); [Wiktionary: 攝](https://en.wiktionary.org/wiki/攝); Korean gloss [Daum hanja 摂](https://dic.daum.net/search.do?dic=hanja&q=%E6%91%82)).
+- Wiktionary analyses the character as phono-semantic, with 手 giving the meaning and 聶 the sound.
 - [SKIP-1-3-10](../lookup/SKIP/SKIP-1/SKIP-1-3-10.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 1382nd most used character in Classical Chinese (recorded under the traditional form 攝). Ancient [[Lookup/CC/initials/聲 泥|n]] + [[Lookup/CC/finals/韻 帖|ep]] → [ㄋㄝㄆ](../syllables/ㄋㄝㄆ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 5](../lookup/HSK/Old%20HSK%205.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
@@ -51,7 +52,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 攝
-Traditional form (kyūjitai) of 摂, "to take in". SKIP 1-3-18; 21 strokes. It ranks 1382 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form (kyūjitai) of 摂, "to take in". SKIP 1-3-18; 21 strokes. It ranks 1382 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[摂]]<rt>ㄋㄝㄆ</rt></ruby> "vicarious" (stand-in for 摂 (char))

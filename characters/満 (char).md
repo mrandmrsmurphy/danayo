@@ -33,7 +33,7 @@ aliases:
   - 懣
   - 𢡛
 注音: ㄇㄚㄋ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 50
 ```
 
 ## Notes
-- 形声 (OC \*moːnʔ): semantic [[Radical 085|氵]] ("water") + phonetic [[㒼]] ("cover") — water filling to the brim.
+- 形声 (OC \*moːnʔ): semantic [[Radical 085|氵]] ("water") + phonetic [[㒼]] ("cover") — water filling to the brim. ([Wiktionary: 満](https://en.wiktionary.org/wiki/満); [Wiktionary: 滿](https://en.wiktionary.org/wiki/滿); [Wiktionary: 满](https://en.wiktionary.org/wiki/满); [Wiktionary: 懣](https://en.wiktionary.org/wiki/懣); [Wiktionary: 𢡛](https://en.wiktionary.org/wiki/𢡛)).
 - [SKIP-1-3-9](../lookup/SKIP/SKIP-1/SKIP-1-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 697th most used character in Classical Chinese (ranked under the traditional form 滿). Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 桓|uɑn]] → [ㄇㄚㄋ](../syllables/ㄇㄚㄋ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -54,13 +54,13 @@ boundedness: 50
 ## Aliases
 
 ### 滿
-Traditional form (kyūjitai) of 満, "full". SKIP 1-3-11; 14 strokes. It ranks 697 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form (kyūjitai) of 満, "full". SKIP 1-3-11; 14 strokes. It ranks 697 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 满
 Simplified Chinese form of 滿. SKIP 1-3-10 (computed: EDRDG does not list it); 14 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ### 懣
-滿 + 心, "sorrowful"; built on 滿 and kept as an alias. SKIP 2-14-4; 18 strokes. Radical 061 心. It ranks 3468 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+滿 + 心, "sorrowful"; built on 滿. SKIP 2-14-4; 18 strokes. Radical 061 心. It ranks 3468 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ### 𢡛
 The Japanese form of 懣, "worry, anger". SKIP 1-3-12 (computed: EDRDG does not list it); 15 strokes. Radical 061 心. It has no rank of its own in the Classical Chinese lists.

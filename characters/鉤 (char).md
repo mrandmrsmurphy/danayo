@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 鉤.
 >For the word, see [鉤](../words/鉤.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic [[金 (char)]] ("metal") + phonetic [[句 (char)]] — "hook; barb."
+- 形声: semantic [[金 (char)]] ("metal") + phonetic [[句 (char)]] — "hook; barb." ([Wiktionary: 鉤](https://en.wiktionary.org/wiki/鉤); [Wiktionary: 钩](https://en.wiktionary.org/wiki/钩); [Wiktionary: 鈎](https://en.wiktionary.org/wiki/鈎); Korean gloss [Daum hanja 鉤](https://dic.daum.net/search.do?dic=hanja&q=%E9%89%A4)).
 - [SKIP-1-8-5](../lookup/SKIP/SKIP-1/SKIP-1-8-5.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 1420th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 侯|əu]] → [ㄍㄛㄨ](../syllables/ㄍㄛㄨ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md), [Old HSK 6](../lookup/HSK/Old%20HSK%206.md)

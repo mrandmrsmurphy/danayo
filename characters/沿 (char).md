@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 沿.
 >For the word, see [沿](../words/沿.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- 形声 (OC \*lon): semantic [[Radical 085|氵]] ("water") + phonetic 㕣 (no character page of its own in this vault) — originally the edge of a river; extended to "to follow along, to run alongside."
+- 形声 (OC \*lon): semantic [[Radical 085|氵]] ("water") + phonetic 㕣 — originally the edge of a river; extended to "to follow along, to run alongside." ([Wiktionary: 沿](https://en.wiktionary.org/wiki/沿); Vietnamese [hvdic](https://hvdic.thivien.net/whv/沿); Korean gloss [Daum hanja 沿](https://dic.daum.net/search.do?dic=hanja&q=%E6%B2%BF)).
 - [SKIP-1-3-5](../lookup/SKIP/SKIP-1/SKIP-1-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 4813th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 仙A三合|iuᴇn]] → [⼔ㄇ](../syllables/⼔ㄇ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

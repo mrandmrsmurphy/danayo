@@ -40,7 +40,7 @@ stand_in: "隊"
 aliases:
   - 队
 注音: "ㄉㄛㄧ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -54,7 +54,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*l'uːds): semantic [[Radical 170|阜]] ("mound") + phonetic 㒸 (suì, no vault page) — "group, team, troop, unit."
+- 形声 (OC \*l'uːds): semantic [[Radical 170|阜]] ("mound") + phonetic 㒸 (suì) — "group, team, troop, unit." ([Wiktionary: 隊](https://en.wiktionary.org/wiki/隊); [Wiktionary: 队](https://en.wiktionary.org/wiki/队); Korean gloss [Daum hanja 隊](https://dic.daum.net/search.do?dic=hanja&q=%E9%9A%8A)).
 - [SKIP-1-3-9](../lookup/SKIP/SKIP-1/SKIP-1-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 2059th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 灰|uʌi]] → [ㄉㄛㄧ](../syllables/ㄉㄛㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

@@ -34,7 +34,7 @@ aliases:
   - 廻
   - 蛔
 注音: "ㄏㄛㄧ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): depicts a whirlpool — the swirling, spiraling motion of rotating water; the oracle-bone form shows a clearer spiral, later squared off into the modern concentric-box shape.
+- [List of 象形](../lookup/List%20of%20象形.md): depicts a whirlpool — the swirling, spiraling motion of rotating water; the oracle-bone form shows a clearer spiral, later squared off into the modern concentric-box shape. ([Wiktionary: 回](https://en.wiktionary.org/wiki/回); [Wiktionary: 囘](https://en.wiktionary.org/wiki/囘); [Wiktionary: 迴](https://en.wiktionary.org/wiki/迴); [Wiktionary: 廻](https://en.wiktionary.org/wiki/廻); [Wiktionary: 蛔](https://en.wiktionary.org/wiki/蛔)).
 - [SKIP-3-3-3](../lookup/SKIP/SKIP-3/SKIP-3-3-3.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 1120th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 灰|uʌi]] → [ㄏㄛㄧ](../syllables/ㄏㄛㄧ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

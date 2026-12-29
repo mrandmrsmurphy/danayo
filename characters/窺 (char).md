@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 窺.
 >For the word, see [窺](../words/窺.md)
@@ -44,10 +44,10 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*kʰʷel): semantic [[Radical 116|穴]] ("hole") + phonetic [[規]] — to peek through a small opening, to spy on.
-- [SKIP-2-3-13](Lookup/SKIP/SKIP-2/SKIP-2-3-13.md) ([Stroke 16](Lookup/Stroke/Stroke%2016.md))
+- 形声 (OC \*kʰʷel): semantic [[Radical 116|穴]] ("hole") + phonetic [[規]] — to peek through a small opening, to spy on. ([Wiktionary: 窺](https://en.wiktionary.org/wiki/窺); [Wiktionary: 窥](https://en.wiktionary.org/wiki/窥); [Wiktionary: 闚](https://en.wiktionary.org/wiki/闚); Korean gloss [Daum hanja 窺](https://dic.daum.net/search.do?dic=hanja&q=%E7%AA%BA)).
+- [SKIP-2-3-13](../lookup/SKIP/SKIP-2/SKIP-2-3-13.md) ([Stroke 16](../lookup/Stroke/Stroke%2016.md))
 - 2133rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 支三合|iuᴇ]] → [ㄎㄨㄧ](../syllables/ㄎㄨㄧ.md)
-- [Grade Advanced](Lookup/Grade%20Advanced.md), [HSK No](Lookup/HSK/HSK%20No.md), [Jinmeiyō](Lookup/Japanese/Jinmeiyō.md), [Korean Name ㄱ](Lookup/Korean/Korean%20Name%20ㄱ.md)
+- [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)
 
 ## Aliases
 

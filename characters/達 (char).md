@@ -8,10 +8,10 @@ japanese:
   - DACHI
 japanese_native: ø
 vietnamese:
+  - đạt
   - thớt
   - đác
   - đát
-  - đạt
   - đật
   - đặt
   - địt
@@ -40,7 +40,7 @@ aliases:
   - 逹
   - 达
 注音: ㄊㄚㄊ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -54,7 +54,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*tʰaːd, \*daːd): semantic [[Radical 162|辵]] ("movement") + phonetic 羍 (OC \*tʰaːd, no vault page) — shares its phonetic series with 羍/闥/撻/躂, all deriving from a root meaning movement or arrival.
+- 形声 (OC \*tʰaːd, \*daːd): semantic [[Radical 162|辵]] ("movement") + phonetic 羍 (OC \*tʰaːd) — shares its phonetic series with 羍/闥/撻/躂, all deriving from a root meaning movement or arrival. ([Wiktionary: 達](https://en.wiktionary.org/wiki/達); [Wiktionary: 逹](https://en.wiktionary.org/wiki/逹); [Wiktionary: 达](https://en.wiktionary.org/wiki/达)).
 - [SKIP-3-3-9](../lookup/SKIP/SKIP-3/SKIP-3-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 746th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 曷|ɑt]] → [ㄊㄚㄊ](../syllables/ㄊㄚㄊ.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

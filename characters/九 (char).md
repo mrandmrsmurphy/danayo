@@ -31,7 +31,7 @@ mc_id: 125
 graphemic_classification: 象形
 stand_in: 九
 注音: ㄎ⼜
-date-last-perfect: 2026-10-23
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 75
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md) (OC \*kuʔ, Zhengzhang): a stylized hand, with a bent wrist/forearm — hence the hook stroke at lower right. Earlier forms resemble [[Radical 064|手]] (shǒu) and [[Radical 041|寸]] (cùn). The original meaning of the glyph was "elbow," now written [[肘 (char)|肘]] (OC \*tkuʔ); after that sense was forgotten, 九 was taken to symbolize a fist tightening to bump up against something — a metaphorical bumping-up of nine against ten, the last number reached when counting on one's fingers. Confirmed in en.Wiktionary.
+- [List of 象形](../lookup/List%20of%20象形.md) (OC \*kuʔ, Zhengzhang): a stylized hand, with a bent wrist/forearm — hence the hook stroke at lower right. Earlier forms resemble [[Radical 064|手]] (shǒu) and [[Radical 041|寸]] (cùn). The original meaning of the glyph was "elbow," now written [[肘 (char)|肘]] (OC \*tkuʔ); after that sense was forgotten, 九 was taken to symbolize a fist tightening to bump up against something — a metaphorical bumping-up of nine against ten, the last number reached when counting on one's fingers. Confirmed in en.Wiktionary. ([Wiktionary: 九](https://en.wiktionary.org/wiki/九)).
 - [SKIP-4-2-4](../lookup/SKIP/SKIP-4/SKIP-4-2-4.md) ([Stroke 02](../lookup/Stroke/Stroke%2002.md))
 - 125th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 尤|ɨu]] → [ㄎ⼜](../syllables/ㄎ⼜.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

@@ -33,7 +33,7 @@ stand_in: 車
 aliases:
   - 车
 注音: ㄑ⺢
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): originally a carriage seen from above. In the oracle bone script, there were large wheels on both sides and a central shaft at the front.
+- [List of 象形](../lookup/List%20of%20象形.md): originally a carriage seen from above. In the oracle bone script, there were large wheels on both sides and a central shaft at the front. ([Wiktionary: 車](https://en.wiktionary.org/wiki/車); [Wiktionary: 车](https://en.wiktionary.org/wiki/车)).
 - [SKIP-4-7-3](../lookup/SKIP/SKIP-4/SKIP-4-7-3.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 198th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 昌|t͡ɕʰ]] + [[Lookup/CC/finals/韻 麻三開|ia]] → [ㄑ⺢](../syllables/ㄑ⺢.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

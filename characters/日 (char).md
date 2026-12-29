@@ -34,7 +34,7 @@ mc_id: 67
 graphemic_classification: 象形
 stand_in: 日
 注音: ㄋㄧㄊ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -48,8 +48,8 @@ boundedness: 60
 ```
 
 ## Notes
+- [List of 象形](../lookup/List%20of%20象形.md): depicts the sun, originally drawn as a circle with a dot or short stroke inside marking a sunspot or the sun's brightness. ([Wiktionary: 日](https://en.wiktionary.org/wiki/日)).
 - abbreviation for <ruby>[日素](/words/日素.md)<rt>ㄋㄧㄊㄙㄛ</rt></ruby> "helium" in periodic-table formulae — see [Periodic Table](../lexipedia/Periodic%20Table.md)
-- [List of 象形](../lookup/List%20of%20象形.md): depicts the sun, originally drawn as a circle with a dot or short stroke inside marking a sunspot or the sun's brightness.
 - [SKIP-3-3-1](../lookup/SKIP/SKIP-3/SKIP-3-3-1.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 67th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 日|ȵ]] + [[Lookup/CC/finals/韻 質三|iɪt]] → [ㄋㄧㄊ](../syllables/ㄋㄧㄊ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

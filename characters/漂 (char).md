@@ -43,7 +43,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 漂.
 >For the word, see [漂](../words/漂.md)
@@ -53,7 +53,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- 形声 (OC \*pʰew): semantic [[Radical 085|水]] ("water") + phonetic [[票 (char)|票]] — to drift, to float.
+- 形声 (OC \*pʰew): semantic [[Radical 085|水]] ("water") + phonetic [[票 (char)|票]] — to drift, to float. ([Wiktionary: 漂](https://en.wiktionary.org/wiki/漂); Vietnamese [hvdic](https://hvdic.thivien.net/whv/漂)).
 - [SKIP-1-3-11](../lookup/SKIP/SKIP-1/SKIP-1-3-11.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 2744th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 滂|pʰ]] + [[Lookup/CC/finals/韻 宵A|iᴇu]] → [ㄆ⼄](../syllables/ㄆ⼄.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

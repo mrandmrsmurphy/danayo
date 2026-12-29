@@ -36,7 +36,7 @@ mc_id: 183
 graphemic_classification: 東
 stand_in: 重
 注音: ㄑㄛㄫ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -50,7 +50,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*doŋʔ, \*doŋs): semantic [[壬]] ("a standing figure bent under a load") + phonetic [[東]] (OC \*toːŋ) — heavy, weighty; by extension, importance and duplication.
+- 形声 (OC \*doŋʔ, \*doŋs): semantic [[壬]] ("a standing figure bent under a load") + phonetic [[東]] (OC \*toːŋ) — heavy, weighty; by extension, importance and duplication. ([Wiktionary: 重](https://en.wiktionary.org/wiki/重)).
 - [SKIP-4-9-2](../lookup/SKIP/SKIP-4/SKIP-4-9-2.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 183rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 澄|ɖ]] + [[Lookup/CC/finals/韻 鍾|ɨoŋ]] → [ㄑㄛㄫ](../syllables/ㄑㄛㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

@@ -29,7 +29,7 @@ stand_in: "送"
 aliases:
   - 䢠
 注音: "ㄙㄛㄫ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*sloːŋs): semantic [[Radical 162|辵]] ("walking; motion") + phonetic 灷 (zhuàn; OC uncertain) — to send off, to escort on a journey.
+- 形声 (OC \*sloːŋs): semantic [[Radical 162|辵]] ("walking; motion") + phonetic 灷 (zhuàn; OC uncertain) — to send off, to escort on a journey. ([Wiktionary: 送](https://en.wiktionary.org/wiki/送); [Wiktionary: 䢠](https://en.wiktionary.org/wiki/䢠)).
 - [SKIP-3-3-6](../lookup/SKIP/SKIP-3/SKIP-3-3-6.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 781st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 東一|uŋ]] → [ㄙㄛㄫ](../syllables/ㄙㄛㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

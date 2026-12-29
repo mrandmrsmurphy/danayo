@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 棚.
 >For the word, see [棚](../words/棚.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲 (OC \*bɯːŋ/\*brɯːŋ): semantic [[Radical 075|木]] ("tree, wood") + phonetic [[朋]] (OC \*bɯːŋ, an exact match) — a tent, awning, or canopy; a shed, a shack; a ceiling; by extension, a shelf.
+- 形聲 (OC \*bɯːŋ/\*brɯːŋ): semantic [[Radical 075|木]] ("tree, wood") + phonetic [[朋]] (OC \*bɯːŋ, an exact match) — a tent, awning, or canopy; a shed, a shack; a ceiling; by extension, a shelf. ([Wiktionary: 棚](https://en.wiktionary.org/wiki/棚); Korean gloss [Daum hanja 棚](https://dic.daum.net/search.do?dic=hanja&q=%E6%A3%9A)).
 - [SKIP-1-4-8](../lookup/SKIP/SKIP-1/SKIP-1-4-8.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 6814th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 並|b]] + [[Lookup/CC/finals/韻 庚二開|ɣæŋ]] → [ㄅㄚㄫ](../syllables/ㄅㄚㄫ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅂ](../lookup/Korean/Korean%20Name%20ㅂ.md)

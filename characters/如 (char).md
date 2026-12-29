@@ -33,7 +33,7 @@ mc_id: 59
 graphemic_classification: 女
 stand_in: 如
 注音: ㄋ⼄
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*nja, \*njas): semantic [[口 (char)|口]] ("mouth") + phonetic [[Radical 038|女]] (OC \*naʔ, \*nas, "woman"). The popular "woman who obeys orders" story is folk etymology, not the scholarly analysis — 女 contributes sound here, not the "woman" meaning; the "like, as, as if, equal to" sense ties to Sino-Tibetan cognates expressing correspondence/likeness (cf. Mizo *na nâ nâ*, "it being so; since") rather than deriving compositionally from the components.
+- 形声 (OC \*nja, \*njas): semantic [[口 (char)|口]] ("mouth") + phonetic [[Radical 038|女]] (OC \*naʔ, \*nas, "woman"). The popular "woman who obeys orders" story is folk etymology, not the scholarly analysis — 女 contributes sound here, not the "woman" meaning; the "like, as, as if, equal to" sense ties to Sino-Tibetan cognates expressing correspondence/likeness (cf. Mizo *na nâ nâ*, "it being so; since") rather than deriving compositionally from the components. ([Wiktionary: 如](https://en.wiktionary.org/wiki/如)).
 - [SKIP-1-3-3](../lookup/SKIP/SKIP-1/SKIP-1-3-3.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 59th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 日|ȵ]] + [[Lookup/CC/finals/韻 魚|ɨʌ]] → [ㄋ⼄](../syllables/ㄋ⼄.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

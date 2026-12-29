@@ -1,6 +1,6 @@
 ---
 stroke_count: 5
-date-last-perfect: 2026-11-03
+date-last-perfect: 2026-12-26
 size: 122
 tags:
   - lookup
@@ -31,7 +31,6 @@ tags:
 - 圣 --> 聖
 - 讨 --> 討
 - 㐀 --> 丘
-- 屶 --> 会
 - 㒰 --> 全
 - 汇 --> 彙
 - 业 --> 業
@@ -54,7 +53,6 @@ tags:
 - 击 --> 撃
 - 㐆 --> 隠
 - 夲 --> 本
-- 㒱 --> 夢
 - 戉 --> 越
 - 汉 --> 漢
 - 电 --> 電
@@ -104,6 +102,7 @@ tags:
 - 厈 --> 岸
 - 龙 --> 龍
 - 叐 --> 犮
+- 务 --> 務
 
 ### Forbidden
 - 壭 - 口訣: Korean 구결 for '산'.
@@ -117,14 +116,14 @@ tags:
 - 卡 - 混乱: HSK/2, but use 牌
 - 扒 - 官话: HSK/3 and 4, but Chinese only.
 - 扔 - 官话: HSK/2, Chinese only.  "Throw/hurl" -- use 投 instead.
-- 㒱 - 국자: Korean variant of 夢 'dream'
+- ¡㒱! - 違法字
 - 叼 - 官话: HSK/4, but very made-up.
 - 冋 - 混乱: "Distant borders; the wilderness beyond the city" (Shuowen). Component only -- phonetic component of [[迥]], though 迥 uses 冋's voiced OC variant (ɡʷeːŋʔ), not its own primary voiceless-initial reading (modern jiōng vs 迥's jiǒng) -- real placement would need separate research, not a simple match to 迥's own syllable.
 - 龸 - 幽霊文字: Zero notes, zero real citations in this vault -- a bare decomposition-component glyph.
 - 𡗗 - 幽霊文字: Component in 春/奉/奏/秦/泰; zero real citations in this vault.
 - 凧 - 国字: Invented character in Japan for 'kite'.  We use 鳶 for the bird and 紙鳶 for the paper.  On the 日本人名用漢字.
 - 辻 - 国字: "Crossroads" - replace with 十 or 汁.  On 日本人名用漢字.
-- 屶 - 国字: For the meaning, use 会.
+- ¡屶! - 違法字
 - 込 - 国字: 'crowded'.  Appears on 常用漢字/高等.  For the sound, use 入, for the meaning 複雜.
 - 圦 - 国字: 'underground sluice' Use 水門
 

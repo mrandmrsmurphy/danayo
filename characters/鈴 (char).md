@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 鈴.
 >For the word, see [鈴](../words/鈴.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic [[金 (char)|金]] ("metal") + phonetic [[令 (char)|令]] (OC \*reːŋ) — "small bell."
+- 形声: semantic [[金 (char)|金]] ("metal") + phonetic [[令 (char)|令]] (OC \*reːŋ) — "small bell." ([Wiktionary: 鈴](https://en.wiktionary.org/wiki/鈴); [Wiktionary: 铃](https://en.wiktionary.org/wiki/铃); Korean gloss [Daum hanja 鈴](https://dic.daum.net/search.do?dic=hanja&q=%E9%88%B4)).
 - [SKIP-1-8-5](../lookup/SKIP/SKIP-1/SKIP-1-8-5.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 4293rd most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 青開|eŋ]] → [ㄌㄝㄫ](../syllables/ㄌㄝㄫ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄹ](../lookup/Korean/Korean%20Name%20ㄹ.md)

@@ -31,7 +31,7 @@ stand_in: "視"
 aliases:
   - 视
 注音: "ㄙㄧㄜ"
-date-last-perfect: 2026-11-05
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 65
 ```
 
 ## Notes
-- 形声 (OC \*ɡijʔ-s): semantic [[Radical 147|見]] ("see") + phonetic [[示]] (OC \*ɡijs, "show, manifest") — to look at, to show something to be observed.
+- 形声 (OC \*ɡijʔ-s): semantic [[Radical 147|見]] ("see") + phonetic [[示]] (OC \*ɡijs, "show, manifest") — to look at, to show something to be observed. ([Wiktionary: 視](https://en.wiktionary.org/wiki/視); [Wiktionary: 视](https://en.wiktionary.org/wiki/视)).
 - [SKIP-1-4-7](../lookup/SKIP/SKIP-1/SKIP-1-4-7.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 384th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 禪|d͡ʑ]] + [[Lookup/CC/finals/韻 脂A三開|iɪ]] → [ㄙㄧㄜ](../syllables/ㄙㄧㄜ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

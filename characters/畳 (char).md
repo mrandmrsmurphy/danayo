@@ -58,7 +58,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 疊
-Traditional form (kyūjitai) of 畳, "to fold". SKIP 2-5-17; 22 strokes. It ranks 3563 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form (kyūjitai) of 畳, "to fold". SKIP 2-5-17; 22 strokes. It ranks 3563 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 叠
 The Chinese simplified form of 疊, "to fold". SKIP 2-2-11; 13 strokes. Radical 029 又. It has no rank of its own in the Classical Chinese lists.

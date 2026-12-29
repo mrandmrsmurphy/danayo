@@ -28,6 +28,7 @@ Tier C  body and cross-file; only pages changed since their own `date-last-perfe
       sits between `## Notes` and `## Words`; has one `### X` subsection per `aliases:` entry, in the same order;
       each subsection states a SKIP number and a stroke count; the alias is an unlinked `X --> main` redirect on its
       Stroke page, its SKIP leaf, and its radical page (the `Radical NNN` it names, else the main radical's; none when the subsection says "has no radical", for a symbol such as 〇).
+  C5  no `aliases:` entry on a character or word page is a character listed in 文法 - 98違法字
 Not checked: prose, Old Chinese reconstructions, whether a reading is right against sources.
 
 Ground truth is the working tree, so uncommitted edits count. Never edits except the final stamp.
@@ -233,6 +234,17 @@ if not IDS_ONLY:
         bare = stem[:-7] if stem.endswith(' (char)') else stem
         if sin and sin not in (bare, '名専字', stem) and sin not in words:
             add('B5', 'stand_in is neither the character, a word, nor 名専字', f'{stem} (stand_in {sin})')
+
+# ---------------------------------------------------------------- C5: a forbidden character is never an alias
+_forb = set(re.findall(r'^#### (\S+)\s*$', read('grammar/文法 - 98違法字.md') or '', re.M))
+for _d in ('characters', 'words'):
+    for _f in listing(_d):
+        _fm = split_fm(read(_f) or '')[0] or ''
+        _m = re.search(r'^aliases:(.*(?:\n[ \t]*-.*)*)', _fm, re.M)
+        for _a in re.split(r'[,\n]', _m.group(1)) if _m else []:
+            _a = _a.strip().lstrip('-').strip().strip('[]"\' ')
+            if _a in _forb:
+                add('C5', 'forbidden character (文法 - 98違法字) listed as an alias', f'{_f} / {_a}')
 
 # ---------------------------------------------------------------- Tier C
 def last_modified():

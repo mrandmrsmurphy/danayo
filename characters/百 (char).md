@@ -31,7 +31,7 @@ stand_in: 百
 aliases:
   - 佰
 注音: ㄅㄚㄎ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC *praːɡ): semantic 一 ("one") + phonetic [[Radical 106|白]] (OC *braːɡ; near-identical Middle Chinese, p/b + ɣæk both — a regular voicing alternation on the same rime) — a full count, "hundred."
+- 形声 (OC *praːɡ): semantic 一 ("one") + phonetic [[Radical 106|白]] (OC *braːɡ; near-identical Middle Chinese, p/b + ɣæk both — a regular voicing alternation on the same rime) — a full count, "hundred." ([Wiktionary: 百](https://en.wiktionary.org/wiki/百); [Wiktionary: 佰](https://en.wiktionary.org/wiki/佰)).
 - [SKIP-2-2-4](../lookup/SKIP/SKIP-2/SKIP-2-2-4.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 64th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 幫|p]] + [[Lookup/CC/finals/韻 陌二開|ɣæk]] → [ㄅㄚㄎ](../syllables/ㄅㄚㄎ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

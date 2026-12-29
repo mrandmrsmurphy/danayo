@@ -32,7 +32,7 @@ aliases:
   - 见
 注音: ㄍ⼶ㄋ
 kwin: true
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 90
@@ -46,7 +46,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 会意](../lookup/List%20of%20会意.md) of [[Radical 109|目]] ("eye") and [[Radical 026|卩]] ("kneeling person") — a kneeling human figure with a large eye for a head; the concept of seeing.
+- [List of 会意](../lookup/List%20of%20会意.md) of [[Radical 109|目]] ("eye") and [[Radical 026|卩]] ("kneeling person") — a kneeling human figure with a large eye for a head; the concept of seeing. ([Wiktionary: 見](https://en.wiktionary.org/wiki/見); [Wiktionary: 见](https://en.wiktionary.org/wiki/见)).
 - [SKIP-2-5-2](../lookup/SKIP/SKIP-2/SKIP-2-5-2.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 61st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 先開|en]] → [ㄍ⼶ㄋ](../syllables/ㄍ⼶ㄋ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

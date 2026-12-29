@@ -32,7 +32,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 卦.
 >For the word, see [卦](../words/卦.md)
@@ -42,7 +42,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC *kʷreːs): semantic [[Radical 025|卜]] ("divination") + phonetic [[圭]] — a trigram or hexagram of the I Ching.
+- 形声 (OC *kʷreːs): semantic [[Radical 025|卜]] ("divination") + phonetic [[圭]] — a trigram or hexagram of the I Ching. ([Wiktionary: 卦](https://en.wiktionary.org/wiki/卦); Vietnamese [hvdic](https://hvdic.thivien.net/whv/卦); Korean gloss [Daum hanja 卦](https://dic.daum.net/search.do?dic=hanja&q=%E5%8D%A6)).
 - [SKIP-1-6-2](../lookup/SKIP/SKIP-1/SKIP-1-6-2.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 1567th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 佳合|ɣuɛ]] → [ㄍ⺢ㄧ](../syllables/ㄍ⺢ㄧ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

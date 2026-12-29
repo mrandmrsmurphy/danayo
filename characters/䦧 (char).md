@@ -36,14 +36,15 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 ```meta-bind-embed
 [[nav/char_info]]
 ```
 
 ## Notes
-- 形声/會意: semantic [[Radical 191|鬥]] ("to fight") + phonetic [[児]] — "to quarrel." Dual-source confirmed (en.Wiktionary and zh.Wiktionary); the radical is 鬥 ("fight"), not the visually similar 門 ("gate"). Alias 鬩 is the traditional/kyūjitai form; 阋 is the simplified form.
+- 形声/會意: semantic [[Radical 191|鬥]] ("to fight") + phonetic [[児]] — "to quarrel." Dual-source confirmed (en.Wiktionary and zh.Wiktionary); the radical is 鬥 ("fight"), not the visually similar 門 ("gate"). Alias 鬩 is the traditional/kyūjitai form; 阋 is the simplified form. ([Wiktionary: 䦧](https://en.wiktionary.org/wiki/䦧); [Wiktionary: 鬩](https://en.wiktionary.org/wiki/鬩); [Wiktionary: 阋](https://en.wiktionary.org/wiki/阋); Korean gloss [Daum hanja 䦧](https://dic.daum.net/search.do?dic=hanja&q=%E4%A6%A7)).
+- Wiktionary analyses the character as phono-semantic, with 鬥 giving the meaning and 兒 the sound.
 - [SKIP-3-8-8](../lookup/SKIP/SKIP-3/SKIP-3-8-8.md) ([Stroke 16](../lookup/Stroke/Stroke%2016.md))
 - Not attested in the Classical Chinese frequency corpus (genuine `mc_id: 0` sentinel). Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 錫開|ek]] → [ㄏㄝㄎ](../syllables/ㄏㄝㄎ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅎ](../lookup/Korean/Korean%20Name%20ㅎ.md)

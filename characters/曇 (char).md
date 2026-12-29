@@ -2,7 +2,8 @@
 mandarin: tán
 cantonese: taam4
 korean: 담
-korean_native: 날이 흐리다
+korean_native:
+  - 흐릴
 japanese: DON
 japanese_native: くも-る
 vietnamese: đàm
@@ -27,7 +28,7 @@ stand_in: 曇
 aliases:
   - 昙
 注音: ㄉㄚㄇ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -41,7 +42,7 @@ boundedness: 65
 ```
 
 ## Notes
-- 会意: [[日]] ("sun") + [[雲]] ("cloud") — "sun behind clouds," hence "overcast, cloudy." 旦 (日+一) is not a component.
+- 会意: [[日]] ("sun") + [[雲]] ("cloud") — "sun behind clouds," hence "overcast, cloudy." 旦 (日+一) is not a component. ([Wiktionary: 曇](https://en.wiktionary.org/wiki/曇); [Wiktionary: 昙](https://en.wiktionary.org/wiki/昙); Korean gloss [Daum hanja 曇](https://dic.daum.net/search.do?dic=hanja&q=%E6%9B%87)).
 - [SKIP-2-4-12](../lookup/SKIP/SKIP-2/SKIP-2-4-12.md) ([Stroke 16](../lookup/Stroke/Stroke%2016.md))
 - Not present in the Classical Chinese usage ranking. Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 覃|ʌm]] → [ㄉㄚㄇ](../syllables/ㄉㄚㄇ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄷ](../lookup/Korean/Korean%20Name%20ㄷ.md)

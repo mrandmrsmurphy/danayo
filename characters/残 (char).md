@@ -37,7 +37,7 @@ kwin: true
 tags:
   - character
 boundedness: 100
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 残.
 >For the word, see [残](../words/残.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声: semantic [[歹]] ("vicious, bones") + phonetic 戔 (this page's alias; OC \*zlaːn) — "remaining, not broken off; to injure."
+- 形声: semantic [[歹]] ("vicious, bones") + phonetic 戔 (this page's alias; OC \*zlaːn) — "remaining, not broken off; to injure." ([Wiktionary: 残](https://en.wiktionary.org/wiki/残); [Wiktionary: 殘](https://en.wiktionary.org/wiki/殘); [Wiktionary: 戔](https://en.wiktionary.org/wiki/戔); [Wiktionary: 㦮](https://en.wiktionary.org/wiki/㦮); Korean gloss [Daum hanja 残](https://dic.daum.net/search.do?dic=hanja&q=%E6%AE%8B)).
 - [SKIP-1-4-6](../lookup/SKIP/SKIP-1/SKIP-1-4-6.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 1260th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 從|d͡z]] + [[Lookup/CC/finals/韻 寒|ɑn]] → [ㄐㄚㄋ](../syllables/ㄐㄚㄋ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
@@ -55,10 +55,10 @@ date-last-perfect: 2026-10-20
 ## Aliases
 
 ### 殘
-Traditional form (kyūjitai) of 残, written 歹 + 戔; the shinjitai 残 replaces 戔 with 㦮. SKIP 1-4-8; 12 strokes. It ranks 1260 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form (kyūjitai) of 残, written 歹 + 戔; the shinjitai 残 replaces 戔 with 㦮. SKIP 1-4-8; 12 strokes. It ranks 1260 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 戔
-戈 written twice ("two spears facing each other"), the original form of 殘 ("to harm, to injure"), also "small" in 戔戔; it is the phonetic of 残, 践, 銭, 賎, 浅, 桟, 箋, 盞 and some thirty more. It carries both readings of the series, jiān (ㄐㄝㄋ, as in 践 and 銭) and the 残 reading (ㄐㄚㄋ), and it is the same word as 殘, so it is an alias of 残, which is the hub for the characters built on it (see Derived Characters). SKIP 2-4-4; 8 strokes. Radical 062 戈. It has no rank of its own in the Classical Chinese lists.
+戈 written twice ("two spears facing each other"), the original form of 殘 ("to harm, to injure"), also "small" in 戔戔; it is the phonetic of 残, 践, 銭, 賎, 浅, 桟, 箋, 盞 and some thirty more. It carries both readings of the series, jiān (ㄐㄝㄋ, as in 践 and 銭) and the 残 reading (ㄐㄚㄋ), and it is the same word as 殘, so it is an alias of 残. SKIP 2-4-4; 8 strokes. Radical 062 戈. It has no rank of its own in the Classical Chinese lists.
 
 ### 㦮
 The Japanese shinjitai form of 戔 (⿻戈二), the phonetic that 残, 銭, 浅, 桟, 賎 and 践 write in Japan; Wiktionary also lists it, obsolete, as an alternative form of 銭. It is an alias of 残 together with 戔. SKIP 3-4-3 (computed: EDRDG does not list it); 7 strokes. Radical 062 戈. It has no rank of its own in the Classical Chinese lists.

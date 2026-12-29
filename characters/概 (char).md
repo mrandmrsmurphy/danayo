@@ -36,7 +36,7 @@ kwin: true
 tags:
   - character
 boundedness: 50
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 概.
 >For the word, see [概](words/概.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- 形声 (OC \*kɯːds): semantic [[Radical 075|木]] ("wood") + phonetic [[既]] (OC \*kɯds) — a strickle (a tool for leveling grain in a measure); extended to "approximate, general."
+- 形声 (OC \*kɯːds): semantic [[Radical 075|木]] ("wood") + phonetic [[既]] (OC \*kɯds) — a strickle (a tool for leveling grain in a measure); extended to "approximate, general." ([Wiktionary: 概](https://en.wiktionary.org/wiki/概)).
 - [SKIP-1-4-10](../lookup/SKIP/SKIP-1/SKIP-1-4-10.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 2854th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 咍|ʌi]] → [ㄍㄚㄧ](../syllables/ㄍㄚㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

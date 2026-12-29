@@ -33,7 +33,7 @@ mc_id: 1520
 graphemic_classification: "米"
 stand_in: "迷"
 注音: "ㄇㄝㄧ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*miː): semantic [[Radical 162|辵]] ("movement, road") + phonetic [[米]] (OC \*miːʔ) — "to be lost, to be confused, to be bewildered."
+- 形声 (OC \*miː): semantic [[Radical 162|辵]] ("movement, road") + phonetic [[米]] (OC \*miːʔ) — "to be lost, to be confused, to be bewildered." ([Wiktionary: 迷](https://en.wiktionary.org/wiki/迷)).
 - [SKIP-3-3-6](../lookup/SKIP/SKIP-3/SKIP-3-3-6.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 1520th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 齊開|ei]] → [ㄇㄝㄧ](../syllables/ㄇㄝㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

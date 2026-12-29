@@ -33,7 +33,7 @@ stand_in: 十
 aliases:
   - 什
 注音: ㄙㄧㄆ
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -48,7 +48,8 @@ boundedness: 75
 ```
 
 ## Notes
-- [List of 指事](../lookup/List%20of%20指事.md) (OC \*ɡjub, Zhengzhang): this character is also Kangxi radical [[Radical 024|十]]. Unlike [[Radical 001|一]], which was one horizontal stroke meaning "one," 十 was originally simply a vertical stroke (a few oracle-bone examples add a central dot); a horizontal stroke was added in later forms, producing a cross. One proposed etymology holds it as a phonetic loan of the graph for 針 (OC \*kim, "needle," now disambiguated from 十); another traces it to a knotted-cord or thread-joining form related to 什 (an alias of this character, see frontmatter). Confirmed in en.Wiktionary. For anti-forgery purposes on financial documents, [[拾]] is used in place of 十.
+- [List of 指事](../lookup/List%20of%20指事.md) (OC \*ɡjub, Zhengzhang): this character is also Kangxi radical [[Radical 024|十]]. Unlike [[Radical 001|一]], which was one horizontal stroke meaning "one," 十 was originally simply a vertical stroke (a few oracle-bone examples add a central dot); a horizontal stroke was added in later forms, producing a cross. One proposed etymology holds it as a phonetic loan of the graph for 針 (OC \*kim, "needle," now disambiguated from 十); another traces it to a knotted-cord or thread-joining form related to 什 (an alias of this character, see frontmatter). Confirmed in en.Wiktionary. For anti-forgery purposes on financial documents, [[拾]] is used in place of 十. ([Wiktionary: 十](https://en.wiktionary.org/wiki/十); [Wiktionary: 什](https://en.wiktionary.org/wiki/什)).
+- Wiktionary classes the character as an ideogram.
 - [SKIP-4-2-3](../lookup/SKIP/SKIP-4/SKIP-4-2-3.md) ([Stroke 02](../lookup/Stroke/Stroke%2002.md))
 - 16th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 禪|d͡ʑ]] + [[Lookup/CC/finals/韻 緝A三|iɪp]] → [ㄙㄧㄆ](../syllables/ㄙㄧㄆ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -56,7 +57,7 @@ boundedness: 75
 ## Aliases
 
 ### 什
-亻 + 十, "ten (of things), as in 什麼"; kept as an alias of 十 on the same derived sound. SKIP 1-2-2; 4 strokes. Radical 009 人. It ranks 1532 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+亻 + 十, "ten (of things), as in 什麼". SKIP 1-2-2; 4 strokes. Radical 009 人. It ranks 1532 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ## Words
 - <ruby>[[十]]<rt>ㄙㄧㄆ</rt></ruby> "ten" (stand-in for 十)

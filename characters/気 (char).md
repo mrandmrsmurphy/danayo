@@ -31,7 +31,7 @@ aliases:
   - 氣
   - 气
 注音: ㄎㄧㄜ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 50
 ```
 
 ## Notes
-- 形声 (OC *kʰɯds): semantic [[米]] ("rice") + phonetic *气* (OC *kʰɯds) — vapors rising from cooking grain; 気 is the shinjitai-simplified form of 氣, whose own original form 气 was a bare pictograph of rising cloud-vapor.
+- 形声 (OC *kʰɯds): semantic [[米]] ("rice") + phonetic *气* (OC *kʰɯds) — vapors rising from cooking grain; 気 is the shinjitai-simplified form of 氣, whose own original form 气 was a bare pictograph of rising cloud-vapor. ([Wiktionary: 気](https://en.wiktionary.org/wiki/気); [Wiktionary: 氣](https://en.wiktionary.org/wiki/氣); [Wiktionary: 气](https://en.wiktionary.org/wiki/气); Korean gloss [Daum hanja 気](https://dic.daum.net/search.do?dic=hanja&q=%E6%B0%97)).
 - [SKIP-3-4-2](../lookup/SKIP/SKIP-3/SKIP-3-4-2.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 126th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 微開|ɨi]] → [ㄎㄧㄜ](../syllables/ㄎㄧㄜ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -52,7 +52,7 @@ boundedness: 50
 ## Aliases
 
 ### 氣
-Traditional form (kyūjitai) of 気, "air, spirit". SKIP 3-4-6; 10 strokes. It ranks 126 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form (kyūjitai) of 気, "air, spirit". SKIP 3-4-6; 10 strokes. It ranks 126 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 气
 The Kangxi radical 84 and the original form of 気, "air". SKIP 2-2-2; 4 strokes. It ranks 2443 in the Classical Chinese lists, a higher number than the page's `mc_id`.

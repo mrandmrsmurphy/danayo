@@ -33,7 +33,7 @@ stand_in: 暴
 aliases:
   - 曝
 注音: ㄅㄛㄎ
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 90
 [[nav/char_info]]
 ```
 ## Notes
-- 会意 of [[Radical 072|日]] ("sun"), [[共 (char)|共]] ("two hands lifting"), and [[Radical 119|米]] ("rice") — rice held up to dry in the sun; the bottom component was later stylized as [[Radical 085|水]] ("water"), obscuring the original agricultural sense. The modern "violent, brutal" meaning is unrelated: it descends from a wholly different original character, 𫻺 (虎 "tiger" + 戈 "weapon"), replaced here via phonetic borrowing by the bamboo-slip-script period.
+- 会意 of [[Radical 072|日]] ("sun"), [[共 (char)|共]] ("two hands lifting"), and [[Radical 119|米]] ("rice") — rice held up to dry in the sun; the bottom component was later stylized as [[Radical 085|水]] ("water"), obscuring the original agricultural sense. The modern "violent, brutal" meaning is unrelated: it descends from a wholly different original character, 𫻺 (虎 "tiger" + 戈 "weapon"), replaced here via phonetic borrowing by the bamboo-slip-script period. ([Wiktionary: 暴](https://en.wiktionary.org/wiki/暴); [Wiktionary: 曝](https://en.wiktionary.org/wiki/曝)).
 - English Wiktionary glosses Chinese 暴 as "sudden (especially of bad things)", a component of words for storms and other violent weather, senses of brutishness and brutality, and "to spoil, waste, squander; to damage". The rival reading pù is an alternative form of 曝, "to sun; to air in the sun".
 - [SKIP-2-4-11](../lookup/SKIP/SKIP-2/SKIP-2-4-11.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 580th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 並|b]] + [[Lookup/CC/finals/韻 屋一|uk]] → [ㄅㄛㄎ](../syllables/ㄅㄛㄎ.md)
@@ -54,7 +54,7 @@ boundedness: 90
 ## Aliases
 
 ### 曝
-日 + 暴, "to expose to the sun"; a separate word built on 暴, kept as an alias of 暴 on the same derived sound. SKIP 1-4-15; 19 strokes. It has no rank of its own in the Classical Chinese lists.
+日 + 暴, "to expose to the sun"; a separate word built on 暴. SKIP 1-4-15; 19 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[凶暴]]<rt>ㄏ⼜ㄫㄅㄛㄎ</rt></ruby> "ferocious; brutal"

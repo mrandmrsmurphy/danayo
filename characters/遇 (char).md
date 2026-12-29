@@ -30,7 +30,7 @@ mc_id: 603
 graphemic_classification: "禺"
 stand_in: "遇"
 注音: "ㄨ"
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 30
 ```
 
 ## Notes
-- 形声 (OC *ŋos): semantic [[Radical 162|辵]] ("walk, move") + phonetic [[禺]] (OC *ŋo, *ŋos, an exact match) — to meet, encounter.
+- 形声 (OC *ŋos): semantic [[Radical 162|辵]] ("walk, move") + phonetic [[禺]] (OC *ŋo, *ŋos, an exact match) — to meet, encounter. ([Wiktionary: 遇](https://en.wiktionary.org/wiki/遇); Vietnamese [hvdic](https://hvdic.thivien.net/whv/遇)).
 - [SKIP-3-3-9](../lookup/SKIP/SKIP-3/SKIP-3-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 603rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 虞|ɨo]] → [ㄨ](../syllables/ㄨ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

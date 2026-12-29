@@ -2,7 +2,8 @@
 mandarin: "dāng"
 cantonese: "dong1"
 korean: "당"
-korean_native: 당할
+korean_native:
+  - 마땅할
 japanese:
   - TOU
 japanese_native:
@@ -37,7 +38,7 @@ aliases:
   - 襠
   - 裆
 注音: ㄉㄚㄫ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -51,7 +52,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 形声 (OC \*taːŋ): semantic [[田]] ("field," matching plots of equal size) + phonetic [[尚 (char)|尚]] (OC \*djaŋs) — two fields of equal value facing each other, extended to mean "to correspond to, to be equal to, ought."
+- 形声 (OC \*taːŋ): semantic [[田]] ("field," matching plots of equal size) + phonetic [[尚 (char)|尚]] (OC \*djaŋs) — two fields of equal value facing each other, extended to mean "to correspond to, to be equal to, ought." ([Wiktionary: 当](https://en.wiktionary.org/wiki/当); [Wiktionary: 當](https://en.wiktionary.org/wiki/當); [Wiktionary: 噹](https://en.wiktionary.org/wiki/噹); [Wiktionary: 襠](https://en.wiktionary.org/wiki/襠); [Wiktionary: 裆](https://en.wiktionary.org/wiki/裆); Korean gloss [Daum hanja 当](https://dic.daum.net/search.do?dic=hanja&q=%E5%BD%93)).
 - [SKIP-2-3-3](../lookup/SKIP/SKIP-2/SKIP-2-3-3.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 152nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 端|t]] + [[Lookup/CC/finals/韻 唐開|ɑŋ]] → [ㄉㄚㄫ](../syllables/ㄉㄚㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

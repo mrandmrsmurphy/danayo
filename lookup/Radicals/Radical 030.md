@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 size: 123
 radical: 口
 tags: [lookup]
@@ -83,11 +83,12 @@ tags: [lookup]
 - 吪 --> 訛
 - 呙 --> 咼
 - 吿 --> 告
-- ¡吶! - 違法字
 - ¡吵! - 違法字
 - ¡呀! - 違法字
+- ¡吶! - 違法字
 
 ### +5 Strokes
+103. <ruby>[咎](../../characters/咎.md)<rt>ㄍ⼜</rt></ruby> - calamity
 43. <ruby>[周](../../characters/周.md)<rt>ㄐㄨㄛ</rt></ruby> - circumference
 44. <ruby>[呪](../../characters/呪.md)<rt>ㄐㄨㄛ</rt></ruby> - spell
 45. <ruby>[味](../../characters/味.md)<rt>ㄇㄨㄧ</rt></ruby> - taste
@@ -210,7 +211,6 @@ tags: [lookup]
 - ¡喂! - 違法字
 
 ### +10 Strokes
-103. <ruby>[咎](../../characters/咎.md)<rt>ㄍ⼜</rt></ruby> - calamity
 104. <ruby>[喿](../../characters/喿.md)<rt>ㄙ⺢ㄨ</rt></ruby> - chirp
 105. <ruby>[嗅](../../characters/嗅.md)<rt>ㄏ⼜</rt></ruby> - smell
 106. <ruby>[嗚](../../characters/嗚.md)<rt>ㄛ</rt></ruby> - sob

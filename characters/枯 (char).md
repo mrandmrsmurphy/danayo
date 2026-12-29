@@ -29,7 +29,7 @@ mc_id: 1470
 graphemic_classification: "古"
 stand_in: "枯"
 注音: "ㄎㄛ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 50
 ```
 
 ## Notes
-- 形声 (OC \*kʰaː): semantic [[木 (char)|木]] ("tree") + phonetic [[古]] (OC \*kaːʔ) — "withered" (of plants), "dried up" (of rivers, wells).
+- 形声 (OC \*kʰaː): semantic [[木 (char)|木]] ("tree") + phonetic [[古]] (OC \*kaːʔ) — "withered" (of plants), "dried up" (of rivers, wells). ([Wiktionary: 枯](https://en.wiktionary.org/wiki/枯)).
 - [SKIP-1-4-5](../lookup/SKIP/SKIP-1/SKIP-1-4-5.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 1470th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 模|uo]] → [ㄎㄛ](../syllables/ㄎㄛ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

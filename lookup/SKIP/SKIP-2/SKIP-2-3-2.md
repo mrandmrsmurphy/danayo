@@ -1,6 +1,6 @@
 ---
 size: 7
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 stroke_count: 5
 skip_number: 2-3-2
 tags: [lookup]
@@ -19,7 +19,6 @@ tags: [lookup]
 7. <ruby>[艾](characters/艾.md)<rt>ㄚㄧ</rt></ruby> - mugwort
 
 ### Aliases
-- 屶 --> 会
 - 处 --> 処
 - 叏 --> 決
 - 夲 --> 本
@@ -27,12 +26,13 @@ tags: [lookup]
 - 宂 --> 冗
 - 宁 --> 寧
 - 它 --> 蛇
+- 务 --> 務
 
 ### Forbidden
 - 壭 - 口訣: Korean 구결 for '산'.
 - 另 - 中国制造: On HSK/2 only.  We use 他 or 彼 instead
 - 龸 - 幽霊文字: Zero notes, zero real citations in this vault -- a bare decomposition-component glyph.
-- 屶 - 国字: For the meaning, use 会.
+- ¡屶! - 違法字
 
 ## Datacheck
 ```dataview

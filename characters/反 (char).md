@@ -34,7 +34,7 @@ aliases:
   - 叛
 注音: "ㄈㄛㄋ"
 kwin: false
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 100
@@ -47,7 +47,8 @@ boundedness: 100
 ```
 
 ## Notes
-- 会意 (OC \*panʔ, \*pʰan): [[Radical 029|又]] ("hand") + [[Radical 027|厂]] ("a cliff, an overhang") — a hand reaching up against a cliff face, i.e. climbing, or turning something over on it; "to overturn, to invert" (Shuowen: 覆也, "从又，厂反形"). Duan Yucai's commentary instead reads 厂 as a phonetic ("厂聲"), which would make this 形声, but that is a minority revisionist view — mainstream paleography keeps the associative reading, and the vault follows it.
+- 会意 (OC \*panʔ, \*pʰan): [[Radical 029|又]] ("hand") + [[Radical 027|厂]] ("a cliff, an overhang") — a hand reaching up against a cliff face, i.e. climbing, or turning something over on it; "to overturn, to invert" (Shuowen: 覆也, "从又，厂反形"). Duan Yucai's commentary instead reads 厂 as a phonetic ("厂聲"), which would make this 形声, but that is a minority revisionist view — mainstream paleography keeps the associative reading, and the vault follows it. ([Wiktionary: 反](https://en.wiktionary.org/wiki/反); [Wiktionary: 叛](https://en.wiktionary.org/wiki/叛); Korean gloss [Daum hanja 反](https://dic.daum.net/search.do?dic=hanja&q=%E5%8F%8D)).
+- Wiktionary analyses the character as phono-semantic, with 又 giving the meaning and 厂 the sound.
 - [SKIP-3-2-2](../lookup/SKIP/SKIP-3/SKIP-3-2-2.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 186th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 敷|fʰ]] + [[Lookup/CC/finals/韻 元合|ʉɐn]] → [ㄈㄛㄋ](../syllables/ㄈㄛㄋ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

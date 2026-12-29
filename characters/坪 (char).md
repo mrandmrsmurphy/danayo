@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 坪.
 >For the word, see [坪](../words/坪.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲: semantic [[Radical 032|土]] ("earth") + phonetic [[平]] — level ground, flatland; a traditional East Asian unit of area (36 square shaku, ~3.3 square meters), still in active use in Japanese and Korean real estate.
+- 形聲: semantic [[Radical 032|土]] ("earth") + phonetic [[平]] — level ground, flatland; a traditional East Asian unit of area (36 square shaku, ~3.3 square meters), still in active use in Japanese and Korean real estate. ([Wiktionary: 坪](https://en.wiktionary.org/wiki/坪)).
 - [SKIP-1-3-5](../lookup/SKIP/SKIP-1/SKIP-1-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - Ancient [[Lookup/CC/initials/聲 並|b]] + [[Lookup/CC/finals/韻 庚三開|ɣiæŋ]] → [ㄅ⼶ㄫ](../syllables/ㄅ⼶ㄫ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅍ](../lookup/Korean/Korean%20Name%20ㅍ.md)

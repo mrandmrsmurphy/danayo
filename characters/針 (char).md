@@ -39,7 +39,7 @@ aliases:
   - 鍼
   - 针
 注音: ㄐㄧㄇ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -53,7 +53,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC *kjum): semantic [[金 (char)|金]] ("metal") + phonetic [[十 (char)|十]] — needle, pin.
+- 形声 (OC *kjum): semantic [[金 (char)|金]] ("metal") + phonetic [[十 (char)|十]] — needle, pin. ([Wiktionary: 針](https://en.wiktionary.org/wiki/針); [Wiktionary: 鍼](https://en.wiktionary.org/wiki/鍼); [Wiktionary: 针](https://en.wiktionary.org/wiki/针)).
 - [SKIP-1-8-2](../lookup/SKIP/SKIP-1/SKIP-1-8-2.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 1393rd most used character in Classical Chinese, the rank of its alias 鍼 (針 (char) itself is not on the lists). Ancient [[Lookup/CC/initials/聲 章|t͡ɕ]] + [[Lookup/CC/finals/韻 侵A|iɪm]] → [ㄐㄧㄇ](../syllables/ㄐㄧㄇ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -61,7 +61,7 @@ boundedness: 90
 ## Aliases
 
 ### 鍼
-金 + 咸, "needle, to prick"; a variant of 針 in the sense "needle" and used in acupuncture. SKIP 1-8-9; 17 strokes. It ranks 1393 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+金 + 咸, "needle, to prick"; a variant of 針 in the sense "needle" and used in acupuncture. SKIP 1-8-9; 17 strokes. It ranks 1393 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 针
 Simplified Chinese form of 針. SKIP 1-5-2 (computed: EDRDG does not list it); 7 strokes. It has no rank of its own in the Classical Chinese lists.

@@ -37,7 +37,7 @@ kwin: true
 tags:
   - character
 boundedness: 70
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 熟.
 >For the word, see [成熟](../words/成熟.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 会意, also analyzable as 形声 (OC \*djɯwɢ): semantic [[Radical 086|灬]] ("fire") + phonetic 孰 (OC \*djɯwɢ, itself "cooked, ripe"; no character page of its own in this vault) — cooked with fire; ripe, ripened.
+- 会意, also analyzable as 形声 (OC \*djɯwɢ): semantic [[Radical 086|灬]] ("fire") + phonetic 孰 (OC \*djɯwɢ, itself "cooked, ripe") — cooked with fire; ripe, ripened. ([Wiktionary: 熟](https://en.wiktionary.org/wiki/熟); [Wiktionary: 孰](https://en.wiktionary.org/wiki/孰); Korean gloss [Daum hanja 熟](https://dic.daum.net/search.do?dic=hanja&q=%E7%86%9F)).
 - [SKIP-2-11-4](../lookup/SKIP/SKIP-2/SKIP-2-11-4.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 733rd most used character in Classical Chinese, the rank of its alias 孰 (熟 (char) itself is not on the lists). Ancient [[Lookup/CC/initials/聲 船|ʑ]] + [[Lookup/CC/finals/韻 屋三|ɨuk]] → [ㄙㄨㄎ](../syllables/ㄙㄨㄎ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
@@ -55,7 +55,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 孰
-"Which, who"; the original form of 熟 and the phonetic that 熟 is built on, kept as an alias. SKIP 1-8-3; 11 strokes. Radical 039 子. It ranks 733 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+"Which, who"; the original form of 熟 and the phonetic that 熟 is built on. SKIP 1-8-3; 11 strokes. Radical 039 子. It ranks 733 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[成熟]]<rt>ㄙㄧㄫㄙㄨㄎ</rt></ruby> "ripen, mature" (stand-in for 熟)

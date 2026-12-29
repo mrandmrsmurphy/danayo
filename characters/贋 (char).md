@@ -2,7 +2,8 @@
 mandarin: "yàn"
 cantonese: "ngaan6"
 korean: "안"
-korean_native: "가짜"
+korean_native:
+  - 거짓
 japanese:
   - GAN
 japanese_native: にせ
@@ -35,7 +36,7 @@ kwin: true
 tags:
   - character
 boundedness: 70
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 贋.
 >For the word, see [贋](../words/贋.md)
@@ -45,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*ŋraːns): semantic [[Radical 154|貝]] ("money") + phonetic [[雁]] — counterfeiting is a matter of money/goods.
+- 形声 (OC \*ŋraːns): semantic [[Radical 154|貝]] ("money") + phonetic [[雁]] — counterfeiting is a matter of money/goods. ([Wiktionary: 贋](https://en.wiktionary.org/wiki/贋); [Wiktionary: 贗](https://en.wiktionary.org/wiki/贗); [Wiktionary: 赝](https://en.wiktionary.org/wiki/赝); Korean gloss [Daum hanja 贋](https://dic.daum.net/search.do?dic=hanja&q=%E8%B4%8B)).
 - [SKIP-3-2-17](../lookup/SKIP/SKIP-3/SKIP-3-2-17.md) ([Stroke 19](../lookup/Stroke/Stroke%2019.md))
 - Not present in the Classical Chinese usage ranking tracked by this vault's `CC 0000`–`CC 3000` lookup lists (`mc_id: 0`). Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 刪開|ɣan]] → [ㄚㄋ](../syllables/ㄚㄋ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Missing](../lookup/Korean/Korean%20Missing.md)

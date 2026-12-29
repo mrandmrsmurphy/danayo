@@ -30,7 +30,7 @@ mc_id: 704
 graphemic_classification: "咅"
 stand_in: "部"
 注音: "ㄅㄛㄨ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*boːʔ): semantic [[Radical 163|邑]] ("city, settlement") + phonetic [[咅]] (OC \*pʰɯʔ, \*pʰl'oːs) — originally a place name in Gansu; extended to "administrative division," "part."
+- 形声 (OC \*boːʔ): semantic [[Radical 163|邑]] ("city, settlement") + phonetic [[咅]] (OC \*pʰɯʔ, \*pʰl'oːs) — originally a place name in Gansu; extended to "administrative division," "part." ([Wiktionary: 部](https://en.wiktionary.org/wiki/部)).
 - [SKIP-1-8-3](../lookup/SKIP/SKIP-1/SKIP-1-8-3.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 704th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 並|b]] + [[Lookup/CC/finals/韻 侯|əu]] → [ㄅㄛㄨ](../syllables/ㄅㄛㄨ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

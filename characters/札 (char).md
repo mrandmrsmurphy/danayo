@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 札.
 >For the word, see [札](../words/札.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*sqriːd): semantic [[木 (char)|木]] ("wood") + phonetic 乚 (no vault page) — a thinly shaved wooden tag, by extension a tag or document bearing writing; "letter, note."
+- 形声 (OC \*sqriːd): semantic [[木 (char)|木]] ("wood") + phonetic 乚 — a thinly shaved wooden tag, by extension a tag or document bearing writing; "letter, note." ([Wiktionary: 札](https://en.wiktionary.org/wiki/札); Korean gloss [Daum hanja 札](https://dic.daum.net/search.do?dic=hanja&q=%E6%9C%AD)).
 - [SKIP-1-4-1](../lookup/SKIP/SKIP-1/SKIP-1-4-1.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 2184th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 莊|t͡ʃ]] + [[Lookup/CC/finals/韻 鎋開|ɣɛt]] → [ㄐㄚㄊ](../syllables/ㄐㄚㄊ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean Name ㅊ](../lookup/Korean/Korean%20Name%20ㅊ.md)

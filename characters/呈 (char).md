@@ -41,7 +41,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 呈.
 >For the word, see [呈](../words/呈.md)
@@ -51,7 +51,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*rleŋ, \*l'eŋs): semantic [[口 (char)|口]] ("mouth") + phonetic [[𡈼]] (not 廷, a phonetic-family sibling built from the same component) — "to display, present, submit."
+- 形声 (OC \*rleŋ, \*l'eŋs): semantic [[口 (char)|口]] ("mouth") + phonetic [[𡈼]] (not 廷, a phonetic-family sibling built from the same component) — "to display, present, submit." ([Wiktionary: 呈](https://en.wiktionary.org/wiki/呈); Korean gloss [Daum hanja 呈](https://dic.daum.net/search.do?dic=hanja&q=%E5%91%88)).
 - [SKIP-2-3-4](../lookup/SKIP/SKIP-2/SKIP-2-3-4.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 3623rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 澄|ɖ]] + [[Lookup/CC/finals/韻 清開|iᴇŋ]] → [ㄉㄧㄫ](../syllables/ㄉㄧㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)

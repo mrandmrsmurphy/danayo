@@ -29,7 +29,6 @@ graphemic_classification: 内
 stand_in: 訥
 aliases:
   - 讷
-  - 吶
 注音: ㄋㄛㄊ
 kwin: false
 tags:
@@ -54,9 +53,6 @@ date-last-perfect: 2026-11-09
 
 ### 讷
 Simplified Chinese form of 訥. SKIP 1-2-4 (computed: EDRDG does not list it); 6 strokes. It has no rank of its own in the Classical Chinese lists.
-
-### 吶
-口 + 内, "to shout"; an alternative form of 訥 and kept as an alias. SKIP 1-3-4 (computed: EDRDG does not list it); 7 strokes. Radical 030 口. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[訥]]<rt>ㄋㄛㄊ</rt></ruby> "mumble; stammer" (stand-in for 訥 (char))

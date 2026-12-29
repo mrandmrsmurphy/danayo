@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 size: 20
 radical: 一
 tags:
@@ -15,9 +15,9 @@ Radical 1 is 一, the number one.
 ### +1 Stroke
 2. <ruby>[丁](../../characters/丁%20(char).md)<rt>ㄉㄝㄫ</rt></ruby> - fourth
 3. <ruby>[[七 (char)|七]]<rt>ㄑㄧㄊ</rt></ruby> - seven 
-- 丂 --> ancient variant of 于 and of 考
-- 丄 --> ancient variant of 上
-- 丅 --> ancient variant of 下
+- 丂 --> 考
+- 丄 --> 上
+- 丅 --> 下
 - ¡丆! - 違法字
 
 ### +2 Strokes
@@ -27,8 +27,8 @@ Radical 1 is 一, the number one.
 7. <ruby>[上](../../characters/上%20(char).md)<rt>ㄙ⼘ㄫ</rt></ruby> - above
 8. <ruby>[下](../../characters/下%20(char).md)<rt>ㄏㄚ</rt></ruby> - below
 9. <ruby>[与](../../characters/与%20(char).md)<rt>·⼄</rt></ruby> - and
-- 丌 --> ancient variant of 其
-- 亐 --> ancient variant of 于
+- 丌 --> 其
+- 亐 --> 于
 - 卄 --> ancient variant of 廿
 - 𠀃 --> 且
 
@@ -37,8 +37,8 @@ Radical 1 is 一, the number one.
 11. <ruby>[丐](../../characters/丐.md)<rt>ㄍㄚㄧ</rt></ruby> - beggar
 - 丏 --> ancient variant of 丐
 12. <ruby>[丑](../../characters/丑.md)<rt>ㄑㄨ</rt></ruby> - second of 12 earthly branches
-- 专 --> ancient variant of 専
-- 丗 --> ancient variant of 世
+- 专 --> 専
+- 丗 --> 世
 - 𠀋 --> 丈
 - 𠀇 --> 且
 
@@ -48,11 +48,11 @@ Radical 1 is 一, the number one.
 15. <ruby>[丘](../../characters/丘%20(char).md)<rt>ㄎ⼜</rt></ruby> - hill
 16. <ruby>[丙](../../characters/丙%20(char).md)<rt>ㄅ⼶ㄫ</rt></ruby> - tertiary
 17. <ruby>[丕](../../characters/丕.md)<rt>ㄆㄧ</rt></ruby> - grand
-- 业 --> ancient variant of 業, 丘, and 北
-- 丛 --> ancient variant of 叢
-- 东 --> ancient variant of 東
-- 丝 --> ancient variant of 糸
-- 㐀 --> ancient variant of 丘 
+- 业 --> 業
+- 丛 --> 叢
+- 东 --> 東
+- 丝 --> 糸
+- 㐀 --> 丘
 
 ### +5 Strokes
 18. <ruby>[丞](../../characters/丞.md)<rt>ㄙㄜㄫ</rt></ruby> - rescue
@@ -62,17 +62,17 @@ Radical 1 is 一, the number one.
 - ¡丟! - 違法字
 
 ### +6 Strokes
-- 丣 --> ancient variant of 酉 and 卯
-- 两 --> ancient variant of 両
-- 严 --> ancient variant of 厳
-- 丽 --> ancient variant of 麗
+- 丣 --> 酉
+- 两 --> 両
+- 严 --> 厳
 - 鿖 --> ancient contraction
 - 𠀡 --> ancient variant of 天
 - 𠀧 --> V variant of 三
+- 丽 --> 麗
 
 ### +7 Strokes
 20. <ruby>[並](../../characters/並%20(char).md)<rt>ㄅㄝㄫ</rt></ruby> - side-by-side
-- 丧 --> ancient variant of 喪
+- 丧 --> 喪
 
 ### +8 Strokes 
 * ¡鿗! --> ancient contraction, so 違法字

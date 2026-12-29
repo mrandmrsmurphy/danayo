@@ -29,9 +29,8 @@ graphemic_classification: 㦮
 stand_in: 浅
 aliases:
   - 淺
-  - 濺
 注音: ㄑㄝㄋ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -45,7 +44,8 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*sʰlenʔ): semantic [[Radical 085|氵]] ("water") + phonetic [[残 (char)|㦮]] — shallow water.
+- 形声 (OC \*sʰlenʔ): semantic [[Radical 085|氵]] ("water") + phonetic [[残 (char)|㦮]] — shallow water. ([Wiktionary: 浅](https://en.wiktionary.org/wiki/浅); [Wiktionary: 淺](https://en.wiktionary.org/wiki/淺); Korean gloss [Daum hanja 浅](https://dic.daum.net/search.do?dic=hanja&q=%E6%B5%85)).
+- Wiktionary analyses the character as phono-semantic, with 水 giving the meaning and 戔 the sound.
 - [SKIP-1-3-6](../lookup/SKIP/SKIP-1/SKIP-1-3-6.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 1412th most used character in Classical Chinese, the rank of its alias 淺 (浅 itself is not on the lists). Ancient [[Lookup/CC/initials/聲 清|t͡sʰ]] + [[Lookup/CC/finals/韻 仙A三開|iᴇn]] → [ㄑㄝㄋ](../syllables/ㄑㄝㄋ.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -53,10 +53,7 @@ boundedness: 80
 ## Aliases
 
 ### 淺
-The traditional form ("shallow; superficial"); Wiktionary lists 淺 and 浅 together as one character, with 浅 as the Japanese shinjitai (戔 replaced by 㦮) and a Chinese simplification (戋). It carries the classical rank of 1412, which is the page's `mc_id`. SKIP 1-3-8; 11 strokes. It ranks 1412 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
-
-### 濺
-"To splash"; kept as an alias of 浅, which supplies its reading (qiǎn/jiàn, SEN, 천, thiển) because 濺 shares the phonetic 戔. SKIP 1-3-15; 18 strokes. It has no rank of its own in the Classical Chinese lists.
+The traditional form ("shallow; superficial"); Wiktionary lists 淺 and 浅 together as one character, with 浅 as the Japanese shinjitai (戔 replaced by 㦮) and a Chinese simplification (戋). SKIP 1-3-8; 11 strokes. It ranks 1412 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[浅]]<rt>ㄑㄝㄋ</rt></ruby> "shallow" (stand-in for 浅)

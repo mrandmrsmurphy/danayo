@@ -32,7 +32,7 @@ graphemic_classification: 己
 stand_in: 改
 注音: ㄍㄚㄧ
 kwin: true
-date-last-perfect: 2026-11-05
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 80
@@ -45,7 +45,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC *kɯːʔ): semantic [[Radical 066|攵]] ("to tap; to strike") + phonetic [[己]] (OC *kɯʔ) — striking or redirecting to correct course.
+- 形声 (OC *kɯːʔ): semantic [[Radical 066|攵]] ("to tap; to strike") + phonetic [[己]] (OC *kɯʔ) — striking or redirecting to correct course. ([Wiktionary: 改](https://en.wiktionary.org/wiki/改)).
 - [SKIP-1-3-4](../lookup/SKIP/SKIP-1/SKIP-1-3-4.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 722nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 咍|ʌi]] → [ㄍㄚㄧ](../syllables/ㄍㄚㄧ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

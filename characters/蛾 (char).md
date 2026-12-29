@@ -34,7 +34,7 @@ kwin: true
 tags:
   - character
 boundedness: 30
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 蛾.
 >For the word, see [蛾](../words/蛾.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声: semantic [[虫]] ("insect") + phonetic [[我 (char)|我]] — "moth." Also attested (Etymology 2) as a variant form of 蟻 ("ant"), which the vault keeps as its own character.
+- 形声: semantic [[虫]] ("insect") + phonetic [[我 (char)|我]] — "moth." Also attested (Etymology 2) as a variant form of 蟻 ("ant"), which the vault keeps as its own character. ([Wiktionary: 蛾](https://en.wiktionary.org/wiki/蛾); Vietnamese [hvdic](https://hvdic.thivien.net/whv/蛾); Korean gloss [Daum hanja 蛾](https://dic.daum.net/search.do?dic=hanja&q=%E8%9B%BE)).
 - [SKIP-1-6-7](../lookup/SKIP/SKIP-1/SKIP-1-6-7.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 3437th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 歌|ɑ]] → [ㄚ](../syllables/ㄚ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

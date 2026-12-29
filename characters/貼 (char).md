@@ -37,7 +37,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 貼.
 >For the word, see [貼](../words/貼.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*tʰeːb): semantic [[Radical 154|貝]] ("shell, money") + phonetic [[占 (char)|占]] — "to paste on, stick to, attach."
+- 形声 (OC \*tʰeːb): semantic [[Radical 154|貝]] ("shell, money") + phonetic [[占 (char)|占]] — "to paste on, stick to, attach." ([Wiktionary: 貼](https://en.wiktionary.org/wiki/貼); [Wiktionary: 贴](https://en.wiktionary.org/wiki/贴)).
 - [SKIP-1-7-5](../lookup/SKIP/SKIP-1/SKIP-1-7-5.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 5410th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 帖|ep]] → [ㄊㄝㄆ](../syllables/ㄊㄝㄆ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅊ](../lookup/Korean/Korean%20Name%20ㅊ.md)

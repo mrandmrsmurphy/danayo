@@ -5,7 +5,8 @@ korean: 격
 korean_native: 사이 뜰
 japanese:
   - KAKU
-japanese_native: へだ
+japanese_native:
+  - へだ
   - へだてる
 vietnamese:
   - cách
@@ -34,14 +35,14 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 ```meta-bind-embed
 [[nav/char_info]]
 ```
 
 ## Notes
-- 形声 (OC \*kreːɡ): semantic [[Radical 170|阝]] ("mound, earthen wall") + phonetic 鬲 (OC \*kreːɡ, \*ɡ·reːɡ; no standalone vault page) — to separate with a wall.
+- 形声 (OC \*kreːɡ): semantic [[Radical 170|阝]] ("mound, earthen wall") + phonetic 鬲 (OC \*kreːɡ, \*ɡ·reːɡ; no standalone vault page) — to separate with a wall. ([Wiktionary: 隔](https://en.wiktionary.org/wiki/隔); Korean gloss [Daum hanja 隔](https://dic.daum.net/search.do?dic=hanja&q=%E9%9A%94)).
 - [SKIP-1-3-10](../lookup/SKIP/SKIP-1/SKIP-1-3-10.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 2211th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 麥開|ɣɛk]] → [ㄍㄚㄎ](../syllables/ㄍㄚㄎ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md) — added to the Korean HS list in 2000.

@@ -35,7 +35,7 @@ mc_id: 4964
 graphemic_classification: "㕞"
 stand_in: "刷"
 注音: "ㄙ⺢ㄊ"
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -49,7 +49,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC *sroːd, *srod): semantic [[Radical 018|刀]] ("knife") + phonetic 㕞 — to brush, to scrub, to scrape.
+- 形声 (OC *sroːd, *srod): semantic [[Radical 018|刀]] ("knife") + phonetic 㕞 — to brush, to scrub, to scrape. ([Wiktionary: 刷](https://en.wiktionary.org/wiki/刷); Vietnamese [hvdic](https://hvdic.thivien.net/whv/刷); Korean gloss [Daum hanja 刷](https://dic.daum.net/search.do?dic=hanja&q=%E5%88%B7)).
 - [SKIP-1-6-2](../lookup/SKIP/SKIP-1/SKIP-1-6-2.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 4964th most used character in Classical Chinese (long-tail rank from the fuller source ranking; beyond the local mirrors' top ~4000). Ancient [[Lookup/CC/initials/聲 生|ʃ]] + [[Lookup/CC/finals/韻 黠合|ɣuat]] → [ㄙ⺢ㄊ](../syllables/ㄙ⺢ㄊ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

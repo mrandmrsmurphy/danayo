@@ -30,7 +30,7 @@ mc_id: 2957
 graphemic_classification: 亥
 stand_in: 核
 注音: ㄏㄚㄎ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*ɡuːd, \*ɡrɯːɡ): semantic [[木 (char)|木]] ("tree") + phonetic [[亥]] (OC \*ɡɯːʔ) — originally the woody pit/seed of a tree's fruit, extended to "nucleus, kernel," and by extension "to examine, verify" (to get to the core).
+- 形声 (OC \*ɡuːd, \*ɡrɯːɡ): semantic [[木 (char)|木]] ("tree") + phonetic [[亥]] (OC \*ɡɯːʔ) — originally the woody pit/seed of a tree's fruit, extended to "nucleus, kernel," and by extension "to examine, verify" (to get to the core). ([Wiktionary: 核](https://en.wiktionary.org/wiki/核); Korean gloss [Daum hanja 核](https://dic.daum.net/search.do?dic=hanja&q=%E6%A0%B8)).
 - [SKIP-1-4-6](../lookup/SKIP/SKIP-1/SKIP-1-4-6.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 2957th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 麥開|ɣɛk]] → [ㄏㄚㄎ](../syllables/ㄏㄚㄎ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

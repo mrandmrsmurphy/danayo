@@ -27,7 +27,7 @@ mc_id: 1513
 graphemic_classification: "卯"
 stand_in: "柳"
 注音: "ㄌ⼜"
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -41,7 +41,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC *m·ruʔ): semantic [[Radical 075|木]] ("tree, wood") + phonetic [[卯]] (OC *mˤruʔ) — "the flowing one," alluding to the weeping willow's drooping branches.
+- 形声 (OC *m·ruʔ): semantic [[Radical 075|木]] ("tree, wood") + phonetic [[卯]] (OC *mˤruʔ) — "the flowing one," alluding to the weeping willow's drooping branches. ([Wiktionary: 柳](https://en.wiktionary.org/wiki/柳); Vietnamese [hvdic](https://hvdic.thivien.net/whv/柳)).
 - [SKIP-1-4-5](../lookup/SKIP/SKIP-1/SKIP-1-4-5.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 1513th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 尤|ɨu]] → [ㄌ⼜](../syllables/ㄌ⼜.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

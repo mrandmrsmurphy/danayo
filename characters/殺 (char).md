@@ -37,7 +37,7 @@ stand_in: "殺"
 aliases:
   - 杀
 注音: "ㄙㄚㄊ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -50,7 +50,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声: semantic [[Radical 079|殳]] ("weapon; to strike") + phonetic 杀 — to strike dead. (杀 doubles as the simplified form of 殺 itself.)
+- 形声: semantic [[Radical 079|殳]] ("weapon; to strike") + phonetic 杀 — to strike dead. (杀 doubles as the simplified form of 殺 itself.) ([Wiktionary: 殺](https://en.wiktionary.org/wiki/殺); [Wiktionary: 杀](https://en.wiktionary.org/wiki/杀)).
 - [SKIP-1-6-4](../lookup/SKIP/SKIP-1/SKIP-1-6-4.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 133rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 生|ʃ]] + [[Lookup/CC/finals/韻 鎋開|ɣɛt]] → [ㄙㄚㄊ](../syllables/ㄙㄚㄊ.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

@@ -33,7 +33,7 @@ kwin: true
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 昧.
 >For the word, see [昧](../words/昧.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*mɯːds): semantic [[日 (char)|日]] ("sun, day") + phonetic [[未 (char)|未]] — "dark, dim," extended to "ignorant, foolish" and "ambiguous, unclear."
+- 形声 (OC \*mɯːds): semantic [[日 (char)|日]] ("sun, day") + phonetic [[未 (char)|未]] — "dark, dim," extended to "ignorant, foolish" and "ambiguous, unclear." ([Wiktionary: 昧](https://en.wiktionary.org/wiki/昧); Vietnamese [hvdic](https://hvdic.thivien.net/whv/昧); Korean gloss [Daum hanja 昧](https://dic.daum.net/search.do?dic=hanja&q=%E6%98%A7)).
 - [SKIP-1-4-5](../lookup/SKIP/SKIP-1/SKIP-1-4-5.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 1535th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 泰開|ɑi]] → [ㄇㄚㄧ](../syllables/ㄇㄚㄧ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅁ](../lookup/Korean/Korean%20Name%20ㅁ.md)

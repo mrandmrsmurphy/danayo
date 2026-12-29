@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 朕.
 >For the word, see [朕](../words/朕.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 會意: oracle-bone forms depict [[舟]] ("boat") beside two hands holding a rod-like object. Originally a general first-person pronoun ("I, me, my," pre-Qin); since the Qin dynasty, reserved exclusively for imperial self-reference ("We, Our"); also, literarily, an omen or portent.
+- 會意: oracle-bone forms depict [[舟]] ("boat") beside two hands holding a rod-like object. Originally a general first-person pronoun ("I, me, my," pre-Qin); since the Qin dynasty, reserved exclusively for imperial self-reference ("We, Our"); also, literarily, an omen or portent. ([Wiktionary: 朕](https://en.wiktionary.org/wiki/朕)).
 - [SKIP-1-4-6](../lookup/SKIP/SKIP-1/SKIP-1-4-6.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 815th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 澄|ɖ]] + [[Lookup/CC/finals/韻 侵B|ɣiɪm]] → [ㄐㄨㄇ](../syllables/ㄐㄨㄇ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)

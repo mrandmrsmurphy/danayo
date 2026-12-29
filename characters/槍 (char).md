@@ -37,7 +37,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 槍.
 >For the word, see [槍](../words/槍.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲: semantic [[Radical 075|木]] ("wood") + phonetic [[倉]] — a spear, a lance; extended in modern usage to "gun, rifle." Variant *鎗* confirmed via both English and Chinese Wiktionary; excluded 鑓 (a Japanese-only form, not corroborated on Chinese Wiktionary).
+- 形聲: semantic [[Radical 075|木]] ("wood") + phonetic [[倉]] — a spear, a lance; extended in modern usage to "gun, rifle." ([Wiktionary: 槍](https://en.wiktionary.org/wiki/槍); [Wiktionary: 枪](https://en.wiktionary.org/wiki/枪); [Wiktionary: 鎗](https://en.wiktionary.org/wiki/鎗)).
 - [SKIP-1-4-10](../lookup/SKIP/SKIP-1/SKIP-1-4-10.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 4006th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 初|t͡ʃʰ]] + [[Lookup/CC/finals/韻 庚二開|ɣæŋ]] → [ㄑ⺢ㄫ](../syllables/ㄑ⺢ㄫ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅊ](../lookup/Korean/Korean%20Name%20ㅊ.md)
@@ -58,7 +58,7 @@ date-last-perfect: 2026-11-09
 Simplified Chinese form of 槍. SKIP 1-4-4 (computed: EDRDG does not list it); 8 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ### 鎗
-金 + 倉, "sound of metal"; a variant of 槍 and kept as an alias. SKIP 1-8-10; 18 strokes. Radical 167 金. It has no rank of its own in the Classical Chinese lists.
+金 + 倉, "sound of metal"; a variant of 槍. SKIP 1-8-10; 18 strokes. Radical 167 金. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - [槍](../words/槍.md) "spear; lance" — 槍 stands alone as a word in Dan'a'yo.

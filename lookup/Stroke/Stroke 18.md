@@ -1,6 +1,6 @@
 ---
 stroke_count: 18
-date-last-perfect: 2026-11-04
+date-last-perfect: 2026-12-26
 size: 78
 tags:
   - lookup
@@ -123,7 +123,6 @@ tags:
 - 騐 --> 験
 - 鳏 --> 鰥
 - 懴 --> 懺
-- 濺 --> 浅
 
 ### Forbidden
 - ¡鯎! - 違法字

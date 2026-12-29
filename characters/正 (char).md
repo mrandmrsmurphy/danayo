@@ -35,7 +35,7 @@ stand_in: "正"
 aliases:
   - 柾
 注音: "ㄐㄧㄫ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -48,7 +48,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 形声 (OC *tjeŋ, *tjeŋs): phonetic [[丁]] (OC *rteːŋ, *teːŋ) + semantic [[止]] ("foot") – to go on a long journey. Original form of 征 (OC *tjeŋ, "to go on long campaign"). Later, 丁 was simplified into a horizontal stroke, as in 旦. Folk etymologies do not recognize 丁. Unrelated in meaning and reading to [[疋]] ("bolt of cloth"), which is sometimes substituted for this character in certain historical/regional contexts as a graphic variant, not a phonetic derivation — not followed in Dan'a'yo, which keeps both as fully separate words.
+- 形声 (OC *tjeŋ, *tjeŋs): phonetic [[丁]] (OC *rteːŋ, *teːŋ) + semantic [[止]] ("foot") – to go on a long journey. Original form of 征 (OC *tjeŋ, "to go on long campaign"). Later, 丁 was simplified into a horizontal stroke, as in 旦. Folk etymologies do not recognize 丁. Unrelated in meaning and reading to [[疋]] ("bolt of cloth"), which is sometimes substituted for this character in certain historical/regional contexts as a graphic variant, not a phonetic derivation — not followed in Dan'a'yo, which keeps both as fully separate words. ([Wiktionary: 正](https://en.wiktionary.org/wiki/正); [Wiktionary: 柾](https://en.wiktionary.org/wiki/柾)).
 - [SKIP-4-5-1](../lookup/SKIP/SKIP-4/SKIP-4-5-1.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 136th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 章|t͡ɕ]] + [[Lookup/CC/finals/韻 清開|iᴇŋ]] → [ㄐㄧㄫ](../syllables/ㄐㄧㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -56,7 +56,7 @@ boundedness: 100
 ## Aliases
 
 ### 柾
-木 + 正, "straight-grained wood"; built on 正 and kept as an alias. SKIP 1-4-5; 9 strokes. Radical 075 木. It has no rank of its own in the Classical Chinese lists.
+木 + 正, "straight-grained wood"; built on 正. SKIP 1-4-5; 9 strokes. Radical 075 木. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[正]]<rt>ㄐㄧㄫ</rt></ruby> "correct" (stand-in for 正)

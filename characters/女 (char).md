@@ -29,7 +29,7 @@ mc_id: 222
 graphemic_classification: "象形"
 stand_in: "女"
 注音: "ㄋㄜ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 80
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a woman with folded arms kneeling or standing. In the modern form, the pictogram is reversed from the Oracle Bone script form, and is "facing" toward the right edge of the character: the enclosed area (bounded on the right side by the downward-curving second stroke of the modern form) is the remnant of the figure's right arm, while the figure's left arm has disappeared.
+- [List of 象形](../lookup/List%20of%20象形.md): a woman with folded arms kneeling or standing. In the modern form, the pictogram is reversed from the Oracle Bone script form, and is "facing" toward the right edge of the character: the enclosed area (bounded on the right side by the downward-curving second stroke of the modern form) is the remnant of the figure's right arm, while the figure's left arm has disappeared. ([Wiktionary: 女](https://en.wiktionary.org/wiki/女); Korean gloss [Daum hanja 女](https://dic.daum.net/search.do?dic=hanja&q=%E5%A5%B3)).
 - [SKIP-4-3-4](../lookup/SKIP/SKIP-4/SKIP-4-3-4.md) ([Stroke 03](../lookup/Stroke/Stroke%2003.md))
 - 222nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 娘|ɳ]] + [[Lookup/CC/finals/韻 魚|ɨʌ]] → [ㄋㄜ](../syllables/ㄋㄜ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

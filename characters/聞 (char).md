@@ -30,7 +30,7 @@ stand_in: "聞"
 aliases:
   - 闻
 注音: "ㄇㄨㄋ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*mɯn): semantic [[Radical 128|耳]] ("ear") + phonetic [[門]] (OC \*mɯːn) — to hear.
+- 形声 (OC \*mɯn): semantic [[Radical 128|耳]] ("ear") + phonetic [[門]] (OC \*mɯːn) — to hear. ([Wiktionary: 聞](https://en.wiktionary.org/wiki/聞); [Wiktionary: 闻](https://en.wiktionary.org/wiki/闻)).
 - [SKIP-3-8-6](../lookup/SKIP/SKIP-3/SKIP-3-8-6.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 99th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 微|ɱ]] + [[Lookup/CC/finals/韻 文|ɨun]] → [ㄇㄨㄋ](../syllables/ㄇㄨㄋ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

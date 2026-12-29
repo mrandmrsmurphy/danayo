@@ -38,7 +38,7 @@ kwin: false
 tags:
   - character
 boundedness: 100
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 法.
 >For the word, see [法](../words/法.md)
@@ -51,7 +51,8 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- 会意 of [[Radical 085|氵]] ("water," level and fair) + [[去 (char)|去]] ("to go away, to expel") — law as fair as the level surface of water, expelling wrongdoing. The full ancient bronze form 灋 additionally included 廌 (a mythical goat-like creature said to gore the guilty), later dropped in simplification.
+- 会意 of [[Radical 085|氵]] ("water," level and fair) + [[去 (char)|去]] ("to go away, to expel") — law as fair as the level surface of water, expelling wrongdoing. The full ancient bronze form 灋 additionally included 廌 (a mythical goat-like creature said to gore the guilty), later dropped in simplification. ([Wiktionary: 法](https://en.wiktionary.org/wiki/法)).
+- Wiktionary analyses the character as phono-semantic, with 水 and 廌 giving the meaning and 盍 the sound.
 - [SKIP-1-3-5](../lookup/SKIP/SKIP-1/SKIP-1-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 149th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 非|f]] + [[Lookup/CC/finals/韻 乏|iɐp]] → [ㄈㄚㄆ](../syllables/ㄈㄚㄆ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

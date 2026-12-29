@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 癖.
 >For the word, see [癖](../words/癖.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*pʰeːɡ): semantic [[Radicals/Radical 104|疒]] ("disease") + phonetic [[辟]] — "idiosyncrasy, habit; a fixation."
+- 形声 (OC \*pʰeːɡ): semantic [[Radicals/Radical 104|疒]] ("disease") + phonetic [[辟]] — "idiosyncrasy, habit; a fixation." ([Wiktionary: 癖](https://en.wiktionary.org/wiki/癖)).
 - [SKIP-3-5-13](../lookup/SKIP/SKIP-3/SKIP-3-5-13.md) ([Stroke 18](../lookup/Stroke/Stroke%2018.md))
 - 10652nd most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 滂|pʰ]] + [[Lookup/CC/finals/韻 昔開|iᴇk]] → [ㄆㄝㄎ](../syllables/ㄆㄝㄎ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅂ](../lookup/Korean/Korean%20Name%20ㅂ.md)

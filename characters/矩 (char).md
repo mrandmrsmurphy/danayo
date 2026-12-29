@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 矩.
 >For the word, see [矩](../words/矩.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic [[Radical 111|矢]] (corrupted from 大, "person") + phonetic [[巨]] — a carpenter's square; the reverse-derivation debate (whether 矩 or 巨 is etymologically prior) is discussed on [[characters/巨|巨]]'s own page.
+- 形声: semantic [[Radical 111|矢]] (corrupted from 大, "person") + phonetic [[巨]] — a carpenter's square; the reverse-derivation debate (whether 矩 or 巨 is etymologically prior) is discussed on [[characters/巨|巨]]'s own page. ([Wiktionary: 矩](https://en.wiktionary.org/wiki/矩); [Wiktionary: 榘](https://en.wiktionary.org/wiki/榘); Korean gloss [Daum hanja 矩](https://dic.daum.net/search.do?dic=hanja&q=%E7%9F%A9)).
 - [SKIP-1-5-5](../lookup/SKIP/SKIP-1/SKIP-1-5-5.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 1666th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 虞|ɨo]] → [ㄎ⼄](../syllables/ㄎ⼄.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

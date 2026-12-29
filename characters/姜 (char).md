@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is about the character.
 >For the word, see [姜](../words/姜.md).
@@ -42,7 +42,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic [女](characters/女%20(char).md) ("female") + phonetic [[羊]] (OC \*laŋ) — "ginger."
+- 形声: semantic [女](characters/女%20(char).md) ("female") + phonetic [[羊]] (OC \*laŋ) — "ginger." ([Wiktionary: 姜](https://en.wiktionary.org/wiki/姜); [Wiktionary: 薑](https://en.wiktionary.org/wiki/薑); Korean gloss [Daum hanja 姜](https://dic.daum.net/search.do?dic=hanja&q=%E5%A7%9C)).
 - [SKIP-2-6-3](../lookup/SKIP/SKIP-2/SKIP-2-6-3.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 1110th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 陽開|ɨɐŋ]] → [ㄍ⼘ㄋ](../syllables/ㄍ⼘ㄋ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)
@@ -50,7 +50,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 薑
-艹 + 彊 element, "ginger"; the traditional form of the ginger sense of 姜 and kept as an alias. SKIP 2-3-13; 16 strokes. Radical 140 艸. It ranks 2621 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+艹 + 彊 element, "ginger"; the traditional form of the ginger sense of 姜. SKIP 2-3-13; 16 strokes. Radical 140 艸. It ranks 2621 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ## Words
 - <ruby>[[姜]]<rt>ㄍ⼘ㄋ</rt></ruby> "ginger"

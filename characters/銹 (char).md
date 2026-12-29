@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 55
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 銹.
 >For the word, see [銹](../words/銹.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*slus): semantic [[Radical 167|金]] ("metal") + phonetic [[秀 (char)|秀]].
+- 形声 (OC \*slus): semantic [[Radical 167|金]] ("metal") + phonetic [[秀 (char)|秀]]. ([Wiktionary: 銹](https://en.wiktionary.org/wiki/銹); [Wiktionary: 鏽](https://en.wiktionary.org/wiki/鏽); [Wiktionary: 锈](https://en.wiktionary.org/wiki/锈); Korean gloss [Daum hanja 銹](https://dic.daum.net/search.do?dic=hanja&q=%E9%8A%B9)).
 - [SKIP-1-8-7](../lookup/SKIP/SKIP-1/SKIP-1-8-7.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 8367th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 尤|ɨu]] → [ㄙ⼜](../syllables/ㄙ⼜.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅅ](../lookup/Korean/Korean%20Name%20ㅅ.md)

@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 鷹.
 >For the word, see [鷹](../words/鷹.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声: semantic [[鳥 (char)]] ("bird") + phonetic 䧹 (this page's alias) — "hawk; eagle."
+- 形声: semantic [[鳥 (char)]] ("bird") + phonetic 䧹  — "hawk; eagle." ([Wiktionary: 鷹](https://en.wiktionary.org/wiki/鷹); [Wiktionary: 鹰](https://en.wiktionary.org/wiki/鹰); [Wiktionary: 䧹](https://en.wiktionary.org/wiki/䧹)).
 - [SKIP-3-3-21](../lookup/SKIP/SKIP-3/SKIP-3-3-21.md) ([Stroke 24](../lookup/Stroke/Stroke%2024.md))
 - 2452nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 蒸|ɨŋ]] → [ㄧㄫ](../syllables/ㄧㄫ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)
@@ -55,7 +55,7 @@ date-last-perfect: 2026-10-20
 Simplified Chinese form of 鷹, written 广 + 亻 + 鸟. SKIP 3-3-15 (computed: EDRDG does not list it); 18 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ### 䧹
-广 over 倠 (a stroke marking the chest of a bird, 隹), the original form of 膺 ("chest"), which Wiktionary records as a variant of 鷹; it is the phonetic of 鷹 and 応. It has the same derived Dan'a'yo sound as 鷹, ㄧㄫ (MC `ʔ` + `ɨŋ`), and the same bird in the picture, so it is an alias of 鷹, which is the hub for the characters built on it (see Derived Characters). SKIP 3-3-10 (computed: EDRDG does not list it); 13 strokes. Radical 172 隹. It has no rank of its own in the Classical Chinese lists.
+广 over 倠 (a stroke marking the chest of a bird, 隹), the original form of 膺 ("chest"), which Wiktionary records as a variant of 鷹; it is the phonetic of 鷹 and 応. SKIP 3-3-10 (computed: EDRDG does not list it); 13 strokes. Radical 172 隹. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[鷹]]<rt>ㄧㄫ</rt></ruby> "hawk"

@@ -28,7 +28,7 @@ danayo_id: 108
 mc_id: 498
 graphemic_classification: 象形
 stand_in: 交
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 aliases:
   - 胶
   - 淆
@@ -46,7 +46,7 @@ boundedness: 80
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a human with crossed legs; the upper part resembles 立 (standing person) but the lower strokes cross — the crossing itself carries the meaning of mixing and exchange. Unrelated to 父.
+- [List of 象形](../lookup/List%20of%20象形.md): a human with crossed legs; the upper part resembles 立 (standing person) but the lower strokes cross — the crossing itself carries the meaning of mixing and exchange. Unrelated to 父. ([Wiktionary: 交](https://en.wiktionary.org/wiki/交); [Wiktionary: 胶](https://en.wiktionary.org/wiki/胶); [Wiktionary: 淆](https://en.wiktionary.org/wiki/淆)).
 - [SKIP-2-2-4](../lookup/SKIP/SKIP-2/SKIP-2-2-4.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 498th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 肴|ɣau]] → [ㄍ⼄ㄨ](../syllables/ㄍ⼄ㄨ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

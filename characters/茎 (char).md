@@ -53,7 +53,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 莖
-Traditional form of 茎, "stem". SKIP 2-3-7 (computed: EDRDG does not list it); 10 strokes. It ranks 2153 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form of 茎, "stem". SKIP 2-3-7 (computed: EDRDG does not list it); 10 strokes. It ranks 2153 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[茎]]<rt>ㄎㄧㄫ</rt></ruby> "stem, stalk" (stand-in for 茎)

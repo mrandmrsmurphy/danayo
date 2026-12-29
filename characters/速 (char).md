@@ -29,7 +29,7 @@ mc_id: 1363
 graphemic_classification: 束
 stand_in: 速
 注音: ㄙㄛㄎ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*sloːɡ): semantic [[Radical 162|辵]] ("motion") + phonetic [[束 (char)|束]] (OC \*hljoɡ) — fast, rapid motion.
+- 形声 (OC \*sloːɡ): semantic [[Radical 162|辵]] ("motion") + phonetic [[束 (char)|束]] (OC \*hljoɡ) — fast, rapid motion. ([Wiktionary: 速](https://en.wiktionary.org/wiki/速)).
 - [SKIP-3-3-7](../lookup/SKIP/SKIP-3/SKIP-3-3-7.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 1363rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 屋一|uk]] → [ㄙㄛㄎ](../syllables/ㄙㄛㄎ.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

@@ -39,7 +39,7 @@ kwin: false
 tags:
   - character
 boundedness: 100
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 鉗.
 >For the word, see [鉗](../words/鉗.md)
@@ -49,7 +49,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (Zhengzhang OC \*ɡram): semantic [[Radical 167|金]] ("metal") + phonetic [[甘 (char)|甘]] — historically a metal neck/leg restraint, later generalized to any clamping tool.
+- 形声 (Zhengzhang OC \*ɡram): semantic [[Radical 167|金]] ("metal") + phonetic [[甘 (char)|甘]] — historically a metal neck/leg restraint, later generalized to any clamping tool. ([Wiktionary: 鉗](https://en.wiktionary.org/wiki/鉗); [Wiktionary: 钳](https://en.wiktionary.org/wiki/钳); [Wiktionary: 箝](https://en.wiktionary.org/wiki/箝); Korean gloss [Daum hanja 鉗](https://dic.daum.net/search.do?dic=hanja&q=%E9%89%97)).
 - [SKIP-1-8-5](../lookup/SKIP/SKIP-1/SKIP-1-8-5.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 2702nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 群|g]] + [[Lookup/CC/finals/韻 鹽B三|ɣiᴇm]] → [ㄍㄝㄇ](../syllables/ㄍㄝㄇ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

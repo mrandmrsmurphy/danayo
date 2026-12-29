@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 size: 175
 radical: 水
 tags: [lookup]
@@ -328,10 +328,9 @@ tags: [lookup]
 169. <ruby>[瀑](../../characters/瀑.md)<rt>ㄅㄛㄎ</rt></ruby> - waterfall
 - ¡㶂! - 違法字
 - ¡㶃! - 違法字
-- ¡濺! - 違法字
 - 瀋 --> 沈
 - 瀆 --> 涜
-- 濺 --> 浅
+- ¡濺! - 違法字
 
 ### +15 Strokes
 170. <ruby>[瀧](../../characters/瀧.md)<rt>ㄌㄛㄫ</rt></ruby> - cascade

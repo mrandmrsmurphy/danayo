@@ -20,7 +20,7 @@ english:
   - gizzard
 羅馬字: wi
 諺文: 위
-joyo_level: "4"
+joyo_level: "6"
 hsk_level: "3"
 hanmun_edu_level: 高等
 danayo_id: 4225
@@ -32,7 +32,7 @@ kwin: true
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 胃.
 >For the word, see [胃](../words/胃.md)
@@ -42,7 +42,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a stomach with food inside, originally appearing as 𱕻. A semantic 肉 was added later to differentiate.
+- [List of 象形](../lookup/List%20of%20象形.md): a stomach with food inside, originally appearing as 𱕻. A semantic 肉 was added later to differentiate. ([Wiktionary: 胃](https://en.wiktionary.org/wiki/胃)).
 - [SKIP-2-5-4](../lookup/SKIP/SKIP-2/SKIP-2-5-4.md) ([Stroke 9](../lookup/Stroke/Stroke%2009.md))
 - 1203rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 云|ø]] + [[Lookup/CC/finals/韻 微合|ʉi]] → [ㄨㄧ](../syllables/ㄨㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

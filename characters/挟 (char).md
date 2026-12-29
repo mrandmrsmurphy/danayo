@@ -38,7 +38,7 @@ kwin: false
 tags:
   - character
 boundedness: 50
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 挟.
 >For the word, see [挟](../words/挟.md)
@@ -48,7 +48,8 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*ɡeːb): semantic [[手 (char)|手]] ("hand") + phonetic [[夹]] (traditional 夾, OC \*kreːb) — "to clasp, hold between."
+- 形声 (OC \*ɡeːb): semantic [[手 (char)|手]] ("hand") + phonetic [[夹]] (traditional 夾, OC \*kreːb) — "to clasp, hold between." ([Wiktionary: 挟](https://en.wiktionary.org/wiki/挟); [Wiktionary: 挾](https://en.wiktionary.org/wiki/挾)).
+- Wiktionary analyses the character as phono-semantic, with 手 giving the meaning and 夾 the sound.
 - [SKIP-1-3-6](../lookup/SKIP/SKIP-1/SKIP-1-3-6.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 1492nd most used character in Classical Chinese (as 挾). Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 帖|ep]] → [ㄏㄝㄆ](../syllables/ㄏㄝㄆ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅎ](../lookup/Korean/Korean%20Name%20ㅎ.md)
@@ -56,7 +57,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 挾
-Traditional form (kyūjitai) of 挟, "to clasp". SKIP 1-3-7; 10 strokes. It ranks 1492 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form (kyūjitai) of 挟, "to clasp". SKIP 1-3-7; 10 strokes. It ranks 1492 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[挟]]<rt>ㄏㄝㄆ</rt></ruby> "clasp, hold" (stand-in for 挟)

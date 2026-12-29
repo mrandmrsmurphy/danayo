@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 壁.
 >For the word, see [壁](../words/壁.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声: semantic [[土 (char)|土]] ("earth") + phonetic [[辟]] (OC \*peːɡ) — "wall" (a solid partition or cliff-face, distinct from 牆's built fence-wall).
+- 形声: semantic [[土 (char)|土]] ("earth") + phonetic [[辟]] (OC \*peːɡ) — "wall" (a solid partition or cliff-face, distinct from 牆's built fence-wall). ([Wiktionary: 壁](https://en.wiktionary.org/wiki/壁)).
 - [SKIP-2-13-3](../lookup/SKIP/SKIP-2/SKIP-2-13-3.md) ([Stroke 16](../lookup/Stroke/Stroke%2016.md))
 - 1539th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 幫|p]] + [[Lookup/CC/finals/韻 錫開|ek]] → [ㄅㄝㄎ](../syllables/ㄅㄝㄎ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

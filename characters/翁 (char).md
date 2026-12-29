@@ -34,7 +34,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 翁.
 >For the word, see [翁](../words/翁.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲 (OC \*qloːŋ): semantic [[Radical 124|羽]] ("feathers/wings" — the character originally meant "feathers") + phonetic [[公 (char)|公]] — later loaned to mean "venerable old man" through association with 公.
+- 形聲 (OC \*qloːŋ): semantic [[Radical 124|羽]] ("feathers/wings" — the character originally meant "feathers") + phonetic [[公 (char)|公]] — later loaned to mean "venerable old man" through association with 公. ([Wiktionary: 翁](https://en.wiktionary.org/wiki/翁); Korean gloss [Daum hanja 翁](https://dic.daum.net/search.do?dic=hanja&q=%E7%BF%81)).
 - [SKIP-2-2-8](../lookup/SKIP/SKIP-2/SKIP-2-2-8.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 1689th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 東一|uŋ]] → [ㄛㄫ](../syllables/ㄛㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

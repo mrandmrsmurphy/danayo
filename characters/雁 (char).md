@@ -32,7 +32,7 @@ aliases:
   - 鳫
 注音: "ㄚㄋ"
 kwin: true
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 65
@@ -46,7 +46,7 @@ boundedness: 65
 ```
 
 ## Notes
-- 形声 (OC \*ŋraːns): phonetic [[Radical 027|厂]] (OC \*hŋaːnʔ, \*hŋaːns) + semantic [[Radical 009|人]] ("person") and [[Radical 172|隹]] ("bird") — the bird radical marks the meaning "wild goose," while 人 contributes a further semantic nuance alongside 厂's sound. 
+- 形声 (OC \*ŋraːns): phonetic [[Radical 027|厂]] (OC \*hŋaːnʔ, \*hŋaːns) + semantic [[Radical 009|人]] ("person") and [[Radical 172|隹]] ("bird") — the bird radical marks the meaning "wild goose," while 人 contributes a further semantic nuance alongside 厂's sound. ([Wiktionary: 雁](https://en.wiktionary.org/wiki/雁); [Wiktionary: 鴈](https://en.wiktionary.org/wiki/鴈); [Wiktionary: 鳫](https://en.wiktionary.org/wiki/鳫)).
 - [SKIP-3-2-10](../lookup/SKIP/SKIP-3/SKIP-3-2-10.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 刪開|ɣan]] → [ㄚㄋ](../syllables/ㄚㄋ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

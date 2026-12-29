@@ -36,7 +36,7 @@ stand_in: 鏡
 aliases:
   - 镜
 注音: ㄍ⼶ㄫ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -50,7 +50,7 @@ boundedness: 75
 ```
 
 ## Notes
-- 形声 (OC \*kraŋs): semantic [[Radical 167|金]] ("metal") + phonetic [[竟 (char)|竟]] (OC \*kraŋs) — probably cognate with 景 ("bright") and 影 ("shadow"); "mirror," extended to "lens."
+- 形声 (OC \*kraŋs): semantic [[Radical 167|金]] ("metal") + phonetic [[竟 (char)|竟]] (OC \*kraŋs) — probably cognate with 景 ("bright") and 影 ("shadow"); "mirror," extended to "lens." ([Wiktionary: 鏡](https://en.wiktionary.org/wiki/鏡); [Wiktionary: 镜](https://en.wiktionary.org/wiki/镜)).
 - [SKIP-1-8-11](../lookup/SKIP/SKIP-1/SKIP-1-8-11.md) ([Stroke 19](../lookup/Stroke/Stroke%2019.md))
 - 2583rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 庚三開|ɣiæŋ]] → [ㄍ⼶ㄫ](../syllables/ㄍ⼶ㄫ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

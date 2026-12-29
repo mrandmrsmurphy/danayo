@@ -30,7 +30,7 @@ mc_id: 216
 graphemic_classification: "会意"
 stand_in: "罪"
 注音: "ㄐㄛㄧ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 会意 of [[Radical 122|罒]] ("net") + [[非 (char)|非]] ("wrong, mistake") — the original form 𦋛 meant "fishing net," later substituted for 辠 ("crime," no character page in this vault, a character whose glyph too closely resembled [[皇]] "emperor" and was avoided for that reason).
+- 会意 of [[Radical 122|罒]] ("net") + [[非 (char)|非]] ("wrong, mistake") — the original form 𦋛 meant "fishing net," later substituted for 辠 ("crime," no character page in this vault, a character whose glyph too closely resembled [[皇]] "emperor" and was avoided for that reason). ([Wiktionary: 罪](https://en.wiktionary.org/wiki/罪)).
 - [SKIP-2-5-8](../lookup/SKIP/SKIP-2/SKIP-2-5-8.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 216th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 從|d͡z]] + [[Lookup/CC/finals/韻 灰|uʌi]] → [ㄐㄛㄧ](../syllables/ㄐㄛㄧ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

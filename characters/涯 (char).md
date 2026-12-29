@@ -37,7 +37,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 涯.
 >For the word, see [涯](../words/涯.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*ŋreː, \*ŋre): semantic [[水 (char)|水]] ("water") + phonetic [[厓]] — "bank, shore," extended to "limit, boundary, margin."
+- 形声 (OC \*ŋreː, \*ŋre): semantic [[水 (char)|水]] ("water") + phonetic [[厓]] — "bank, shore," extended to "limit, boundary, margin." ([Wiktionary: 涯](https://en.wiktionary.org/wiki/涯); Vietnamese [hvdic](https://hvdic.thivien.net/whv/涯)).
 - [SKIP-1-3-8](../lookup/SKIP/SKIP-1/SKIP-1-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 3759th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 佳開|ɣɛ]] → [⼘ㄧ](../syllables/⼘ㄧ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

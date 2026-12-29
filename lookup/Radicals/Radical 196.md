@@ -3,7 +3,7 @@ size: 22
 radical: 鳥
 tags:
   - lookup
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 ---
 > [[Radicals]]
 > Radical 196 is 鳥, "bird", 11 strokes (simplified 鸟). It pictures a long-tailed bird, and heads the names of birds and words about plumage and flight.

@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 傍.
 >For the word, see [傍](../words/傍.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声: semantic [[Radical 009|人]] ("person") + phonetic [[旁]] — "beside, close."
+- 形声: semantic [[Radical 009|人]] ("person") + phonetic [[旁]] — "beside, close." ([Wiktionary: 傍](https://en.wiktionary.org/wiki/傍)).
 - [SKIP-1-2-10](../lookup/SKIP/SKIP-1/SKIP-1-2-10.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 2042nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 並|b]] + [[Lookup/CC/finals/韻 唐開|ɑŋ]] → [ㄆㄚㄫ](../syllables/ㄆㄚㄫ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

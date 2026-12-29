@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 釘.
 >For the word, see [釘](../words/釘.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic [[Radical 167|金]] ("metal") + phonetic [丁](characters/丁%20(char).md) — "nail, spike."
+- 形声: semantic [[Radical 167|金]] ("metal") + phonetic [丁](characters/丁%20(char).md) — "nail, spike." ([Wiktionary: 釘](https://en.wiktionary.org/wiki/釘); [Wiktionary: 钉](https://en.wiktionary.org/wiki/钉); Korean gloss [Daum hanja 釘](https://dic.daum.net/search.do?dic=hanja&q=%E9%87%98)).
 - [SKIP-1-8-2](../lookup/SKIP/SKIP-1/SKIP-1-8-2.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 5661st most used character in Classical Chinese (trusted long-tail). Ancient [[Lookup/CC/initials/聲 端|t]] + [[Lookup/CC/finals/韻 青開|eŋ]] → [ㄉㄝㄫ](../syllables/ㄉㄝㄫ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [Old HSK 6](../lookup/HSK/Old%20HSK%206.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)

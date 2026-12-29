@@ -30,7 +30,7 @@ stand_in: 有
 aliases:
   - 宥
 注音: ⼜
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 50
 ```
 
 ## Notes
-- 形声 (OC \*ɢʷɯʔ): semantic [[Radical 074|月]] ("meat," an old form of 肉) + phonetic 又 ("hand; again," OC \*ɢʷɯs) — grasping meat in the hand, extended to mean "to have, to possess."
+- 形声 (OC \*ɢʷɯʔ): semantic [[Radical 074|月]] ("meat," an old form of 肉) + phonetic 又 ("hand; again," OC \*ɢʷɯs) — grasping meat in the hand, extended to mean "to have, to possess." ([Wiktionary: 有](https://en.wiktionary.org/wiki/有); [Wiktionary: 宥](https://en.wiktionary.org/wiki/宥)).
 - [SKIP-3-2-4](../lookup/SKIP/SKIP-3/SKIP-3-2-4.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 12th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 云|ø]] + [[Lookup/CC/finals/韻 尤|ɨu]] → [⼜](../syllables/⼜.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

@@ -36,7 +36,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 略.
 >For the word, see [略](../words/略.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- 形声 (OC \*ɡ·raɡ): semantic [[Radical 102|田]] ("field") + phonetic [[各 (char)|各]] (OC \*klaːɡ) — to walk around a field to outline it; to plan, to abbreviate.
+- 形声 (OC \*ɡ·raɡ): semantic [[Radical 102|田]] ("field") + phonetic [[各 (char)|各]] (OC \*klaːɡ) — to walk around a field to outline it; to plan, to abbreviate. ([Wiktionary: 略](https://en.wiktionary.org/wiki/略)).
 - [SKIP-1-5-6](../lookup/SKIP/SKIP-1/SKIP-1-5-6.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 859th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 藥開|ɨɐk]] → [ㄌ⼘ㄎ](../syllables/ㄌ⼘ㄎ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

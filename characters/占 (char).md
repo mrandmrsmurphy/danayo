@@ -43,7 +43,7 @@ mc_id: 1107
 graphemic_classification: 会意
 stand_in: 占
 注音: ㄐㄝㄇ
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -57,7 +57,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 会意 of [[Radical 025|卜]] ("divination") and [[Radical 030|口]] ("mouth") — to consult the oracle and report the answer: to divine. The "occupy" sense belongs to 佔.
+- 会意 of [[Radical 025|卜]] ("divination") and [[Radical 030|口]] ("mouth") — to consult the oracle and report the answer: to divine. The "occupy" sense belongs to 佔. ([Wiktionary: 占](https://en.wiktionary.org/wiki/占); Korean gloss [Daum hanja 占](https://dic.daum.net/search.do?dic=hanja&q=%E5%8D%A0)).
 - [SKIP-2-2-3](../lookup/SKIP/SKIP-2/SKIP-2-2-3.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 1107th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 章|t͡ɕ]] + [[Lookup/CC/finals/韻 鹽A三|iᴇm]] → [ㄐㄝㄇ](../syllables/ㄐㄝㄇ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

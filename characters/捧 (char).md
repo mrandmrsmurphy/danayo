@@ -30,7 +30,7 @@ mc_id: 4456
 graphemic_classification: "奉"
 stand_in: "捧"
 注音: "ㄆㄛㄫ"
-date-last-perfect: 2026-11-05
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC *pʰoŋʔ): semantic [[Radical 064|手]] ("hand") + phonetic [[奉]] (OC *boŋʔ, "serve, hold up with both hands") — to lift and hold something with both hands; "hold up, offer."
+- 形声 (OC *pʰoŋʔ): semantic [[Radical 064|手]] ("hand") + phonetic [[奉]] (OC *boŋʔ, "serve, hold up with both hands") — to lift and hold something with both hands; "hold up, offer." ([Wiktionary: 捧](https://en.wiktionary.org/wiki/捧); Vietnamese [hvdic](https://hvdic.thivien.net/whv/捧); Korean gloss [Daum hanja 捧](https://dic.daum.net/search.do?dic=hanja&q=%E6%8D%A7)).
 - [SKIP-1-3-8](../lookup/SKIP/SKIP-1/SKIP-1-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 4456th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 滂|pʰ]] + [[Lookup/CC/finals/韻 鍾|ɨoŋ]] → [ㄆㄛㄫ](../syllables/ㄆㄛㄫ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅂ](../lookup/Korean/Korean%20Name%20ㅂ.md)

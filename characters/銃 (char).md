@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 銃.
 >For the word, see [銃](../words/銃.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*tʰjuŋs): semantic [[金 (char)|金]] ("metal") + phonetic [[充]] — originally "blunderbuss," extended to "gun, firearm."
+- 形声 (OC \*tʰjuŋs): semantic [[金 (char)|金]] ("metal") + phonetic [[充]] — originally "blunderbuss," extended to "gun, firearm." ([Wiktionary: 銃](https://en.wiktionary.org/wiki/銃); [Wiktionary: 铳](https://en.wiktionary.org/wiki/铳)).
 - [SKIP-1-8-6](../lookup/SKIP/SKIP-1/SKIP-1-8-6.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - Not present in the Classical Chinese usage ranking (`mc_id: 0`). Ancient [[Lookup/CC/initials/聲 昌|t͡ɕʰ]] + [[Lookup/CC/finals/韻 東三|ɨuŋ]] → [ㄑㄨㄫ](../syllables/ㄑㄨㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

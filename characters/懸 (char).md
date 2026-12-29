@@ -32,7 +32,7 @@ stand_in: "懸"
 aliases:
   - 悬
 注音: "ㄏ⼔ㄋ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声: semantic [[心 (char)|心]] ("heart," implying anxious suspense) + phonetic 縣 (near-homophonous with 懸; originally depicting "hanging," later specialized to "county, district" — no vault page) — "to hang, suspend, hoist."
+- 形声: semantic [[心 (char)|心]] ("heart," implying anxious suspense) + phonetic 縣 (near-homophonous with 懸; originally depicting "hanging," later specialized to "county, district") — "to hang, suspend, hoist." ([Wiktionary: 懸](https://en.wiktionary.org/wiki/懸); [Wiktionary: 悬](https://en.wiktionary.org/wiki/悬); Korean gloss [Daum hanja 懸](https://dic.daum.net/search.do?dic=hanja&q=%E6%87%B8)).
 - [SKIP-2-16-4](../lookup/SKIP/SKIP-2/SKIP-2-16-4.md) ([Stroke 20](../lookup/Stroke/Stroke%2020.md))
 - 1574th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 先合|wen]] → [ㄏ⼔ㄋ](../syllables/ㄏ⼔ㄋ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

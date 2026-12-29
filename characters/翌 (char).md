@@ -33,7 +33,7 @@ kwin: true
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 翌.
 >For the word, see [翌](../words/翌.md)
@@ -43,7 +43,8 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC *lɯɡ): semantic [[Radical 124|羽]] ("feather") + phonetic [[立 (char)|立]] — 立 here is a graphic truncation of 昱 ("bright, the next day," OC *luɡ, the true phonetic match), which lost its 日 component in this glyph, leaving only 立 visible; "the following, next."
+- 形声 (OC *lɯɡ): semantic [[Radical 124|羽]] ("feather") + phonetic [[立 (char)|立]] — 立 here is a graphic truncation of 昱 ("bright, the next day," OC *luɡ, the true phonetic match), which lost its 日 component in this glyph, leaving only 立 visible; "the following, next." ([Wiktionary: 翌](https://en.wiktionary.org/wiki/翌)).
+- Wiktionary analyses the character as phono-semantic, with 昱 giving the meaning and 羽 the sound.
 - [SKIP-2-6-5](../lookup/SKIP/SKIP-2/SKIP-2-6-5.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 5320th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 職開|ɨk]] → [ㄧㄎ](../syllables/ㄧㄎ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

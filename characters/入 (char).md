@@ -35,7 +35,7 @@ mc_id: 96
 graphemic_classification: 象形
 stand_in: 入
 注音: ㄋㄧㄆ
-date-last-perfect: 2026-10-23
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -48,7 +48,8 @@ boundedness: 70
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): this character is also Kangxi radical [[Radical 011|入]]. A wedge-shaped mark depicting entry into an opening — a schematic image bordering on 指事 (some Western sources, e.g. Wiktionary, classify it as an ideogram of an arrowhead rather than a picture; this vault follows the wedge/opening reading).
+- [List of 象形](../lookup/List%20of%20象形.md): this character is also Kangxi radical [[Radical 011|入]]. A wedge-shaped mark depicting entry into an opening — a schematic image bordering on 指事 (some Western sources, e.g. Wiktionary, classify it as an ideogram of an arrowhead rather than a picture; this vault follows the wedge/opening reading). ([Wiktionary: 入](https://en.wiktionary.org/wiki/入)).
+- Wiktionary classes the character as an ideogram.
 - [SKIP-4-2-4](../lookup/SKIP/SKIP-4/SKIP-4-2-4.md) ([Stroke 02](../lookup/Stroke/Stroke%2002.md))
 - 96th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 日|ȵ]] + [[Lookup/CC/finals/韻 緝A三|iɪp]] → [ㄋㄧㄆ](../syllables/ㄋㄧㄆ.md)
 - [Grade 1](../lookup/Grade%201.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

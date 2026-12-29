@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 孔.
 >For the word, see [孔](../words/孔.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 会意: [[Radical 004|丿]] ("opening") + [[Radical 039|子]] ("child") — the opening in a newborn's skull, i.e. the fontanelle — "cavity."
+- 会意: [[Radical 004|丿]] ("opening") + [[Radical 039|子]] ("child") — the opening in a newborn's skull, i.e. the fontanelle — "cavity." ([Wiktionary: 孔](https://en.wiktionary.org/wiki/孔)).
 - [SKIP-1-3-1](../lookup/SKIP/SKIP-1/SKIP-1-3-1.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 230th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 東一|uŋ]] → [ㄎㄛㄫ](../syllables/ㄎㄛㄫ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

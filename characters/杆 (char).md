@@ -36,7 +36,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 杆.
 >For the word, see [杆](../words/杆.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲 (OC \*kaːn): semantic [[Radical 075|木]] ("wood") + phonetic [[干]] (OC \*kaːn, an exact match) — a pole, staff, rod; a lever or handle.
+- 形聲 (OC \*kaːn): semantic [[Radical 075|木]] ("wood") + phonetic [[干]] (OC \*kaːn, an exact match) — a pole, staff, rod; a lever or handle. ([Wiktionary: 杆](https://en.wiktionary.org/wiki/杆); [Wiktionary: 桿](https://en.wiktionary.org/wiki/桿); Korean gloss [Daum hanja 杆](https://dic.daum.net/search.do?dic=hanja&q=%E6%9D%86)).
 - [SKIP-1-4-3](../lookup/SKIP/SKIP-1/SKIP-1-4-3.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - Not among the top ~4000 most-used characters in Classical Chinese tracked by this vault's `CC 0000`–`CC 3000` lookup lists (`mc_id: 6224`, not independently verifiable against a lookup page). Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 寒|ɑn]] → [ㄍㄚㄋ](../syllables/ㄍㄚㄋ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Missing](../lookup/Korean/Korean%20Missing.md)

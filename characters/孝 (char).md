@@ -30,7 +30,7 @@ graphemic_classification: "会意"
 stand_in: "孝"
 注音: "ㄏ⼘ㄨ"
 kwin: false
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 75
@@ -43,7 +43,7 @@ boundedness: 75
 ```
 
 ## Notes
-- 会意: 耂 ("an old man with long hair, bent over" — compare 老) + [[Radical 039|子]] ("child") — an old man and a child, filial piety between generations.
+- 会意: 耂 ("an old man with long hair, bent over" — compare 老) + [[Radical 039|子]] ("child") — an old man and a child, filial piety between generations. ([Wiktionary: 孝](https://en.wiktionary.org/wiki/孝)).
 - [SKIP-3-4-3](../lookup/SKIP/SKIP-3/SKIP-3-4-3.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 225th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 肴|ɣau]] → [ㄏ⼘ㄨ](../syllables/ㄏ⼘ㄨ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

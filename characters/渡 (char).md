@@ -38,7 +38,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 渡.
 >For the word, see [渡](../words/渡.md)
@@ -48,7 +48,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*dˤaɡ-s): semantic [[Radical 085|水]] ("water") + phonetic [[度]] (OC \*dˤaɡ, \*dˤak) — "to cross water; ferry, transit."
+- 形声 (OC \*dˤaɡ-s): semantic [[Radical 085|水]] ("water") + phonetic [[度]] (OC \*dˤaɡ, \*dˤak) — "to cross water; ferry, transit." ([Wiktionary: 渡](https://en.wiktionary.org/wiki/渡); Vietnamese [hvdic](https://hvdic.thivien.net/whv/渡)).
 - [SKIP-1-3-9](../lookup/SKIP/SKIP-1/SKIP-1-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 1665th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 模|uo]] → [ㄉㄛ](../syllables/ㄉㄛ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

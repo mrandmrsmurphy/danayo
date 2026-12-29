@@ -36,7 +36,7 @@ aliases:
   - 鮲
   - 匐
 注音: ㄅㄨㄎ
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -50,7 +50,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 会意 of [[Radical 009|人]] ("person") and [[Radical 094|犬]] ("dog") — a person adopting the position of a dog: to lie prostrate, to crouch.
+- 会意 of [[Radical 009|人]] ("person") and [[Radical 094|犬]] ("dog") — a person adopting the position of a dog: to lie prostrate, to crouch. ([Wiktionary: 伏](https://en.wiktionary.org/wiki/伏); [Wiktionary: 鮲](https://en.wiktionary.org/wiki/鮲); [Wiktionary: 匐](https://en.wiktionary.org/wiki/匐)).
 - [SKIP-1-2-4](../lookup/SKIP/SKIP-1/SKIP-1-2-4.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 561st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 奉|v]] + [[Lookup/CC/finals/韻 屋三|ɨuk]] → [ㄅㄨㄎ](../syllables/ㄅㄨㄎ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -58,10 +58,10 @@ boundedness: 100
 ## Aliases
 
 ### 鮲
-魚 + 伏, a rare character (a fish name) that Wiktionary lists without a definition, kept as an alias of 伏, which is its phonetic. SKIP 1-11-6; 17 strokes. Radical 195 魚. It has no rank of its own in the Classical Chinese lists.
+魚 + 伏, a rare character (a fish name) that Wiktionary lists without a definition. SKIP 1-11-6; 17 strokes. Radical 195 魚. It has no rank of its own in the Classical Chinese lists.
 
 ### 匐
-勹 around 畐, "to crawl", found only in 匍匐 (匍匐前進, "to crawl forward"); Wiktionary lists 伏 as its simplified form, and it is the phonetic of 蔔. It has the same derived Dan'a'yo sound as 伏, ㄅㄨㄎ (MC `b` + `ək`), and nearly the same meaning (to lie prone, to crawl), so it is an alias of 伏, which is the hub for the characters built on it (see Derived Characters). SKIP 3-2-9; 11 strokes. Radical 020 勹. It ranks 3694 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+勹 around 畐, "to crawl", found only in 匍匐 (匍匐前進, "to crawl forward"); Wiktionary lists 伏 as its simplified form, and it is the phonetic of 蔔. SKIP 3-2-9; 11 strokes. Radical 020 勹. It ranks 3694 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ## Words
 - <ruby>[[伏]]<rt>ㄅㄨㄎ</rt></ruby> "crouch; prostrate; surrender" (stand-in for 伏)

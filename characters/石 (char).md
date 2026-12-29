@@ -29,7 +29,7 @@ stand_in: 石
 aliases:
   - 柘
 注音: ㄙㄝㄎ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -42,7 +42,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a stone beneath a cliff (厂). The cliff was subsequently distorted into 丆; compare 叚, 段 as well as 度, 席.
+- [List of 象形](../lookup/List%20of%20象形.md): a stone beneath a cliff (厂). The cliff was subsequently distorted into 丆; compare 叚, 段 as well as 度, 席. ([Wiktionary: 石](https://en.wiktionary.org/wiki/石); [Wiktionary: 柘](https://en.wiktionary.org/wiki/柘)).
 - [SKIP-3-2-3](../lookup/SKIP/SKIP-3/SKIP-3-2-3.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 254th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 船|ʑ]] + [[Lookup/CC/finals/韻 昔開|iᴇk]] → [ㄙㄝㄎ](../syllables/ㄙㄝㄎ.md)
 - [Grade 1](../lookup/Grade%201.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -50,7 +50,7 @@ boundedness: 90
 ## Aliases
 
 ### 柘
-木 + 石, "silkworm thorn"; built on 石 and kept as an alias. SKIP 1-4-5; 9 strokes. Radical 075 木. It ranks 3208 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+木 + 石, "silkworm thorn"; built on 石. SKIP 1-4-5; 9 strokes. Radical 075 木. It ranks 3208 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ## Words
 - <ruby>[[石]]<rt>ㄙㄝㄎ</rt></ruby> "rock, stone" (stand-in for 石)

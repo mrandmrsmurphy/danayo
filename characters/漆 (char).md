@@ -30,7 +30,7 @@ stand_in: "漆"
 aliases:
   - 桼
 注音: "ㄑㄧㄊ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*sʰiɡ): semantic [[水 (char)|水]] ("water") + phonetic 桼 (OC \*sʰiɡ, "lacquer tree sap," itself a pictogram of sap oozing from a tree, 木; no vault page) — 桼 was the original character for lacquer/varnish, with 水 added later to form 漆. Also used as the anti-forgery (finance/banking) form of [[七 (char)|七]] ("seven").
+- 形声 (OC \*sʰiɡ): semantic [[水 (char)|水]] ("water") + phonetic 桼 (OC \*sʰiɡ, "lacquer tree sap," itself a pictogram of sap oozing from a tree, 木) — 桼 was the original character for lacquer/varnish, with 水 added later to form 漆. Also used as the anti-forgery (finance/banking) form of [[七 (char)|七]] ("seven"). ([Wiktionary: 漆](https://en.wiktionary.org/wiki/漆); [Wiktionary: 桼](https://en.wiktionary.org/wiki/桼)).
 - [SKIP-1-3-11](../lookup/SKIP/SKIP-1/SKIP-1-3-11.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 1720th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 清|t͡sʰ]] + [[Lookup/CC/finals/韻 質三|iɪt]] → [ㄑㄧㄊ](../syllables/ㄑㄧㄊ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

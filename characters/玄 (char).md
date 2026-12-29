@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 玄.
 >For the word, see [玄](../words/玄.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 指事 (OC \*ɡʷeːn): two interwoven threads 幺 with a distinguishing mark 亠 on top, depicting a twisted cord dyed a deep blackish-red. The oldest basic Chinese color term for "black," later displaced by 黑; generalized to "deep, profound, mysterious" (as in the Dao De Jing's opening 玄之又玄, "mystery upon mystery").
+- 指事 (OC \*ɡʷeːn): two interwoven threads 幺 with a distinguishing mark 亠 on top, depicting a twisted cord dyed a deep blackish-red. The oldest basic Chinese color term for "black," later displaced by 黑; generalized to "deep, profound, mysterious" (as in the Dao De Jing's opening 玄之又玄, "mystery upon mystery"). ([Wiktionary: 玄](https://en.wiktionary.org/wiki/玄); Korean gloss [Daum hanja 玄](https://dic.daum.net/search.do?dic=hanja&q=%E7%8E%84)).
 - [SKIP-2-2-3](../lookup/SKIP/SKIP-2/SKIP-2-2-3.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 659th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 先合|wen]] → [ㄏ⼔ㄋ](../syllables/ㄏ⼔ㄋ.md)
 - [Grade 6](../lookup/Grade%206.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

@@ -38,7 +38,6 @@ stand_in: "夢"
 aliases:
   - 梦
   - 瞢
-  - 㒱
 注音: "ㄇㄨㄫ"
 kwin: false
 date-last-perfect: 2026-10-15
@@ -65,10 +64,7 @@ boundedness: 50
 Simplified Chinese form of 夢, written 林 over 夕; Wiktionary also lists it as a Japanese alternative form and a Vietnamese variant. SKIP 2-8-3; 11 strokes. Radical 075 木. It has no rank of its own in the Classical Chinese lists.
 
 ### 瞢
-艹 over 罒, 冖 and 目 ("obscured eyesight"), the phonetic of 夢 in the Shuowen analysis and of 薨; Wiktionary records it as a variant of both 夢 and 盲. It has the same derived Dan'a'yo sound as 夢, ㄇㄨㄫ (MC `m` + `ɨuŋ`), so it is an alias of 夢, which is the hub for the characters built on it (see Derived Characters). SKIP 2-9-7; 16 strokes. Radical 109 目. It ranks 3223 in the Classical Chinese lists, a higher number than the page's `mc_id`.
-
-### 㒱
-A Korean alternative form of 夢 (Wiktionary). SKIP 2-2-3 (computed: EDRDG does not list it); 5 strokes. Radical 011 入. It has no rank of its own in the Classical Chinese lists.
+艹 over 罒, 冖 and 目 ("obscured eyesight"), the phonetic of 夢 in the Shuowen analysis and of 薨; Wiktionary records it as a variant of both 夢 and 盲. SKIP 2-9-7; 16 strokes. Radical 109 目. It ranks 3223 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ## Words
 - <ruby>[[夢]]<rt>ㄇㄨㄫ</rt></ruby> "dream" (stand-in for 夢)

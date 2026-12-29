@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is about the character.
 >For the word, see [頚](../words/頚.md).
@@ -44,7 +44,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*keŋʔ, \*ɡeŋ): semantic [[頁 (char)|頁]] ("head") + phonetic [[巠]] (OC \*keːŋ) — "neck."
+- 形声 (OC \*keŋʔ, \*ɡeŋ): semantic [[頁 (char)|頁]] ("head") + phonetic [[巠]] (OC \*keːŋ) — "neck." ([Wiktionary: 頚](https://en.wiktionary.org/wiki/頚); [Wiktionary: 頸](https://en.wiktionary.org/wiki/頸); [Wiktionary: 颈](https://en.wiktionary.org/wiki/颈)).
 - [SKIP-1-7-9](../lookup/SKIP/SKIP-1/SKIP-1-7-9.md) ([Stroke 16](../lookup/Stroke/Stroke%2016.md))
 - 1672nd most used character in Classical Chinese (as 頸). Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 清開|iᴇŋ]] → [ㄍㄧㄫ](../syllables/ㄍㄧㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)
@@ -52,7 +52,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 頸
-Traditional form of 頚, "neck"; this is the form the Classical Chinese lists rank. SKIP 1-7-9; 16 strokes. It ranks 1672 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form of 頚, "neck"; this is the form the Classical Chinese lists rank. SKIP 1-7-9; 16 strokes. It ranks 1672 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 颈
 Simplified Chinese form of 頸. SKIP 1-5-6 (computed: EDRDG does not list it); 11 strokes. It has no rank of its own in the Classical Chinese lists.

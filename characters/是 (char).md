@@ -28,7 +28,7 @@ mc_id: 31
 graphemic_classification: "会意"
 stand_in: "是"
 注音: "ㄙㄝ"
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -42,7 +42,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 会意 (uncertain origin): Wiktionary describes the etymology as unclear, possibly derived from an oracle-bone form of 智 composed of 子, [[止]], and 冊. Originally meant "this, that," developing into the copula "to be" by the Eastern Han dynasty.
+- 会意 (uncertain origin): Wiktionary describes the etymology as unclear, possibly derived from an oracle-bone form of 智 composed of 子, [[止]], and 冊. Originally meant "this, that," developing into the copula "to be" by the Eastern Han dynasty. ([Wiktionary: 是](https://en.wiktionary.org/wiki/是)).
 - [SKIP-2-4-5](../lookup/SKIP/SKIP-2/SKIP-2-4-5.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 31st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 禪|d͡ʑ]] + [[Lookup/CC/finals/韻 支三開|iᴇ]] → [ㄙㄝ](../syllables/ㄙㄝ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

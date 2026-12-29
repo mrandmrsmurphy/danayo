@@ -30,7 +30,7 @@ mc_id: 15
 graphemic_classification: "象形"
 stand_in: "大"
 注音: "ㄉㄚㄧ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a person facing forward. Original form of 夫 (OC \*pa, \*ba, “man”), phonetically borrowed for 大 (OC \*daːds, \*daːds, “big”). Compare 人, which represents the profile of a person.
+- [List of 象形](../lookup/List%20of%20象形.md): a person facing forward. Original form of 夫 (OC \*pa, \*ba, “man”), phonetically borrowed for 大 (OC \*daːds, \*daːds, “big”). Compare 人, which represents the profile of a person. ([Wiktionary: 大](https://en.wiktionary.org/wiki/大)).
 - [SKIP-4-3-4](../lookup/SKIP/SKIP-4/SKIP-4-3-4.md) ([Stroke 03](../lookup/Stroke/Stroke%2003.md))
 - 15th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 泰開|ɑi]] → [ㄉㄚㄧ](../syllables/ㄉㄚㄧ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md) (1), [Korean MS](../lookup/Korean/Korean%20MS.md)

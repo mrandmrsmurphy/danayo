@@ -33,7 +33,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-26
 ---
 >[!tip] This is a page about the character 杖.
 >For the word, see [杖](../words/杖.md)
@@ -43,10 +43,10 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*daŋʔ): semantic [[木 (char)|木]] ("wood") + phonetic [[丈 (char)|丈]] — a wooden staff or stick.
-- [SKIP-1-4-3](Lookup/SKIP/SKIP-1/SKIP-1-4-3.md) ([Stroke 07](Lookup/Stroke/Stroke%2007.md))
+- 形声 (OC \*daŋʔ): semantic [[木 (char)|木]] ("wood") + phonetic [[丈 (char)|丈]] — a wooden staff or stick. ([Wiktionary: 杖](https://en.wiktionary.org/wiki/杖); Vietnamese [hvdic](https://hvdic.thivien.net/whv/杖); Korean gloss [Daum hanja 杖](https://dic.daum.net/search.do?dic=hanja&q=%E6%9D%96)).
+- [SKIP-1-4-3](../lookup/SKIP/SKIP-1/SKIP-1-4-3.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 1365th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 澄|ɖ]] + [[Lookup/CC/finals/韻 陽開|ɨɐŋ]] → [ㄐㄚㄫ](../syllables/ㄐㄚㄫ.md)
-- [Grade Advanced](Lookup/Grade%20Advanced.md), [Old HSK 6](Lookup/HSK/Old%20HSK%206.md), [Jinmeiyō](Lookup/Japanese/Jinmeiyō.md), [Korean Name ㅈ](Lookup/Korean/Korean%20Name%20ㅈ.md)
+- [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 6](../lookup/HSK/Old%20HSK%206.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)
 
 ## Words
 - <ruby>[[杖]]<rt>ㄐㄚㄫ</rt></ruby> "staff, stick"

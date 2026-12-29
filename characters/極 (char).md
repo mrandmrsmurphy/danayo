@@ -35,7 +35,7 @@ stand_in: 極
 aliases:
   - 极
 注音: ㄍㄧㄎ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -49,7 +49,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*ɡɯɡ): semantic [[Radical 075|木]] ("tree, wood") + phonetic 亟 (OC \*kʰɯɡs, \*kɯɡ — "urgently, repeatedly, extremely," no character page of its own in this vault, permanently forbidden) — originally meaning a crossbeam rafter.
+- 形声 (OC \*ɡɯɡ): semantic [[Radical 075|木]] ("tree, wood") + phonetic 亟 (OC \*kʰɯɡs, \*kɯɡ — "urgently, repeatedly, extremely," no character page of its own in this vault, permanently forbidden) — originally meaning a crossbeam rafter. ([Wiktionary: 極](https://en.wiktionary.org/wiki/極); [Wiktionary: 极](https://en.wiktionary.org/wiki/极); Korean gloss [Daum hanja 極](https://dic.daum.net/search.do?dic=hanja&q=%E6%A5%B5)).
 - [SKIP-1-4-8](../lookup/SKIP/SKIP-1/SKIP-1-4-8.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 500th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 群|g]] + [[Lookup/CC/finals/韻 職開|ɨk]] → [ㄍㄧㄎ](../syllables/ㄍㄧㄎ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

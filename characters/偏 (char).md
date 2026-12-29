@@ -35,7 +35,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 偏.
 >For the word, see [偏](../words/偏.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*pʰen, \*pʰens): semantic [[Radical 009|人]] ("person") + phonetic [[扁]] (OC \*pʰen, \*benʔ, \*peːnʔ, \*beːnʔ) — "slanted, inclined, biased."
+- 形声 (OC \*pʰen, \*pʰens): semantic [[Radical 009|人]] ("person") + phonetic [[扁]] (OC \*pʰen, \*benʔ, \*peːnʔ, \*beːnʔ) — "slanted, inclined, biased." ([Wiktionary: 偏](https://en.wiktionary.org/wiki/偏); Korean gloss [Daum hanja 偏](https://dic.daum.net/search.do?dic=hanja&q=%E5%81%8F)).
 - [SKIP-1-2-9](../lookup/SKIP/SKIP-1/SKIP-1-2-9.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 1311th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 滂|pʰ]] + [[Lookup/CC/finals/韻 仙A三開|iᴇn]] → [ㄆ⼶ㄋ](../syllables/ㄆ⼶ㄋ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md) — added to the Korean high school hanja list in 2000.

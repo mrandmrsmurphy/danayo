@@ -33,7 +33,7 @@ mc_id: 1277
 graphemic_classification: 或
 stand_in: 域
 注音: ㄨㄧㄎ
-date-last-perfect: 2026-11-04
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*ɢʷrɯɡ): semantic [[Radical 032|土]] ("earth, land") + phonetic [[或 (char)|或]] (OC \*ɢʷrɯɡ, "a certain, perhaps") — a bounded tract of land; "territory, domain, region."
+- 形声 (OC \*ɢʷrɯɡ): semantic [[Radical 032|土]] ("earth, land") + phonetic [[或 (char)|或]] (OC \*ɢʷrɯɡ, "a certain, perhaps") — a bounded tract of land; "territory, domain, region." ([Wiktionary: 域](https://en.wiktionary.org/wiki/域)).
 - [SKIP-1-3-8](../lookup/SKIP/SKIP-1/SKIP-1-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 1277th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 云|ø]] + [[Lookup/CC/finals/韻 職合|wɨk]] → [ㄨㄧㄎ](../syllables/ㄨㄧㄎ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

@@ -35,7 +35,7 @@ aliases:
   - 别
   - 彆
 注音: ㄅㄝㄊ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -49,7 +49,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 会意 of 冎/𠮠 ("bone") and [[Radical 018|刂]] ("knife") — to cut bone and flesh apart, hence to separate, divide, distinguish.
+- 会意 of 冎/𠮠 ("bone") and [[Radical 018|刂]] ("knife") — to cut bone and flesh apart, hence to separate, divide, distinguish. ([Wiktionary: 別](https://en.wiktionary.org/wiki/別); [Wiktionary: 别](https://en.wiktionary.org/wiki/别); [Wiktionary: 彆](https://en.wiktionary.org/wiki/彆); Korean gloss [Daum hanja 別](https://dic.daum.net/search.do?dic=hanja&q=%E5%88%A5)).
 - [SKIP-1-5-2](../lookup/SKIP/SKIP-1/SKIP-1-5-2.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 657th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 並|b]] + [[Lookup/CC/finals/韻 薛B三開|ɣiᴇt]] → [ㄅㄝㄊ](../syllables/ㄅㄝㄊ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

@@ -41,7 +41,7 @@ aliases:
   - 囹
 注音: "ㄌㄝㄫ"
 kwin: false
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 85
@@ -54,7 +54,7 @@ boundedness: 85
 ```
 
 ## Notes
-- 会意 (OC *reŋs): a kneeling figure (人) positioned below a covering sign — one summoned under authority; from this image derive both the sense of "to cause/order" (令人 = "to make a person...") and the ranked administrative document below 詔 (imperial edict) in the Tang document hierarchy.
+- 会意 (OC *reŋs): a kneeling figure (人) positioned below a covering sign — one summoned under authority; hence "to cause, to order" (令人, "to make a person..."). ([Wiktionary: 令](https://en.wiktionary.org/wiki/令); [Wiktionary: 囹](https://en.wiktionary.org/wiki/囹)).
 - [SKIP-2-2-3](../lookup/SKIP/SKIP-2/SKIP-2-2-3.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 88th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 青開|eŋ]] → [ㄌㄝㄫ](../syllables/ㄌㄝㄫ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -62,7 +62,7 @@ boundedness: 85
 ## Aliases
 
 ### 囹
-囗 + 令, "prison" (囹圄); built on 令 as phonetic and kept as an alias. SKIP 3-3-5; 8 strokes. Radical 031 囗. It ranks 3207 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+囗 + 令, "prison" (囹圄); built on 令 as phonetic. SKIP 3-3-5; 8 strokes. Radical 031 囗. It ranks 3207 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ## Words
 - <ruby>[[令]]<rt>ㄌㄝㄫ</rt></ruby> "cause"

@@ -31,7 +31,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 聊.
 >For the word, see [聊](../words/聊.md)
@@ -41,7 +41,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲 (OC \*m·rɯːw): semantic [[Radical 128|耳]] ("ear") + phonetic [[卯]] (OC \*mruːʔ, a loose match) — originally "tinnitus" per the Shuowen; to chat, to converse; by extension, "somewhat, slightly" or "for the time being" in literary compounds.
+- 形聲 (OC \*m·rɯːw): semantic [[Radical 128|耳]] ("ear") + phonetic [[卯]] (OC \*mruːʔ, a loose match) — originally "tinnitus" per the Shuowen; to chat, to converse; by extension, "somewhat, slightly" or "for the time being" in literary compounds. ([Wiktionary: 聊](https://en.wiktionary.org/wiki/聊); Korean gloss [Daum hanja 聊](https://dic.daum.net/search.do?dic=hanja&q=%E8%81%8A)).
 - [SKIP-1-6-5](../lookup/SKIP/SKIP-1/SKIP-1-6-5.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 2115th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 蕭|eu]] → [ㄌ⼘ㄨ](../syllables/ㄌ⼘ㄨ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㄹ](../lookup/Korean/Korean%20Name%20ㄹ.md)

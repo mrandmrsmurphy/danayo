@@ -32,7 +32,7 @@ aliases:
   - 簧
   - 潢
 注音: ㄏ⺢ㄫ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声/会意 (per Shuowen, though now considered erroneous — the top component 廿 is a corruption of 口 in the bronze inscription, not a real 田 "field"): phonetic 炗 ("light") + semantic 田. Modern scholarship instead proposes 黄 was originally 象形, either a disabled person or a man wearing a ring of jade on his chest, with "yellow" arising as a rebus/phonetic-loan sense. Fifth most common Vietnamese surname.
+- 形声/会意 (per Shuowen, though now considered erroneous — the top component 廿 is a corruption of 口 in the bronze inscription, not a real 田 "field"): phonetic 炗 ("light") + semantic 田. Modern scholarship instead proposes 黄 was originally 象形, either a disabled person or a man wearing a ring of jade on his chest, with "yellow" arising as a rebus/phonetic-loan sense. Fifth most common Vietnamese surname. ([Wiktionary: 黄](https://en.wiktionary.org/wiki/黄); [Wiktionary: 黃](https://en.wiktionary.org/wiki/黃); [Wiktionary: 簧](https://en.wiktionary.org/wiki/簧); [Wiktionary: 潢](https://en.wiktionary.org/wiki/潢)).
 - [SKIP-2-4-7](../lookup/SKIP/SKIP-2/SKIP-2-4-7.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 228th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 唐合|wɑŋ]] → [ㄏ⺢ㄫ](../syllables/ㄏ⺢ㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -54,7 +54,7 @@ boundedness: 80
 ## Aliases
 
 ### 黃
-Traditional form (kyūjitai) of 黄, written with the fuller 廿 + 田 + 八 below; the shinjitai 黄 simplifies the bottom. SKIP 2-4-8 (computed: EDRDG does not list it); 12 strokes. Radical 201 黃. It ranks 228 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form (kyūjitai) of 黄, written with the fuller 廿 + 田 + 八 below; the shinjitai 黄 simplifies the bottom. SKIP 2-4-8 (computed: EDRDG does not list it); 12 strokes. Radical 201 黃. It ranks 228 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 簧
 竹 + phonetic 黄, "reed of a musical instrument; spring, coil", a separate character that shares 黄's sound and phonetic. SKIP 2-6-12; 17 strokes. Radical 118 竹. It ranks 3774 in the Classical Chinese lists, a higher number than the page's `mc_id`.

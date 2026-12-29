@@ -36,7 +36,7 @@ aliases:
   - 銕
   - 鋨
 注音: ㄊㄝㄊ
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -48,7 +48,7 @@ boundedness: 75
 [[nav/char_info]]
 ```
 ## Notes
-- 形声: semantic [[Radical 167|金]] ("metal") + phonetic [[失]] — 鉄 is the Japanese shinjitai of 鐵 (OC \*l̥ʰiːɡ, from Proto-Sino-Tibetan \*hljak, cognate with Tibetan ལྕགས); the shinjitai's own phonetic 失 is a simplification of the traditional form's original phonetic 𢧤, itself built from a 戈+矢 complex.
+- 形声: semantic [[Radical 167|金]] ("metal") + phonetic [[失]] — 鉄 is the Japanese shinjitai of 鐵 (OC \*l̥ʰiːɡ, from Proto-Sino-Tibetan \*hljak, cognate with Tibetan ལྕགས); the shinjitai's own phonetic 失 is a simplification of the traditional form's original phonetic 𢧤, itself built from a 戈+矢 complex. ([Wiktionary: 鉄](https://en.wiktionary.org/wiki/鉄); [Wiktionary: 鐵](https://en.wiktionary.org/wiki/鐵); [Wiktionary: 铁](https://en.wiktionary.org/wiki/铁); [Wiktionary: 鐡](https://en.wiktionary.org/wiki/鐡); [Wiktionary: 銕](https://en.wiktionary.org/wiki/銕); [Wiktionary: 鋨](https://en.wiktionary.org/wiki/鋨)).
 - [SKIP-1-8-5](../lookup/SKIP/SKIP-1/SKIP-1-8-5.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 1308th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 屑開|et]] → [ㄊㄝㄊ](../syllables/ㄊㄝㄊ.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -57,7 +57,7 @@ boundedness: 75
 ## Aliases
 
 ### 鐵
-Traditional form of 鉄, "iron"; this is the form the Classical Chinese lists rank. SKIP 1-8-13; 21 strokes. It ranks 1308 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form of 鉄, "iron"; this is the form the Classical Chinese lists rank. SKIP 1-8-13; 21 strokes. It ranks 1308 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 铁
 Simplified Chinese form of 鐵. SKIP 1-5-5 (computed: EDRDG does not list it); 10 strokes. It has no rank of its own in the Classical Chinese lists.
@@ -69,7 +69,7 @@ Variant form of 鉄, "iron". SKIP 1-8-12; 20 strokes. It has no rank of its own 
 Variant form of 鉄, "iron" (as in 嵎銕). SKIP 1-8-6; 14 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ### 鋨
-金 + 我, "osmium"; a chemical-name form, also a non-standard Japanese variant of 鉄, kept as an alias of 鉄. SKIP 1-8-7; 15 strokes. It has no rank of its own in the Classical Chinese lists.
+金 + 我, "osmium"; a chemical-name form, also a non-standard Japanese variant of 鉄. SKIP 1-8-7; 15 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[鉄]]<rt>ㄊㄝㄊ</rt></ruby> "iron"

@@ -27,7 +27,7 @@ mc_id: 540
 graphemic_classification: "象形"
 stand_in: "手"
 注音: "ㄙ⼜"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -41,7 +41,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): depicts an open hand with the fingers and wrist visible.
+- [List of 象形](../lookup/List%20of%20象形.md): depicts an open hand with the fingers and wrist visible. ([Wiktionary: 手](https://en.wiktionary.org/wiki/手)).
 - [SKIP-4-4-3](../lookup/SKIP/SKIP-4/SKIP-4-4-3.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 540th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 書|ɕ]] + [[Lookup/CC/finals/韻 尤|ɨu]] → [ㄙ⼜](../syllables/ㄙ⼜.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

@@ -37,7 +37,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is the character 似.
 >For the word, see [似](../words/似.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*ljɯʔ): semantic [[Radical 009|人]] ("human") + phonetic [[以]] (OC \*lɯʔ).
+- 形声 (OC \*ljɯʔ): semantic [[Radical 009|人]] ("human") + phonetic [[以]] (OC \*lɯʔ). ([Wiktionary: 似](https://en.wiktionary.org/wiki/似); Vietnamese [hvdic](https://hvdic.thivien.net/whv/似); Korean gloss [Daum hanja 似](https://dic.daum.net/search.do?dic=hanja&q=%E4%BC%BC)).
 - [SKIP-1-2-5](../lookup/SKIP/SKIP-1/SKIP-1-2-5.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 1028th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 邪|z]] + [[Lookup/CC/finals/韻 之|ɨ]] → [ㄙㄚ](../syllables/ㄙㄚ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

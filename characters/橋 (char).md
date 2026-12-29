@@ -34,7 +34,7 @@ stand_in: 橋
 aliases:
   - 桥
 注音: ㄍ⼘ㄨ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -48,7 +48,7 @@ boundedness: 75
 ```
 
 ## Notes
-- 形声 (OC \*ɡrew): semantic [[Radical 075|木]] ("wood") + phonetic [[喬]] (OC \*krew, \*ɡrew) — bridge.
+- 形声 (OC \*ɡrew): semantic [[Radical 075|木]] ("wood") + phonetic [[喬]] (OC \*krew, \*ɡrew) — bridge. ([Wiktionary: 橋](https://en.wiktionary.org/wiki/橋); [Wiktionary: 桥](https://en.wiktionary.org/wiki/桥)).
 - [SKIP-1-4-12](../lookup/SKIP/SKIP-1/SKIP-1-4-12.md) ([Stroke 16](../lookup/Stroke/Stroke%2016.md))
 - 1825th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 群|g]] + [[Lookup/CC/finals/韻 宵B|ɣiᴇu]] → [ㄍ⼘ㄨ](../syllables/ㄍ⼘ㄨ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

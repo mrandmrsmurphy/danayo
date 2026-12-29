@@ -34,7 +34,7 @@ aliases:
   - 㽬
   - 褔
 注音: ㄈㄨㄎ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -48,7 +48,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声: semantic [[Radical 018|刀]] ("knife") + phonetic [[畐]] — subsidiary, auxiliary, vice-; also a classifier for pairs and sets.
+- 形声: semantic [[Radical 018|刀]] ("knife") + phonetic [[畐]] — subsidiary, auxiliary, vice-; also a classifier for pairs and sets. ([Wiktionary: 副](https://en.wiktionary.org/wiki/副); [Wiktionary: 㽬](https://en.wiktionary.org/wiki/㽬); [Wiktionary: 褔](https://en.wiktionary.org/wiki/褔)).
 - [SKIP-1-9-2](../lookup/SKIP/SKIP-1/SKIP-1-9-2.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 1533rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 敷|fʰ]] + [[Lookup/CC/finals/韻 屋三|ɨuk]] → [ㄈㄨㄎ](../syllables/ㄈㄨㄎ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

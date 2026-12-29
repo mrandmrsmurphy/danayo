@@ -30,7 +30,7 @@ mc_id: 983
 graphemic_classification: "矛"
 stand_in: "柔"
 注音: "ㄋ⼜"
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC *mlju): semantic [[Radical 075|木]] ("tree, wood") + phonetic [[矛]] (OC *mu) — wood soft enough to be easily cut; tender, soft, weak.
+- 形声 (OC *mlju): semantic [[Radical 075|木]] ("tree, wood") + phonetic [[矛]] (OC *mu) — wood soft enough to be easily cut; tender, soft, weak. ([Wiktionary: 柔](https://en.wiktionary.org/wiki/柔); Korean gloss [Daum hanja 柔](https://dic.daum.net/search.do?dic=hanja&q=%E6%9F%94)).
 - [SKIP-2-4-5](../lookup/SKIP/SKIP-2/SKIP-2-4-5.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 983rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 日|ȵ]] + [[Lookup/CC/finals/韻 尤|ɨu]] → [ㄋ⼜](../syllables/ㄋ⼜.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

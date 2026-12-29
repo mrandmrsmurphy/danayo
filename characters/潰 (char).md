@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 30
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 潰.
 >For the word, see [潰](../words/潰.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲: semantic [[Radical 085|水]] ("water") + phonetic [[貴]] — for water to burst through an embankment; to break down, to collapse, to crush. Simplified form *溃* is a genuine variant.
+- 形聲: semantic [[Radical 085|水]] ("water") + phonetic [[貴]] — for water to burst through an embankment; to break down, to collapse, to crush. ([Wiktionary: 潰](https://en.wiktionary.org/wiki/潰); [Wiktionary: 溃](https://en.wiktionary.org/wiki/溃); Korean gloss [Daum hanja 潰](https://dic.daum.net/search.do?dic=hanja&q=%E6%BD%B0)).
 - [SKIP-1-3-12](../lookup/SKIP/SKIP-1/SKIP-1-3-12.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 灰|uʌi]] → [ㄏㄛㄧ](../syllables/ㄏㄛㄧ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

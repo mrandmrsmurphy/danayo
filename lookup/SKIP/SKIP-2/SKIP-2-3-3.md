@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 stroke_count: 6
 size: 22
 skip_number: 2-3-3
@@ -47,7 +47,6 @@ tags:
 - 吊 --> 弔
 - 夸 --> 誇
 - 岂 --> 豈
-- 务 --> 務
 - 尘 --> 塵
 
 ### Forbidden

@@ -1,7 +1,7 @@
 ---
 stroke_count: 15
-date-last-perfect: 2026-11-04
-size: 204
+date-last-perfect: 2026-12-26
+size: 205
 tags:
   - lookup
 ---
@@ -14,7 +14,7 @@ tags:
 - 1-4-11: <ruby>[[槻]]<rt>ㄍㄨㄧ</rt></ruby>, <ruby>[[標]]<rt>ㄅ⼄</rt></ruby>, <ruby>[[膠]]<rt>ㄍ⼄ㄨ</rt></ruby>, <ruby>[[膣 (char)|膣]]<rt>ㄐㄧㄊ</rt></ruby>, <ruby>[[璃 (char)|璃]]<rt>ㄌㄜ</rt></ruby>, <ruby>[[膝]]<rt>ㄙㄜㄊ</rt></ruby>, <ruby>[[横]]<rt>ㄏ⺢ㄫ</rt></ruby>, <ruby>[[鴎 (char)|鴎]]<rt>ㄛㄨ</rt></ruby>, <ruby>[[権]]<rt>ㄍ⼔ㄋ</rt></ruby>, <ruby>[[槽]]<rt>ㄐㄚㄨ</rt></ruby>, <ruby>[[樟]]<rt>ㄐㄚㄫ</rt></ruby>
 - 1-5-10: <ruby>[[稽]]<rt>ㄍㄝㄧ</rt></ruby>, <ruby>[[稼]]<rt>ㄍㄚ</rt></ruby>, <ruby>[[確]]<rt>ㄎㄚㄎ</rt></ruby>, <ruby>[[稷]]<rt>ㄐㄧㄎ</rt></ruby>, <ruby>[[稿 (char)|稿]]<rt>ㄍㄚㄨ</rt></ruby>, <ruby>[[碼 (char)|碼]]<rt>ㄇㄚ</rt></ruby>, <ruby>[[磋]]<rt>ㄑㄚ</rt></ruby>, <ruby>[[穂 (char)|穂]]<rt>ㄙㄨㄧ</rt></ruby>, <ruby>[[魄]]<rt>ㄅㄚㄎ</rt></ruby>
 - 1-6-9: <ruby>[[蝦]]<rt>ㄏㄚ</rt></ruby>, <ruby>[[編]]<rt>ㄅ⼶ㄋ</rt></ruby>, <ruby>[[締 (char)|締]]<rt>ㄊㄝㄧ</rt></ruby>, <ruby>[[緩]]<rt>ㄏ⺢ㄋ</rt></ruby>, <ruby>[[蝿]]<rt>ㄧㄫ</rt></ruby>, <ruby>[[縁]]<rt>⼶ㄋ</rt></ruby>, <ruby>[[線]]<rt>ㄙ⼶ㄋ</rt></ruby>, <ruby>[[蝓]]<rt>⼜ㄇ</rt></ruby>, <ruby>[[縄 (char)|縄]]<rt>ㄙㄜㄫ</rt></ruby>, <ruby>[[箱 (char)|箱]]<rt>ㄙㄚㄫ</rt></ruby>, <ruby>[[頬 (char)|頬]]<rt>ㄍㄝㄆ</rt></ruby>, <ruby>[[蝉 (char)|蝉]]<rt>ㄙㄝㄋ</rt></ruby>, <ruby>[[蝶]]<rt>ㄉㄝㄆ</rt></ruby>, <ruby>[[輝]]<rt>ㄏㄨㄧ</rt></ruby>, <ruby>[[蝸]]<rt>ㄍ⺢</rt></ruby>, <ruby>[[糊]]<rt>ㄏㄛㄨ</rt></ruby>, <ruby>[[蝙]]<rt>ㄅㄝㄋ</rt></ruby>, <ruby>[[蝠]]<rt>ㄈㄨㄎ</rt></ruby>
-- 1-7-8: <ruby>[[賦 (char)|賦]]<rt>ㄈㄨ</rt></ruby>, <ruby>[[鋒]]<rt>ㄈㄛㄫ</rt></ruby>, <ruby>[[論]]<rt>ㄌㄛㄋ</rt></ruby>, <ruby>[[誼]]<rt>ㄜㄧ</rt></ruby>, <ruby>[[諒]]<rt>ㄌ⼘ㄫ</rt></ruby>, <ruby>[[誹]]<rt>ㄈㄧ</rt></ruby>, <ruby>[[課 (char)|課]]<rt>ㄎ⺢ㄇ</rt></ruby>, <ruby>[[賠]]<rt>ㄅㄛㄧ</rt></ruby>, <ruby>[[賜]]<rt>ㄙㄝ</rt></ruby>, <ruby>[[請 (char)|請]]<rt>ㄑㄧㄫ</rt></ruby>, <ruby>[[輪 (char)|輪]]<rt>ㄌㄨㄋ</rt></ruby>, <ruby>[[諸 (char)|諸]]<rt>ㄐㄚ</rt></ruby>, <ruby>[[誕]]<rt>ㄉㄚㄋ</rt></ruby>, <ruby>[[醇]]<rt>ㄙㄨㄋ</rt></ruby>, <ruby>[[談]]<rt>ㄉㄚㄇ</rt></ruby>, <ruby>[[謁 (char)|謁]]<rt>ㄝㄊ</rt></ruby>, <ruby>[[諂 (char)|諂]]<rt>ㄑㄝㄇ</rt></ruby>, <ruby>[[踏]]<rt>ㄊㄚㄆ</rt></ruby>, <ruby>[[誰 (char)|誰]]<rt>ㄙ⼶ㄧ</rt></ruby>, <ruby>[[踪]]<rt>ㄐㄛㄫ</rt></ruby>, <ruby>[[調]]<rt>ㄐㄨㄛ</rt></ruby>, <ruby>[[賭]]<rt>ㄉㄛ</rt></ruby>
+- 1-7-8: <ruby>[[賦 (char)|賦]]<rt>ㄈㄨ</rt></ruby>, <ruby>[[鋒]]<rt>ㄈㄛㄫ</rt></ruby>, <ruby>[[論]]<rt>ㄌㄛㄋ</rt></ruby>, <ruby>[[誼]]<rt>ㄜㄧ</rt></ruby>, <ruby>[[諒]]<rt>ㄌ⼘ㄫ</rt></ruby>, <ruby>[[誹]]<rt>ㄈㄧ</rt></ruby>, <ruby>[[課 (char)|課]]<rt>ㄎ⺢ㄇ</rt></ruby>, <ruby>[[賠]]<rt>ㄅㄛㄧ</rt></ruby>, <ruby>[[賜]]<rt>ㄙㄝ</rt></ruby>, <ruby>[[請 (char)|請]]<rt>ㄑㄧㄫ</rt></ruby>, <ruby>[[輪 (char)|輪]]<rt>ㄌㄨㄋ</rt></ruby>, <ruby>[[諸 (char)|諸]]<rt>ㄐㄚ</rt></ruby>, <ruby>[[誕]]<rt>ㄉㄚㄋ</rt></ruby>, <ruby>[[醇]]<rt>ㄙㄨㄋ</rt></ruby>, <ruby>[[談]]<rt>ㄉㄚㄇ</rt></ruby>, <ruby>[[謁 (char)|謁]]<rt>ㄝㄊ</rt></ruby>, <ruby>[[諂 (char)|諂]]<rt>ㄑㄝㄇ</rt></ruby>, <ruby>[[踏]]<rt>ㄊㄚㄆ</rt></ruby>, <ruby>[[誰 (char)|誰]]<rt>ㄙ⼶ㄧ</rt></ruby>, <ruby>[[踪]]<rt>ㄐㄛㄫ</rt></ruby>, <ruby>[[調]]<rt>ㄐㄨㄛ</rt></ruby>, <ruby>[[賭]]<rt>ㄉㄛ</rt></ruby>, <ruby>[[踝]]<rt>ㄏ⺢</rt></ruby>
 - 1-8-7: <ruby>[[鋳]]<rt>ㄐㄨ</rt></ruby>, <ruby>[[銹 (char)|銹]]<rt>ㄙ⼜</rt></ruby>, <ruby>[[鋤]]<rt>ㄐㄛ</rt></ruby>, <ruby>[[鋏 (char)|鋏]]<rt>ㄍㄝㄆ</rt></ruby>, <ruby>[[舗 (char)|舗]]<rt>ㄆㄛㄨ</rt></ruby>, <ruby>[[鋭]]<rt>⼶</rt></ruby>, <ruby>[[餓]]<rt>ㄚ</rt></ruby>
 - 1-9-6: <ruby>[[鞋 (char)|鞋]]<rt>ㄏ⼘ㄧ</rt></ruby>, <ruby>[[餃]]<rt>ㄍ⼄ㄨ</rt></ruby>, <ruby>[[鞍]]<rt>ㄚㄋ</rt></ruby>
 - 1-10-5: <ruby>[[駝]]<rt>ㄉㄚ</rt></ruby>, <ruby>[[駒]]<rt>ㄍㄨ</rt></ruby>, <ruby>[[駐]]<rt>ㄉㄨ</rt></ruby>, <ruby>[[皺]]<rt>ㄐㄨ</rt></ruby>

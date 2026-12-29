@@ -33,7 +33,7 @@ kwin: true
 tags:
   - character
 boundedness: 35
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 鉛.
 >For the word, see [鉛](../words/鉛.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic [[Radical 167|金]] ("metal") + phonetic 㕣 (no vault page) — names the element lead (Pb, atomic number 82); the word also doubles as this vault's periodic-table abbreviation for the element. 铅 is the standard simplified form.
+- 形声: semantic [[Radical 167|金]] ("metal") + phonetic 㕣 — names the element lead (Pb, atomic number 82); the word also doubles as this vault's periodic-table abbreviation for the element. 铅 is the standard simplified form. ([Wiktionary: 鉛](https://en.wiktionary.org/wiki/鉛); [Wiktionary: 铅](https://en.wiktionary.org/wiki/铅); Korean gloss [Daum hanja 鉛](https://dic.daum.net/search.do?dic=hanja&q=%E9%89%9B)).
 - [SKIP-1-8-5](../lookup/SKIP/SKIP-1/SKIP-1-8-5.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 3903rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 仙A三合|iuᴇn]] → [⼶ㄋ](../syllables/⼶ㄋ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 1](../lookup/HSK/Old%20HSK%201.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

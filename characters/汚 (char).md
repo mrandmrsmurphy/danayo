@@ -58,7 +58,7 @@ boundedness: 50
 ## Aliases
 
 ### 汙
-A variant form of 汚, "filthy". SKIP 1-3-3; 6 strokes. It ranks 1695 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+A variant form of 汚, "filthy". SKIP 1-3-3; 6 strokes. It ranks 1695 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 污
 A variant form of 汚, "dirt, filth". SKIP 1-3-3 (computed: EDRDG does not list it); 6 strokes. It ranks 2432 in the Classical Chinese lists, a higher number than the page's `mc_id`.

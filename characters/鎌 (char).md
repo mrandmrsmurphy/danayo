@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 40
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 鎌.
 >For the word, see [鎌](../words/鎌.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲: semantic [[Radical 167|金]] ("metal") + phonetic [[兼]] — a sickle. Variant *鐮* confirmed via Chinese Wiktionary.
+- 形聲: semantic [[Radical 167|金]] ("metal") + phonetic [[兼]] — a sickle. ([Wiktionary: 鎌](https://en.wiktionary.org/wiki/鎌); [Wiktionary: 鐮](https://en.wiktionary.org/wiki/鐮)).
 - [SKIP-1-8-10](../lookup/SKIP/SKIP-1/SKIP-1-8-10.md) ([Stroke 18](../lookup/Stroke/Stroke%2018.md))
 - Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 鹽A三|iᴇm]] → [ㄌㄝㄇ](../syllables/ㄌㄝㄇ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

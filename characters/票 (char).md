@@ -38,7 +38,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 票.
 >For the word, see [票](../words/票.md)
@@ -48,7 +48,7 @@ date-last-perfect: 2026-11-08
 ```
 
 ## Notes
-- 会意 of [[Radical 086|火]] ("fire") + 𢍱 ("to rise high," a pair of hands raising an object, later simplified to 覀) — sparks rising up; extended to a paper slip or note that flutters up, "ballot, ticket."
+- 会意 of [[Radical 086|火]] ("fire") + 𢍱 ("to rise high," a pair of hands raising an object, later simplified to 覀) — sparks rising up; extended to a paper slip or note that flutters up, "ballot, ticket." ([Wiktionary: 票](https://en.wiktionary.org/wiki/票); [Wiktionary: 嫖](https://en.wiktionary.org/wiki/嫖); [Wiktionary: 慓](https://en.wiktionary.org/wiki/慓); [Wiktionary: 鰾](https://en.wiktionary.org/wiki/鰾); [Wiktionary: 驃](https://en.wiktionary.org/wiki/驃)).
 - [SKIP-2-6-5](../lookup/SKIP/SKIP-2/SKIP-2-6-5.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 2161st most used character in Classical Chinese, the rank of its alias 驃 (票 (char) itself is not on the lists). Ancient [[Lookup/CC/initials/聲 滂|pʰ]] + [[Lookup/CC/finals/韻 宵B|ɣiᴇu]] → [ㄆ⼘ㄨ](../syllables/ㄆ⼘ㄨ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
@@ -56,16 +56,16 @@ date-last-perfect: 2026-11-08
 ## Aliases
 
 ### 嫖
-女 + 票, "to visit prostitutes" (also obsolete "nimble"); built on 票 as phonetic and kept as an alias of 票. SKIP 1-3-11; 14 strokes. Radical 038 女. It has no rank of its own in the Classical Chinese lists.
+女 + 票, "to visit prostitutes" (also obsolete "nimble"); built on 票 as phonetic. SKIP 1-3-11; 14 strokes. Radical 038 女. It has no rank of its own in the Classical Chinese lists.
 
 ### 慓
-忄 + 票, "fast, swift"; built on 票 as phonetic and kept as an alias of 票. SKIP 1-3-11; 14 strokes. Radical 061 心. It has no rank of its own in the Classical Chinese lists.
+忄 + 票, "fast, swift"; built on 票 as phonetic. SKIP 1-3-11; 14 strokes. Radical 061 心. It has no rank of its own in the Classical Chinese lists.
 
 ### 鰾
-魚 + 票, "swim bladder, fish glue"; built on 票 as phonetic and kept as an alias of 票. SKIP 1-11-11; 22 strokes. Radical 195 魚. It has no rank of its own in the Classical Chinese lists.
+魚 + 票, "swim bladder, fish glue"; built on 票 as phonetic. SKIP 1-11-11; 22 strokes. Radical 195 魚. It has no rank of its own in the Classical Chinese lists.
 
 ### 驃
-馬 + 票, "charger, valiant"; built on 票 as phonetic and kept as an alias of 票. SKIP 1-10-11; 21 strokes. Radical 187 馬. It ranks 2161 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+馬 + 票, "charger, valiant"; built on 票 as phonetic. SKIP 1-10-11; 21 strokes. Radical 187 馬. It ranks 2161 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[票]]<rt>ㄆ⼘ㄨ</rt></ruby> "ballot, ticket" (stand-in for 票)

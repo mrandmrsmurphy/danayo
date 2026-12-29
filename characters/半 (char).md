@@ -27,7 +27,7 @@ mc_id: 711
 graphemic_classification: "会意"
 stand_in: "半"
 注音: "ㄅㄚㄋ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -38,7 +38,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 会意 of [[八]] ("to divide") and [[牛]] ("cow, ox") — to cut a cow into two halves.
+- 会意 of [[八]] ("to divide") and [[牛]] ("cow, ox") — to cut a cow into two halves. ([Wiktionary: 半](https://en.wiktionary.org/wiki/半)).
 - [SKIP-4-5-3](../lookup/SKIP/SKIP-4/SKIP-4-5-3.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 711th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 幫|p]] + [[Lookup/CC/finals/韻 桓|uɑn]] → [ㄅㄚㄋ](../syllables/ㄅㄚㄋ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

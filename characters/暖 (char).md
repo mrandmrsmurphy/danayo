@@ -32,7 +32,7 @@ stand_in: "暖"
 aliases:
   - 煖
 注音: "ㄋㄚㄋ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声: semantic [[Radical 072|日]] ("sun; day") + phonetic [[爰]] — the warmth of the sun.
+- 形声: semantic [[Radical 072|日]] ("sun; day") + phonetic [[爰]] — the warmth of the sun. ([Wiktionary: 暖](https://en.wiktionary.org/wiki/暖); [Wiktionary: 煖](https://en.wiktionary.org/wiki/煖)).
 - [SKIP-1-4-9](../lookup/SKIP/SKIP-1/SKIP-1-4-9.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 2629th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 泥|n]] + [[Lookup/CC/finals/韻 桓|uɑn]] → [ㄋㄚㄋ](../syllables/ㄋㄚㄋ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

@@ -32,7 +32,7 @@ stand_in: "陽"
 aliases:
   - 阳
 注音: "⼘ㄫ"
-date-last-perfect: 2026-11-05
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*laŋ): semantic [[Radical 170|阜]] ("mound, hill") + phonetic [[昜]] (OC \*laŋ, "sunlight streaming forth") — the sunny side of a hill; "sun, sunshine, yang."
+- 形声 (OC \*laŋ): semantic [[Radical 170|阜]] ("mound, hill") + phonetic [[昜]] (OC \*laŋ, "sunlight streaming forth") — the sunny side of a hill; "sun, sunshine, yang." ([Wiktionary: 陽](https://en.wiktionary.org/wiki/陽); [Wiktionary: 阳](https://en.wiktionary.org/wiki/阳)).
 - [SKIP-1-3-9](../lookup/SKIP/SKIP-1/SKIP-1-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 66th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 陽開|ɨɐŋ]] → [⼘ㄫ](../syllables/⼘ㄫ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

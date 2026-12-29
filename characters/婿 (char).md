@@ -37,7 +37,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 婿.
 >For the word, see [婿](../words/婿.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲 (OC \*sŋeːs): semantic [[女 (char)|女]] ("woman") + phonetic [[胥]] (OC \*sŋa/\*sŋaʔ, a close match) — a son-in-law; a husband.
+- 形聲 (OC \*sŋeːs): semantic [[女 (char)|女]] ("woman") + phonetic [[胥]] (OC \*sŋa/\*sŋaʔ, a close match) — a son-in-law; a husband. ([Wiktionary: 婿](https://en.wiktionary.org/wiki/婿); [Wiktionary: 壻](https://en.wiktionary.org/wiki/壻); [Wiktionary: 聟](https://en.wiktionary.org/wiki/聟); Korean gloss [Daum hanja 婿](https://dic.daum.net/search.do?dic=hanja&q=%E5%A9%BF)).
 - [SKIP-1-3-9](../lookup/SKIP/SKIP-1/SKIP-1-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 2566th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 齊開|ei]] → [ㄙㄝㄧ](../syllables/ㄙㄝㄧ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Missing](../lookup/Korean/Korean%20Missing.md)

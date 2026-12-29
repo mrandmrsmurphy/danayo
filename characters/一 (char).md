@@ -28,7 +28,7 @@ danayo_id: 1
 mc_id: 28
 graphemic_classification: 指事
 stand_in: 一
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 注音: ㄧㄊ
 kwin: true
 tags:
@@ -43,7 +43,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 指事](../lookup/List%20of%20指事.md): a single horizontal stroke marking the number "one" — the simplest possible ideographic mark, with nothing pictorial to depict since a numeral is an abstraction. This character is also the first Kangxi radical, [[Radical 001|一]].
+- [List of 指事](../lookup/List%20of%20指事.md): a single horizontal stroke marking the number "one" — the simplest possible ideographic mark, with nothing pictorial to depict since a numeral is an abstraction. This character is also the first Kangxi radical, [[Radical 001|一]]. ([Wiktionary: 一](https://en.wiktionary.org/wiki/一)).
 - [SKIP-4-1-4](../lookup/SKIP/SKIP-4/SKIP-4-1-4.md) ([Stroke 01](../lookup/Stroke/Stroke%2001.md))
 - 28th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 質三|iɪt]] → [ㄧㄊ](../syllables/ㄧㄊ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

@@ -30,7 +30,7 @@ mc_id: 525
 graphemic_classification: "象形"
 stand_in: "走"
 注音: "ㄙㄛㄨ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 100
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a running person with swinging arms, above [[止]] ("foot") — a figure in mid-stride.
+- [List of 象形](../lookup/List%20of%20象形.md): a running person with swinging arms, above [[止]] ("foot") — a figure in mid-stride. ([Wiktionary: 走](https://en.wiktionary.org/wiki/走)).
 - [SKIP-2-3-4](../lookup/SKIP/SKIP-2/SKIP-2-3-4.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 525th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 精|t͡s]] + [[Lookup/CC/finals/韻 侯|əu]] → [ㄙㄛㄨ](../syllables/ㄙㄛㄨ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

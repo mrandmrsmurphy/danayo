@@ -31,7 +31,7 @@ mc_id: 718
 graphemic_classification: 冎
 stand_in: 骨
 注音: ㄍㄛㄊ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 20
 ```
 
 ## Notes
-- 形声 (OC \*kuːd): semantic [[Radical 130|肉]] ("flesh, meat") + phonetic 冎 (OC \*kroːlʔ, "bone" — no character page of its own in this vault, though it also backs the phonetic component of [[咼]] and [[拐]]) — 冎 was originally the pictograph for "bone" itself; 肉 was added later to disambiguate it.
+- 形声 (OC \*kuːd): semantic [[Radical 130|肉]] ("flesh, meat") + phonetic 冎 (OC \*kroːlʔ, "bone", though it also backs the phonetic component of [[咼]] and [[拐]]) — 冎 was originally the pictograph for "bone" itself; 肉 was added later to disambiguate it. ([Wiktionary: 骨](https://en.wiktionary.org/wiki/骨)).
 - [SKIP-2-6-4](../lookup/SKIP/SKIP-2/SKIP-2-6-4.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 718th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 沒|uət]] → [ㄍㄛㄊ](../syllables/ㄍㄛㄊ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

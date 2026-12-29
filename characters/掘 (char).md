@@ -39,7 +39,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 掘.
 >For the word, see [掘](../words/掘.md)
@@ -49,7 +49,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*ɡlud, \*ɡlod): semantic [[手 (char)|手]] ("hand") + phonetic [[屈 (char)|屈]] (OC \*klud, \*kʰlud) — "to dig, excavate."
+- 形声 (OC \*ɡlud, \*ɡlod): semantic [[手 (char)|手]] ("hand") + phonetic [[屈 (char)|屈]] (OC \*klud, \*kʰlud) — "to dig, excavate." ([Wiktionary: 掘](https://en.wiktionary.org/wiki/掘); Vietnamese [hvdic](https://hvdic.thivien.net/whv/掘); Korean gloss [Daum hanja 掘](https://dic.daum.net/search.do?dic=hanja&q=%E6%8E%98)).
 - [SKIP-1-3-8](../lookup/SKIP/SKIP-1/SKIP-1-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 2150th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 群|g]] + [[Lookup/CC/finals/韻 物|ɨut]] → [ㄍㄨㄊ](../syllables/ㄍㄨㄊ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

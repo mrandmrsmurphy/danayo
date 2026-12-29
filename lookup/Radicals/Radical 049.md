@@ -1,7 +1,7 @@
 ---
 size: 7
 radical: 己
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 tags: [lookup]
 
 ---

@@ -32,7 +32,7 @@ aliases:
   - 盃
   - 桮
 注音: ㄅㄛㄧ
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC *plɯː): semantic [[Radical 075|木]] ("wood") + phonetic [[不 (char)|不]] (OC *pɯ, *pɯʔ, *pɯ') — a wooden drinking vessel, "cup." According to a variant analysis, the phonetic component is instead 否, which also had the ancient meaning "to block," perhaps referring to liquid held in a glass.
+- 形声 (OC *plɯː): semantic [[Radical 075|木]] ("wood") + phonetic [[不 (char)|不]] (OC *pɯ, *pɯʔ, *pɯ') — a wooden drinking vessel, "cup." According to a variant analysis, the phonetic component is instead 否, which also had the ancient meaning "to block," perhaps referring to liquid held in a glass. ([Wiktionary: 杯](https://en.wiktionary.org/wiki/杯); [Wiktionary: 盃](https://en.wiktionary.org/wiki/盃); [Wiktionary: 桮](https://en.wiktionary.org/wiki/桮)).
 - [SKIP-1-4-4](../lookup/SKIP/SKIP-1/SKIP-1-4-4.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 2827th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 幫|p]] + [[Lookup/CC/finals/韻 灰|uʌi]] → [ㄅㄛㄧ](../syllables/ㄅㄛㄧ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

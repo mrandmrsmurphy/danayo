@@ -32,7 +32,7 @@ mc_id: 444
 graphemic_classification: "会意"
 stand_in: "直"
 注音: "ㄐㄧㄊ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 会意 of 十, [[Radical 109|目]] ("eye"), and ∟ — an eye sighting along a straight line: "straight; erect."
+- 会意 of 十, [[Radical 109|目]] ("eye"), and ∟ — an eye sighting along a straight line: "straight; erect." ([Wiktionary: 直](https://en.wiktionary.org/wiki/直)).
 - Corrected a data-entry bug: `羅馬字`/`諺文`/`kwin` were stored as jig/직/true, but every other character sharing this syllable (質, 疾, 嫉, 膣, 蛭) independently uses jid/짇, matching `syllables/ㄐㄧㄊ.md` — corrected to jid/짇/false. The old, wrong 직 happened to coincide with this character's own real Korean reading (also 직), which is likely how the error went unnoticed.
 - [SKIP-3-1-7](../lookup/SKIP/SKIP-3/SKIP-3-1-7.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 444th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 澄|ɖ]] + [[Lookup/CC/finals/韻 職開|ɨk]] → [ㄐㄧㄊ](../syllables/ㄐㄧㄊ.md)

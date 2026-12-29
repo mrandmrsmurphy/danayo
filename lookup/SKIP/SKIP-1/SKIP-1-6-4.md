@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 stroke_count: 10
 size: 30
 skip_number: 1-6-4

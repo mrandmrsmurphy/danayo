@@ -35,7 +35,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 膿.
 >For the word, see [膿](../words/膿.md)
@@ -45,10 +45,10 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC *nuːŋ): semantic [[Radical 130|肉]] ("flesh") + phonetic [[農]] — pus.
-- [SKIP-1-4-13](Lookup/SKIP/SKIP-1/SKIP-1-4-13.md) ([Stroke 17](Lookup/Stroke/Stroke%2017.md))
+- 形声 (OC *nuːŋ): semantic [[Radical 130|肉]] ("flesh") + phonetic [[農]] — pus. ([Wiktionary: 膿](https://en.wiktionary.org/wiki/膿); [Wiktionary: 脓](https://en.wiktionary.org/wiki/脓)).
+- [SKIP-1-4-13](../lookup/SKIP/SKIP-1/SKIP-1-4-13.md) ([Stroke 17](../lookup/Stroke/Stroke%2017.md))
 - 2736th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 泥|n]] + [[Lookup/CC/finals/韻 冬|uoŋ]] → [ㄋㄛㄫ](../syllables/ㄋㄛㄫ.md)
-- [Grade Advanced](Lookup/Grade%20Advanced.md), [HSK No](Lookup/HSK/HSK%20No.md), [Hyōgai](Lookup/Japanese/Hyōgai.md), [Korean Name ㄴ](Lookup/Korean/Korean%20Name%20ㄴ.md)
+- [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㄴ](../lookup/Korean/Korean%20Name%20ㄴ.md)
 
 ## Aliases
 

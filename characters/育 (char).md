@@ -31,7 +31,7 @@ graphemic_classification: 肉
 stand_in: 育
 aliases:
 注音: ⼜ㄎ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (exact Middle Chinese rime match, ɨuk both): semantic 𠫓 ("inverted child," depicting childbirth) + phonetic [[肉 (char)|肉]] — to raise, to nurture.
+- 形声 (exact Middle Chinese rime match, ɨuk both): semantic 𠫓 ("inverted child," depicting childbirth) + phonetic [[肉 (char)|肉]] — to raise, to nurture. ([Wiktionary: 育](https://en.wiktionary.org/wiki/育)).
 - [SKIP-2-2-6](../lookup/SKIP/SKIP-2/SKIP-2-2-6.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 1270th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 屋三|ɨuk]] → [⼜ㄎ](../syllables/⼜ㄎ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

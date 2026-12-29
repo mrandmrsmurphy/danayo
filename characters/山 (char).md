@@ -30,7 +30,7 @@ mc_id: 117
 graphemic_classification: "象形"
 stand_in: "山"
 注音: "ㄙㄚㄋ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 75
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): three mountain peaks. In the Oracle Bone Script, they were represented by triangles rather than vertical strokes. Compare 丘 (qiū), particularly earlier forms.
+- [List of 象形](../lookup/List%20of%20象形.md): three mountain peaks. In the Oracle Bone Script, they were represented by triangles rather than vertical strokes. Compare 丘 (qiū), particularly earlier forms. ([Wiktionary: 山](https://en.wiktionary.org/wiki/山)).
 - [SKIP-3-2-1](../lookup/SKIP/SKIP-3/SKIP-3-2-1.md) ([Stroke 03](../lookup/Stroke/Stroke%2003.md))
 - 117th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 生|ʃ]] + [[Lookup/CC/finals/韻 山開|ɣɛn]] → [ㄙㄚㄋ](../syllables/ㄙㄚㄋ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md) (1), [Korean MS](../lookup/Korean/Korean%20MS.md)

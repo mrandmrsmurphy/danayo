@@ -31,7 +31,7 @@ stand_in: "球"
 aliases:
   - 毬
 注音: "ㄍ⼜"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC *ɡu): semantic [[Radical 096|玉]] ("jade") + phonetic [[求]] (OC *ɡu, an exact reading match) — originally fine jade or a jade percussion instrument; a sphere, ball.
+- 形声 (OC *ɡu): semantic [[Radical 096|玉]] ("jade") + phonetic [[求]] (OC *ɡu, an exact reading match) — originally fine jade or a jade percussion instrument; a sphere, ball. ([Wiktionary: 球](https://en.wiktionary.org/wiki/球); [Wiktionary: 毬](https://en.wiktionary.org/wiki/毬)).
 - [SKIP-1-4-7](../lookup/SKIP/SKIP-1/SKIP-1-4-7.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 2648th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 群|g]] + [[Lookup/CC/finals/韻 尤|ɨu]] → [ㄍ⼜](../syllables/ㄍ⼜.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

@@ -31,7 +31,7 @@ stand_in: 春
 aliases:
   - 萅
 注音: ㄑㄨㄋ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*tʰun): semantic [[Radical 140|艸]] ("grass") + [[Radical 072|日]] ("sun") + phonetic [[屯 (char)|屯]] (OC \*dun, "swollen sprout") — grass growing under the sun; springtime.
+- 形声 (OC \*tʰun): semantic [[Radical 140|艸]] ("grass") + [[Radical 072|日]] ("sun") + phonetic [[屯 (char)|屯]] (OC \*dun, "swollen sprout") — grass growing under the sun; springtime. ([Wiktionary: 春](https://en.wiktionary.org/wiki/春); [Wiktionary: 萅](https://en.wiktionary.org/wiki/萅)).
 - [SKIP-2-5-4](../lookup/SKIP/SKIP-2/SKIP-2-5-4.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 211th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 昌|t͡ɕʰ]] + [[Lookup/CC/finals/韻 諄|iuɪn]] → [ㄑㄨㄋ](../syllables/ㄑㄨㄋ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

@@ -31,7 +31,7 @@ mc_id: 1207
 graphemic_classification: "会意"
 stand_in: "最"
 注音: "ㄐ⼔"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,8 @@ boundedness: 80
 ```
 
 ## Notes
-- 会意 (OC \*zloːds) of 冃 ("cap; cover") and [[取]] ("to take") — the Shuowen glosses it as "to violate and seize" (犯而取也); the superlative sense is a later extension.
+- 会意 (OC \*zloːds) of 冃 ("cap; cover") and [[取]] ("to take") — the Shuowen glosses it as "to violate and seize" (犯而取也); the superlative sense is a later extension. ([Wiktionary: 最](https://en.wiktionary.org/wiki/最)).
+- Wiktionary analyses the character as phono-semantic, with 宀 giving the meaning and 取 the sound.
 - [SKIP-2-4-8](../lookup/SKIP/SKIP-2/SKIP-2-4-8.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 1207th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 精|t͡s]] + [[Lookup/CC/finals/韻 泰合|uɑi]] → [ㄐ⼔](../syllables/ㄐ⼔.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

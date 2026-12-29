@@ -33,7 +33,7 @@ aliases:
   - 鱆
   - 鮹
 注音: "ㄐㄚㄫ"
-date-last-perfect: 2026-11-05
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 会意 of [[辛]] ("chisel") and [[玉 (char)|玉]] ("jade", now written as 日) — incising a pattern into jade; "mark, seal," later "chapter, section."
+- 会意 of [[辛]] ("chisel") and [[玉 (char)|玉]] ("jade", now written as 日) — incising a pattern into jade; "mark, seal," later "chapter, section." ([Wiktionary: 章](https://en.wiktionary.org/wiki/章); [Wiktionary: 嶂](https://en.wiktionary.org/wiki/嶂); [Wiktionary: 鱆](https://en.wiktionary.org/wiki/鱆); [Wiktionary: 鮹](https://en.wiktionary.org/wiki/鮹)).
 - [SKIP-2-2-9](../lookup/SKIP/SKIP-2/SKIP-2-2-9.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 365th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 章|t͡ɕ]] + [[Lookup/CC/finals/韻 陽開|ɨɐŋ]] → [ㄐㄚㄫ](../syllables/ㄐㄚㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

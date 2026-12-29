@@ -34,7 +34,7 @@ mc_id: 39
 graphemic_classification: "指事"
 stand_in: "言"
 注音: "ㄝㄋ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 80
 ```
 
 ## Notes
-- [List of 指事](../lookup/List%20of%20指事.md): from [[口]] and ▽ (possibly the original form of 弋, marking location); later forms show 口 with 辛 or 䇂, possibly mixed with 舌. The precise indicated concept is debated, but the character has meant "speech, word, to say" since its earliest attestations.
+- [List of 指事](../lookup/List%20of%20指事.md): from [[口]] and ▽ (possibly the original form of 弋, marking location); later forms show 口 with 辛 or 䇂, possibly mixed with 舌. The precise indicated concept is debated, but the character has meant "speech, word, to say" since its earliest attestations. ([Wiktionary: 言](https://en.wiktionary.org/wiki/言)).
 - [SKIP-2-1-6](../lookup/SKIP/SKIP-2/SKIP-2-1-6.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 39th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 元開|ɨɐn]] → [ㄝㄋ](../syllables/ㄝㄋ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

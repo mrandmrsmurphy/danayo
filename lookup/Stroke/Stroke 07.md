@@ -1,6 +1,6 @@
 ---
 stroke_count: 7
-date-last-perfect: 2026-11-03
+date-last-perfect: 2026-12-26
 size: 235
 tags:
   - lookup
@@ -169,7 +169,6 @@ tags:
 - 沧 --> 蒼
 - 芜 --> 蕪
 - 吪 --> 訛
-- 吶 --> 訥
 - 诊 --> 診
 - 诈 --> 詐
 - 诅 --> 詛
@@ -205,13 +204,14 @@ tags:
 - 闰 --> 閏
 - 鸠 --> 鳩
 - 兑 --> 兌
+- 丽 --> 麗
 
 ### Forbidden
 - 亪 - 口訣: Korean 구결 for '란/난/역'
 - 乲 - 口訣: Korean 구결 for '잘'
 - 㐘 - 국자: Korean-coined hanja for '쌀' (rice)
 - 扭 - 官话: Used only in Chinese (Mandarin)
-- 吶 - 混乱: Used for sound, but we'd never agree.  Use 叫 for the meaning and 那 for the sound.
+- ¡吶! - 違法字
 - ¡你! - 違法字
 - 找 - 中国制造: HSK/1, but mainly Chinese.  Please use 捜 or 探 or 尋 instead.
 - 吵 - 中国制造: "to argue" Use 弁論.  HSK/2

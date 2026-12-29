@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 弔.
 >For the word, see [弔](../words/弔.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 會意: oracle-bone depiction of a person with a corded arrow wound around the body — an ideogram of 約 ("to bind, tie"); extended to "to condole, mourn."
+- 會意: oracle-bone depiction of a person with a corded arrow wound around the body — an ideogram of 約 ("to bind, tie"); extended to "to condole, mourn." ([Wiktionary: 弔](https://en.wiktionary.org/wiki/弔); [Wiktionary: 吊](https://en.wiktionary.org/wiki/吊); Korean gloss [Daum hanja 弔](https://dic.daum.net/search.do?dic=hanja&q=%E5%BC%94)).
 - [SKIP-4-4-1](../lookup/SKIP/SKIP-4/SKIP-4-4-1.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 1571st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 端|t]] + [[Lookup/CC/finals/韻 錫開|ek]] → [ㄐㄝㄎ](../syllables/ㄐㄝㄎ.md)
 - [Grade 5](../lookup/Grade%205.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md) (not present in the Old HSK lists)

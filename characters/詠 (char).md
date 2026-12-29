@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 詠.
 >For the word, see [詠](../words/詠.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲 (OC \*ɢʷraŋʔ): semantic [[Radical 149|言]] ("speech") + phonetic [[永]] ("long") — "to make long in speech"; "to recite; to chant."
+- 形聲 (OC \*ɢʷraŋʔ): semantic [[Radical 149|言]] ("speech") + phonetic [[永]] ("long") — "to make long in speech"; "to recite; to chant." ([Wiktionary: 詠](https://en.wiktionary.org/wiki/詠); [Wiktionary: 咏](https://en.wiktionary.org/wiki/咏); Korean gloss [Daum hanja 詠](https://dic.daum.net/search.do?dic=hanja&q=%E8%A9%A0)).
 - [SKIP-1-7-5](../lookup/SKIP/SKIP-1/SKIP-1-7-5.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 2714th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 云]] (null initial) + [[Lookup/CC/finals/韻 庚三合|ɣwiæŋ]] → [ㄨㄧㄫ](../syllables/ㄨㄧㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
@@ -54,7 +54,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 咏
-口 + 永, "to recite"; the Chinese form of 詠 and kept as an alias. SKIP 1-3-5 (computed: EDRDG does not list it); 8 strokes. Radical 030 口. It has no rank of its own in the Classical Chinese lists.
+口 + 永, "to recite"; the Chinese form of 詠. SKIP 1-3-5 (computed: EDRDG does not list it); 8 strokes. Radical 030 口. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[詠]]<rt>ㄨㄧㄫ</rt></ruby> "recite; chant" (stand-in for 詠)

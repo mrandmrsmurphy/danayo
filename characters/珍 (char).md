@@ -32,7 +32,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 珍.
 >For the word, see [珍](../words/珍.md)
@@ -42,7 +42,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声: semantic [[Radical 096|玉]] ("jade") + phonetic [[㐱]] (zhěn) — "rare, precious" (a rare treasure, as jade).
+- 形声: semantic [[Radical 096|玉]] ("jade") + phonetic [[㐱]] (zhěn) — "rare, precious" (a rare treasure, as jade). ([Wiktionary: 珍](https://en.wiktionary.org/wiki/珍); Vietnamese [hvdic](https://hvdic.thivien.net/whv/珍)).
 - [SKIP-1-4-5](../lookup/SKIP/SKIP-1/SKIP-1-4-5.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 1543rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 知|ʈ]] + [[Lookup/CC/finals/韻 眞B開|ɣiɪn]] → [ㄑㄧㄋ](../syllables/ㄑㄧㄋ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

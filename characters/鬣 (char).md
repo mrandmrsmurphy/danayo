@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 鬣.
 >For the word, see [鬣](../words/鬣.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (Zhengzhang OC \*rab): semantic [[Radical 190|髟]] ("hair") + phonetic 巤 (this page's alias).
+- 形声 (Zhengzhang OC \*rab): semantic [[Radical 190|髟]] ("hair") + phonetic 巤 (this page's alias). ([Wiktionary: 鬣](https://en.wiktionary.org/wiki/鬣); [Wiktionary: 巤](https://en.wiktionary.org/wiki/巤); Korean gloss [Daum hanja 鬣](https://dic.daum.net/search.do?dic=hanja&q=%E9%AC%A3)).
 - [SKIP-2-10-15](../lookup/SKIP/SKIP-2/SKIP-2-10-15.md) ([Stroke 25](../lookup/Stroke/Stroke%2025.md))
 - 3632nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 葉三|iᴇp]] → [ㄌㄛㄆ](../syllables/ㄌㄛㄆ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㄹ](Lookup/Korean/Korean%20Name%20ㄹ.md)
@@ -52,7 +52,7 @@ date-last-perfect: 2026-10-20
 ## Aliases
 
 ### 巤
-巛 over 龱 and a pair of 𠄌 forms, "mane, bristles" (Wiktionary: an alternative form of 鬣), and the phonetic of 鬣, 獵, 蠟 and 臘. It has the same derived Dan'a'yo sound as 鬣, ㄌㄛㄆ (MC `l` + `iᴇp`), and the same meaning, so it is an alias of 鬣, which is the hub for the characters built on it (see Derived Characters). SKIP 2-3-12; 15 strokes. Radical 047 巛. It has no rank of its own in the Classical Chinese lists.
+巛 over 龱 and a pair of 𠄌 forms, "mane, bristles" (Wiktionary: an alternative form of 鬣), and the phonetic of 鬣, 獵, 蠟 and 臘. SKIP 2-3-12; 15 strokes. Radical 047 巛. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[鬣]]<rt>ㄌㄛㄆ</rt></ruby> "mane, whiskers"

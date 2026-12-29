@@ -32,7 +32,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 勺.
 >For the word, see [勺](../words/勺.md)
@@ -42,7 +42,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 指事: wine (丶) in a ladle (勹) — "spoon, ladle," extended to a small classical unit of volume (ten 勺 make one 合).
+- 指事: wine (丶) in a ladle (勹) — "spoon, ladle," extended to a small classical unit of volume (ten 勺 make one 合). ([Wiktionary: 勺](https://en.wiktionary.org/wiki/勺); Korean gloss [Daum hanja 勺](https://dic.daum.net/search.do?dic=hanja&q=%E5%8B%BA)).
 - [SKIP-3-2-1](../lookup/SKIP/SKIP-3/SKIP-3-2-1.md) ([Stroke 03](../lookup/Stroke/Stroke%2003.md))
 - 2644th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 章|t͡ɕ]] + [[Lookup/CC/finals/韻 藥開|ɨɐk]] → [ㄐ⺢ㄎ](../syllables/ㄐ⺢ㄎ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)

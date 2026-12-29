@@ -36,7 +36,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 唉.
 >For the word, see [唉](../words/唉.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声: semantic [[口 (char)|口]] ("mouth") + phonetic [[矣 (char)|矣]] — "alas" (ancient interjection). 唉 is a separate character from its phonetic [[矣 (char)|矣]] ("indeed"), with a different meaning and reading, and is not an alias of it.
+- 形声: semantic [[口 (char)|口]] ("mouth") + phonetic [[矣 (char)|矣]] — "alas" (ancient interjection). ([Wiktionary: 唉](https://en.wiktionary.org/wiki/唉); [Wiktionary: 欸](https://en.wiktionary.org/wiki/欸); Korean gloss [Daum hanja 唉](https://dic.daum.net/search.do?dic=hanja&q=%E5%94%89)).
 - [SKIP-1-3-7](../lookup/SKIP/SKIP-1/SKIP-1-3-7.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 7655th most used character in Classical Chinese (trusted long-tail). Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 咍|ʌi]] → [ㄚㄧ](../syllables/ㄚㄧ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [Old HSK 5](../lookup/HSK/Old%20HSK%205.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

@@ -33,7 +33,7 @@ stand_in: 刊
 aliases:
   - 栞
 注音: ㄎㄚㄋ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 形声 (OC *kʰaːn): semantic [[Radical 018|刀]] ("knife") + phonetic [[干]] (OC *kaːn) — originally "to cut, to carve, to amend (a text)"; now "to publish."
+- 形声 (OC *kʰaːn): semantic [[Radical 018|刀]] ("knife") + phonetic [[干]] (OC *kaːn) — originally "to cut, to carve, to amend (a text)"; now "to publish." ([Wiktionary: 刊](https://en.wiktionary.org/wiki/刊); [Wiktionary: 栞](https://en.wiktionary.org/wiki/栞); Korean gloss [Daum hanja 刊](https://dic.daum.net/search.do?dic=hanja&q=%E5%88%8A)).
 - [SKIP-1-3-2](../lookup/SKIP/SKIP-1/SKIP-1-3-2.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 3391st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 寒|ɑn]] → [ㄎㄚㄋ](../syllables/ㄎㄚㄋ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
@@ -55,7 +55,7 @@ boundedness: 100
 ## Aliases
 
 ### 栞
-木 over 幵, a Japanese character read しおり ("bookmark", "guide") that Wiktionary also glosses "publication, periodical"; kept as an alias of 刊. SKIP 2-6-4; 10 strokes. Radical 075 木. It has no rank of its own in the Classical Chinese lists.
+木 over 幵, a Japanese character read しおり ("bookmark", "guide") that Wiktionary also glosses "publication, periodical". SKIP 2-6-4; 10 strokes. Radical 075 木. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[刊]]<rt>ㄎㄚㄋ</rt></ruby> "publication; periodical" (stand-in for 刊)

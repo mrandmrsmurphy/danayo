@@ -2,7 +2,8 @@
 mandarin: "rǒng"
 cantonese: jung2
 korean: "용"
-korean_native: "한가로울"
+korean_native:
+  - 쓸데없을
 japanese:
   - JOU
 japanese_native: むだ
@@ -34,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 冗.
 >For the word, see [冗](../words/冗.md)
@@ -44,7 +45,8 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 會意 of [[Radical 014|冖]] ("a covering, roof") and 儿 ("person," no character page in this vault) — a person idling indoors, at leisure with nothing to do; "superfluous; excessive." Not a script variant of [[冘]] — the two are unrelated in meaning, reading, and origin, but easily confused visually since they differ by only a single stroke.
+- 會意 of [[Radical 014|冖]] ("a covering, roof") and 儿 ("person," no character page in this vault) — a person idling indoors, at leisure with nothing to do; "superfluous; excessive." Not a script variant of [[冘]] — the two are unrelated in meaning, reading, and origin, but easily confused visually since they differ by only a single stroke. ([Wiktionary: 冗](https://en.wiktionary.org/wiki/冗); [Wiktionary: 宂](https://en.wiktionary.org/wiki/宂); Korean gloss [Daum hanja 冗](https://dic.daum.net/search.do?dic=hanja&q=%E5%86%97)).
+- Wiktionary analyses the character as a compound of meanings, 宀 + 儿.
 - [SKIP-2-2-2](../lookup/SKIP/SKIP-2/SKIP-2-2-2.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 3707th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 日|ȵ]] + [[Lookup/CC/finals/韻 鍾|ɨoŋ]] → [ㄋ⼄ㄫ](../syllables/ㄋ⼄ㄫ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Missing](../lookup/Korean/Korean%20Missing.md)

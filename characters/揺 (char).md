@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 揺.
 >For the word, see [揺](../words/揺.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic [[Radical 064|手]] ("hand") + phonetic [[䍃]] (via 謠's own phonetic series, no vault page for 謠 itself) — OC \*lews, \*lew — "to shake, swing."
+- 形声: semantic [[Radical 064|手]] ("hand") + phonetic [[䍃]] (via 謠's own phonetic series, no vault page for 謠 itself) — OC \*lews, \*lew — "to shake, swing." ([Wiktionary: 揺](https://en.wiktionary.org/wiki/揺); [Wiktionary: 搖](https://en.wiktionary.org/wiki/搖); [Wiktionary: 摇](https://en.wiktionary.org/wiki/摇); Korean gloss [Daum hanja 揺](https://dic.daum.net/search.do?dic=hanja&q=%E6%8F%BA)).
 - [SKIP-1-3-9](../lookup/SKIP/SKIP-1/SKIP-1-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 1443rd most used character in Classical Chinese (ranked under the traditional form 搖). Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 宵A|iᴇu]] → [⼄ㄨ](../syllables/⼄ㄨ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
@@ -53,7 +53,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 搖
-Traditional form of 揺, "to shake". SKIP 1-3-10; 13 strokes. It ranks 1443 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form of 揺, "to shake". SKIP 1-3-10; 13 strokes. It ranks 1443 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 摇
 The Chinese simplified form of 搖. SKIP 1-3-10; 13 strokes. It has no rank of its own in the Classical Chinese lists.

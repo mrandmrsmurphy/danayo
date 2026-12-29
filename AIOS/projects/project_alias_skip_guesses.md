@@ -36,7 +36,6 @@ The user confirmed every row up to 2026-11-08 (spot-checked and eyeballed; no of
 | 括 | 𠯑 | 2-4-3 | computed from its parts |
 | 漕 | 𤅍 | 1-3-20 | computed from its parts |
 | 莽 | 茻 | 2-6-6 | computed from its parts |
-| 夢 (char) | 㒱 | 2-2-3 | computed from its parts |
 | 覇 | 䨣 | 2-8-9 | computed from its parts |
 | 覇 | 䩗 | 1-9-4 | computed from its parts |
 | 覇 | 䩻 | 1-9-10 | computed from its parts |
@@ -782,7 +781,6 @@ The user confirmed every row up to 2026-11-08 (spot-checked and eyeballed; no of
 | 訟 (char) | 讼 | 1-2-4 | computed from its parts |
 | 訣 | 诀 | 1-2-4 | computed from its parts |
 | 訥 (char) | 讷 | 1-2-4 | computed from its parts |
-| 訥 (char) | 吶 | 1-3-4 | computed from its parts |
 | 診 | 诊 | 1-2-5 | computed from its parts |
 | 詐 | 诈 | 1-2-5 | computed from its parts |
 | 詛 | 诅 | 1-2-5 | computed from its parts |
@@ -1054,7 +1052,7 @@ The user confirmed every row up to 2026-11-08 (spot-checked and eyeballed; no of
 | 鶴 (char) | 鹤 | 1-10-5 | computed from its parts |
 | 鸚 | 鹦 | 1-11-5 | computed from its parts |
 | 鹵 | 卤 | 4-4-3 | computed from its parts |
-| 麗 | 丽 | 2-1-7 | computed from its parts |
+| 麗 | 丽 | 2-1-6 | computed from its parts |
 | 麟 | 麐 | 2-11-7 | computed from its parts |
 | 黒 (char) | 黑 | 2-7-4 | computed from its parts |
 | 鼈 (char) | 鳖 | 2-11-8 | computed from its parts |
@@ -1070,7 +1068,7 @@ The user confirmed every row up to 2026-11-08 (spot-checked and eyeballed; no of
 | 𧦅 | 赞 | 2-6-10 | computed from its parts |
 | 𧦅 | 讴 | 1-2-4 | computed from its parts |
 | 側 | 侧 | 1-2-6 | computed from its parts |
-| 務 | 务 | 2-3-3 | computed from its parts |
+| 務 | 务 | 2-3-2 | computed from its parts |
 | 塵 | 尘 | 2-3-3 | computed from its parts |
 | 増 | 增 | 1-3-12 | computed from its parts |
 | 婁 | 褛 | 1-5-9 | computed from its parts |

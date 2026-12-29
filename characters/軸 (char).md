@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 軸.
 >For the word, see [軸](../words/軸.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声/會意 (OC \*l'ɯwɢ): semantic [[車 (char)|車]] ("cart") + phonetic [[由 (char)|由]] (OC \*lɯw, "to pass through") — the axle that passes through a cartwheel.
+- 形声/會意 (OC \*l'ɯwɢ): semantic [[車 (char)|車]] ("cart") + phonetic [[由 (char)|由]] (OC \*lɯw, "to pass through") — the axle that passes through a cartwheel. ([Wiktionary: 軸](https://en.wiktionary.org/wiki/軸); [Wiktionary: 轴](https://en.wiktionary.org/wiki/轴); Korean gloss [Daum hanja 軸](https://dic.daum.net/search.do?dic=hanja&q=%E8%BB%B8)).
 - [SKIP-1-7-5](../lookup/SKIP/SKIP-1/SKIP-1-7-5.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 2288th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 澄|ɖ]] + [[Lookup/CC/finals/韻 屋三|ɨuk]] → [ㄉㄨㄎ](../syllables/ㄉㄨㄎ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)

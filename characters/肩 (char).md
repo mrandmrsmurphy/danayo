@@ -32,7 +32,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 肩.
 >For the word, see [肩](../words/肩.md)
@@ -42,7 +42,8 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 會意 of 戶 ("a shape representing a shoulder," no character page in this vault) and [[Radical 130|月]] ("flesh; meat," the 肉-radical form) — "shoulder."
+- 會意 of 戶 ("a shape representing a shoulder," no character page in this vault) and [[Radical 130|月]] ("flesh; meat," the 肉-radical form) — "shoulder." ([Wiktionary: 肩](https://en.wiktionary.org/wiki/肩)).
+- Wiktionary classes the character as a pictogram.
 - [SKIP-2-1-7](../lookup/SKIP/SKIP-2/SKIP-2-1-7.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 1684th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 先開|en]] → [ㄍㄝㄋ](../syllables/ㄍㄝㄋ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

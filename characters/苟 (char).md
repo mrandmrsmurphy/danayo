@@ -32,7 +32,7 @@ graphemic_classification: "句"
 stand_in: "苟"
 aliases:
 注音: "ㄍㄛㄨ"
-date-last-perfect: 2026-11-06
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 40
 ```
 
 ## Notes
-- 形声 (OC \*koːʔ): semantic [艸](../lookup/Radicals/Radical%20140.md) ("grass") + phonetic [[句 (char)|句]] (OC \*koː) — originally a kind of grass; the "if only, provided that" sense is a later loan.
+- 形声 (OC \*koːʔ): semantic [艸](../lookup/Radicals/Radical%20140.md) ("grass") + phonetic [[句 (char)|句]] (OC \*koː) — originally a kind of grass; the "if only, provided that" sense is a later loan. ([Wiktionary: 苟](https://en.wiktionary.org/wiki/苟)).
 - [SKIP-2-6-5](../lookup/SKIP/SKIP-2/SKIP-2-6-5.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 898th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 侯|əu]] → [ㄍㄛㄨ](../syllables/ㄍㄛㄨ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 6](../lookup/HSK/Old%20HSK%206.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

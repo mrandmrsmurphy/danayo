@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 弊.
 >For the word, see [弊](../words/弊.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声/會意: semantic 廾 ("both hands"; no vault page) + phonetic [[蔽|敝]] (OC \*beds, "destroy, tatters") — "to ruin with both hands"; extended to "evil, wrong, malpractice."
+- 形声/會意: semantic 廾 ("both hands") + phonetic [[蔽|敝]] (OC \*beds, "destroy, tatters") — "to ruin with both hands"; extended to "evil, wrong, malpractice." ([Wiktionary: 弊](https://en.wiktionary.org/wiki/弊); Vietnamese [hvdic](https://hvdic.thivien.net/whv/弊); Korean gloss [Daum hanja 弊](https://dic.daum.net/search.do?dic=hanja&q=%E5%BC%8A)).
 - [SKIP-2-12-3](../lookup/SKIP/SKIP-2/SKIP-2-12-3.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 1351st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 並|b]] + [[Lookup/CC/finals/韻 齊開|ei]] → [ㄆㄝㄧ](../syllables/ㄆㄝㄧ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

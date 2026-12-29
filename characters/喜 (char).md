@@ -38,7 +38,7 @@ aliases:
   - 禧
   - 僖
 注音: ㄏㄧ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 tags:
   - character
 kwin: false
@@ -52,7 +52,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 会意 of [[壴 (char)|壴]] ("drum") and [[Radical 030|口]] ("mouth") — drumming and singing: joy.
+- 会意 of [[壴 (char)|壴]] ("drum") and [[Radical 030|口]] ("mouth") — drumming and singing: joy. ([Wiktionary: 喜](https://en.wiktionary.org/wiki/喜); [Wiktionary: 禧](https://en.wiktionary.org/wiki/禧); [Wiktionary: 僖](https://en.wiktionary.org/wiki/僖); Korean gloss [Daum hanja 喜](https://dic.daum.net/search.do?dic=hanja&q=%E5%96%9C)).
 - [SKIP-2-3-9](../lookup/SKIP/SKIP-2/SKIP-2-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 506th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 之|ɨ]] → [ㄏㄧ](../syllables/ㄏㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -60,10 +60,10 @@ boundedness: 90
 ## Aliases
 
 ### 禧
-示 + 喜, "favourable luck, good fortune, blessings"; a separate character built on 喜, kept as an alias for search. SKIP 1-5-12; 16 strokes. Radical 113 示. It has no rank of its own in the Classical Chinese lists.
+示 + 喜, "favourable luck, good fortune, blessings"; a separate character built on 喜. SKIP 1-5-12; 16 strokes. Radical 113 示. It has no rank of its own in the Classical Chinese lists.
 
 ### 僖
-亻 + 喜, "joy, gladness" and a surname; a separate character built on 喜, kept as an alias for search. SKIP 1-2-12; 14 strokes. Radical 009 人. It ranks 1770 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+亻 + 喜, "joy, gladness" and a surname; a separate character built on 喜. SKIP 1-2-12; 14 strokes. Radical 009 人. It ranks 1770 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ## Words
 - <ruby>[[喜]]<rt>ㄏㄧ</rt></ruby> "like; love; enjoy" (stand-in for 喜)

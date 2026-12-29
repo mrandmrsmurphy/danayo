@@ -34,7 +34,7 @@ stand_in: 全
 aliases:
   - 㒰
 注音: ㄐ⼔ㄋ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-26
 kwin: false
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 会意 of [[Radical 011|入]] ("enter") and 王 (a form of [[王 (char)|王]], "jade," without its dot) — jade brought whole and unblemished, extended to mean "whole, complete." In shinjitai the top strokes are sometimes read as 人 rather than 入, though the traditional analysis treats it as 入.
+- 会意 of [[Radical 011|入]] ("enter") and 王 (a form of [[王 (char)|王]], "jade," without its dot) — jade brought whole and unblemished, extended to mean "whole, complete" ([Wiktionary: 全](https://en.wiktionary.org/wiki/全); Vietnamese [hvdic](https://hvdic.thivien.net/whv/全)). In shinjitai the top strokes are sometimes read as 人 rather than 入, though the traditional analysis treats it as 入.
 - [SKIP-2-2-4](../lookup/SKIP/SKIP-2/SKIP-2-2-4.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 872nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 從|d͡z]] + [[Lookup/CC/finals/韻 仙A三合|iuᴇn]] → [ㄐ⼔ㄋ](../syllables/ㄐ⼔ㄋ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -55,7 +55,7 @@ boundedness: 90
 ## Aliases
 
 ### 㒰
-Alternative form of 全 (Wiktionary), written 入 over 工. SKIP 2-2-3 (computed: EDRDG does not list it); 5 strokes. It has no rank of its own in the Classical Chinese lists.
+Alternative form of 全 ([Wiktionary: 㒰](https://en.wiktionary.org/wiki/㒰)), written 入 over 工. SKIP 2-2-3 (computed: EDRDG does not list it); 5 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[全]]<rt>ㄐ⼔ㄋ</rt></ruby> "whole" (stand-in for 全)

@@ -33,7 +33,7 @@ kwin: true
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-26
 ---
 >[!tip] This is a page about the character 腕.
 >For the word, see [腕](../words/腕.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*qoːns): semantic [[肉 (char)|肉]] ("flesh") + phonetic [[宛]] — "arm, wrist."
+- 形声 (OC \*qoːns): semantic [[肉 (char)|肉]] ("flesh") + phonetic [[宛]] — "arm, wrist." ([Wiktionary: 腕](https://en.wiktionary.org/wiki/腕); Vietnamese [hvdic](https://hvdic.thivien.net/whv/腕); Korean gloss [Daum hanja 腕](https://dic.daum.net/search.do?dic=hanja&q=%E8%85%95)).
 - [SKIP-1-4-8](../lookup/SKIP/SKIP-1/SKIP-1-4-8.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 3622nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 桓|uɑn]] → [⺢ㄋ](../syllables/⺢ㄋ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

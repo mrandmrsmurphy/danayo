@@ -15,7 +15,7 @@ stroke_count: 6
 radical: 毋
 skip_number: 2-2-4
 grade_level: "1"
-pos: 連接詞
+pos: 修飾語
 english:
   - each
 羅馬字: moi
@@ -30,7 +30,7 @@ stand_in: 毎
 aliases:
   - 每
 注音: ㄇㄛㄧ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - adverbial
@@ -45,7 +45,7 @@ boundedness: 50
 ```
 
 ## Notes
-- 形声 (OC *mɯːʔ), possibly also 会意: semantic [[屮]] ("sprout") + phonetic [[母]] (OC *mɯʔ) — 毎 is the shinjitai-simplified form of 每.
+- 形声 (OC *mɯːʔ), possibly also 会意: semantic [[屮]] ("sprout") + phonetic [[母]] (OC *mɯʔ) — 毎 is the shinjitai-simplified form of 每. ([Wiktionary: 毎](https://en.wiktionary.org/wiki/毎); [Wiktionary: 每](https://en.wiktionary.org/wiki/每)).
 - [SKIP-2-2-4](../lookup/SKIP/SKIP-2/SKIP-2-2-4.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 1025th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 灰|uʌi]] → [ㄇㄛㄧ](../syllables/ㄇㄛㄧ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -53,7 +53,7 @@ boundedness: 50
 ## Aliases
 
 ### 每
-Traditional form (kyūjitai) of 毎, "every". SKIP 2-2-5 (computed: EDRDG does not list it); 7 strokes. It ranks 1025 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form (kyūjitai) of 毎, "every". SKIP 2-2-5 (computed: EDRDG does not list it); 7 strokes. It ranks 1025 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[毎週]]<rt>ㄇㄛㄧㄐㄨㄛ</rt></ruby> "every week, weekly"

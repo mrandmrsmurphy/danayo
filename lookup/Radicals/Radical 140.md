@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 size: 121
 radical: 艸
 tags:
@@ -112,6 +112,7 @@ tags:
 - ¡萙! - 違法字
 
 ### +6 Strokes
+60. <ruby>[茨](../../characters/茨.md)<rt>ㄐㄧㄜ</rt></ruby> - thorn
 31. <ruby>[茄](../../characters/茄.md)<rt>ㄍㄚ</rt></ruby> - eggplant
 32. <ruby>[茫](../../characters/茫.md)<rt>ㄇㄚㄫ</rt></ruby> - vast
 33. <ruby>[茶](../../characters/茶%20(char).md)<rt>ㄑㄚ</rt></ruby> - tea
@@ -132,6 +133,7 @@ tags:
 - 葶 --> 𡈼
 
 ### +7 Strokes
+72. <ruby>[莫](../../characters/莫%20(char).md)<rt>ㄇㄚㄎ</rt></ruby> - not exist
 41. <ruby>[芻](../../characters/芻.md)<rt>ㄑㄨ</rt></ruby> - hay
 42. <ruby>[荷](../../characters/荷.md)<rt>ㄏㄚ</rt></ruby> - luggage
 43. <ruby>[荻](../../characters/荻.md)<rt>ㄉㄧㄎ</rt></ruby> - Miscanthus sacchariflorus
@@ -170,7 +172,6 @@ tags:
 - 蔞 --> 婁
 
 ### +9 Strokes
-60. <ruby>[茨](../../characters/茨.md)<rt>ㄐㄧㄜ</rt></ruby> - thorn
 61. <ruby>[萩](../../characters/萩.md)<rt>ㄑㄨ</rt></ruby> - bush clover
 62. <ruby>[萬](../../characters/萬.md)<rt>ㄇㄛㄋ</rt></ruby> - myriad
 63. <ruby>[萱](../../characters/萱.md)<rt>ㄏ⼔ㄋ</rt></ruby> - daylily
@@ -187,7 +188,6 @@ tags:
 - 蔥 --> 葱
 
 ### +10 Strokes
-72. <ruby>[莫](../../characters/莫%20(char).md)<rt>ㄇㄚㄎ</rt></ruby> - not exist
 73. <ruby>[葦](../../characters/葦.md)<rt>ㄏㄨㄧ</rt></ruby> - reed
 74. <ruby>[蒋](../../characters/蒋.md)<rt>ㄐㄚㄫ</rt></ruby> - wild Manchurian rice
 75. <ruby>[蒐](../../characters/蒐.md)<rt>ㄙ⼜ㄛ</rt></ruby> - collect

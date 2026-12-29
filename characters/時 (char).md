@@ -34,7 +34,7 @@ aliases:
   - 时
   - 蒔
 注音: ㄙㄧ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -48,7 +48,7 @@ boundedness: 90
 
 ## Notes
 
-- 形声 (OC \*djɯ): semantic [[Radical 072|日]] ("sun; day") + phonetic [[寺]] (OC \*ljɯs) — the passing of days marks time.
+- 形声 (OC \*djɯ): semantic [[Radical 072|日]] ("sun; day") + phonetic [[寺]] (OC \*ljɯs) — the passing of days marks time. ([Wiktionary: 時](https://en.wiktionary.org/wiki/時); [Wiktionary: 时](https://en.wiktionary.org/wiki/时); [Wiktionary: 蒔](https://en.wiktionary.org/wiki/蒔)).
 - [SKIP-1-4-6](../lookup/SKIP/SKIP-1/SKIP-1-4-6.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 65th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 船|ʑ]] + [[Lookup/CC/finals/韻 之|ɨ]] → [ㄙㄧ](../syllables/ㄙㄧ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -59,7 +59,7 @@ boundedness: 90
 The Chinese simplified form of 時. SKIP 1-4-3 (computed: EDRDG does not list it); 7 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ### 蒔
-艹 + 時, "to transplant"; built on 時 and kept as an alias. SKIP 2-3-10; 14 strokes. Radical 140 艸. It has no rank of its own in the Classical Chinese lists.
+艹 + 時, "to transplant"; built on 時. SKIP 2-3-10; 14 strokes. Radical 140 艸. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[時]]<rt>ㄙㄧ</rt></ruby> "time" (stand-in for 時)

@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 柬.
 >For the word, see [柬](../words/柬.md)
@@ -43,10 +43,10 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 会意 (Zhengzhang OC \*kreːnʔ): [[束 (char)|束]] ("tie") + [[八 (char)|八]] ("division, individually") — to pick or select from a tied bundle; the sense later written as 揀/拣.
+- 会意 (Zhengzhang OC \*kreːnʔ): [[束 (char)|束]] ("tie") + [[八 (char)|八]] ("division, individually") — to pick or select from a tied bundle; the sense later written as 揀/拣. ([Wiktionary: 柬](https://en.wiktionary.org/wiki/柬); Korean gloss [Daum hanja 柬](https://dic.daum.net/search.do?dic=hanja&q=%E6%9F%AC)).
 - [SKIP-4-9-3](../lookup/SKIP/SKIP-4/SKIP-4-9-3.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 5112th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 山開|ɣɛn]] → [ㄍ⼘ㄋ](../syllables/ㄍ⼘ㄋ.md)
-- [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㄱ](Lookup/Korean/Korean%20Name%20ㄱ.md)
+- [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)
 
 ## Words
 - <ruby>[[柬]]<rt>ㄍ⼘ㄋ</rt></ruby> "letter, invitation"

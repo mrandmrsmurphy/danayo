@@ -30,7 +30,7 @@ mc_id: 92
 graphemic_classification: 象形
 stand_in: 立
 注音: ㄌㄧㄆ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 90
 ```
 
 ## Notes
-- Pictogram ([List of 象形](../lookup/List%20of%20象形.md)) – a person standing on the ground; compare 大 and 文. This character is also a contracted form of 辛 on top of 妾 and 童. Unrelated to 音.
+- Pictogram ([List of 象形](../lookup/List%20of%20象形.md)) – a person standing on the ground; compare 大 and 文. This character is also a contracted form of 辛 on top of 妾 and 童. Unrelated to 音. ([Wiktionary: 立](https://en.wiktionary.org/wiki/立)).
 - [SKIP-2-2-3](../lookup/SKIP/SKIP-2/SKIP-2-2-3.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 92nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 緝A三|iɪp]] → [ㄌㄧㄆ](../syllables/ㄌㄧㄆ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

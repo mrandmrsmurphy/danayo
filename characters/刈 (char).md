@@ -29,7 +29,7 @@ graphemic_classification: 乂
 stand_in: 刈
 注音: ⼘ㄧ
 kwin: false
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 65
@@ -43,7 +43,7 @@ boundedness: 65
 ```
 
 ## Notes
-- 形声 (OC \*ŋads): semantic [[Radical 018|刀]] ("knife") + phonetic [[乂]] (OC \*ŋads, "to mow") — the phonetic component originally depicted a sickle, carrying both sound and meaning; "to mow, cut, reap."
+- 形声 (OC \*ŋads): semantic [[Radical 018|刀]] ("knife") + phonetic [[乂]] (OC \*ŋads, "to mow") — the phonetic component originally depicted a sickle, carrying both sound and meaning; "to mow, cut, reap." ([Wiktionary: 刈](https://en.wiktionary.org/wiki/刈)).
 - [SKIP-1-2-2](../lookup/SKIP/SKIP-1/SKIP-1-2-2.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 3233rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 廢開|ɨɐi]] → [⼘ㄧ](../syllables/⼘ㄧ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

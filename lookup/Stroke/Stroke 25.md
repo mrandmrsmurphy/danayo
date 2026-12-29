@@ -1,7 +1,7 @@
 ---
 size: 4
 stroke_count: 25
-date-last-perfect: 2026-11-04
+date-last-perfect: 2026-12-26
 tags: [lookup]
 ---
 > [[Stroke]]
@@ -15,7 +15,6 @@ tags: [lookup]
 
 ### Aliases
 - 觀 --> 観
-- 鱶 --> 養
 - 廳 --> 庁
 - 灣 --> 湾
 - 躥 --> 竄

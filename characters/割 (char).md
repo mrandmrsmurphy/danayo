@@ -35,7 +35,7 @@ mc_id: 1166
 graphemic_classification: 害
 stand_in: 割
 注音: ㄍㄚㄊ
-date-last-perfect: 2026-10-26
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 75
 [[nav/char_info]]
 ```
 ## Notes
-- 形声 (OC \*kaːd): phonetic [害](../characters/害.md) (OC \*ɡaːds) + semantic [[Radical 018|刂]].
+- 形声 (OC \*kaːd): phonetic [害](../characters/害.md) (OC \*ɡaːds) + semantic [[Radical 018|刂]]. ([Wiktionary: 割](https://en.wiktionary.org/wiki/割); Korean gloss [Daum hanja 割](https://dic.daum.net/search.do?dic=hanja&q=%E5%89%B2)).
 - [SKIP-1-10-2](../lookup/SKIP/SKIP-1/SKIP-1-10-2.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 1166th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 曷|ɑt]] → [ㄍㄚㄊ](../syllables/ㄍㄚㄊ.md)
 - [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Grade 4](../lookup/Grade%204.md)

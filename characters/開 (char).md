@@ -32,7 +32,7 @@ aliases:
   - 开
   - 𫔭
 注音: ㄎㄚㄧ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,8 @@ boundedness: 70
 ```
 
 ## Notes
-- 会意 (OC \*kʰɯːl) of [[Radical 169|門]] ("door") + 开 (a fusion, since the Small Seal script, of 一 "latch/pole" and 廾 "a pair of hands"; the conservative variant 𨵑 still keeps these two components distinct) — a pair of hands opening a latched door.
+- 会意 (OC \*kʰɯːl) of [[Radical 169|門]] ("door") + 开 (a fusion, since the Small Seal script, of 一 "latch/pole" and 廾 "a pair of hands"; the conservative variant 𨵑 still keeps these two components distinct) — a pair of hands opening a latched door. ([Wiktionary: 開](https://en.wiktionary.org/wiki/開); [Wiktionary: 开](https://en.wiktionary.org/wiki/开); [Wiktionary: 𫔭](https://en.wiktionary.org/wiki/𫔭)).
+- Wiktionary analyses the character as a compound of meanings, 門 + 一 + 廾.
 - [SKIP-3-8-4](../lookup/SKIP/SKIP-3/SKIP-3-8-4.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 679th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 咍|ʌi]] → [ㄎㄚㄧ](../syllables/ㄎㄚㄧ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

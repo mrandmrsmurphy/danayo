@@ -34,7 +34,7 @@ aliases:
   - 𠱭
   - 𠱰
 注音: ㄍㄨㄋ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -48,7 +48,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC *klun): semantic [[Radical 030|口]] ("mouth," to issue commands) + phonetic [[尹]] (OC *ɢʷlinʔ, "to govern," a hand holding a scepter of authority) — one who governs by command; "ruler, you (respectful)."
+- 形声 (OC *klun): semantic [[Radical 030|口]] ("mouth," to issue commands) + phonetic [[尹]] (OC *ɢʷlinʔ, "to govern," a hand holding a scepter of authority) — one who governs by command; "ruler, you (respectful)." ([Wiktionary: 君](https://en.wiktionary.org/wiki/君); [Wiktionary: 𠺞](https://en.wiktionary.org/wiki/𠺞); [Wiktionary: 𠁈](https://en.wiktionary.org/wiki/𠁈); [Wiktionary: 𠱩](https://en.wiktionary.org/wiki/𠱩); [Wiktionary: 𠱭](https://en.wiktionary.org/wiki/𠱭); [Wiktionary: 𠱰](https://en.wiktionary.org/wiki/𠱰)).
 - [SKIP-3-4-3](../lookup/SKIP/SKIP-3/SKIP-3-4-3.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 26th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 文|ɨun]] → [ㄍㄨㄋ](../syllables/ㄍㄨㄋ.md)
 - [Grade 1](../lookup/Grade%201.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

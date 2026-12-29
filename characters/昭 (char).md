@@ -28,7 +28,7 @@ danayo_id: 6322
 mc_id: 393
 graphemic_classification: 召
 stand_in: 昭
-date-last-perfect: 2026-10-23
+date-last-perfect: 2026-12-27
 注音: ㄐㄛㄨ
 kwin: false
 tags:
@@ -43,7 +43,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC *tjew): semantic [[Radical 072|日]] ("sun") + phonetic [[召]] (OC *dews, *djews) — light associated with brightness, "shine, bright."
+- 形声 (OC *tjew): semantic [[Radical 072|日]] ("sun") + phonetic [[召]] (OC *dews, *djews) — light associated with brightness, "shine, bright." ([Wiktionary: 昭](https://en.wiktionary.org/wiki/昭); Korean gloss [Daum hanja 昭](https://dic.daum.net/search.do?dic=hanja&q=%E6%98%AD)).
 - [SKIP-1-4-5](../lookup/SKIP/SKIP-1/SKIP-1-4-5.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 393rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 章|t͡ɕ]] + [[Lookup/CC/finals/韻 宵A|iᴇu]] → [ㄐㄛㄨ](../syllables/ㄐㄛㄨ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

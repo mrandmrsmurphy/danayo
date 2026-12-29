@@ -40,7 +40,7 @@ graphemic_classification: 奇
 stand_in: 寄
 注音: ㄍㄨㄧ
 kwin: false
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 50
@@ -53,7 +53,7 @@ boundedness: 50
 ```
 
 ## Notes
-- 形声: semantic [[Radical 040|宀]] ("house") + phonetic [[奇]] — living away from home.
+- 形声: semantic [[Radical 040|宀]] ("house") + phonetic [[奇]] — living away from home. ([Wiktionary: 寄](https://en.wiktionary.org/wiki/寄); Vietnamese [hvdic](https://hvdic.thivien.net/whv/寄)).
 - [SKIP-2-3-8](../lookup/SKIP/SKIP-2/SKIP-2-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 1673rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 支B三開|ɣiᴇ]] → [ㄍㄨㄧ](../syllables/ㄍㄨㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

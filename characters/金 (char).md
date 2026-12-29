@@ -1,7 +1,7 @@
 ---
 mandarin: jīn
 cantonese: gam1
-korean: 김
+korean: "금"
 korean_native: 쇠
 japanese:
   - KIN
@@ -33,7 +33,7 @@ stand_in: 金
 date-last-perfect: 2026-11-09
 tags:
   - character
-kwin: true
+kwin: false
 boundedness: 90
 ---
 >[!tip] This is about the character.

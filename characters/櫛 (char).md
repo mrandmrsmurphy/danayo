@@ -33,7 +33,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 櫛.
 >For the word, see [櫛](../words/櫛.md)
@@ -43,10 +43,10 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (Zhengzhang OC \*ʔsriɡ): semantic [[木 (char)|木]] ("wood") + phonetic [[節 (char)|節]] (OC \*ʔsiːɡ).
+- 形声 (Zhengzhang OC \*ʔsriɡ): semantic [[木 (char)|木]] ("wood") + phonetic [[節 (char)|節]] (OC \*ʔsiːɡ). ([Wiktionary: 櫛](https://en.wiktionary.org/wiki/櫛); [Wiktionary: 栉](https://en.wiktionary.org/wiki/栉); Korean gloss [Daum hanja 櫛](https://dic.daum.net/search.do?dic=hanja&q=%E6%AB%9B)).
 - [SKIP-1-4-13](../lookup/SKIP/SKIP-1/SKIP-1-4-13.md) ([Stroke 17](../lookup/Stroke/Stroke%2017.md))
 - 3240th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 莊|t͡ʃ]] + [[Lookup/CC/finals/韻 櫛|ɪt]] → [ㄐㄜㄊ](../syllables/ㄐㄜㄊ.md)
-- [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅈ](Lookup/Korean/Korean%20Name%20ㅈ.md)
+- [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)
 
 ## Aliases
 

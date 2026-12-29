@@ -31,7 +31,7 @@ graphemic_classification: 丰
 stand_in: "封"
 注音: "ㄈㄛㄫ"
 kwin: false
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 90
@@ -44,7 +44,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*poŋ): abbreviated phonetic 丰 ("tree seedling") + semantic [[Radical 032|土]] ("earth") + semantic [[Radical 041|寸]] ("hand") — mounding earth to plant a tree as a boundary marker. Compare 邦.
+- 形声 (OC \*poŋ): abbreviated phonetic 丰 ("tree seedling") + semantic [[Radical 032|土]] ("earth") + semantic [[Radical 041|寸]] ("hand") — mounding earth to plant a tree as a boundary marker. Compare 邦. ([Wiktionary: 封](https://en.wiktionary.org/wiki/封)).
 - [SKIP-1-6-3](../lookup/SKIP/SKIP-1/SKIP-1-6-3.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 175th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 非|f]] + [[Lookup/CC/finals/韻 鍾|ɨoŋ]] → [ㄈㄛㄫ](../syllables/ㄈㄛㄫ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 1](../lookup/HSK/Old%20HSK%201.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

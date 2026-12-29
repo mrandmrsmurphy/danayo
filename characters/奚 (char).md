@@ -32,7 +32,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 奚.
 >For the word, see [奚](../words/奚.md)
@@ -42,7 +42,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 會意 (OC \*ɡeː): a hand (爪) grabbing a person (大) by their braids (幺) — originally "servant, slave" (obsolete sense); the graph was borrowed 假借 for its sound to write the interrogative "where, what, how, why," the sense used here. 奚 also serves as the phonetic component in two derived characters: [[鶏 (char)|鶏]] ("chicken") and [[渓]] ("mountain stream").
+- 會意 (OC \*ɡeː): a hand (爪) grabbing a person (大) by their braids (幺) — originally "servant, slave" (obsolete sense); the graph was borrowed 假借 for its sound to write the interrogative "where, what, how, why," the sense used here. 奚 also serves as the phonetic component in two derived characters: [[鶏 (char)|鶏]] ("chicken") and [[渓]] ("mountain stream"). ([Wiktionary: 奚](https://en.wiktionary.org/wiki/奚); Korean gloss [Daum hanja 奚](https://dic.daum.net/search.do?dic=hanja&q=%E5%A5%9A)).
 - [SKIP-2-4-6](../lookup/SKIP/SKIP-2/SKIP-2-4-6.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 954th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 齊開|ei]] → [ㄏㄝㄧ](../syllables/ㄏㄝㄧ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

@@ -30,7 +30,7 @@ stand_in: 川
 aliases:
   - 巛
 注音: ㄑ⺢ㄋ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 70
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): of flowing water – compare 水 (OC *qʰʷljilʔ), 巛, and 𡿧.
+- [List of 象形](../lookup/List%20of%20象形.md): of flowing water – compare 水 (OC *qʰʷljilʔ), 巛, and 𡿧. ([Wiktionary: 川](https://en.wiktionary.org/wiki/川); [Wiktionary: 巛](https://en.wiktionary.org/wiki/巛)).
 - Pronunciation changed to Mandarin's to use an available syllable.
 - Rivers were difficult to achieve consensus on. Koreans use [[江]] as the default word, though many places have 川 in the name. In Japan, everything is a 川. But in China, [[河]] is common. Vietnamese has a native word, but 江 is listed as the old spelling. This character was chosen because it is so easy, while 江 takes the Japanese meaning of cove/inlet.
 - [SKIP-1-1-2](../lookup/SKIP/SKIP-1/SKIP-1-1-2.md) ([Stroke 03](../lookup/Stroke/Stroke%2003.md))
@@ -54,7 +54,7 @@ boundedness: 70
 ## Aliases
 
 ### 巛
-The Kangxi radical 47, "river"; the original form of 川 and kept as an alias. SKIP 1-1-2; 3 strokes. It has no rank of its own in the Classical Chinese lists.
+The Kangxi radical 47, "river"; the original form of 川. SKIP 1-1-2; 3 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[川]]<rt>ㄑ⺢ㄋ</rt></ruby> "river" (stand-in for 川)

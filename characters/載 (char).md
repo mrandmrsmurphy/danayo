@@ -32,7 +32,7 @@ stand_in: "載"
 aliases:
   - 载
 注音: "ㄐㄚㄧ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 形声 (OC \*ʔslɯːʔ, \*ʔslɯːs, \*zlɯːs): semantic [[Radical 159|車]] ("chariot") + phonetic 𢦏 (permanently forbidden) — "to carry, to be loaded with" (physical transport) and "to record, to put down in writing" (to convey information), two senses unified by the core idea of "carrying."
+- 形声 (OC \*ʔslɯːʔ, \*ʔslɯːs, \*zlɯːs): semantic [[Radical 159|車]] ("chariot") + phonetic 𢦏 (permanently forbidden) — "to carry, to be loaded with" (physical transport) and "to record, to put down in writing" (to convey information), two senses unified by the core idea of "carrying." ([Wiktionary: 載](https://en.wiktionary.org/wiki/載); [Wiktionary: 载](https://en.wiktionary.org/wiki/载); Korean gloss [Daum hanja 載](https://dic.daum.net/search.do?dic=hanja&q=%E8%BC%89)).
 - [SKIP-3-6-7](../lookup/SKIP/SKIP-3/SKIP-3-6-7.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 623rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 精|t͡s]] + [[Lookup/CC/finals/韻 咍|ʌi]] → [ㄐㄚㄧ](../syllables/ㄐㄚㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

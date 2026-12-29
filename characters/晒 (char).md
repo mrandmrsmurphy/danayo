@@ -41,7 +41,7 @@ tags:
   - character
   - hapax
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 晒.
 >For the word, see [晒](../words/晒.md)
@@ -50,7 +50,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲: semantic [[Radical 072|日]] ("sun") + phonetic [[麗]] — to expose to sunlight, dry in the sun; to bleach. Traditional form *曬* and variants *㬠*/*䵘*/*𬓸* all confirmed via Chinese Wiktionary; excluded 嗮 (a forbidden Cantonese aspect-marker character, 方言) and 澌 ("to drain dry"), confirmed unrelated characters.
+- 形聲: semantic [[Radical 072|日]] ("sun") + phonetic [[麗]] — to expose to sunlight, dry in the sun; to bleach. Traditional form *曬* and variants *㬠*/*䵘*/*𬓸* all confirmed via Chinese Wiktionary; excluded 嗮 (a forbidden Cantonese aspect-marker character, 方言) and 澌 ("to drain dry"), confirmed unrelated characters. ([Wiktionary: 晒](https://en.wiktionary.org/wiki/晒); [Wiktionary: 曬](https://en.wiktionary.org/wiki/曬); [Wiktionary: 㬠](https://en.wiktionary.org/wiki/㬠); [Wiktionary: 䵘](https://en.wiktionary.org/wiki/䵘); Korean gloss [Daum hanja 晒](https://dic.daum.net/search.do?dic=hanja&q=%E6%99%92)).
 - [SKIP-1-4-6](../lookup/SKIP/SKIP-1/SKIP-1-4-6.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - Ancient [[Lookup/CC/initials/聲 生|ʃ]] + [[Lookup/CC/finals/韻 支B三開|ɣiᴇ]] → [ㄙ⼘ㄧ](../syllables/ㄙ⼘ㄧ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 5](../lookup/HSK/Old%20HSK%205.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅅ](../lookup/Korean/Korean%20Name%20ㅅ.md)
@@ -64,7 +64,7 @@ Traditional form of 晒, "to sun". SKIP 1-4-19; 23 strokes. It has no rank of it
 A non-classical form of 曬, "to expose to sunlight". SKIP 1-4-13 (computed: EDRDG does not list it); 17 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ### 䵘
-A rare character, "not sticking together"; kept as an alias of 晒. SKIP 2-12-9 (computed: EDRDG does not list it); 21 strokes. Radical 202 黍. It has no rank of its own in the Classical Chinese lists.
+A rare character, "not sticking together". SKIP 2-12-9 (computed: EDRDG does not list it); 21 strokes. Radical 202 黍. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - [晒](../words/晒.md) "expose, dry in the sun, bleach" — 晒 stands alone as a word in Dan'a'yo.

@@ -36,7 +36,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 趨.
 >For the word, see [趨](../words/趨.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (Zhengzhang OC \*sʰlo): semantic [[Radical 156|走]] ("run, walk") + phonetic [[芻]] (OC \*sʰro).
+- 形声 (Zhengzhang OC \*sʰlo): semantic [[Radical 156|走]] ("run, walk") + phonetic [[芻]] (OC \*sʰro). ([Wiktionary: 趨](https://en.wiktionary.org/wiki/趨); [Wiktionary: 趋](https://en.wiktionary.org/wiki/趋); Korean gloss [Daum hanja 趨](https://dic.daum.net/search.do?dic=hanja&q=%E8%B6%A8)).
 - [SKIP-3-10-7](../lookup/SKIP/SKIP-3/SKIP-3-10-7.md) ([Stroke 17](../lookup/Stroke/Stroke%2017.md))
 - 1085th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 清|t͡sʰ]] + [[Lookup/CC/finals/韻 虞|ɨo]] → [ㄑㄨ](../syllables/ㄑㄨ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅊ](Lookup/Korean/Korean%20Name%20ㅊ.md)

@@ -42,7 +42,7 @@ stand_in: "礼"
 aliases:
   - 禮
 注音: "ㄌㄝㄧ"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -56,7 +56,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC *riːʔ): semantic [[Radical 113|示]] ("altar") + phonetic [[豊]] (OC *riːʔ, an exact match) — performing rites at the altar; rites, courtesy, manners.
+- 形声 (OC *riːʔ): semantic [[Radical 113|示]] ("altar") + phonetic [[豊]] (OC *riːʔ, an exact match) — performing rites at the altar; rites, courtesy, manners. ([Wiktionary: 礼](https://en.wiktionary.org/wiki/礼); [Wiktionary: 禮](https://en.wiktionary.org/wiki/禮); Korean gloss [Daum hanja 礼](https://dic.daum.net/search.do?dic=hanja&q=%E7%A4%BC)).
 - [SKIP-1-4-1](../lookup/SKIP/SKIP-1/SKIP-1-4-1.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 115th most used character in Classical Chinese (rank belongs to the traditional form 禮). Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 齊開|ei]] → [ㄌㄝㄧ](../syllables/ㄌㄝㄧ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -64,7 +64,7 @@ boundedness: 90
 ## Aliases
 
 ### 禮
-Traditional form of 礼 (kyūjitai), "ritual, courtesy". SKIP 1-5-13; 18 strokes. It ranks 115 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form of 礼 (kyūjitai), "ritual, courtesy". SKIP 1-5-13; 18 strokes. It ranks 115 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[礼]]<rt>ㄌㄝㄧ</rt></ruby> "manners" (stand-in for 礼)

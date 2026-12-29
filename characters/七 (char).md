@@ -32,7 +32,7 @@ aliases:
   - 柒
   - 桼
 注音: ㄑㄧㄊ
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 75
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a vertical stroke ([[Radical 002|丨]]) and a horizontal stroke ([[Radical 001|一]]) bisecting each other. This was the original character for "to cut" (now written [[切 (char)|切]], OC \*sn̥ʰiːds, \*sn̥ʰiːd), later borrowed for the numeral "seven" by phonetic loan; the "cut" sense was eventually disambiguated onto 切 (七 + 刀) once 七 became fully occupied by the numeral. For anti-forgery purposes on financial documents, 柒 (an alias of this character, see frontmatter) is used in place of 七.
+- [List of 象形](../lookup/List%20of%20象形.md): a vertical stroke ([[Radical 002|丨]]) and a horizontal stroke ([[Radical 001|一]]) bisecting each other. This was the original character for "to cut" (now written [[切 (char)|切]], OC \*sn̥ʰiːds, \*sn̥ʰiːd), later borrowed for the numeral "seven" by phonetic loan; the "cut" sense was eventually disambiguated onto 切 (七 + 刀) once 七 became fully occupied by the numeral. For anti-forgery purposes on financial documents, 柒 (an alias of this character, see frontmatter) is used in place of 七. ([Wiktionary: 七](https://en.wiktionary.org/wiki/七); [Wiktionary: 柒](https://en.wiktionary.org/wiki/柒); [Wiktionary: 桼](https://en.wiktionary.org/wiki/桼)).
 - [SKIP-4-2-2](../lookup/SKIP/SKIP-4/SKIP-4-2-2.md) ([Stroke 02](../lookup/Stroke/Stroke%2002.md))
 - 127th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 清|t͡sʰ]] + [[Lookup/CC/finals/韻 質三|iɪt]] → [ㄑㄧㄊ](../syllables/ㄑㄧㄊ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -53,10 +53,10 @@ boundedness: 75
 ## Aliases
 
 ### 柒
-"Seven" in the formal (大寫) numerals, and an alternative form of 漆; kept as an alias of 七 on the same derived sound. SKIP 2-5-4; 9 strokes. Radical 075 木. It has no rank of its own in the Classical Chinese lists.
+"Seven" in the formal (大寫) numerals, and an alternative form of 漆. SKIP 2-5-4; 9 strokes. Radical 075 木. It has no rank of its own in the Classical Chinese lists.
 
 ### 桼
-Variant form of 漆, "lacquer", kept as an alias of 七 by the shared phonetic. SKIP 2-4-7; 11 strokes. Radical 075 木. It has no rank of its own in the Classical Chinese lists.
+Variant form of 漆, "lacquer". SKIP 2-4-7; 11 strokes. Radical 075 木. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[七]]<rt>ㄑㄧㄊ</rt></ruby> "seven"

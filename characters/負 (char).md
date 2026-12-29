@@ -32,7 +32,7 @@ stand_in: "負"
 aliases:
   - 负
 注音: "ㄅ⼜"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 会意 of [[人 (char)|人]] ("person") + [[貝]] ("cowrie shell, valuables") — a person carrying something of value on their back; to carry, bear a burden, owe.
+- 会意 of [[人 (char)|人]] ("person") + [[貝]] ("cowrie shell, valuables") — a person carrying something of value on their back; to carry, bear a burden, owe. ([Wiktionary: 負](https://en.wiktionary.org/wiki/負); [Wiktionary: 负](https://en.wiktionary.org/wiki/负)).
 - [SKIP-2-2-7](../lookup/SKIP/SKIP-2/SKIP-2-2-7.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 754th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 奉|v]] + [[Lookup/CC/finals/韻 尤|ɨu]] → [ㄅ⼜](../syllables/ㄅ⼜.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

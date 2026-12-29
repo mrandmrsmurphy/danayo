@@ -1,6 +1,6 @@
 ---
 size: 6
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 radical: 冂
 tags: [lookup]
 

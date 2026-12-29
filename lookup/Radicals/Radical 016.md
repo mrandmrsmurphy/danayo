@@ -1,7 +1,7 @@
 ---
 size: 4
 radical: 几
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 tags: [lookup]
 
 ---

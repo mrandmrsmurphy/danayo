@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 筒.
 >For the word, see [筒](../words/筒.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲 (OC \*doːŋ/\*doːŋs): semantic [[竹 (char)|竹]] ("bamboo") + phonetic [[同]] (an exact match) — a section of thick bamboo; a hollow tube, a pipe; by extension, a barrel, can, or tin.
+- 形聲 (OC \*doːŋ/\*doːŋs): semantic [[竹 (char)|竹]] ("bamboo") + phonetic [[同]] (an exact match) — a section of thick bamboo; a hollow tube, a pipe; by extension, a barrel, can, or tin. ([Wiktionary: 筒](https://en.wiktionary.org/wiki/筒); [Wiktionary: 筩](https://en.wiktionary.org/wiki/筩); Korean gloss [Daum hanja 筒](https://dic.daum.net/search.do?dic=hanja&q=%E7%AD%92)).
 - [SKIP-2-6-6](../lookup/SKIP/SKIP-2/SKIP-2-6-6.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 6459th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 東一|uŋ]] → [ㄉㄛㄫ](../syllables/ㄉㄛㄫ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅌ](../lookup/Korean/Korean%20Name%20ㅌ.md)

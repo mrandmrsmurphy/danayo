@@ -39,7 +39,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 而.
 >For the word, see [而](../words/而.md)
@@ -49,7 +49,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a beard; original form of 耏/髵. In Classical Chinese this character meant "and," but could also mean "your" or "can" — those senses are not retained.
+- [List of 象形](../lookup/List%20of%20象形.md): a beard; original form of 耏/髵. In Classical Chinese this character meant "and," but could also mean "your" or "can" — those senses are not retained. ([Wiktionary: 而](https://en.wiktionary.org/wiki/而)).
 - [SKIP-2-2-4](../lookup/SKIP/SKIP-2/SKIP-2-2-4.md) ([Stroke 6](../lookup/Stroke/Stroke%2006.md))
 - 5th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 日|ȵ]] + [[Lookup/CC/finals/韻 之|ɨ]] → [ㄋㄧ](../syllables/ㄋㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

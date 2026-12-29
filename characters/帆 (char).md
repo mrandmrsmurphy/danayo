@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 帆.
 >For the word, see [帆](../words/帆.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*bom): semantic [[巾]] ("cloth") + phonetic [[凡]] — "sail." Mandarin also has a Taiwan-specific verb reading fán ("to sail"), not reflected in this noun-sense entry.
+- 形声 (OC \*bom): semantic [[巾]] ("cloth") + phonetic [[凡]] — "sail." Mandarin also has a Taiwan-specific verb reading fán ("to sail"). ([Wiktionary: 帆](https://en.wiktionary.org/wiki/帆); Korean gloss [Daum hanja 帆](https://dic.daum.net/search.do?dic=hanja&q=%E5%B8%86)).
 - [SKIP-1-3-3](../lookup/SKIP/SKIP-1/SKIP-1-3-3.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 8613th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 奉|v]] + [[Lookup/CC/finals/韻 凡|ɨɐm]] → [ㄆㄚㄇ](../syllables/ㄆㄚㄇ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅂ](../lookup/Korean/Korean%20Name%20ㅂ.md)

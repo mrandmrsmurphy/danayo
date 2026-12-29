@@ -35,7 +35,7 @@ aliases:
   - 棣
   - 鵜
 注音: ㄉㄝ
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -49,7 +49,7 @@ boundedness: 80
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a cord wound in sequence around a stick or weapon shaft, marking order; extended to "younger brother" (order among siblings).
+- [List of 象形](../lookup/List%20of%20象形.md): a cord wound in sequence around a stick or weapon shaft, marking order; extended to "younger brother" (order among siblings). ([Wiktionary: 弟](https://en.wiktionary.org/wiki/弟); [Wiktionary: 悌](https://en.wiktionary.org/wiki/悌); [Wiktionary: 棣](https://en.wiktionary.org/wiki/棣); [Wiktionary: 鵜](https://en.wiktionary.org/wiki/鵜)).
 - [SKIP-2-2-5](../lookup/SKIP/SKIP-2/SKIP-2-2-5.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 245th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 齊開|ei]] → [ㄉㄝ](../syllables/ㄉㄝ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -57,13 +57,13 @@ boundedness: 80
 ## Aliases
 
 ### 悌
-忄 + 弟, "brotherly love, respect for elders"; a separate word built on 弟, kept as an alias of 弟 on the same derived sound. SKIP 1-3-7; 10 strokes. Radical 061 心. It ranks 2162 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+忄 + 弟, "brotherly love, respect for elders"; a separate word built on 弟. SKIP 1-3-7; 10 strokes. Radical 061 心. It ranks 2162 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ### 棣
-木 + 隶, "Kerria; a cherry tree"; kept as an alias of 弟 on the same derived sound (the brotherhood sense of 棣). SKIP 1-4-8; 12 strokes. Radical 075 木. It ranks 3660 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+木 + 隶, "Kerria; a cherry tree". SKIP 1-4-8; 12 strokes. Radical 075 木. It ranks 3660 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ### 鵜
-弟 + 鳥, "pelican"; a bird name built on 弟 as its phonetic, kept as an alias of 弟 on the same derived sound. SKIP 1-7-11; 18 strokes. Radical 196 鳥. It has no rank of its own in the Classical Chinese lists.
+弟 + 鳥, "pelican"; a bird name built on 弟 as its phonetic. SKIP 1-7-11; 18 strokes. Radical 196 鳥. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[弟]]<rt>ㄉㄝ</rt></ruby> "younger brother" (stand-in for 弟)

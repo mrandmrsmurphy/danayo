@@ -1,7 +1,7 @@
 ---
 stroke_count: 10
 tags: [lookup]
-date-last-perfect: 2026-11-12
+date-last-perfect: 2026-12-26
 size: 0
 ---
 > [SKIP](lookup/SKIP/SKIP.md) : 4

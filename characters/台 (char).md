@@ -42,7 +42,7 @@ aliases:
   - 坮
 注音: ㄉㄚㄧ
 kwin: true
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 95
@@ -53,7 +53,7 @@ boundedness: 95
 [[nav/char_info]]
 ```
 ## Notes
-- 形声 (OC *l'ɯ): semantic [[Radical 030|口]] ("enclosure; mouth") + phonetic [[以 (char)|㠯]] (OC *l'ɯʔ), the archaic bronze-inscription form of 以 — 台 also covers the archaic first-person pronoun (yí).
+- 形声 (OC *l'ɯ): semantic [[Radical 030|口]] ("enclosure; mouth") + phonetic [[以 (char)|㠯]] (OC *l'ɯʔ), the archaic bronze-inscription form of 以 — 台 also covers the archaic first-person pronoun (yí). ([Wiktionary: 台](https://en.wiktionary.org/wiki/台); [Wiktionary: 檯](https://en.wiktionary.org/wiki/檯); [Wiktionary: 臺](https://en.wiktionary.org/wiki/臺); [Wiktionary: 颱](https://en.wiktionary.org/wiki/颱); [Wiktionary: 坮](https://en.wiktionary.org/wiki/坮)).
 - [SKIP-2-2-3](../lookup/SKIP/SKIP-2/SKIP-2-2-3.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 咍|ʌi]] → [ㄉㄚㄧ](../syllables/ㄉㄚㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

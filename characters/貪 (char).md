@@ -34,7 +34,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 貪.
 >For the word, see [貪](../words/貪.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲/會意 (OC \*kʰl'uːm): phonetic [[今]] (OC \*krɯm, "open mouth") + semantic [[Radical 154|貝]] ("money") — "greedy."
+- 形聲/會意 (OC \*kʰl'uːm): phonetic [[今]] (OC \*krɯm, "open mouth") + semantic [[Radical 154|貝]] ("money") — "greedy." ([Wiktionary: 貪](https://en.wiktionary.org/wiki/貪); [Wiktionary: 贪](https://en.wiktionary.org/wiki/贪); Korean gloss [Daum hanja 貪](https://dic.daum.net/search.do?dic=hanja&q=%E8%B2%AA)).
 - [SKIP-2-2-9](../lookup/SKIP/SKIP-2/SKIP-2-2-9.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 912th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 覃|ʌm]] → [ㄊㄚㄇ](../syllables/ㄊㄚㄇ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

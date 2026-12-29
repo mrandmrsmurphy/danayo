@@ -28,7 +28,7 @@ mc_id: 462
 graphemic_classification: 象形
 stand_in: 目
 注音: ㄇㄨㄎ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -42,7 +42,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): human eye, now rotated 90 degrees. Compare the Egyptian hieroglyph 𓁹.
+- [List of 象形](../lookup/List%20of%20象形.md): human eye, now rotated 90 degrees. Compare the Egyptian hieroglyph 𓁹. ([Wiktionary: 目](https://en.wiktionary.org/wiki/目)).
 - [SKIP-3-3-2](../lookup/SKIP/SKIP-3/SKIP-3-3-2.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 462nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 屋三|ɨuk]] → [ㄇㄨㄎ](../syllables/ㄇㄨㄎ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

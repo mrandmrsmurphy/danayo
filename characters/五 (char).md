@@ -31,7 +31,7 @@ aliases:
   - 㐅
   - 𠄡
 注音: ㄛ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 75
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): the modern X-like form no longer transparently depicts anything specific — early forms are thought to represent two crossed sticks used for counting. For anti-forgery purposes, use [[伍 (char)]].
+- [List of 象形](../lookup/List%20of%20象形.md): the modern X-like form no longer transparently depicts anything specific — early forms are thought to represent two crossed sticks used for counting. For anti-forgery purposes, use [[伍 (char)]]. ([Wiktionary: 五](https://en.wiktionary.org/wiki/五); [Wiktionary: 㐅](https://en.wiktionary.org/wiki/㐅); [Wiktionary: 𠄡](https://en.wiktionary.org/wiki/𠄡)).
 - [SKIP-4-4-1](../lookup/SKIP/SKIP-4/SKIP-4-4-1.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 38th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 模|uo]] → [ㄛ](../syllables/ㄛ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

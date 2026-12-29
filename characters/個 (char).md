@@ -33,7 +33,7 @@ aliases:
   - 个
   - 箇
 注音: "ㄍㄜ"
-date-last-perfect: 2026-11-04
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 35
 ```
 
 ## Notes
-- 形声 (OC *kaːls): semantic [[Radical 009|人]] ("person") + phonetic [[固]] (OC *kaːs, "solid, firm") — a single, discrete unit; "individual (measure word)."
+- 形声 (OC *kaːls): semantic [[Radical 009|人]] ("person") + phonetic [[固]] (OC *kaːs, "solid, firm") — a single, discrete unit; "individual (measure word)." ([Wiktionary: 個](https://en.wiktionary.org/wiki/個); [Wiktionary: 个](https://en.wiktionary.org/wiki/个); [Wiktionary: 箇](https://en.wiktionary.org/wiki/箇)).
 - [SKIP-1-2-8](../lookup/SKIP/SKIP-1/SKIP-1-2-8.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 3102nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 歌|ɑ]] → [ㄍㄜ](../syllables/ㄍㄜ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

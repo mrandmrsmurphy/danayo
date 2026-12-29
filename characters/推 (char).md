@@ -32,7 +32,7 @@ mc_id: 804
 graphemic_classification: "隹"
 stand_in: "推"
 注音: "ㄑㄨㄧ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 形声: semantic [[Radical 064|手]] ("hand") + phonetic [[隹]] — "push with the hand"; extended to "postpone; promote; nominate; infer, deduce."
+- 形声: semantic [[Radical 064|手]] ("hand") + phonetic [[隹]] — "push with the hand"; extended to "postpone; promote; nominate; infer, deduce." ([Wiktionary: 推](https://en.wiktionary.org/wiki/推)).
 - [SKIP-1-3-8](../lookup/SKIP/SKIP-1/SKIP-1-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 804th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 脂A合|iuɪ]] → [ㄑㄨㄧ](../syllables/ㄑㄨㄧ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

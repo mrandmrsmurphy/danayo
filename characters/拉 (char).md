@@ -34,7 +34,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 拉.
 >For the word, see [拉](../words/拉.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲 (OC \*ruːb): semantic [[Radical 064|手]] ("hand") + phonetic [[立 (char)|立]] (OC \*rɯb) — "to drag; to pull; to play a bowed instrument."
+- 形聲 (OC \*ruːb): semantic [[Radical 064|手]] ("hand") + phonetic [[立 (char)|立]] (OC \*rɯb) — "to drag; to pull; to play a bowed instrument." ([Wiktionary: 拉](https://en.wiktionary.org/wiki/拉)).
 - [SKIP-1-3-5](../lookup/SKIP/SKIP-1/SKIP-1-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 4449th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 合|ʌp]] → [ㄌㄚㄆ](../syllables/ㄌㄚㄆ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄹ](../lookup/Korean/Korean%20Name%20ㄹ.md)

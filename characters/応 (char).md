@@ -35,7 +35,7 @@ aliases:
   - 𤻮
   - 应
 注音: ㄧㄫ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -49,7 +49,7 @@ boundedness: 55
 ```
 
 ## Notes
-- 形声 (OC \*qɯŋ): semantic [[Radical 061|心]] ("heart") + phonetic [[鷹 (char)|䧹]] (OC \*qɯŋ, a variant of 鷹 "eagle," part of the same phonetic series). In the modern Japanese shinjitai/simplified-Chinese glyph 応/应 used on this page, 䧹 was replaced by a graphic simplification resembling [[Radical 053|广]]; that resemblance is not a real semantic or phonetic component, just a simplification artifact.
+- 形声 (OC \*qɯŋ): semantic [[Radical 061|心]] ("heart") + phonetic [[鷹 (char)|䧹]] (OC \*qɯŋ, a variant of 鷹 "eagle," part of the same phonetic series). In the modern Japanese shinjitai/simplified-Chinese glyph 応/应 used on this page, 䧹 was replaced by a graphic simplification resembling [[Radical 053|广]]; that resemblance is not a real semantic or phonetic component, just a simplification artifact. ([Wiktionary: 応](https://en.wiktionary.org/wiki/応); [Wiktionary: 應](https://en.wiktionary.org/wiki/應); [Wiktionary: 𤻮](https://en.wiktionary.org/wiki/𤻮); [Wiktionary: 应](https://en.wiktionary.org/wiki/应)).
 - [SKIP-3-3-4](../lookup/SKIP/SKIP-3/SKIP-3-3-4.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 327th most used character in Classical Chinese, the rank of its alias 應 (応 itself is not on the lists). Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 蒸|ɨŋ]] → [ㄧㄫ](../syllables/ㄧㄫ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -58,7 +58,7 @@ boundedness: 55
 ## Aliases
 
 ### 應
-The traditional form ("should; to respond"); Wiktionary lists 應, 応 and 应 together as one character, and 応 is its Japanese shinjitai. It carries the classical rank of 327, which is the page's `mc_id`. SKIP 3-3-14; 17 strokes. It ranks 327 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+The traditional form ("should; to respond"); Wiktionary lists 應, 応 and 应 together as one character, and 応 is its Japanese shinjitai. SKIP 3-3-14; 17 strokes. It ranks 327 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 𤻮
 A rare variant form of 應 listed on its Wiktionary page, with no definition of its own; kept as a bare mention. SKIP 3-5-14 (computed: EDRDG does not list it); 19 strokes. Radical 104 疒. It has no rank of its own in the Classical Chinese lists.

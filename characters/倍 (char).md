@@ -32,7 +32,7 @@ mc_id: 997
 graphemic_classification: "咅"
 stand_in: "倍"
 注音: "ㄅㄚㄧ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*bɯːʔ): semantic [[Radical 009|人]] ("person") + phonetic [[咅]] (OC \*pʰɯʔ, \*pʰl'oːs) — an obsolete sense "to turn one's back on, betray" survives as an alternate form of 背 ("the back"), sharing the same phonetic element and body-part imagery; the modern "times, -fold" sense plausibly extends from "back-to-back" → a second, opposing counterpart → a duplicate → multiplicative "-fold," though this bridge is not explicitly attested.
+- 形声 (OC \*bɯːʔ): semantic [[Radical 009|人]] ("person") + phonetic [[咅]] (OC \*pʰɯʔ, \*pʰl'oːs) — an obsolete sense "to turn one's back on, betray" survives as an alternate form of 背 ("the back"), sharing the same phonetic element and body-part imagery; the modern "times, -fold" sense plausibly extends from "back-to-back" → a second, opposing counterpart → a duplicate → multiplicative "-fold," though this bridge is not explicitly attested. ([Wiktionary: 倍](https://en.wiktionary.org/wiki/倍)).
 - [SKIP-1-2-8](../lookup/SKIP/SKIP-1/SKIP-1-2-8.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 997th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 並|b]] + [[Lookup/CC/finals/韻 咍|ʌi]] → [ㄅㄚㄧ](../syllables/ㄅㄚㄧ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

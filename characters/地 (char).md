@@ -29,7 +29,7 @@ mc_id: 86
 graphemic_classification: "也"
 stand_in: "地"
 注音: "ㄉㄧㄜ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -42,7 +42,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*l'els): semantic [[Radical 032|土]] ("earth") + phonetic [也 (char)](../characters/也%20(char).md) (OC \*laːlʔ). One of the first versions of this character is 𡓬 (> 墬), in which a hill, a pig, and a mound of earth are visible; visually, the upper part of the variant is 䧘.
+- 形声 (OC \*l'els): semantic [[Radical 032|土]] ("earth") + phonetic [也 (char)](../characters/也%20(char).md) (OC \*laːlʔ). One of the first versions of this character is 𡓬 (> 墬), in which a hill, a pig, and a mound of earth are visible; visually, the upper part of the variant is 䧘. ([Wiktionary: 地](https://en.wiktionary.org/wiki/地)).
 - [SKIP-1-3-3](../lookup/SKIP/SKIP-1/SKIP-1-3-3.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 86th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 脂A三開|iɪ]] → [ㄉㄧㄜ](../syllables/ㄉㄧㄜ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

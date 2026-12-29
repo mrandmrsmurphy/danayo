@@ -43,7 +43,7 @@ stand_in: 合
 aliases:
   - 閤
 注音: ㄍㄛㄆ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -56,7 +56,7 @@ boundedness: 100
 ```
 
 ## Notes
-- Also pronounced /ɣʌp/ in MC: our pronunciation is a merger of the two.
+- Also pronounced /ɣʌp/ in MC: our pronunciation is a merger of the two. ([Wiktionary: 合](https://en.wiktionary.org/wiki/合); [Wiktionary: 閤](https://en.wiktionary.org/wiki/閤)).
 - 会意: [[集]] (亼) + [[Radical 030|口]] ("mouth") — two mouths speaking together.
 - [SKIP-2-2-4](../lookup/SKIP/SKIP-2/SKIP-2-2-4.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 260th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 合|ʌp]] → [ㄍㄛㄆ](../syllables/ㄍㄛㄆ.md)
@@ -65,7 +65,7 @@ boundedness: 100
 ## Aliases
 
 ### 閤
-門 + 合, "side door"; built on 合 as phonetic and kept as an alias. SKIP 3-8-6; 14 strokes. Radical 169 門. It ranks 3078 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+門 + 合, "side door"; built on 合 as phonetic. SKIP 3-8-6; 14 strokes. Radical 169 門. It ranks 3078 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ## Words
 - <ruby>[[合]]<rt>ㄍㄛㄆ</rt></ruby> "join; fit together; combine" (stand-in for 合)

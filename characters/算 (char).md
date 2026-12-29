@@ -29,7 +29,7 @@ mc_id: 1984
 graphemic_classification: 会意
 stand_in: 算
 注音: ㄙ⺢ㄋ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +43,8 @@ boundedness: 80
 ```
 
 ## Notes
-- 会意 (OC \*sloːnʔ): [[Radical 118|竹]] ("bamboo") + 目 (originally counting rods) + 廾 ("hands, a grasp") — to calculate, to count.
+- 会意 (OC \*sloːnʔ): [[Radical 118|竹]] ("bamboo") + 目 (originally counting rods) + 廾 ("hands, a grasp") — to calculate, to count. ([Wiktionary: 算](https://en.wiktionary.org/wiki/算)).
+- Wiktionary marks the origin of the form as uncertain or disputed.
 - [SKIP-2-6-8](../lookup/SKIP/SKIP-2/SKIP-2-6-8.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 1984th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 桓|uɑn]] → [ㄙ⺢ㄋ](../syllables/ㄙ⺢ㄋ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

@@ -29,7 +29,7 @@ mc_id: 1113
 graphemic_classification: "会意"
 stand_in: "屋"
 注音: "ㄛㄎ"
-date-last-perfect: 2026-11-04
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -43,7 +43,8 @@ boundedness: 30
 ```
 
 ## Notes
-- 会意 of [[Radical 044|尸]] ("body, recline") and [[至 (char)|至]] ("arrive, reach") — a place a person arrives at to rest; "house, roof." (Wiktionary instead analyzes it as phonetic 𡉉 + semantic 室 "room," with the top corrupted into 尸.)
+- 会意 of [[Radical 044|尸]] ("body, recline") and [[至 (char)|至]] ("arrive, reach") — a place a person arrives at to rest; "house, roof." (Wiktionary instead analyzes it as phonetic 𡉉 + semantic 室 "room," with the top corrupted into 尸.) ([Wiktionary: 屋](https://en.wiktionary.org/wiki/屋)).
+- Wiktionary analyses the character as phono-semantic, with 室 giving the meaning and 𡉉 the sound.
 - [SKIP-3-3-6](../lookup/SKIP/SKIP-3/SKIP-3-3-6.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 1113th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 屋一|uk]] → [ㄛㄎ](../syllables/ㄛㄎ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 鞋.
 >For the word, see [鞋](../words/鞋.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*ɡreː): semantic [[Radical 177|革]] ("leather") + phonetic [[圭]] (OC \*kʷeː) — leather shoes; originally written as 鞵.
+- 形声 (OC \*ɡreː): semantic [[Radical 177|革]] ("leather") + phonetic [[圭]] (OC \*kʷeː) — leather shoes; originally written as 鞵. ([Wiktionary: 鞋](https://en.wiktionary.org/wiki/鞋); [Wiktionary: 鞵](https://en.wiktionary.org/wiki/鞵); Korean gloss [Daum hanja 鞋](https://dic.daum.net/search.do?dic=hanja&q=%E9%9E%8B)).
 - [SKIP-1-9-6](../lookup/SKIP/SKIP-1/SKIP-1-9-6.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - Not present in the Classical Chinese usage ranking (`mc_id: 0`). Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 佳開|ɣɛ]] → [ㄏ⼘ㄧ](../syllables/ㄏ⼘ㄧ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅎ](../lookup/Korean/Korean%20Name%20ㅎ.md)

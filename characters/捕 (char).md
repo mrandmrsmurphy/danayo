@@ -7,6 +7,7 @@ japanese:
   - HO
 japanese_native: つか
 vietnamese:
+  - bộ
   - buả
   - bõ
   - bố
@@ -36,7 +37,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 捕.
 >For the word, see [捕](../words/捕.md)
@@ -45,7 +46,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声: semantic [[Radical 064|扌]] ("hand") + phonetic [[甫]] (OC \*paʔ) — overall OC \*baːs.
+- 形声: semantic [[Radical 064|扌]] ("hand") + phonetic [[甫]] (OC \*paʔ) — overall OC \*baːs. ([Wiktionary: 捕](https://en.wiktionary.org/wiki/捕)).
 - [SKIP-1-3-7](../lookup/SKIP/SKIP-1/SKIP-1-3-7.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 1098th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 並|b]] + [[Lookup/CC/finals/韻 模|uo]] → [ㄅㄛ](../syllables/ㄅㄛ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

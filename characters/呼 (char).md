@@ -36,7 +36,7 @@ stand_in: "呼"
 aliases:
   - 謼
 注音: "ㄏㄛ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -49,7 +49,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*qʰaː): semantic [[Radical 030|口]] ("mouth") + phonetic [[乎 (char)|乎]] (OC \*ɢaː) — to exhale, call, or shout from the mouth.
+- 形声 (OC \*qʰaː): semantic [[Radical 030|口]] ("mouth") + phonetic [[乎 (char)|乎]] (OC \*ɢaː) — to exhale, call, or shout from the mouth. ([Wiktionary: 呼](https://en.wiktionary.org/wiki/呼); [Wiktionary: 謼](https://en.wiktionary.org/wiki/謼)).
 - [SKIP-1-3-5](../lookup/SKIP/SKIP-1/SKIP-1-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 802nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 模|uo]] → [ㄏㄛ](../syllables/ㄏㄛ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -57,7 +57,7 @@ boundedness: 90
 ## Aliases
 
 ### 謼
-言 + 乎, "to shout"; a variant of 呼 and kept as an alias. SKIP 1-7-11; 18 strokes. Radical 149 言. It has no rank of its own in the Classical Chinese lists.
+言 + 乎, "to shout"; a variant of 呼. SKIP 1-7-11; 18 strokes. Radical 149 言. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[呼]]<rt>ㄏㄛ</rt></ruby> "call, shout, exhale" (stand-in for 呼)

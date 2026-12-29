@@ -35,7 +35,7 @@ stand_in: "期"
 aliases:
   - 朞
 注音: "ㄎㄧ"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -49,7 +49,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 形声 (OC \*ɡɯ): semantic [[Radical 074|月]] ("moon") + phonetic [[其]] — the moon's phases mark periods of time.
+- 形声 (OC \*ɡɯ): semantic [[Radical 074|月]] ("moon") + phonetic [[其]] — the moon's phases mark periods of time. ([Wiktionary: 期](https://en.wiktionary.org/wiki/期); [Wiktionary: 朞](https://en.wiktionary.org/wiki/朞)).
 - [SKIP-1-4-8](../lookup/SKIP/SKIP-1/SKIP-1-4-8.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 675th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 群|g]] + [[Lookup/CC/finals/韻 之|ɨ]] → [ㄎㄧ](../syllables/ㄎㄧ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

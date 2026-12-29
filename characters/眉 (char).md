@@ -55,7 +55,7 @@ boundedness: 75
 ## Aliases
 
 ### 媚
-女 + 眉, "charming"; built on 眉 and kept as an alias. SKIP 1-3-9; 12 strokes. Radical 038 女. It ranks 2200 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+女 + 眉, "charming"; built on 眉. SKIP 1-3-9; 12 strokes. Radical 038 女. It ranks 2200 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ## Words
 - <ruby>[[眉]]<rt>ㄇㄧㄜ</rt></ruby> "eyebrows" (stand-in for 眉 (char))

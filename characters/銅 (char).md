@@ -30,7 +30,7 @@ stand_in: 銅
 aliases:
   - 铜
 注音: ㄉㄛㄫ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 75
 ```
 
 ## Notes
-- 形声 (OC \*doːŋ): semantic [[Radical 167|金]] ("metal") + phonetic [[同]] (OC \*doːŋ) — "copper." The word may also be related to 彤 ("red"), a plausible color association given copper's reddish hue. 銅 itself doubles as the Dan'a'yo periodic-table abbreviation for copper.
+- 形声 (OC \*doːŋ): semantic [[Radical 167|金]] ("metal") + phonetic [[同]] (OC \*doːŋ) — "copper." The word may also be related to 彤 ("red"), a plausible color association given copper's reddish hue. 銅 itself doubles as the Dan'a'yo periodic-table abbreviation for copper. ([Wiktionary: 銅](https://en.wiktionary.org/wiki/銅); [Wiktionary: 铜](https://en.wiktionary.org/wiki/铜)).
 - [SKIP-1-7-7](../lookup/SKIP/SKIP-1/SKIP-1-7-7.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 1544th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 東一|uŋ]] → [ㄉㄛㄫ](../syllables/ㄉㄛㄫ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

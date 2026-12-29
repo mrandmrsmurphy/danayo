@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 size: 162
 radical: 木
 tags: [lookup]
@@ -217,11 +217,9 @@ tags: [lookup]
 - ¡椧! - 違法字
 - ¡棵! - 違法字
 - ¡椦! - 違法字
-- ¡椙! - 違法字
 - ¡椣! - 違法字
 - ¡椥! - 違法字
 - ¡﨓! - 違法字
-- 椙 --> 杉
 - 棧 --> 桟
 - 棊 --> 棋
 - 棓 --> 棒
@@ -232,6 +230,7 @@ tags: [lookup]
 - 棱 --> 稜
 - 棉 --> 綿
 - 棣 --> 弟
+- ¡椙! - 違法字
 
 ### +9 Strokes
 111. <ruby>[棄](../../characters/棄.md)<rt>ㄎㄧㄜ</rt></ruby> - abandon

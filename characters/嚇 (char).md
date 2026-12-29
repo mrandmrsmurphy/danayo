@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 嚇.
 >For the word, see [嚇](../words/嚇.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*qʰraːɡs): semantic [[口 (char)|口]] ("mouth") + phonetic 赫 (no character page exists for it in this vault) — "to scare, frighten, threaten" (a distinct sense-and-tone from a separate "to be furious, rage" reading of the same graph).
+- 形声 (OC \*qʰraːɡs): semantic [[口 (char)|口]] ("mouth") + phonetic 赫 — "to scare, frighten, threaten" (a distinct sense-and-tone from a separate "to be furious, rage" reading of the same graph). ([Wiktionary: 嚇](https://en.wiktionary.org/wiki/嚇); [Wiktionary: 吓](https://en.wiktionary.org/wiki/吓)).
 - [SKIP-1-3-14](../lookup/SKIP/SKIP-1/SKIP-1-3-14.md) ([Stroke 17](../lookup/Stroke/Stroke%2017.md))
 - 5539th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 陌二開|ɣæk]] → [ㄏㄚㄎ](../syllables/ㄏㄚㄎ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅎ](../lookup/Korean/Korean%20Name%20ㅎ.md)

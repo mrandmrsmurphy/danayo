@@ -21,7 +21,7 @@ english:
   - second (time)
 羅馬字: myou
 諺文: "묫"
-joyo_level: "2"
+joyo_level: "3"
 hsk_level: "2"
 hanmun_edu_level: "高等"
 danayo_id: 4196
@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 秒.
 >For the word, see [秒](../words/秒.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- 形声 (OC \*mewʔ): semantic [[Radical 115|禾]] ("cereal; grain") + phonetic [[少 (char)|少]] (OC \*hmjewʔ, \*hmjews).
+- 形声 (OC \*mewʔ): semantic [[Radical 115|禾]] ("cereal; grain") + phonetic [[少 (char)|少]] (OC \*hmjewʔ, \*hmjews). ([Wiktionary: 秒](https://en.wiktionary.org/wiki/秒); Vietnamese [hvdic](https://hvdic.thivien.net/whv/秒); Korean gloss [Daum hanja 秒](https://dic.daum.net/search.do?dic=hanja&q=%E7%A7%92)).
 - [SKIP-1-5-4](../lookup/SKIP/SKIP-1/SKIP-1-5-4.md) ([Stroke 9](../lookup/Stroke/Stroke%2009.md))
 - 6507th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 宵A|iᴇu]] → [ㄇ⼄ㄨ](../syllables/ㄇ⼄ㄨ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

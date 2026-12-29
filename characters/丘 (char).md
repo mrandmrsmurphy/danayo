@@ -32,7 +32,7 @@ aliases:
   - 㐀
   - 蚯
 注音: ㄎ⼜
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-26
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 指事](../lookup/List%20of%20指事.md): depicts a raised mound of earth between two peaks, marking the concept of a natural hill (as opposed to 山, the pictograph of a mountain range).
+- [List of 指事](../lookup/List%20of%20指事.md): depicts a raised mound of earth between two peaks, marking the concept of a natural hill (as opposed to 山, the pictograph of a mountain range). ([Wiktionary: 丘](https://en.wiktionary.org/wiki/丘); [Wiktionary: 㐀](https://en.wiktionary.org/wiki/㐀); [Wiktionary: 蚯](https://en.wiktionary.org/wiki/蚯); Vietnamese [hvdic](https://hvdic.thivien.net/whv/丘)).
 - [SKIP-4-5-2](../lookup/SKIP/SKIP-4/SKIP-4-5-2.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 511th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 尤|ɨu]] → [ㄎ⼜](../syllables/ㄎ⼜.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

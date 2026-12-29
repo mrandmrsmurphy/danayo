@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 爪.
 >For the word, see [爪](../words/爪.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 象形 (OC \*ʔsruːʔ): a pictogram of a hand grabbing from above (earlier forms show it from the side; compare [[手 (char)|手]], 寸, 九) — despite the "claw" gloss, the pictogram actually depicts a human hand. "Claw, talon, paw, nail," extended (derogatory/humorous) to "hand" of a person.
+- 象形 (OC \*ʔsruːʔ): a pictogram of a hand grabbing from above (earlier forms show it from the side; compare [[手 (char)|手]], 寸, 九) — despite the "claw" gloss, the pictogram actually depicts a human hand. "Claw, talon, paw, nail," extended (derogatory/humorous) to "hand" of a person. ([Wiktionary: 爪](https://en.wiktionary.org/wiki/爪)).
 - [SKIP-3-3-1](../lookup/SKIP/SKIP-3/SKIP-3-3-1.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 1942nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 莊|t͡ʃ]] + [[Lookup/CC/finals/韻 肴|ɣau]] → [ㄐ⺢ㄨ](../syllables/ㄐ⺢ㄨ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)

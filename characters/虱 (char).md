@@ -29,7 +29,7 @@ stand_in: 虱
 aliases:
   - 蝨
 注音: ㄙㄛㄊ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -42,7 +42,7 @@ boundedness: 75
 ```
 
 ## Notes
-- 形声: semantic [[Radical 142|虫]] ("insect") + phonetic 卂 ("to fly swiftly," no character page of its own in this vault, permanently forbidden) — an insect pest; "louse."
+- 形声: semantic [[Radical 142|虫]] ("insect") + phonetic 卂 ("to fly swiftly," no character page of its own in this vault, permanently forbidden) — an insect pest; "louse." ([Wiktionary: 虱](https://en.wiktionary.org/wiki/虱); [Wiktionary: 蝨](https://en.wiktionary.org/wiki/蝨); Korean gloss [Daum hanja 虱](https://dic.daum.net/search.do?dic=hanja&q=%E8%99%B1)).
 - [SKIP-3-1-7](../lookup/SKIP/SKIP-3/SKIP-3-1-7.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 3294th most used character in Classical Chinese, the rank of its alias 蝨 (虱 (char) itself is not on the lists). Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 櫛|ɪt]] → [ㄙㄛㄊ](../syllables/ㄙㄛㄊ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅅ](../lookup/Korean/Korean%20Name%20ㅅ.md)
@@ -50,7 +50,7 @@ boundedness: 75
 ## Aliases
 
 ### 蝨
-Traditional form of 虱, "louse". SKIP 1-6-9 (computed: EDRDG does not list it); 15 strokes. It ranks 3294 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form of 虱, "louse". SKIP 1-6-9 (computed: EDRDG does not list it); 15 strokes. It ranks 3294 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[虱]]<rt>ㄙㄛㄊ</rt></ruby> "louse (lice)" (stand-in for 虱)

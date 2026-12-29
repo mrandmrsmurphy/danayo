@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 硬.
 >For the word, see [硬](../words/硬.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声: semantic [[Radical 112|石]] ("stone") + phonetic [[更]] (OC \*ŋɡraːŋs).
+- 形声: semantic [[Radical 112|石]] ("stone") + phonetic [[更]] (OC \*ŋɡraːŋs). ([Wiktionary: 硬](https://en.wiktionary.org/wiki/硬)).
 - [SKIP-1-5-7](../lookup/SKIP/SKIP-1/SKIP-1-5-7.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 3081st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 耕開|ɣɛŋ]] → [ㄚㄫ](../syllables/ㄚㄫ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

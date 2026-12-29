@@ -28,7 +28,7 @@ mc_id: 14
 graphemic_classification: 象形
 stand_in: 王
 注音: ⺢ㄫ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -42,7 +42,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): of a ritual axe made perhaps of jade, symbols of the king's power. A ceremonial axe was kept near the throne, and was used for performing rituals in ancient China.
+- [List of 象形](../lookup/List%20of%20象形.md): of a ritual axe made perhaps of jade, symbols of the king's power. A ceremonial axe was kept near the throne, and was used for performing rituals in ancient China. ([Wiktionary: 王](https://en.wiktionary.org/wiki/王)).
 - [SKIP-4-4-1](../lookup/SKIP/SKIP-4/SKIP-4-4-1.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 14th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 云|ø]] + [[Lookup/CC/finals/韻 陽合|ʉɐŋ]] → [⺢ㄫ](../syllables/⺢ㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

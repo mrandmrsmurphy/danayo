@@ -1,7 +1,7 @@
 ---
 size: 44
 radical: 貝
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 tags:
   - lookup
 ---

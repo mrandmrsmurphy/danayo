@@ -2,7 +2,8 @@
 mandarin: "yíng"
 cantonese: "jing4"
 korean: "형"
-korean_native: 반디
+korean_native:
+  - 개똥벌레
 japanese:
   - KEI
   - EI
@@ -39,7 +40,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 蛍.
 >For the word, see [蛍](../words/蛍.md)
@@ -49,7 +50,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*ɡʷeːŋ): semantic [[虫]] ("insect") + phonetic 熒 (this page's alias; visually close to but distinct from [[炎]] "flame") — "firefly, glow worm."
+- 形声 (OC \*ɡʷeːŋ): semantic [[虫]] ("insect") + phonetic 熒 (this page's alias; visually close to but distinct from [[炎]] "flame") — "firefly, glow worm." ([Wiktionary: 蛍](https://en.wiktionary.org/wiki/蛍); [Wiktionary: 螢](https://en.wiktionary.org/wiki/螢); [Wiktionary: 萤](https://en.wiktionary.org/wiki/萤); [Wiktionary: 熒](https://en.wiktionary.org/wiki/熒); Korean gloss [Daum hanja 蛍](https://dic.daum.net/search.do?dic=hanja&q=%E8%9B%8D)).
 - [SKIP-2-5-6](../lookup/SKIP/SKIP-2/SKIP-2-5-6.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 1598th most used character in Classical Chinese, the rank of its alias 熒 (蛍 (char) itself is not on the lists). Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 青合|weŋ]] → [ㄏㄧㄫ](../syllables/ㄏㄧㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
@@ -63,7 +64,7 @@ Traditional form (kyūjitai) of 蛍, written 熒 over 虫; the shinjitai 蛍 abb
 Simplified Chinese form of 螢, written 艹 over 虫. SKIP 2-3-8 (computed: EDRDG does not list it); 11 strokes. Radical 140 艸. It has no rank of its own in the Classical Chinese lists.
 
 ### 熒
-The phonetic of 螢/蛍 and a character in its own right ("luminous; to shine"), the same reading (OC \*ɡʷeːŋ, Korean 형). 蛍 is the firefly, the luminous insect, so 熒 is kept as an alias of 蛍 by the project owner's decision, and 蛍 is the hub for the characters built on 熒 (see Derived Characters). SKIP 2-8-6; 14 strokes. Radical 086 火. It ranks 1598 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+The phonetic of 螢/蛍 and a character in its own right ("luminous; to shine"), the same reading (OC \*ɡʷeːŋ, Korean 형). 蛍 is the firefly, the luminous insect, so 熒 is kept as an alias of 蛍 by the project owner's decision, and 蛍 is the hub for the characters built on 熒 (see Derived Characters). SKIP 2-8-6; 14 strokes. Radical 086 火. It ranks 1598 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[蛍]]<rt>ㄏㄧㄫ</rt></ruby> "firefly, glow worm" (stand-in for 蛍)

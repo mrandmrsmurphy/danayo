@@ -1,6 +1,6 @@
 ---
 stroke_count: 19
-date-last-perfect: 2026-11-04
+date-last-perfect: 2026-12-26
 size: 57
 tags:
   - lookup
@@ -50,7 +50,6 @@ tags:
 - 瀝 --> 歴
 - 鏗 --> 堅
 - 襤 --> 藍
-- 鯛 --> 周
 - 壞 --> 壊
 - 簸 --> 波
 - 證 --> 証
@@ -89,7 +88,6 @@ tags:
 - 顛 --> 顚
 - 騷 --> 騒
 - 騗 --> 騙
-- 鯰 --> 鮎
 - 鳖 --> 鼈
 - 獸 --> 獣
 - 繫 --> 繋
@@ -107,9 +105,9 @@ tags:
 - 蹬 - 官话: HSK/3.
 - 蹭 - 官话: HSK/4.
 - 鏟 - 官话: HSK/3. "Shovel" -- others use 鍬 instead. No existing vault citations.
-- 鯛 - 混乱: Sea bream, a real character that can be broken into parts; variant 鲷
+- ¡鯛! - 違法字
 - 鯥 - 国字: 'gnome fish'
-- 鯰 - 国字: 'cat fish' Use 鮎
+- ¡鯰! - 違法字
 - 鯱 - 国字: 'killer whale', 'orca', 'shachihoko' -> [[虎鯨]]
 - 饂 - 国字: Used only in 饂飩 (udon)
 - 鶎 - 国字: 国字 (宗 + 鳥); Wiktionary records no definition

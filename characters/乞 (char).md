@@ -32,7 +32,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 乞.
 >For the word, see [乞](../words/乞.md)
@@ -42,7 +42,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- [List of 指事](../lookup/List%20of%20指事.md): a graphic differentiation of 气 (pageless in this vault; OC \*kʰɯds, "vapor, air"), distinguished by a shortened stroke to mark the phonetically-borrowed sense "to beg."
+- [List of 指事](../lookup/List%20of%20指事.md): a graphic differentiation of 气 (OC \*kʰɯds, "vapor, air"), distinguished by a shortened stroke to mark the phonetically-borrowed sense "to beg." ([Wiktionary: 乞](https://en.wiktionary.org/wiki/乞)).
 - [SKIP-2-2-1](../lookup/SKIP/SKIP-2/SKIP-2-2-1.md) ([Stroke 03](../lookup/Stroke/Stroke%2003.md))
 - 1253rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 迄|ɨt]] → [ㄎㄧㄊ](../syllables/ㄎㄧㄊ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md). Added to the Korean HS list in 2000.

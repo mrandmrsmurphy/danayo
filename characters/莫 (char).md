@@ -15,11 +15,11 @@ vietnamese:
   - mạc
 middle_chinese_initial: m
 middle_chinese_final: ɑk
-stroke_count: 13
+stroke_count: 10
 radical: 艸
-skip_number: 2-3-10
+skip_number: 2-3-7
 grade_level: "2"
-pos: 事詞
+pos: 系詞
 english:
   - not exist
 羅馬字: mag
@@ -33,7 +33,7 @@ graphemic_classification: 象形
 stand_in: 莫
 aliases:
 注音: ㄇㄚㄎ
-date-last-perfect: 2026-11-06
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -47,8 +47,8 @@ boundedness: 75
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): depicts the sun (日) sinking into the bushes (屮); dusk — original form of [[暮]] (OC *maːɡs, “dusk”), phonetically borrowed for the negative existential sense “not exist.”
-- [SKIP-2-3-10](../lookup/SKIP/SKIP-2/SKIP-2-3-10.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
+- [List of 象形](../lookup/List%20of%20象形.md): depicts the sun (日) sinking into the bushes (屮); dusk — original form of [[暮]] (OC *maːɡs, “dusk”), phonetically borrowed for the negative existential sense “not exist.” ([Wiktionary: 莫](https://en.wiktionary.org/wiki/莫)).
+- [SKIP-2-3-7](../lookup/SKIP/SKIP-2/SKIP-2-3-7.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 221st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 鈬開|ɑk]] → [ㄇㄚㄎ](../syllables/ㄇㄚㄎ.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
 - abbreviation for <ruby>[[莫斯素]]<rt>ㄇㄚㄎㄙㄧㄙㄛ</rt></ruby> "moscovium" in periodic-table formulae — see [[Periodic Table]]

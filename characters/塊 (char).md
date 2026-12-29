@@ -39,7 +39,7 @@ aliases:
   - 块
 注音: "ㄎㄛㄧ"
 kwin: false
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 80
@@ -52,7 +52,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声: semantic [[Radical 032|土]] ("earth, dust") + phonetic [[鬼]] — clod of dirt.
+- 形声: semantic [[Radical 032|土]] ("earth, dust") + phonetic [[鬼]] — clod of dirt. ([Wiktionary: 塊](https://en.wiktionary.org/wiki/塊); [Wiktionary: 块](https://en.wiktionary.org/wiki/块); Korean gloss [Daum hanja 塊](https://dic.daum.net/search.do?dic=hanja&q=%E5%A1%8A)).
 - [SKIP-1-3-10](../lookup/SKIP/SKIP-1/SKIP-1-3-10.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 3137th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 灰|uʌi]] → [ㄎㄛㄧ](../syllables/ㄎㄛㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 1](../lookup/HSK/Old%20HSK%201.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

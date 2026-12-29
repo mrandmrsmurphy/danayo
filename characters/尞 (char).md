@@ -29,7 +29,7 @@ mc_id: 0
 graphemic_classification: 会意
 stand_in: 尞
 注音: ㄌ⼘
-date-last-perfect: 2026-10-27
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 85
 ```
 
 ## Notes
-- 会意: [[Radical 075|木]] ("tree, wood") + surrounding flame/spark marks (reduced to [[Radical 042|小]] in the modern form, the character's own indexing radical) — the earliest oracle-bone forms show a tree or bundle of wood with dots representing flames around it, depicting a bonfire built for sacrifice. Dual-source confirmed (en.Wiktionary and zh.Wiktionary).
+- 会意: [[Radical 075|木]] ("tree, wood") + surrounding flame/spark marks (reduced to [[Radical 042|小]] in the modern form, the character's own indexing radical) — the earliest oracle-bone forms show a tree or bundle of wood with dots representing flames around it, depicting a bonfire built for sacrifice. Dual-source confirmed (en.Wiktionary and zh.Wiktionary). ([Wiktionary: 尞](https://en.wiktionary.org/wiki/尞)).
 - [SKIP-2-9-3](../lookup/SKIP/SKIP-2/SKIP-2-9-3.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - Not present in the Classical Chinese usage ranking (`mc_id: 0`, checked against all four `CC 0000`–`CC 3000` lookup files). Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 蕭|eu]] would organically land alongside [[寮]]/[[瞭]]/[[遼]] in the already 8-member [ㄌ⼘ㄨ](../syllables/ㄌ⼘ㄨ.md) group — but is **deliberately assigned here to [ㄌ⼘](../syllables/ㄌ⼘.md) instead**, because the syllable ㄌ⼘ is needed. Every other reading (Cantonese, Japanese, Korean, Vietnamese) reflects a real attested value, not an analogical guess.
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Missing](../lookup/Korean/Korean%20Missing.md)

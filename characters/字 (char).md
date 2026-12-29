@@ -29,7 +29,7 @@ mc_id: 594
 graphemic_classification: 子
 stand_in: 字
 注音: ㄐㄧ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -42,7 +42,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声: OC \*zlɯs): semantic [宀](Radical%20040) (“roof”) + phonetic [子](Radical%20039) (OC \*ʔslɯʔ, “child”)
+- 形声: OC \*zlɯs): semantic [宀](Radical%20040) (“roof”) + phonetic [子](Radical%20039) (OC \*ʔslɯʔ, “child”) ([Wiktionary: 字](https://en.wiktionary.org/wiki/字)).
 - [SKIP-2-3-3](../lookup/SKIP/SKIP-2/SKIP-2-3-3.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 594th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 從|d͡z]] + [[Lookup/CC/finals/韻 之|ɨ]] → [ㄐㄧ](../syllables/ㄐㄧ.md)
 - [Korean MS](../lookup/Korean/Korean%20MS.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Grade 1](../lookup/Grade%201.md)

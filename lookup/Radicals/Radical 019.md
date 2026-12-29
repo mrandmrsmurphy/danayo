@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 size: 28
 radical: 力
 tags:
@@ -23,6 +23,7 @@ tags:
 - 痂 --> variant of 加
 - 哿 --> variant of 加
 - 跏 --> variant of 加
+- 务 --> 務
 
 ### +4 Strokes
 4. <ruby>[劣](../../characters/劣.md)<rt>ㄌㄝㄊ</rt></ruby> - inferior
@@ -39,8 +40,8 @@ tags:
 - 韶 --> variant of 劭
 10. <ruby>[励](../../characters/励.md)<rt>ㄌㄝ</rt></ruby> - encourage
 11. <ruby>[労](../../characters/労.md)<rt>ㄌㄚㄨ</rt></ruby> - labour
-- 勞 --> traditional form of 労
-- 劳 --> simplified of 労
+- 勞 --> 労
+- 劳 --> 労
 
 ### +6 Strokes
 12. <ruby>[効](../../characters/効.md)<rt>ㄏ⼘ㄨ</rt></ruby> - effect
@@ -52,7 +53,7 @@ tags:
 
 ### +7 Strokes
 14. <ruby>[勁](../../characters/勁.md)<rt>ㄍㄧㄫ</rt></ruby> - strong
-- 劲 --> simplified of 勁
+- 劲 --> 勁
 15. <ruby>[勃](../../characters/勃.md)<rt>ㄅㄛㄊ</rt></ruby> - rise suddenly
 16. <ruby>[勅](../../characters/勅.md)<rt>ㄑㄧㄎ</rt></ruby> - imperial decree
 - 敕 --> variant of 勅
@@ -66,14 +67,13 @@ tags:
 ### +9 Strokes
 19. <ruby>[勒](../../characters/勒.md)<rt>ㄌㄜㄎ</rt></ruby> - rein in
 20. <ruby>[動](../../characters/動%20(char).md)<rt>ㄉㄛㄫ</rt></ruby> - move
-- 动 --> simplified of 動
+- 动 --> 動
 - 𨔝 --> variant of 動
 - 㣫 --> variant of 動
 - 働 --> variant of 動
 - 仂 --> variant of 動
 21. <ruby>[勘](../../characters/勘%20(char).md)<rt>ㄎㄚㄇ</rt></ruby> - investigate
 22. <ruby>[務](../../characters/務.md)<rt>ㄇㄨ</rt></ruby> - serve
-- 务 --> simplified of 務
 
 ### +10 Strokes
 23. <ruby>[勝](../../characters/勝.md)<rt>ㄙㄨㄫ</rt></ruby> - win
@@ -83,15 +83,15 @@ tags:
 
 ### +11 Strokes
 26. <ruby>[勢](../../characters/勢.md)<rt>ㄙㄝ</rt></ruby> - power
-- 势 --> simplified of 勢
+- 势 --> 勢
 27. <ruby>[勧](../../characters/勧.md)<rt>ㄎㄨㄋ</rt></ruby> - advise
-- 勸 --> traditional form of 勧
+- 勸 --> 勧
 
 ### +13 Strokes
 28. <ruby>[勲](../../characters/勲%20(char).md)<rt>ㄏㄨㄋ</rt></ruby> - meritorious deed
-- 勛 --> variant of 勲
-- 勋 --> variant of 勲
-- 勳 --> variant of 勲
+- 勛 --> 勲
+- 勋 --> 勲
+- 勳 --> 勲
 
 ### +14 Strokes
 

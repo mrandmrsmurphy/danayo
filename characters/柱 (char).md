@@ -27,7 +27,7 @@ mc_id: 1398
 graphemic_classification: "主"
 stand_in: "柱"
 注音: "ㄐㄨ"
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -41,7 +41,7 @@ boundedness: 75
 ```
 
 ## Notes
-- 形声 (OC \*doʔ): semantic [[Radical 075|木]] ("wood") + phonetic [[主]] ("master, lord") — a wooden post that supports, like 拄 ("to prop up"), a cognate sharing the same root.
+- 形声 (OC \*doʔ): semantic [[Radical 075|木]] ("wood") + phonetic [[主]] ("master, lord") — a wooden post that supports, like 拄 ("to prop up"), a cognate sharing the same root. ([Wiktionary: 柱](https://en.wiktionary.org/wiki/柱)).
 - [SKIP-1-4-5](../lookup/SKIP/SKIP-1/SKIP-1-4-5.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 1398th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 澄|ɖ]] + [[Lookup/CC/finals/韻 虞|ɨo]] → [ㄐㄨ](../syllables/ㄐㄨ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

@@ -34,7 +34,7 @@ stand_in: "過"
 aliases:
   - 过
 注音: "ㄍ⺢"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -48,7 +48,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*kloːl, \*kloːls): semantic [[Radical 162|辵]] ("walk") + phonetic [[咼]] (OC \*kʰʷroːl) — to pass, cross through.
+- 形声 (OC \*kloːl, \*kloːls): semantic [[Radical 162|辵]] ("walk") + phonetic [[咼]] (OC \*kʰʷroːl) — to pass, cross through. ([Wiktionary: 過](https://en.wiktionary.org/wiki/過); [Wiktionary: 过](https://en.wiktionary.org/wiki/过)).
 - [SKIP-3-3-9](../lookup/SKIP/SKIP-3/SKIP-3-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 194th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 戈一合|uɑ]] → [ㄍ⺢](../syllables/ㄍ⺢.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

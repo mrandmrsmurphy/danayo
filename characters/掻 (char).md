@@ -40,7 +40,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 掻.
 >For the word, see [掻](../words/掻.md)
@@ -50,7 +50,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲 (OC \*suː): semantic [[Radical 064|手]] ("hand") + phonetic [[蚤]] (OC \*ʔsuːʔ, "flea, louse," a close match) — to scratch; by extension, a pruritic skin disease (archaic).
+- 形聲 (OC \*suː): semantic [[Radical 064|手]] ("hand") + phonetic [[蚤]] (OC \*ʔsuːʔ, "flea, louse," a close match) — to scratch; by extension, a pruritic skin disease (archaic). ([Wiktionary: 掻](https://en.wiktionary.org/wiki/掻); [Wiktionary: 搔](https://en.wiktionary.org/wiki/搔); [Wiktionary: 𢸪](https://en.wiktionary.org/wiki/𢸪); [Wiktionary: 𢫼](https://en.wiktionary.org/wiki/𢫼); [Wiktionary: 𤔢](https://en.wiktionary.org/wiki/𤔢); [Wiktionary: 㮻](https://en.wiktionary.org/wiki/㮻)).
 - [SKIP-1-3-8](../lookup/SKIP/SKIP-1/SKIP-1-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 3326th most used character in Classical Chinese (tracked under the traditional form *搔*). Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 豪|ɑu]] → [ㄙㄚㄨ](../syllables/ㄙㄚㄨ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅅ](../lookup/Korean/Korean%20Name%20ㅅ.md)
@@ -58,7 +58,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 搔
-A variant form of 掻, "to scratch". SKIP 1-3-9; 12 strokes. It ranks 3326 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+A variant form of 掻, "to scratch". SKIP 1-3-9; 12 strokes. It ranks 3326 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 𢸪
 A variant form of 掻, "to scratch". SKIP 1-3-16 (computed: EDRDG does not list it); 19 strokes. It has no rank of its own in the Classical Chinese lists.

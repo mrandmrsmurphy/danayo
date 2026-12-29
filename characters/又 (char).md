@@ -28,7 +28,7 @@ mc_id: 147
 graphemic_classification: "象形"
 stand_in: "又"
 注音: "ㄨㄛ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -42,7 +42,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): depicts a right hand; the original form of [[右]] ("right (direction)"), which later split off as a dedicated derivative. The "again, also" sense is not a direct pictographic extension — Wiktionary treats it as an adverbial derivation of [[有 (char)|有]] (OC \*ɢʷɯʔ, "to have; there is"), sharing its sound and semantic root rather than the hand image itself.
+- [List of 象形](../lookup/List%20of%20象形.md): depicts a right hand; the original form of [[右]] ("right (direction)"), which later split off as a dedicated derivative. The "again, also" sense is not a direct pictographic extension — Wiktionary treats it as an adverbial derivation of [[有 (char)|有]] (OC \*ɢʷɯʔ, "to have; there is"), sharing its sound and semantic root rather than the hand image itself. ([Wiktionary: 又](https://en.wiktionary.org/wiki/又)).
 - [SKIP-4-2-1](../lookup/SKIP/SKIP-4/SKIP-4-2-1.md) ([Stroke 02](../lookup/Stroke/Stroke%2002.md))
 - 147th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 云|ø]] + [[Lookup/CC/finals/韻 尤|ɨu]] → [ㄨㄛ](../syllables/ㄨㄛ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

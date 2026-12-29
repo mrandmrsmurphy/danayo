@@ -37,7 +37,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 綴.
 >For the word, see [綴](../words/綴.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC *tods, *tod): semantic [[Radical 120|糸]] ("silk") + phonetic 叕 — to bind, stitch, connect; to stop.
+- 形声 (OC *tods, *tod): semantic [[Radical 120|糸]] ("silk") + phonetic 叕 — to bind, stitch, connect; to stop. ([Wiktionary: 綴](https://en.wiktionary.org/wiki/綴); [Wiktionary: 缀](https://en.wiktionary.org/wiki/缀); Korean gloss [Daum hanja 綴](https://dic.daum.net/search.do?dic=hanja&q=%E7%B6%B4)).
 - [SKIP-1-6-8](../lookup/SKIP/SKIP-1/SKIP-1-6-8.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 2553rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 知|ʈ]] + [[Lookup/CC/finals/韻 薛B三合|ɣiuᴇt]] → [ㄐ⼔ㄊ](../syllables/ㄐ⼔ㄊ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅊ](../lookup/Korean/Korean%20Name%20ㅊ.md)

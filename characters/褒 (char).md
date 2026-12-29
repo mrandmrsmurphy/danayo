@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 褒.
 >For the word, see [褒](../words/褒.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*puː): semantic [[Radicals/Radical 145|衣]] ("clothing") + phonetic [[保]] (OC \*puːʔ) — "to praise."
+- 形声 (OC \*puː): semantic [[Radicals/Radical 145|衣]] ("clothing") + phonetic [[保]] (OC \*puːʔ) — "to praise." ([Wiktionary: 褒](https://en.wiktionary.org/wiki/褒); [Wiktionary: 襃](https://en.wiktionary.org/wiki/襃); Korean gloss [Daum hanja 褒](https://dic.daum.net/search.do?dic=hanja&q=%E8%A4%92)).
 - [SKIP-2-2-13](../lookup/SKIP/SKIP-2/SKIP-2-2-13.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 1297th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 幫|p]] + [[Lookup/CC/finals/韻 豪|ɑu]] → [ㄆㄚㄨ](../syllables/ㄆㄚㄨ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅍ](../lookup/Korean/Korean%20Name%20ㅍ.md)

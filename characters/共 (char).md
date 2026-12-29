@@ -28,7 +28,7 @@ mc_id: 381
 graphemic_classification: 会意
 stand_in: 共
 注音: ㄍ⼄ㄫ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -41,7 +41,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 会意](../lookup/List%20of%20会意.md): [[Radical 055|廾]] ("two hands") + [[Radical 030|口]] ("an object") — holding up an object with two hands.  Eventually 口 (not "mouth") came to be written 廿 (not "twenty"), which later fused with 廾 to form the modern 共.
+- [List of 会意](../lookup/List%20of%20会意.md): [[Radical 055|廾]] ("two hands") + [[Radical 030|口]] ("an object") — holding up an object with two hands.  Eventually 口 (not "mouth") came to be written 廿 (not "twenty"), which later fused with 廾 to form the modern 共. ([Wiktionary: 共](https://en.wiktionary.org/wiki/共)).
 - [SKIP-2-4-2](../lookup/SKIP/SKIP-2/SKIP-2-4-2.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 381st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 群|g]] + [[Lookup/CC/finals/韻 鍾|ɨoŋ]] → [ㄍ⼄ㄫ](../syllables/ㄍ⼄ㄫ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

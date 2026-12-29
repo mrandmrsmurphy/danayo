@@ -37,7 +37,7 @@ stand_in: "角"
 aliases:
   - 龣
 注音: "ㄍㄛㄎ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -51,7 +51,7 @@ boundedness: 100
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): depicts an animal's horn, with its ridged surface and tapering shape.
+- [List of 象形](../lookup/List%20of%20象形.md): depicts an animal's horn, with its ridged surface and tapering shape. ([Wiktionary: 角](https://en.wiktionary.org/wiki/角); [Wiktionary: 龣](https://en.wiktionary.org/wiki/龣)).
 - [SKIP-2-2-5](../lookup/SKIP/SKIP-2/SKIP-2-2-5.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 785th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 覺|ɣʌk]] → [ㄍㄛㄎ](../syllables/ㄍㄛㄎ.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

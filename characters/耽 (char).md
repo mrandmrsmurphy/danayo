@@ -2,7 +2,8 @@
 mandarin: "dān"
 cantonese: daam1
 korean: "탐"
-korean_native: "처질"
+korean_native:
+  - 즐길
 japanese:
   - TAN
 japanese_native: ふけ
@@ -33,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 耽.
 >For the word, see [耽](../words/耽.md)
@@ -42,7 +43,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*ʔl'uːm): semantic [[Radical 128|耳]] ("ear") + phonetic [[冘]] (OC \*lu, \*lum) — to indulge in, be absorbed in.
+- 形声 (OC \*ʔl'uːm): semantic [[Radical 128|耳]] ("ear") + phonetic [[冘]] (OC \*lu, \*lum) — to indulge in, be absorbed in. ([Wiktionary: 耽](https://en.wiktionary.org/wiki/耽); [Wiktionary: 躭](https://en.wiktionary.org/wiki/躭); Korean gloss [Daum hanja 耽](https://dic.daum.net/search.do?dic=hanja&q=%E8%80%BD)).
 - [SKIP-1-6-4](../lookup/SKIP/SKIP-1/SKIP-1-6-4.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 3012th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 端|t]] + [[Lookup/CC/finals/韻 覃|ʌm]] → [ㄉㄛㄇ](../syllables/ㄉㄛㄇ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅌ](../lookup/Korean/Korean%20Name%20ㅌ.md)

@@ -2,7 +2,8 @@
 mandarin: "tǒng"
 cantonese: tung2
 korean: "통"
-korean_native: "양동이"
+korean_native:
+  - 통
 japanese:
   - TOU
   - TSUU
@@ -41,7 +42,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 桶.
 >For the word, see [桶](../words/桶.md)
@@ -51,7 +52,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲: semantic [[Radical 075|木]] ("wood") + phonetic [[甬]] (OC \*loŋʔ, a loose match) — a wooden pail, bucket, or tub; a cask or keg; also used as a unit of volume.
+- 形聲: semantic [[Radical 075|木]] ("wood") + phonetic [[甬]] (OC \*loŋʔ, a loose match) — a wooden pail, bucket, or tub; a cask or keg; also used as a unit of volume. ([Wiktionary: 桶](https://en.wiktionary.org/wiki/桶); Korean gloss [Daum hanja 桶](https://dic.daum.net/search.do?dic=hanja&q=%E6%A1%B6)).
 - [SKIP-1-4-7](../lookup/SKIP/SKIP-1/SKIP-1-4-7.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 5815th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 東一|uŋ]] → [ㄊㄛㄫ](../syllables/ㄊㄛㄫ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅌ](../lookup/Korean/Korean%20Name%20ㅌ.md)

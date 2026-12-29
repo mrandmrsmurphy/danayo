@@ -20,7 +20,7 @@ english:
   - island
 羅馬字: tau
 諺文: "탓"
-joyo_level: "2"
+joyo_level: "3"
 hsk_level: "2"
 hanmun_edu_level: "中"
 danayo_id: 2077
@@ -30,7 +30,7 @@ stand_in: "島"
 aliases:
   - 岛
 注音: "ㄊㄚㄨ"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 75
 ```
 
 ## Notes
-- 形声 (OC \*tuːwʔ): phonetic [[鳥 (char)|鳥]] (OC \*tɯːwʔ) + semantic [[Radical 046|山]] ("mountain") — "island."
+- 形声 (OC \*tuːwʔ): phonetic [[鳥 (char)|鳥]] (OC \*tɯːwʔ) + semantic [[Radical 046|山]] ("mountain") — "island." ([Wiktionary: 島](https://en.wiktionary.org/wiki/島); [Wiktionary: 岛](https://en.wiktionary.org/wiki/岛)).
 - [SKIP-3-7-3](../lookup/SKIP/SKIP-3/SKIP-3-7-3.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 4188th most used character in Classical Chinese (beyond the vault's mirrored ~4000-entry range; trusted as-is). Ancient [[Lookup/CC/initials/聲 端|t]] + [[Lookup/CC/finals/韻 豪|ɑu]] → [ㄊㄚㄨ](../syllables/ㄊㄚㄨ.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

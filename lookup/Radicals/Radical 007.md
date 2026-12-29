@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 size: 9
 radical: 二
 tags: [lookup]
@@ -24,9 +24,9 @@ Note: 三 is organized under Radical 1.
 3. <ruby>[五](../../characters/五%20(char).md)<rt>ㄛ</rt></ruby> - five
 4. <ruby>[井](../../characters/井.md)<rt>ㄐㄧㄫ</rt></ruby> - well
 5. <ruby>[互](../../characters/互.md)<rt>ㄏㄛ</rt></ruby> - mutual
-- 亖 --> variant of 四
+- 亖 --> 四
 - 亓 --> variant of 其
-- 云 --> variant of 雲
+- 云 --> 雲
 - 𠄡 --> 五
 
 ### +3 Strokes
@@ -35,7 +35,7 @@ Note: 三 is organized under Radical 1.
 ### +4 Strokes
 6. <ruby>[亘](../../characters/亘%20(char).md)<rt>ㄏ⺢ㄋ</rt></ruby> - swirl
 7. <ruby>[亙](../../characters/亙%20(char).md)<rt>ㄍㄨㄫ</rt></ruby> - across
-- 亚 --> variant of 亜
+- 亚 --> 亜
 
 ### +5 Strokes
 8. <ruby>[亜](../../characters/亜.md)<rt>ㄚ</rt></ruby> - secondary
@@ -43,7 +43,7 @@ Note: 三 is organized under Radical 1.
 ### +6 Strokes
 9. <ruby>[些](../../characters/些.md)<rt>ㄙㄚ</rt></ruby> - a little
 - 亝 --> variant of 斉
-- 亞 --> variant of 亜
+- 亞 --> 亜
 - ¡亟! - 違法字
 
 ## Data check

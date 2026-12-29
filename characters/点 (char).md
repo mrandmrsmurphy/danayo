@@ -32,7 +32,7 @@ aliases:
   - 點
   - 奌
 注音: ㄉㄝㄇ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 形声 (OC *teːmʔ): semantic [[Radical 086|火]] ("fire; dot") + phonetic [[占 (char)|占]] (OC *ʔljem, *tjems) — a dot or point; 点 is the shinjitai and simplified form, with 灬 where the traditional 點 has 黑.
+- 形声 (OC *teːmʔ): semantic [[Radical 086|火]] ("fire; dot") + phonetic [[占 (char)|占]] (OC *ʔljem, *tjems) — a dot or point; 点 is the shinjitai and simplified form, with 灬 where the traditional 點 has 黑. ([Wiktionary: 点](https://en.wiktionary.org/wiki/点); [Wiktionary: 點](https://en.wiktionary.org/wiki/點); [Wiktionary: 奌](https://en.wiktionary.org/wiki/奌)).
 - [SKIP-2-5-4](../lookup/SKIP/SKIP-2/SKIP-2-5-4.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - Ancient [[Lookup/CC/initials/聲 端|t]] + [[Lookup/CC/finals/韻 添|em]] → [ㄉㄝㄇ](../syllables/ㄉㄝㄇ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

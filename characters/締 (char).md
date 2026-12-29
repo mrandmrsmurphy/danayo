@@ -37,7 +37,7 @@ kwin: false
 tags:
   - character
 boundedness: 50
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 締.
 >For the word, see [締](../words/締.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*deːɡs): semantic [[糸]] ("silk, thread") + phonetic [[帝]] (OC \*teːɡs) — "connection, knot, conclusion."
+- 形声 (OC \*deːɡs): semantic [[糸]] ("silk, thread") + phonetic [[帝]] (OC \*teːɡs) — "connection, knot, conclusion." ([Wiktionary: 締](https://en.wiktionary.org/wiki/締); [Wiktionary: 缔](https://en.wiktionary.org/wiki/缔); Korean gloss [Daum hanja 締](https://dic.daum.net/search.do?dic=hanja&q=%E7%B7%A0)).
 - [SKIP-1-6-9](../lookup/SKIP/SKIP-1/SKIP-1-6-9.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - Frequency rank not found in the vault's available CC lookup range (`CC 0000`–`CC 3000`, ranks 1–4000). Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 齊開|ei]] → [ㄊㄝㄧ](../syllables/ㄊㄝㄧ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅊ](../lookup/Korean/Korean%20Name%20ㅊ.md)

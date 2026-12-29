@@ -34,7 +34,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 穿.
 >For the word, see [穿](../words/穿.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 會意 (OC \*kʰljon): [[Radical 116|穴]] ("cave, hole") + 牙 ("tooth," no character page exists for it in this vault) — a tooth boring through, "to penetrate, pierce through," extended to "to drill" and (of clothing/shoes) "to put on, wear."
+- 會意 (OC \*kʰljon): [[Radical 116|穴]] ("cave, hole") + 牙 ("tooth," no character page exists for it in this vault) — a tooth boring through, "to penetrate, pierce through," extended to "to drill" and (of clothing/shoes) "to put on, wear." ([Wiktionary: 穿](https://en.wiktionary.org/wiki/穿)).
 - [SKIP-2-3-7](../lookup/SKIP/SKIP-2/SKIP-2-3-7.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 1418th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 昌|t͡ɕʰ]] + [[Lookup/CC/finals/韻 仙A三合|iuᴇn]] → [ㄑㄝㄋ](../syllables/ㄑㄝㄋ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 1](../lookup/HSK/Old%20HSK%201.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅊ](../lookup/Korean/Korean%20Name%20ㅊ.md)

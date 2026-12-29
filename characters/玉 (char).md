@@ -28,7 +28,7 @@ mc_id: 463
 graphemic_classification: "象形"
 stand_in: "玉"
 注音: "⼄ㄎ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -41,7 +41,7 @@ boundedness: 65
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): depicts a 琮 (cong), a ritual jade totem; alternatively, three pieces of jade strung together on a string.
+- [List of 象形](../lookup/List%20of%20象形.md): depicts a 琮 (cong), a ritual jade totem; alternatively, three pieces of jade strung together on a string. ([Wiktionary: 玉](https://en.wiktionary.org/wiki/玉)).
 - [SKIP-4-5-1](../lookup/SKIP/SKIP-4/SKIP-4-5-1.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 463rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 燭|ɨok]] → [⼄ㄎ](../syllables/⼄ㄎ.md)
 - [Grade 1](../lookup/Grade%201.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

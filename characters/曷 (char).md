@@ -27,7 +27,7 @@ mc_id: 1218
 graphemic_classification: 匃
 stand_in: 曷
 注音: ㄏㄨㄊ
-date-last-perfect: 2026-10-27
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -41,7 +41,7 @@ boundedness: 85
 ```
 
 ## Notes
-- 形声: phonetic 匃 ("to beg" — no character page of its own in this vault; the same pageless glyph already noted on [[丐]]'s own page as its original form) + semantic [[Radical 073|曰]] ("to say") — a classical interrogative, "what; why; how" (a synonym of [[何 (char)|何]]). Dual-source confirmed (en.Wiktionary and zh.Wiktionary).
+- 形声: phonetic 匃 ("to beg"; the same pageless glyph already noted on [[丐]]'s own page as its original form) + semantic [[Radical 073|曰]] ("to say") — a classical interrogative, "what; why; how" (a synonym of [[何 (char)|何]]). Dual-source confirmed (en.Wiktionary and zh.Wiktionary). ([Wiktionary: 曷](https://en.wiktionary.org/wiki/曷); Korean gloss [Daum hanja 曷](https://dic.daum.net/search.do?dic=hanja&q=%E6%9B%B7)).
 - [SKIP-2-4-5](../lookup/SKIP/SKIP-2/SKIP-2-4-5.md) ([Stroke 9](../lookup/Stroke/Stroke%2009.md))
 - 1218th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 曷|ɑt]] would organically land alongside [[轄 (char)|轄]]/[[褐 (char)|褐]] in [ㄏㄚㄊ](../syllables/ㄏㄚㄊ.md) — but is **deliberately assigned here to [ㄏㄨㄊ](../syllables/ㄏㄨㄊ.md) instead**, to fill a syllable slot left empty in the otherwise fully-populated -ㄨㄊ column. Every other reading (Cantonese, Japanese, Korean) reflects a real attested value; Vietnamese is a compositionally-informed match to its own exact OC donor value, shared with [[褐 (char)|褐]] (both *ɡaːd), not independently attested for 曷 itself.
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Missing](../lookup/Korean/Korean%20Missing.md)

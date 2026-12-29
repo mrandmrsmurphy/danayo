@@ -34,7 +34,7 @@ tags:
   - character
   - hapax
 boundedness: 100
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 串.
 >For the word, see [串](../words/串.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 象形: a vertical line piercing two linked loops, depicting objects strung or threaded together — "to string, thread through," extended to "a skewer" and "a string/bunch of" (classifier). The graph has two distinct historical readings: chuàn (OC \*kʰjons, cognate with [[穿]] "to pierce through," the sense used here) and guàn (OC \*kroːns, cognate with [[貫]] "to penetrate, string of cash"). **Pronunciation is altered** — a pre-existing flag on this page (shared with the word page [[串]]) whose exact referent isn't specified in either page's history; likely points to the chuàn/guàn split above, but retained as documented rather than resolved by guesswork.
+- 象形: a vertical line piercing two linked loops, depicting objects strung or threaded together — "to string, thread through," extended to "a skewer" and "a string/bunch of" (classifier). The graph has two distinct historical readings: chuàn (OC \*kʰjons, cognate with [[穿]] "to pierce through," the sense used here) and guàn (OC \*kroːns, cognate with [[貫]] "to penetrate, string of cash"). ([Wiktionary: 串](https://en.wiktionary.org/wiki/串); Korean gloss [Daum hanja 串](https://dic.daum.net/search.do?dic=hanja&q=%E4%B8%B2)).
 - [SKIP-4-7-3](../lookup/SKIP/SKIP-4/SKIP-4-7-3.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 8213th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 昌|t͡ɕʰ]] + [[Lookup/CC/finals/韻 仙A三合|iuᴇn]] → [ㄐ⺢ㄇ](../syllables/ㄐ⺢ㄇ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

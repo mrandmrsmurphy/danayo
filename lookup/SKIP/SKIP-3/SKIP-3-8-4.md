@@ -2,7 +2,7 @@
 stroke_count: 12
 size: 6
 skip_number: 3-8-4
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 tags: [lookup]
 
 ---

@@ -2,7 +2,8 @@
 mandarin: fā
 cantonese: faat3
 korean: 발
-korean_native: 쏠
+korean_native:
+  - 필
 japanese:
   - HOTSU
   - HOCHI
@@ -43,7 +44,7 @@ aliases:
   - 溌
   - 泼
 注音: ㄈㄚㄊ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -57,7 +58,7 @@ boundedness: 60
 ```
 
 ## Notes
-- 形声 (OC \*pod, \*pods): originally a pictogram of a bow firing an arrow; a hand (攴) was added, forming 㢭, whose hand component later became the phonetic 癹 (OC \*pʰaːd, \*baːd) — semantic [[Radical 057|弓]] ("bow") + phonetic 癹, to shoot forth, to issue, to discharge. The modern 発 writes 癹 as [[Radical 105|癶]], the character's own Kangxi radical.
+- 形声 (OC \*pod, \*pods): originally a pictogram of a bow firing an arrow; a hand (攴) was added, forming 㢭, whose hand component later became the phonetic 癹 (OC \*pʰaːd, \*baːd) — semantic [[Radical 057|弓]] ("bow") + phonetic 癹, to shoot forth, to issue, to discharge. The modern 発 writes 癹 as [[Radical 105|癶]], the character's own Kangxi radical. ([Wiktionary: 発](https://en.wiktionary.org/wiki/発); [Wiktionary: 发](https://en.wiktionary.org/wiki/发); [Wiktionary: 發](https://en.wiktionary.org/wiki/發); [Wiktionary: 醗](https://en.wiktionary.org/wiki/醗); [Wiktionary: 醱](https://en.wiktionary.org/wiki/醱); [Wiktionary: 潑](https://en.wiktionary.org/wiki/潑); [Wiktionary: 撥](https://en.wiktionary.org/wiki/撥); [Wiktionary: 𫝼](https://en.wiktionary.org/wiki/𫝼); [Wiktionary: 拨](https://en.wiktionary.org/wiki/拨); [Wiktionary: 溌](https://en.wiktionary.org/wiki/溌); [Wiktionary: 泼](https://en.wiktionary.org/wiki/泼); Korean gloss [Daum hanja 発](https://dic.daum.net/search.do?dic=hanja&q=%E7%99%BA)).
 - [SKIP-2-5-4](../lookup/SKIP/SKIP-2/SKIP-2-5-4.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 226th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 非|f]] + [[Lookup/CC/finals/韻 月合|ʉɐt]] → [ㄈㄚㄊ](../syllables/ㄈㄚㄊ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

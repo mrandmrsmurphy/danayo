@@ -31,7 +31,7 @@ kwin: false
 tags:
   - character
 boundedness: 50
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 侯.
 >For the word, see [侯](../words/侯.md)
@@ -41,7 +41,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 象形: pictogram of a target for archery (an arrow-riddled cloth or hide target); the marquis rank derives from a nobleman's role presiding over ceremonial archery contests.
+- 象形: pictogram of a target for archery (an arrow-riddled cloth or hide target); the marquis rank derives from a nobleman's role presiding over ceremonial archery contests. ([Wiktionary: 侯](https://en.wiktionary.org/wiki/侯); Vietnamese [hvdic](https://hvdic.thivien.net/whv/侯)).
 - [SKIP-1-2-7](../lookup/SKIP/SKIP-1/SKIP-1-2-7.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 33rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 侯|əu]] → [ㄏㄛㄨ](../syllables/ㄏㄛㄨ.md)
 - [Grade 5](../lookup/Grade%205.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

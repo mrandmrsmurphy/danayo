@@ -52,7 +52,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 驛
-Traditional form (kyūjitai) of 駅, "relay station"; this is the form the Classical Chinese lists rank. SKIP 1-10-13; 23 strokes. It ranks 2821 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form (kyūjitai) of 駅, "relay station"; this is the form the Classical Chinese lists rank. SKIP 1-10-13; 23 strokes. It ranks 2821 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 驿
 Simplified Chinese form of 驛. SKIP 1-3-5 (computed: EDRDG does not list it); 8 strokes. It has no rank of its own in the Classical Chinese lists.

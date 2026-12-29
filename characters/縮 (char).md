@@ -37,7 +37,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 縮.
 >For the word, see [縮](../words/縮.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-11-08
 ```
 
 ## Notes
-- 形声 (OC \*sruɡ): semantic [[糸]] ("thread") + phonetic [[宿]] (OC \*suɡs, \*suɡ).
+- 形声 (OC \*sruɡ): semantic [[糸]] ("thread") + phonetic [[宿]] (OC \*suɡs, \*suɡ). ([Wiktionary: 縮](https://en.wiktionary.org/wiki/縮); [Wiktionary: 缩](https://en.wiktionary.org/wiki/缩); Korean gloss [Daum hanja 縮](https://dic.daum.net/search.do?dic=hanja&q=%E7%B8%AE)).
 - [SKIP-1-6-11](../lookup/SKIP/SKIP-1/SKIP-1-6-11.md) ([Stroke 17](../lookup/Stroke/Stroke%2017.md))
 - 2100th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 生|ʃ]] + [[Lookup/CC/finals/韻 屋三|ɨuk]] → [ㄙㄨㄎ](../syllables/ㄙㄨㄎ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

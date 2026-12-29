@@ -1,6 +1,6 @@
 ---
 mandarin: shàng
-cantonese: seong6
+cantonese: soeng6
 korean: 상
 korean_native: 윗
 japanese:
@@ -41,7 +41,7 @@ stand_in: 上
 aliases:
   - 丄
 注音: ㄙ⼘ㄫ
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 kwin: false
 tags:
   - character
@@ -55,7 +55,7 @@ boundedness: 70
 ```
 
 ## Notes
-- [List of 指事](../lookup/List%20of%20指事.md): a short stroke placed above a horizontal line ([[Radical 001|一]]) marks the concept of "above"; original form 丄 (this page's own alias).
+- [List of 指事](../lookup/List%20of%20指事.md): a short stroke placed above a horizontal line ([[Radical 001|一]]) marks the concept of "above"; original form 丄 (this page's own alias) ([Wiktionary: 上](https://en.wiktionary.org/wiki/上); Vietnamese [hvdic](https://hvdic.thivien.net/whv/上)).
 - [SKIP-4-3-2](../lookup/SKIP/SKIP-4/SKIP-4-3-2.md) ([Stroke 03](../lookup/Stroke/Stroke%2003.md))
 - 29th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 禪|d͡ʑ]] + [[Lookup/CC/finals/韻 陽開|ɨɐŋ]] → [ㄙ⼘ㄫ](../syllables/ㄙ⼘ㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -63,7 +63,7 @@ boundedness: 70
 ## Aliases
 
 ### 丄
-The ancient form of 上, "above" (Shuowen radical 2). SKIP 4-2-2; 2 strokes. It has no rank of its own in the Classical Chinese lists.
+The ancient form of 上, "above" ([Wiktionary: 丄](https://en.wiktionary.org/wiki/丄)). SKIP 4-2-2; 2 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[上]]<rt>ㄙ⼘ㄫ</rt></ruby> "above" (stand-in for 上)

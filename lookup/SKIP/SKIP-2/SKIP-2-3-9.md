@@ -1,7 +1,7 @@
 ---
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 stroke_count: 12
-size: 26
+size: 25
 skip_number: 2-3-9
 tags:
   - lookup
@@ -24,18 +24,17 @@ tags:
 12. <ruby>[葉](characters/葉%20(char).md)<rt>⼄ㄆ</rt></ruby> "leaf"
 13. <ruby>[葛](characters/葛%20(char).md)<rt>ㄍ⼘ㄊ</rt></ruby> "kudzu"
 14. <ruby>[葺](characters/葺%20(char).md)<rt>ㄑㄨㄆ</rt></ruby> "roofed with"
-15. <ruby>[茨](characters/茨.md)<rt>ㄐㄧㄜ</rt></ruby> "thorn"
-16. <ruby>[萩](characters/萩.md)<rt>ㄑㄨ</rt></ruby> "bush clover"
-17. <ruby>[萬](characters/萬.md)<rt>ㄇㄛㄋ</rt></ruby> "myriad"
-18. <ruby>[萱](characters/萱.md)<rt>ㄏ⼔ㄋ</rt></ruby> "daylily"
-19. <ruby>[落](characters/落.md)<rt>ㄌㄚㄎ</rt></ruby> "fall"
-20. <ruby>[葡](characters/葡.md)<rt>ㄅㄛ</rt></ruby> "grapes"
-21. <ruby>[董](characters/董.md)<rt>ㄉㄛㄫ</rt></ruby> "direct"
-22. <ruby>[葬](characters/葬.md)<rt>ㄐㄚㄫ</rt></ruby> "inter"
-23. <ruby>[葱](characters/葱.md)<rt>ㄑㄛㄫ</rt></ruby> "onion"
-24. <ruby>[韮](characters/韮.md)<rt>ㄍ⼜</rt></ruby> "chive"
-25. <ruby>[崴](characters/崴.md)<rt>⺢ㄧ</rt></ruby> "bend in a mountain or river"
-26. <ruby>[惹](/characters/惹.md)<rt>ㄋ⼘</rt></ruby> "irritate; vex; offend"
+15. <ruby>[萩](characters/萩.md)<rt>ㄑㄨ</rt></ruby> "bush clover"
+16. <ruby>[萬](characters/萬.md)<rt>ㄇㄛㄋ</rt></ruby> "myriad"
+17. <ruby>[萱](characters/萱.md)<rt>ㄏ⼔ㄋ</rt></ruby> "daylily"
+18. <ruby>[落](characters/落.md)<rt>ㄌㄚㄎ</rt></ruby> "fall"
+19. <ruby>[葡](characters/葡.md)<rt>ㄅㄛ</rt></ruby> "grapes"
+20. <ruby>[董](characters/董.md)<rt>ㄉㄛㄫ</rt></ruby> "direct"
+21. <ruby>[葬](characters/葬.md)<rt>ㄐㄚㄫ</rt></ruby> "inter"
+22. <ruby>[葱](characters/葱.md)<rt>ㄑㄛㄫ</rt></ruby> "onion"
+23. <ruby>[韮](characters/韮.md)<rt>ㄍ⼜</rt></ruby> "chive"
+24. <ruby>[崴](characters/崴.md)<rt>⺢ㄧ</rt></ruby> "bend in a mountain or river"
+25. <ruby>[惹](/characters/惹.md)<rt>ㄋ⼘</rt></ruby> "irritate; vex; offend"
 
 ### Forbidden
 - 颪 - 国字: おろし, oroshi; 国字 for the wind that blows down from a mountain (bora)

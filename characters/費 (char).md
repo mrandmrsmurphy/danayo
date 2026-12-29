@@ -32,7 +32,7 @@ stand_in: 費
 aliases:
   - 费
 注音: ㄈㄚㄧ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*pʰɯds): semantic [[Radical 154|貝]] ("cowrie shell, currency") + phonetic [[弗]] (OC \*pʰɯd) — "to spend money"; "expense, cost."
+- 形声 (OC \*pʰɯds): semantic [[Radical 154|貝]] ("cowrie shell, currency") + phonetic [[弗]] (OC \*pʰɯd) — "to spend money"; "expense, cost." ([Wiktionary: 費](https://en.wiktionary.org/wiki/費); [Wiktionary: 费](https://en.wiktionary.org/wiki/费)).
 - [SKIP-2-5-7](../lookup/SKIP/SKIP-2/SKIP-2-5-7.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 1046th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 敷|fʰ]] + [[Lookup/CC/finals/韻 微合|ʉi]] → [ㄈㄚㄧ](../syllables/ㄈㄚㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

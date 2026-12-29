@@ -34,7 +34,7 @@ aliases:
   - 闰
   - 閠
 注音: ㄋㄨㄋ
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 75
 [[nav/char_info]]
 ```
 ## Notes
-- [List of 会意](../lookup/List%20of%20会意.md): [[Radical 169|門]] ("gate") + [王 (char)](../characters/王%20(char).md) ("king"). The original meaning "intercalary" is derived from kings' ancient practice of remaining within the palace gates on a leap day (which was in excess of the lunar calendar's 364 days, whence the meanings "remainder" and "surplus"), not engaging in their usual governing functions.
+- [List of 会意](../lookup/List%20of%20会意.md): [[Radical 169|門]] ("gate") + [王 (char)](../characters/王%20(char).md) ("king"). The original meaning "intercalary" is derived from kings' ancient practice of remaining within the palace gates on a leap day (which was in excess of the lunar calendar's 364 days, whence the meanings "remainder" and "surplus"), not engaging in their usual governing functions. ([Wiktionary: 閏](https://en.wiktionary.org/wiki/閏); [Wiktionary: 闰](https://en.wiktionary.org/wiki/闰); [Wiktionary: 閠](https://en.wiktionary.org/wiki/閠)).
 - [SKIP-3-8-4](../lookup/SKIP/SKIP-3/SKIP-3-8-4.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 1629th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 日|ȵ]] + [[Lookup/CC/finals/韻 諄|iuɪn]] → [ㄋㄨㄋ](../syllables/ㄋㄨㄋ.md)
 - [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean HS](../lookup/Korean/Korean%20HS.md), [HSK No](../lookup/HSK/HSK%20No.md), [Grade Advanced](../lookup/Grade%20Advanced.md)

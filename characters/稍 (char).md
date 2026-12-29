@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 50
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-26
 ---
 >[!tip] This is a page about the character 稍.
 >For the word, see [稍](../words/稍.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲: semantic [[禾]] ("grain") + phonetic [[肖]] — slightly, a little, rather; gradually. Traditional and simplified forms are identical.
+- 形聲: semantic [[禾]] ("grain") + phonetic [[肖]] — slightly, a little, rather; gradually. Traditional and simplified forms are identical. ([Wiktionary: 稍](https://en.wiktionary.org/wiki/稍); Vietnamese [hvdic](https://hvdic.thivien.net/whv/稍); Korean gloss [Daum hanja 稍](https://dic.daum.net/search.do?dic=hanja&q=%E7%A8%8D)).
 - [SKIP-1-5-7](../lookup/SKIP/SKIP-1/SKIP-1-5-7.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - Ancient [[Lookup/CC/initials/聲 生|ʃ]] + [[Lookup/CC/finals/韻 肴|ɣau]] → [ㄙ⼘ㄨ](../syllables/ㄙ⼘ㄨ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅊ](../lookup/Korean/Korean%20Name%20ㅊ.md)

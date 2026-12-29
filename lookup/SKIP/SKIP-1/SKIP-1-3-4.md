@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 stroke_count: 7
 size: 57
 skip_number: 1-3-4
@@ -119,7 +119,6 @@ tags:
 - 听 --> 聴
 - 沧 --> 蒼
 - 吪 --> 訛
-- 吶 --> 訥
 - 护 --> 護
 - 陆 --> 陸
 - 际 --> 際
@@ -131,7 +130,7 @@ tags:
 
 ### Forbidden
 - 扭 - 官话: Used only in Chinese (Mandarin)
-- 吶 - 混乱: Used for sound, but we'd never agree.  Use 叫 for the meaning and 那 for the sound.
+- ¡吶! - 違法字
 - 找 - 中国制造: HSK/1, but mainly Chinese.  Please use 捜 or 探 or 尋 instead.
 - 吵 - 中国制造: "to argue" Use 弁論.  HSK/2
 - 呀 - 官话: HSK/1 and 한문교육용기초한자/이름.  Even in Mandarin, equivalent to 啊.

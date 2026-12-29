@@ -25,7 +25,7 @@ danayo_id: 16
 mc_id: 24
 graphemic_classification: 指事
 stand_in: 三
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 注音: ㄙㄚㄇ
 kwin: true
 tags:
@@ -38,7 +38,7 @@ boundedness: 75
 ```
 
 ## Notes
-- [List of 指事](../lookup/List%20of%20指事.md): [[Radical 001|一]] ("one") tripled — three parallel strokes representing the number "three." Compare 一 (one stroke), 二 (two strokes), and 亖 (four strokes, an obsolete precursor to 四). For anti-forgery purposes (as on banknotes), [[参]] is conventionally substituted for 三, though the two are not graphemically related — 参 is 形声 in its own right, sharing only the syllable ㄙㄚㄇ by convention.
+- [List of 指事](../lookup/List%20of%20指事.md): [[Radical 001|一]] ("one") tripled — three parallel strokes representing the number "three." Compare 一 (one stroke), 二 (two strokes), and 亖 (four strokes, an obsolete precursor to 四). For anti-forgery purposes (as on banknotes), [[参]] is conventionally substituted for 三, though the two are not graphemically related — 参 is 形声 in its own right, sharing only the syllable ㄙㄚㄇ by convention. ([Wiktionary: 三](https://en.wiktionary.org/wiki/三)).
 - [SKIP-2-1-2](../lookup/SKIP/SKIP-2/SKIP-2-1-2.md) ([Stroke 03](../lookup/Stroke/Stroke%2003.md))
 - 24th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 談|ɑm]] → [ㄙㄚㄇ](../syllables/ㄙㄚㄇ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

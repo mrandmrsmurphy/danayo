@@ -37,7 +37,7 @@ kwin: true
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 鴨.
 >For the word, see [鴨](../words/鴨.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*kraːb): semantic [[鳥]] ("bird") + phonetic [[甲]] — "duck," probably onomatopoeic in origin. Dual-source confirmed (en.Wiktionary and zh.Wiktionary).
+- 形声 (OC \*kraːb): semantic [[鳥]] ("bird") + phonetic [[甲]] — "duck," probably onomatopoeic in origin. Dual-source confirmed (en.Wiktionary and zh.Wiktionary). ([Wiktionary: 鴨](https://en.wiktionary.org/wiki/鴨); [Wiktionary: 鸭](https://en.wiktionary.org/wiki/鸭)).
 - [SKIP-1-5-11](../lookup/SKIP/SKIP-1/SKIP-1-5-11.md) ([Stroke 16](../lookup/Stroke/Stroke%2016.md))
 - 6117th most used character in Classical Chinese (trusted long-tail value, >4000, not cross-checked per policy). Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 狎|ɣap]] → [ㄚㄆ](../syllables/ㄚㄆ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [Old HSK 5](../lookup/HSK/Old%20HSK%205.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 訂.
 >For the word, see [訂](../words/訂.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic [[言 (char)|言]] ("speech") + phonetic [[丁 (char)|丁]] (OC \*teːŋ) — to draw up an agreement in words.
+- 形声: semantic [[言 (char)|言]] ("speech") + phonetic [[丁 (char)|丁]] (OC \*teːŋ) — to draw up an agreement in words. ([Wiktionary: 訂](https://en.wiktionary.org/wiki/訂); [Wiktionary: 订](https://en.wiktionary.org/wiki/订); Korean gloss [Daum hanja 訂](https://dic.daum.net/search.do?dic=hanja&q=%E8%A8%82)).
 - [SKIP-1-7-2](../lookup/SKIP/SKIP-1/SKIP-1-7-2.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 5273rd most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 青開|eŋ]] → [ㄊㄝㄫ](../syllables/ㄊㄝㄫ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

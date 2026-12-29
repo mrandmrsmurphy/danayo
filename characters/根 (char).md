@@ -30,7 +30,7 @@ mc_id: 1165
 graphemic_classification: 艮
 stand_in: 根
 注音: ㄍㄜㄋ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*kɯːn): semantic [[Radical 075|木]] ("tree") + phonetic [[艮]] (OC \*kɯːns) — the root of a tree; by extension, foundation, origin.
+- 形声 (OC \*kɯːn): semantic [[Radical 075|木]] ("tree") + phonetic [[艮]] (OC \*kɯːns) — the root of a tree; by extension, foundation, origin. ([Wiktionary: 根](https://en.wiktionary.org/wiki/根)).
 - [SKIP-1-4-6](../lookup/SKIP/SKIP-1/SKIP-1-4-6.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 1165th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 痕|ən]] → [ㄍㄜㄋ](../syllables/ㄍㄜㄋ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

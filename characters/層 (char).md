@@ -35,7 +35,7 @@ aliases:
   - 层
 注音: ㄑㄜㄫ
 kwin: true
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 90
@@ -48,7 +48,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声: semantic [[Radical 044|尸]] + phonetic [[曽 (char)|曽]] — to pile up; a thing made of layers.
+- 形声: semantic [[Radical 044|尸]] + phonetic [[曽 (char)|曽]] — to pile up; a thing made of layers. ([Wiktionary: 層](https://en.wiktionary.org/wiki/層); [Wiktionary: 层](https://en.wiktionary.org/wiki/层)).
 - [SKIP-3-3-11](../lookup/SKIP/SKIP-3/SKIP-3-3-11.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 4098th most used character in Classical Chinese (long-tail rank from the fuller source ranking; beyond the local mirrors' top ~4000). Ancient [[Lookup/CC/initials/聲 從|d͡z]] + [[Lookup/CC/finals/韻 登開|əŋ]] → [ㄑㄜㄫ](../syllables/ㄑㄜㄫ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

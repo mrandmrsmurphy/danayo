@@ -199,7 +199,7 @@ Body vocabulary covers the parts of the human body inside and out — limbs, tor
 - <ruby>[膿](../words/膿.md)<rt>ㄋㄛㄫ</rt></ruby>: pus.
 - <ruby>[痰](../words/痰.md)<rt>ㄉㄚㄇ</rt></ruby>: phlegm, sputum.
 - <ruby>[粘液](../words/粘液.md)<rt>ㄋㄝㄇ·⼶ㄎ</rt></ruby>: mucus — the sticky bodily secretion; attested in Mandarin, Cantonese, Japanese and Korean, with no Vietnamese attestation found; one of the fluids under [[体液]].
-- <ruby>[唾液](../words/唾液.md)<rt>ㄊㄚ⼶ㄎ</rt></ruby>: spit.
+- <ruby>[唾液](../words/唾液.md)<rt>ㄊㄚ⼶ㄎ</rt></ruby>: saliva.
 - <ruby>[鼻水](../words/鼻水.md)<rt>ㄅㄧㄙㄨ</rt></ruby>: snot.
 - <ruby>[細胞](../words/細胞.md)<rt>ㄙㄝㄧㄅ⼘ㄨ</rt></ruby>: a biological cell — a Meiji coinage translating German Zelle.
 - <ruby>[核](../words/核.md)<rt>ㄏㄚㄎ</rt></ruby>: a nucleus — the core of a [[細胞]] (cell), and by extension of an atom (原子核); the bound root behind [[真核]] on [Animals](../lexipedia/Animals.md).

@@ -32,7 +32,7 @@ stand_in: 松
 aliases:
   - 鬆
 注音: ㄙ⼄ㄫ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*sɢloŋ): semantic [[Radical 075|木]] ("wood") + phonetic [[公 (char)|公]] (OC \*kloːŋ).
+- 形声 (OC \*sɢloŋ): semantic [[Radical 075|木]] ("wood") + phonetic [[公 (char)|公]] (OC \*kloːŋ). ([Wiktionary: 松](https://en.wiktionary.org/wiki/松); [Wiktionary: 鬆](https://en.wiktionary.org/wiki/鬆)).
 - [SKIP-1-4-4](../lookup/SKIP/SKIP-1/SKIP-1-4-4.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 1728th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 邪|z]] + [[Lookup/CC/finals/韻 鍾|ɨoŋ]] → [ㄙ⼄ㄫ](../syllables/ㄙ⼄ㄫ.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

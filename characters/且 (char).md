@@ -33,7 +33,7 @@ aliases:
   - 𠀇
   - 𠀃
 注音: ㄑㄛ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): A stone altar – original form of 祖 (OC \*ʔsaːʔ).
+- [List of 象形](../lookup/List%20of%20象形.md): A stone altar – original form of 祖 (OC \*ʔsaːʔ). ([Wiktionary: 且](https://en.wiktionary.org/wiki/且); [Wiktionary: 𠀇](https://en.wiktionary.org/wiki/𠀇); [Wiktionary: 𠀃](https://en.wiktionary.org/wiki/𠀃)).
 - [SKIP-4-5-1](../lookup/SKIP/SKIP-4/SKIP-4-5-1.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 231st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 清|t͡sʰ]] + [[Lookup/CC/finals/韻 魚|ɨʌ]] → [ㄑㄛ](../syllables/ㄑㄛ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

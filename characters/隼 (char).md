@@ -32,7 +32,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 隼.
 >For the word, see [隼](../words/隼.md)
@@ -42,7 +42,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 會意: [[隹]] ("short-tailed bird") + [十](characters/十%20(char).md) ("ten") — the upper 隹 component doubles as both semantic and phonetic; "peregrine falcon." Originally written 鵻, later also rendered 鶽.
+- 會意: [[隹]] ("short-tailed bird") + [十](characters/十%20(char).md) ("ten") — the upper 隹 component doubles as both semantic and phonetic; "peregrine falcon." Originally written 鵻, later also rendered 鶽. ([Wiktionary: 隼](https://en.wiktionary.org/wiki/隼); Korean gloss [Daum hanja 隼](https://dic.daum.net/search.do?dic=hanja&q=%E9%9A%BC)).
 - [SKIP-2-8-2](../lookup/SKIP/SKIP-2/SKIP-2-8-2.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 3257th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 諄|iuɪn]] → [ㄙ⼜ㄫ](../syllables/ㄙ⼜ㄫ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)

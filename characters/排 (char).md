@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is about the character.
 >For the word, see [排](../words/排.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*brɯːl): semantic [[手 (char)|手]] ("hand") + phonetic [[非 (char)|非]] (OC \*pɯl) — "to place in line."
+- 形声 (OC \*brɯːl): semantic [[手 (char)|手]] ("hand") + phonetic [[非 (char)|非]] (OC \*pɯl) — "to place in line." ([Wiktionary: 排](https://en.wiktionary.org/wiki/排)).
 - [SKIP-1-3-8](../lookup/SKIP/SKIP-1/SKIP-1-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 2459th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 並|b]] + [[Lookup/CC/finals/韻 皆開|ɣɛi]] → [ㄆㄚㄧ](../syllables/ㄆㄚㄧ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

@@ -35,7 +35,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 条.
 >For the word, see [条](../words/条.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-11-08
 ```
 
 ## Notes
-- 形声 (OC \*l'ɯːw): semantic [[Radical 075|木]] ("wood") + phonetic 攸 (OC \*lɯw; no character page of its own in this vault) — originally a small branch or wooden stick; extended to the classifier for long, thin objects.
+- 形声 (OC \*l'ɯːw): semantic [[Radical 075|木]] ("wood") + phonetic 攸 (OC \*lɯw) — originally a small branch or wooden stick; extended to the classifier for long, thin objects. ([Wiktionary: 条](https://en.wiktionary.org/wiki/条); [Wiktionary: 條](https://en.wiktionary.org/wiki/條); [Wiktionary: 縧](https://en.wiktionary.org/wiki/縧); [Wiktionary: 絛](https://en.wiktionary.org/wiki/絛); Korean gloss [Daum hanja 条](https://dic.daum.net/search.do?dic=hanja&q=%E6%9D%A1)).
 - [SKIP-2-3-4](../lookup/SKIP/SKIP-2/SKIP-2-3-4.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 1294th most used character in Classical Chinese (rank belongs to the traditional form 條). Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 蕭|eu]] → [ㄐㄛ](../syllables/ㄐㄛ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
@@ -53,13 +53,13 @@ date-last-perfect: 2026-11-08
 ## Aliases
 
 ### 條
-Traditional form (kyūjitai) of 条, "strip, twig". SKIP 1-2-9; 11 strokes. It ranks 1294 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form (kyūjitai) of 条, "strip, twig". SKIP 1-2-9; 11 strokes. It ranks 1294 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 縧
-糸 + 條, a variant of 絛 ("silk braid, sash"); a separate character kept as an alias of 条 for search. SKIP 1-6-11; 16 strokes. Radical 120 糸. It has no rank of its own in the Classical Chinese lists.
+糸 + 條, a variant of 絛 ("silk braid, sash"); a separate character. SKIP 1-6-11; 16 strokes. Radical 120 糸. It has no rank of its own in the Classical Chinese lists.
 
 ### 絛
-糸 + 攸, "silk braid, sash"; a separate character kept as an alias of 条 for search. SKIP 1-2-11; 12 strokes. Radical 120 糸. It has no rank of its own in the Classical Chinese lists.
+糸 + 攸, "silk braid, sash"; a separate character. SKIP 1-2-11; 12 strokes. Radical 120 糸. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[条]]<rt>ㄐㄛ</rt></ruby> "long thin objects (classifier)" (stand-in for 条)

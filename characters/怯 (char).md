@@ -40,7 +40,7 @@ kwin: false
 tags:
   - character
 boundedness: 40
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 怯.
 >For the word, see [怯](../words/怯.md)
@@ -50,7 +50,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声: semantic [[Radical 061|忄]] ("heart, emotion") + phonetic [[去 (char)|去]] ("go") — timidity as a quality of the heart. Dual-source confirmed (en.Wiktionary and zh.Wiktionary).
+- 形声: semantic [[Radical 061|忄]] ("heart, emotion") + phonetic [[去 (char)|去]] ("go") — timidity as a quality of the heart. Dual-source confirmed (en.Wiktionary and zh.Wiktionary). ([Wiktionary: 怯](https://en.wiktionary.org/wiki/怯); Vietnamese [hvdic](https://hvdic.thivien.net/whv/怯); Korean gloss [Daum hanja 怯](https://dic.daum.net/search.do?dic=hanja&q=%E6%80%AF)).
 - [SKIP-1-3-5](../lookup/SKIP/SKIP-1/SKIP-1-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 2125th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 乏|iɐp]] → [ㄎㄚㄆ](../syllables/ㄎㄚㄆ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [Old HSK 6](../lookup/HSK/Old%20HSK%206.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

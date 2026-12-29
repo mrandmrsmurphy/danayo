@@ -27,7 +27,7 @@ mc_id: 1088
 graphemic_classification: 象形
 stand_in: 犬
 注音: ㄎ⼔ㄋ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -41,7 +41,7 @@ boundedness: 65
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): the side view of a dog.
+- [List of 象形](../lookup/List%20of%20象形.md): the side view of a dog. ([Wiktionary: 犬](https://en.wiktionary.org/wiki/犬)).
 - [SKIP-4-4-4](../lookup/SKIP/SKIP-4/SKIP-4-4-4.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 1088th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 先合|wen]] → [ㄎ⼔ㄋ](../syllables/ㄎ⼔ㄋ.md)
 - [Grade 1](../lookup/Grade%201.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

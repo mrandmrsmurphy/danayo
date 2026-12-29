@@ -37,7 +37,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 該.
 >For the word, see [該](../words/該.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-11-08
 ```
 
 ## Notes
-- 形声 (OC \*kɯː): semantic [[言 (char)|言]] ("speech") + phonetic [[亥]] (OC \*ɡɯːʔ).
+- 形声 (OC \*kɯː): semantic [[言 (char)|言]] ("speech") + phonetic [[亥]] (OC \*ɡɯːʔ). ([Wiktionary: 該](https://en.wiktionary.org/wiki/該); [Wiktionary: 该](https://en.wiktionary.org/wiki/该); Korean gloss [Daum hanja 該](https://dic.daum.net/search.do?dic=hanja&q=%E8%A9%B2)).
 - [SKIP-1-7-6](../lookup/SKIP/SKIP-1/SKIP-1-7-6.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 3317th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 咍|ʌi]] → [ㄍㄛㄧ](../syllables/ㄍㄛㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

@@ -2,7 +2,7 @@
 mandarin: "shě"
 cantonese: se2
 korean: "사"
-korean_native: "버리다, 베풀다"
+korean_native: "버릴"
 japanese:
   - SHA
 japanese_native: す
@@ -32,7 +32,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 捨.
 >For the word, see [捨](../words/捨.md)
@@ -42,7 +42,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*hljaːʔ): semantic [[Radical 064|手]] ("hand") + phonetic [[舎]] — "to throw away, discard, abandon" (with the hand).
+- 形声 (OC \*hljaːʔ): semantic [[Radical 064|手]] ("hand") + phonetic [[舎]] — "to throw away, discard, abandon" (with the hand). ([Wiktionary: 捨](https://en.wiktionary.org/wiki/捨); Vietnamese [hvdic](https://hvdic.thivien.net/whv/捨); Korean gloss [Daum hanja 捨](https://dic.daum.net/search.do?dic=hanja&q=%E6%8D%A8)).
 - [SKIP-1-3-8](../lookup/SKIP/SKIP-1/SKIP-1-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 2582nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 書|ɕ]] + [[Lookup/CC/finals/韻 麻三開|ia]] → [ㄙ⼘](../syllables/ㄙ⼘.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 1](../lookup/HSK/Old%20HSK%201.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

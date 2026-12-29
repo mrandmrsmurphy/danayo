@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 賦.
 >For the word, see [賦](../words/賦.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲 (OC \*mpas): semantic [[Radical 154|貝]] ("shell; money") + phonetic [[武]] (OC \*maʔ) — originally "to collect taxes; tribute," with an unrelated later sense "*fu*," the prose-poetry genre developed during the Han dynasty.
+- 形聲 (OC \*mpas): semantic [[Radical 154|貝]] ("shell; money") + phonetic [[武]] (OC \*maʔ) — originally "to collect taxes; tribute," with an unrelated later sense "*fu*," the prose-poetry genre developed during the Han dynasty. ([Wiktionary: 賦](https://en.wiktionary.org/wiki/賦); [Wiktionary: 赋](https://en.wiktionary.org/wiki/赋)).
 - [SKIP-1-7-8](../lookup/SKIP/SKIP-1/SKIP-1-7-8.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 706th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 非|f]] + [[Lookup/CC/finals/韻 虞|ɨo]] → [ㄈㄨ](../syllables/ㄈㄨ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

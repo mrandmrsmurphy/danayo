@@ -33,7 +33,7 @@ aliases:
   - 䢁
   - 𦩻
 注音: ㄐㄚㄨ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 会意 (OC \*ʔr'ew; oracle-bone form): 屮/木 ("grass, tree") + 日 ("sun") + [[Radical 074|月]] ("moon") — the sun rising above the ground while the waning moon is still in the sky; morning. The clerical-script form condensed the grass-and-sun elements into [[卓|龺]]. "Morning" extended to "perform the morning ceremony" and then "to go to court, to have an audience" — hence the modern senses of dynasty and court.
+- 会意 (OC \*ʔr'ew; oracle-bone form): 屮/木 ("grass, tree") + 日 ("sun") + [[Radical 074|月]] ("moon") — the sun rising above the ground while the waning moon is still in the sky; morning. The clerical-script form condensed the grass-and-sun elements into [[卓|龺]]. "Morning" extended to "perform the morning ceremony" and then "to go to court, to have an audience" — hence the modern senses of dynasty and court. ([Wiktionary: 朝](https://en.wiktionary.org/wiki/朝); [Wiktionary: 䢁](https://en.wiktionary.org/wiki/䢁); [Wiktionary: 𦩻](https://en.wiktionary.org/wiki/𦩻)).
 - [SKIP-1-8-4](../lookup/SKIP/SKIP-1/SKIP-1-8-4.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 210th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 澄|ɖ]] + [[Lookup/CC/finals/韻 宵B|ɣiᴇu]] → [ㄐㄚㄨ](../syllables/ㄐㄚㄨ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

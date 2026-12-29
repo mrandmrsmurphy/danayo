@@ -28,7 +28,7 @@ mc_id: 403
 graphemic_classification: 象形
 stand_in: 口
 注音: ㄎㄛㄨ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -42,7 +42,7 @@ boundedness: 80
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): resembles an open mouth.
+- [List of 象形](../lookup/List%20of%20象形.md): resembles an open mouth. ([Wiktionary: 口](https://en.wiktionary.org/wiki/口)).
 - [SKIP-4-3-1](../lookup/SKIP/SKIP-4/SKIP-4-3-1.md) ([Stroke 03](../lookup/Stroke/Stroke%2003.md))
 - 403rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 侯|əu]] → [ㄎㄛㄨ](../syllables/ㄎㄛㄨ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

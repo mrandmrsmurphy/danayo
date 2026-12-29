@@ -32,7 +32,7 @@ aliases:
   - 㫡
   - 鼕
 注音: ㄊㄛㄫ
-date-last-perfect: 2026-11-04
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 80
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): the oracle-bone form depicts a cord with both ends knotted off, the original pictograph for "end" (later differentiated as [[終]]); the two dots at the bottom were added as the "ice" radical 仌 to specify "the end of the year, winter."
+- [List of 象形](../lookup/List%20of%20象形.md): the oracle-bone form depicts a cord with both ends knotted off, the original pictograph for "end" (later differentiated as [[終]]); the two dots at the bottom were added as the "ice" radical 仌 to specify "the end of the year, winter." ([Wiktionary: 冬](https://en.wiktionary.org/wiki/冬); [Wiktionary: 昸](https://en.wiktionary.org/wiki/昸); [Wiktionary: 㫡](https://en.wiktionary.org/wiki/㫡); [Wiktionary: 鼕](https://en.wiktionary.org/wiki/鼕)).
 - [SKIP-2-3-2](../lookup/SKIP/SKIP-2/SKIP-2-3-2.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 364th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 端|t]] + [[Lookup/CC/finals/韻 冬|uoŋ]] → [ㄊㄛㄫ](../syllables/ㄊㄛㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

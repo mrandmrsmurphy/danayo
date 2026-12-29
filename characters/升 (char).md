@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 升.
 >For the word, see [升](../words/升.md)
@@ -42,7 +42,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a dipper or ladle — compare [[斗 (char)|斗]].
+- [List of 象形](../lookup/List%20of%20象形.md): a dipper or ladle — compare [[斗 (char)|斗]]. ([Wiktionary: 升](https://en.wiktionary.org/wiki/升); Korean gloss [Daum hanja 升](https://dic.daum.net/search.do?dic=hanja&q=%E5%8D%87)).
 - [SKIP-4-4-3](../lookup/SKIP/SKIP-4/SKIP-4-4-3.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 415th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 書|ɕ]] + [[Lookup/CC/finals/韻 蒸|ɨŋ]] → [ㄙㄨㄫ](../syllables/ㄙㄨㄫ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅅ](../lookup/Korean/Korean%20Name%20ㅅ.md) — dropped from the Korean HS list in 2000.

@@ -39,7 +39,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 那.
 >For the word, see [那](../words/那.md)
@@ -49,7 +49,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲 (OC \*naːl/\*naːlʔ/\*naːls): semantic [[邑]] ("city" — originally a state name) + phonetic [[冉]] (OC \*njam/\*njamʔ) — later borrowed for the distal demonstrative "then; in that case." `aliases` lists *哪* (the interrogative "which; where"): historically the same written form until the two senses were graphically split apart in the 20th century, though 哪 is itself considered a fusion of 奈何 rather than a direct etymological descendant of 那.
+- 形聲 (OC \*naːl/\*naːlʔ/\*naːls): semantic [[邑]] ("city" — originally a state name) + phonetic [[冉]] (OC \*njam/\*njamʔ) — later borrowed for the distal demonstrative "then; in that case." *哪* (the interrogative "which; where"): historically the same written form until the two senses were graphically split apart in the 20th century, though 哪 is itself considered a fusion of 奈何 rather than a direct etymological descendant of 那. ([Wiktionary: 那](https://en.wiktionary.org/wiki/那); [Wiktionary: 哪](https://en.wiktionary.org/wiki/哪); [Wiktionary: 挪](https://en.wiktionary.org/wiki/挪)).
 - [SKIP-1-4-3](../lookup/SKIP/SKIP-1/SKIP-1-4-3.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 3626th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 泥|n]] + [[Lookup/CC/finals/韻 歌|ɑ]] → [ㄋㄚ](../syllables/ㄋㄚ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 1](../lookup/HSK/Old%20HSK%201.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄴ](../lookup/Korean/Korean%20Name%20ㄴ.md)
@@ -57,10 +57,10 @@ date-last-perfect: 2026-10-20
 ## Aliases
 
 ### 哪
-口 + 那, the interrogative "which; where", historically the same word as 那 (see Notes); kept as an alias so a search for 哪 lands here. SKIP 1-3-7; 10 strokes. Radical 030 口. It has no rank of its own in the Classical Chinese lists.
+口 + 那, the interrogative "which; where", historically the same word as 那 (see Notes). SKIP 1-3-7; 10 strokes. Radical 030 口. It has no rank of its own in the Classical Chinese lists.
 
 ### 挪
-扌 + 那 as phonetic, "to move, to shift". Wiktionary lists 那 as an obsolete alternative form of 挪, and Dan'a'yo would give 挪 the same sound as 那, ㄋㄚ (MC `n` + `ɑ`), so it is kept as an alias of 那 by the project owner's decision, with 那 as the hub for the characters built on it (see Derived Characters). SKIP 1-3-7; 10 strokes. Radical 064 手. It has no rank of its own in the Classical Chinese lists.
+扌 + 那 as phonetic, "to move, to shift". Wiktionary lists 那 as an obsolete alternative form of 挪, so it is kept as an alias of 那. SKIP 1-3-7; 10 strokes. Radical 064 手. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[那]]<rt>ㄋㄚ</rt></ruby> "then; in that case" (stand-in for 那)

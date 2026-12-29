@@ -2,7 +2,8 @@
 mandarin: yàn
 cantonese: jim6
 korean: 염
-korean_native: 곱다
+korean_native:
+  - 고울
 japanese:
   - EN
 japanese_native: あで
@@ -35,7 +36,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 艶.
 >For the word, see [艶](../words/艶.md)
@@ -45,7 +46,8 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*lams): semantic 豐 ("abundant, great," no character page exists for it in this vault) + phonetic 盍 (no character page exists for it in this vault, corrupted from 盇) — "voluptuous, richly beautiful," extended to "glossy, sensuous" in both aesthetic and erotic registers.
+- 形声 (OC \*lams): semantic 豐 ("abundant, great," no character page exists for it in this vault) + phonetic 盍 (no character page exists for it in this vault, corrupted from 盇) — "voluptuous, richly beautiful," extended to "glossy, sensuous" in both aesthetic and erotic registers. ([Wiktionary: 艶](https://en.wiktionary.org/wiki/艶); [Wiktionary: 豔](https://en.wiktionary.org/wiki/豔); Korean gloss [Daum hanja 艶](https://dic.daum.net/search.do?dic=hanja&q=%E8%89%B6)).
+- Wiktionary analyses the character as phono-semantic, with 豐 giving the meaning and 盇 the sound.
 - [SKIP-1-13-6](../lookup/SKIP/SKIP-1/SKIP-1-13-6.md) ([Stroke 19](../lookup/Stroke/Stroke%2019.md))
 - 4351st most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 鹽A三|iᴇm]] → [⼶ㄇ](../syllables/⼶ㄇ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

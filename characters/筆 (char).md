@@ -2,7 +2,8 @@
 mandarin: bǐ
 cantonese: bat1
 korean: 필
-korean_native: 필
+korean_native:
+  - 붓
 japanese:
   - HITSU
 japanese_native: ふで
@@ -30,7 +31,7 @@ stand_in: 筆
 aliases:
   - 笔
 注音: ㄆㄨㄊ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +45,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*prud): semantic [[Radical 118|竹]] ("bamboo") + phonetic [[Radical 129|聿]] (OC \*b·lud, "writing brush") — 竹 was added later to differentiate a bamboo-made brush from the original 聿, which already meant "writing brush" on its own.
+- 形声 (OC \*prud): semantic [[Radical 118|竹]] ("bamboo") + phonetic [[Radical 129|聿]] (OC \*b·lud, "writing brush") — 竹 was added later to differentiate a bamboo-made brush from the original 聿, which already meant "writing brush" on its own. ([Wiktionary: 筆](https://en.wiktionary.org/wiki/筆); [Wiktionary: 笔](https://en.wiktionary.org/wiki/笔); Korean gloss [Daum hanja 筆](https://dic.daum.net/search.do?dic=hanja&q=%E7%AD%86)).
 - [SKIP-2-6-6](../lookup/SKIP/SKIP-2/SKIP-2-6-6.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 2106th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 幫|p]] + [[Lookup/CC/finals/韻 質開|ɣiɪt]] → [ㄆㄨㄊ](../syllables/ㄆㄨㄊ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

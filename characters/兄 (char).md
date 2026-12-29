@@ -29,7 +29,7 @@ mc_id: 461
 graphemic_classification: 会意
 stand_in: 兄
 注音: ㄏ⼄ㄫ
-date-last-perfect: 2026-10-26
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 65
 ```
 
 ## Notes
-- 会意 of [[Radical 030|口]] ("mouth") and [[Radical 010|儿]] ("legs; person") — an open mouth above a kneeling/standing person, conveying the idea of giving orders; the original sense "elder brother" reflects that the elder brother gives orders to his younger siblings. Compare 令, where an open mouth atop the character conveys the same idea, and 欠, which similarly depicts a kneeling person with an open mouth.
+- 会意 of [[Radical 030|口]] ("mouth") and [[Radical 010|儿]] ("legs; person") — an open mouth above a kneeling/standing person, conveying the idea of giving orders; the original sense "elder brother" reflects that the elder brother gives orders to his younger siblings. Compare 令, where an open mouth atop the character conveys the same idea, and 欠, which similarly depicts a kneeling person with an open mouth. ([Wiktionary: 兄](https://en.wiktionary.org/wiki/兄); Korean gloss [Daum hanja 兄](https://dic.daum.net/search.do?dic=hanja&q=%E5%85%84)).
 - [SKIP-2-3-2](../lookup/SKIP/SKIP-2/SKIP-2-3-2.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 461st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 庚三合|ɣwiæŋ]] → [ㄏ⼄ㄫ](../syllables/ㄏ⼄ㄫ.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

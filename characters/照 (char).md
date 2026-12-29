@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 100
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 照.
 >For the word, see [照](../words/照.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- 形声 (OC \*tjews): semantic [[Radical 086|灬]] ("fire," the bottom-of-character variant) + phonetic [[昭 (char)|昭]] (OC \*tjew) — to shine, to illuminate.
+- 形声 (OC \*tjews): semantic [[Radical 086|灬]] ("fire," the bottom-of-character variant) + phonetic [[昭 (char)|昭]] (OC \*tjew) — to shine, to illuminate. ([Wiktionary: 照](https://en.wiktionary.org/wiki/照)).
 - [SKIP-2-9-4](../lookup/SKIP/SKIP-2/SKIP-2-9-4.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 1562nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 章|t͡ɕ]] + [[Lookup/CC/finals/韻 宵A|iᴇu]] → [ㄐㄛㄨ](../syllables/ㄐㄛㄨ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

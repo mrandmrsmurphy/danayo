@@ -1,6 +1,6 @@
 ---
 stroke_count: 6
-date-last-perfect: 2026-11-03
+date-last-perfect: 2026-12-26
 size: 146
 tags:
   - lookup
@@ -30,7 +30,6 @@ tags:
 - 导 --> 導
 - 玑 --> 璣
 - 毕 --> 畢
-- 她 --> 他
 - 划 --> 劃
 - 𠂤 --> 堆
 - 𠀝 --> 空
@@ -151,7 +150,6 @@ tags:
 - 驯 --> 馴
 - 㐫 --> 𡿺
 - 讴 --> 𧦅
-- 务 --> 務
 - 尘 --> 塵
 - 戏 --> 戯
 - 冰 --> 氷
@@ -177,7 +175,7 @@ tags:
 - 乒 - 中国制造: Onomatopoeia, 'ping', used with 乓 in 乒乓 (ping-pong). It's cute, but not international at all. Ming onward
 - 乓 - 中国制造: Onomatopoeia, 'pong', used with 乒 in 乒乓 (ping-pong). It's cute, but not international at all. Ming onward
 - ¡伙! - 違法字
-- 她 - 中国制造: On 単亜語/HSK/1 only.  No 3rd person pronoun in D.  Originally a variant of 姐 (jiě, “elder sister”). Later repurposed as a feminine third-person pronoun influenced by European languages.  Linguist Liu Bannong is credited with coining this use around the 1910s.
+- ¡她! - 違法字
 - 丟 - 中国制造: HSK/1, but mainly Chinese.
 - 扛 - 官话: 'to lift with both hands; to carry on the shoulder'
 - 刖 - 混乱: "To amputate the feet" (an ancient punishment). Related to 前's early form; no existing vault citations at all.

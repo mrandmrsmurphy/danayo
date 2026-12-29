@@ -33,7 +33,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 鱗.
 >For the word, see [鱗](../words/鱗.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲 (OC \*rin): semantic [[Radical 195|魚]] ("fish") + phonetic 粦 (OC \*rins, pageless in this vault, a close match) — a scale (of fish, reptiles, etc.); scaly; by extension, fish and other scaly animals.
+- 形聲 (OC \*rin): semantic [[Radical 195|魚]] ("fish") + phonetic 粦 (OC \*rins, a close match) — a scale (of fish, reptiles, etc.); scaly; by extension, fish and other scaly animals. ([Wiktionary: 鱗](https://en.wiktionary.org/wiki/鱗); [Wiktionary: 鳞](https://en.wiktionary.org/wiki/鳞)).
 - [SKIP-1-11-12](../lookup/SKIP/SKIP-1/SKIP-1-11-12.md) ([Stroke 23](../lookup/Stroke/Stroke%2023.md))
 - 2250th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 眞A開|iɪn]] → [ㄌㄧㄋ](../syllables/ㄌㄧㄋ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㄹ](../lookup/Korean/Korean%20Name%20ㄹ.md)

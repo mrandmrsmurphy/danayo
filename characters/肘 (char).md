@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 肘.
 >For the word, see [肘](../words/肘.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*tkuʔ): semantic [[肉 (char)|肉]] ("flesh") + phonetic [[寸 (char)|寸]] (originally written as bare 寸 depicting a hand with a stroke marking the elbow; 肉 added later to distinguish it from the homograph 寸) — "elbow." 肱 ("upper arm") is documented as an alternative spelling specifically in Japanese usage, though it is fundamentally a distinct character.
+- 形声 (OC \*tkuʔ): semantic [[肉 (char)|肉]] ("flesh") + phonetic [[寸 (char)|寸]] (originally written as bare 寸 depicting a hand with a stroke marking the elbow; 肉 added later to distinguish it from the homograph 寸) — "elbow." 肱 ("upper arm") is documented as an alternative spelling specifically in Japanese usage, though it is fundamentally a distinct character. ([Wiktionary: 肘](https://en.wiktionary.org/wiki/肘); [Wiktionary: 肱](https://en.wiktionary.org/wiki/肱)).
 - [SKIP-1-4-3](../lookup/SKIP/SKIP-1/SKIP-1-4-3.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 2016th most used character in Classical Chinese, the rank of its alias 肱 (肘 (char) itself is not on the lists). Ancient [[Lookup/CC/initials/聲 知|ʈ]] + [[Lookup/CC/finals/韻 尤|ɨu]] → [ㄐㄨㄇ](../syllables/ㄐㄨㄇ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)
@@ -52,7 +52,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 肱
-月 + 厷, "upper arm"; a related body part, kept as an alias of 肘. SKIP 1-4-4 (computed: EDRDG does not list it); 8 strokes. It ranks 2016 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+月 + 厷, "upper arm"; a related body part. SKIP 1-4-4 (computed: EDRDG does not list it); 8 strokes. It ranks 2016 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[肘]]<rt>ㄐㄨㄇ</rt></ruby> "elbow" (stand-in for 肘)

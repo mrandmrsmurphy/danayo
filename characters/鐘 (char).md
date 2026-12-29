@@ -30,7 +30,7 @@ stand_in: "鐘"
 aliases:
   - 钟
 注音: "ㄐㄛㄫ"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC *tjoŋ): semantic [[金 (char)|金]] ("metal") + phonetic [[童]] (OC *doːŋ) — a bell, including the large bronze ritual bells of ancient China. [[鍾 (char)|鍾]] is listed by Wiktionary as an alternative form of 鐘, but also survives independently as a distinct character meaning "cup, goblet" (a unit of capacity).
+- 形声 (OC *tjoŋ): semantic [[金 (char)|金]] ("metal") + phonetic [[童]] (OC *doːŋ) — a bell, including the large bronze ritual bells of ancient China. [[鍾 (char)|鍾]] is listed by Wiktionary as an alternative form of 鐘, but also survives independently as a distinct character meaning "cup, goblet" (a unit of capacity). ([Wiktionary: 鐘](https://en.wiktionary.org/wiki/鐘); [Wiktionary: 钟](https://en.wiktionary.org/wiki/钟)).
 - [SKIP-1-8-12](../lookup/SKIP/SKIP-1/SKIP-1-8-12.md) ([Stroke 20](../lookup/Stroke/Stroke%2020.md))
 - 1289th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 章|t͡ɕ]] + [[Lookup/CC/finals/韻 鍾|ɨoŋ]] → [ㄐㄛㄫ](../syllables/ㄐㄛㄫ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

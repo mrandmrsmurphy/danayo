@@ -33,7 +33,7 @@ stand_in: "頭"
 aliases:
   - 头
 注音: "ㄊㄛㄨ"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 形声 (OC \*doː): semantic [[Radical 181|頁]] ("head") + phonetic [[豆 (char)|豆]] (OC \*doːs) — replaced the earlier word 首 due to homophony with 手 ("hand") in Middle Chinese; head.
+- 形声 (OC \*doː): semantic [[Radical 181|頁]] ("head") + phonetic [[豆 (char)|豆]] (OC \*doːs) — replaced the earlier word 首 due to homophony with 手 ("hand") in Middle Chinese; head. ([Wiktionary: 頭](https://en.wiktionary.org/wiki/頭); [Wiktionary: 头](https://en.wiktionary.org/wiki/头)).
 - [SKIP-1-7-9](../lookup/SKIP/SKIP-1/SKIP-1-7-9.md) ([Stroke 16](../lookup/Stroke/Stroke%2016.md))
 - 680th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 侯|əu]] → [ㄊㄛㄨ](../syllables/ㄊㄛㄨ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

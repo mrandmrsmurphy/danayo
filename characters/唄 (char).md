@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 60
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is about the character.
 >For the word, see [唄](../words/唄.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*braːds): semantic [[Radicals/Radical 030|口]] ("mouth") + phonetic [[貝]] (OC \*paːds) — a bound transliteration element, from Sanskrit *bhāṇaka* ("chanter, reciter"), via the fuller transliteration 唄匿; survives only in 梵唄 ("Buddhist chant, hymn," literally "voice of Brahmā").
+- 形声 (OC \*braːds): semantic [[Radicals/Radical 030|口]] ("mouth") + phonetic [[貝]] (OC \*paːds) — a bound transliteration element, from Sanskrit *bhāṇaka* ("chanter, reciter"), via the fuller transliteration 唄匿; survives only in 梵唄 ("Buddhist chant, hymn," literally "voice of Brahmā"). ([Wiktionary: 唄](https://en.wiktionary.org/wiki/唄); [Wiktionary: 呗](https://en.wiktionary.org/wiki/呗)).
 - [SKIP-1-3-7](../lookup/SKIP/SKIP-1/SKIP-1-3-7.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - Not found in Classical Chinese — a Buddhist loan transliteration, not native vocabulary. Ancient [[Lookup/CC/initials/聲 並|b]] + [[Lookup/CC/finals/韻 夬開|ɣai]] → [ㄅㄚㄧ](../syllables/ㄅㄚㄧ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅍ](../lookup/Korean/Korean%20Name%20ㅍ.md)

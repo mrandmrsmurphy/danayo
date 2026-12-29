@@ -29,7 +29,7 @@ mc_id: 267
 graphemic_classification: "象形"
 stand_in: "白"
 注音: "ㄅㄚㄎ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -42,7 +42,7 @@ boundedness: 100
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): uncertain origin; proposed interpretations include an acorn (compare 櫟) or a human head (compare 貌 "face," 黑 "black").
+- [List of 象形](../lookup/List%20of%20象形.md): uncertain origin; proposed interpretations include an acorn (compare 櫟) or a human head (compare 貌 "face," 黑 "black"). ([Wiktionary: 白](https://en.wiktionary.org/wiki/白)).
 - [SKIP-4-5-2](../lookup/SKIP/SKIP-4/SKIP-4-5-2.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 267th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 並|b]] + [[Lookup/CC/finals/韻 陌二開|ɣæk]] → [ㄅㄚㄎ](../syllables/ㄅㄚㄎ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

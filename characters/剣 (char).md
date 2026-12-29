@@ -33,7 +33,7 @@ aliases:
   - 劔
   - 劒
 注音: "ㄍㄛㄇ"
-date-last-perfect: 2026-11-05
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -47,7 +47,8 @@ boundedness: 45
 ```
 
 ## Notes
-- 形声 (OC *kams): semantic [[Radical 018|刀]] ("knife, blade") + phonetic [[㑒]] (OC *st͡sʰjam, "unanimous") — a double-edged blade; "sword."
+- 形声 (OC *kams): semantic [[Radical 018|刀]] ("knife, blade") + phonetic [[㑒]] (OC *st͡sʰjam, "unanimous") — a double-edged blade; "sword." ([Wiktionary: 剣](https://en.wiktionary.org/wiki/剣); [Wiktionary: 劍](https://en.wiktionary.org/wiki/劍); [Wiktionary: 剑](https://en.wiktionary.org/wiki/剑); [Wiktionary: 劔](https://en.wiktionary.org/wiki/劔); [Wiktionary: 劒](https://en.wiktionary.org/wiki/劒)).
+- Wiktionary analyses the character as phono-semantic, with 刀 giving the meaning and 僉 the sound.
 - [SKIP-1-8-2](../lookup/SKIP/SKIP-1/SKIP-1-8-2.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 916th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 凡|ɨɐm]] → [ㄍㄛㄇ](../syllables/ㄍㄛㄇ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

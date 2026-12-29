@@ -2,7 +2,8 @@
 mandarin: "héng"
 cantonese: "haang4"
 korean: "항"
-korean_native: "들보"
+korean_native:
+  - 차꼬
 japanese:
   - GOU
   - GYOU
@@ -34,7 +35,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 桁.
 >For the word, see [桁](../words/桁.md)
@@ -44,7 +45,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲 (OC \*ɡaːŋ, \*ɡraːŋ): semantic [[Radical 075|木]] ("wood") + phonetic [[行 (char)|行]] (OC \*ɣɑŋ, an exact MC match) — a beam, purlin, crossbeam; a cangue placed on a criminal's neck.
+- 形聲 (OC \*ɡaːŋ, \*ɡraːŋ): semantic [[Radical 075|木]] ("wood") + phonetic [[行 (char)|行]] (OC \*ɣɑŋ, an exact MC match) — a beam, purlin, crossbeam; a cangue placed on a criminal's neck. ([Wiktionary: 桁](https://en.wiktionary.org/wiki/桁); Korean gloss [Daum hanja 桁](https://dic.daum.net/search.do?dic=hanja&q=%E6%A1%81)).
 - [SKIP-1-4-6](../lookup/SKIP/SKIP-1/SKIP-1-4-6.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - Not among the top ~4000 most-used characters in Classical Chinese tracked by this vault's `CC 0000`–`CC 3000` lookup lists (`mc_id: 7135`, not independently verifiable against a lookup page). Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 唐開|ɑŋ]] → [ㄏㄚㄫ](../syllables/ㄏㄚㄫ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅎ](../lookup/Korean/Korean%20Name%20ㅎ.md)

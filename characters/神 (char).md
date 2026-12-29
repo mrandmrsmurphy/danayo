@@ -31,7 +31,7 @@ mc_id: 218
 graphemic_classification: "申"
 stand_in: "神"
 注音: "ㄙㄧㄋ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 90
 [[nav/char_info]]
 ```
 ## Notes
-- 形声 (OC \*hlin): semantic [[Radical 113|示]] ("god; deity") + phonetic [[申]] (OC \*hlin, "lightning") — lightning as a manifestation of divine power; god, deity, spirit.
+- 形声 (OC \*hlin): semantic [[Radical 113|示]] ("god; deity") + phonetic [[申]] (OC \*hlin, "lightning") — lightning as a manifestation of divine power; god, deity, spirit. ([Wiktionary: 神](https://en.wiktionary.org/wiki/神)).
 - [SKIP-1-5-5](../lookup/SKIP/SKIP-1/SKIP-1-5-5.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 218th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 禪|d͡ʑ]] + [[Lookup/CC/finals/韻 眞A開|iɪn]] → [ㄙㄧㄋ](../syllables/ㄙㄧㄋ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

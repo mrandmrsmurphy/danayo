@@ -1,7 +1,7 @@
 ---
 size: 0
 stroke_count: 33
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 tags: [lookup]
 ---
 > [[Stroke]]

@@ -31,7 +31,7 @@ stand_in: "遺"
 aliases:
   - 遗
 注音: "⼶ㄧ"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 30
 ```
 
 ## Notes
-- 形声 (OC *lul): semantic [[Radical 162|辵]] ("move") + phonetic [[貴]] (OC *ɢuls, close reading).
+- 形声 (OC *lul): semantic [[Radical 162|辵]] ("move") + phonetic [[貴]] (OC *ɢuls, close reading). ([Wiktionary: 遺](https://en.wiktionary.org/wiki/遺); [Wiktionary: 遗](https://en.wiktionary.org/wiki/遗)).
 - [SKIP-3-3-12](../lookup/SKIP/SKIP-3/SKIP-3-3-12.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 600th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 脂A合|iuɪ]] → [⼶ㄧ](../syllables/⼶ㄧ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

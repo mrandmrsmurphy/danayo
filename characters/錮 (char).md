@@ -35,7 +35,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 錮.
 >For the word, see [錮](../words/錮.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲: semantic [[Radical 167|金]] ("metal") + phonetic [[固]] — to solder or seal metal into cracks; to block, to confine, to imprison. Simplified form *锢* is a genuine variant.
+- 形聲: semantic [[Radical 167|金]] ("metal") + phonetic [[固]] — to solder or seal metal into cracks; to block, to confine, to imprison. ([Wiktionary: 錮](https://en.wiktionary.org/wiki/錮); [Wiktionary: 锢](https://en.wiktionary.org/wiki/锢)).
 - [SKIP-2-8-8](../lookup/SKIP/SKIP-2/SKIP-2-8-8.md) ([Stroke 16](../lookup/Stroke/Stroke%2016.md))
 - Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 模|uo]] → [ㄍㄛ](../syllables/ㄍㄛ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

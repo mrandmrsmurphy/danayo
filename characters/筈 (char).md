@@ -33,7 +33,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 筈.
 >For the word, see [筈](../words/筈.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic [[Radical 118|竹]] ("bamboo") + phonetic [[舌 (char)|舌]] — the notch at the end of an arrow where the bowstring rests.
+- 形声: semantic [[Radical 118|竹]] ("bamboo") + phonetic [[舌 (char)|舌]] — the notch at the end of an arrow where the bowstring rests. ([Wiktionary: 筈](https://en.wiktionary.org/wiki/筈); [Wiktionary: 栝](https://en.wiktionary.org/wiki/栝); Korean gloss [Daum hanja 筈](https://dic.daum.net/search.do?dic=hanja&q=%E7%AD%88)).
 - [SKIP-2-6-6](Lookup/SKIP/SKIP-2/SKIP-2-6-6.md) ([Stroke 12](Lookup/Stroke/Stroke%2012.md))
 - 3867th most used character in Classical Chinese, the rank of its alias 栝 (筈 (char) itself is not on the lists). Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 末|uɑt]] → [ㄍ⺢ㄊ](../syllables/ㄍ⺢ㄊ.md)
 - [Grade Advanced](Lookup/Grade%20Advanced.md), [HSK No](Lookup/HSK/HSK%20No.md), [Jinmeiyō](Lookup/Japanese/Jinmeiyō.md), [Korean Name ㄱ](Lookup/Korean/Korean%20Name%20ㄱ.md)
@@ -51,7 +51,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 栝
-木 + 舌, "builder's frame for measuring"; kept as an alias of 筈 for its shared phonetic 舌. SKIP 1-4-6; 10 strokes. Radical 075 木. It ranks 3867 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+木 + 舌, "builder's frame for measuring". SKIP 1-4-6; 10 strokes. Radical 075 木. It ranks 3867 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[筈]]<rt>ㄍ⺢ㄊ</rt></ruby> "nock" (stand-in for 筈)

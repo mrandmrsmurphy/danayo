@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 size: 18
 radical: 魚
 tags: [lookup]
@@ -76,12 +76,12 @@ tags: [lookup]
 12. <ruby>[鯨](../../characters/鯨.md)<rt>ㄍ⼶ㄫ</rt></ruby> - whale
 - 鳗 --> 曼
 - 鳖 --> 鼈
-- ¡鯛! - 違法字
 - ¡鯥! - 違法字
-- ¡鯰! - 違法字
 - ¡鯱! - 違法字
 - ¡鯳! - 違法字
 - ¡𩸕! - 違法字
+- ¡鯰! - 違法字
+- ¡鯛! - 違法字
 
 ### +9 Strokes
 13. <ruby>[鰌](../../characters/鰌.md)<rt>ㄑㄨ</rt></ruby> - loach

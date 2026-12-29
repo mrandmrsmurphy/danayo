@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 摘.
 >For the word, see [摘](../words/摘.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声: semantic [[Radical 064|手]] ("hand") + phonetic 啇 — no standalone vault page; the vault's nearest page for this phonetic is [[帝]] (from which the graph 啇 descends), which is what `graphemic_classification: 帝` records (same pattern on [[滴 (char)|滴]]) — "pinch, pluck."
+- 形声: semantic [[Radical 064|手]] ("hand") + phonetic 啇 — "pinch, pluck." ([Wiktionary: 摘](https://en.wiktionary.org/wiki/摘); Korean gloss [Daum hanja 摘](https://dic.daum.net/search.do?dic=hanja&q=%E6%91%98)).
 - [SKIP-1-3-11](../lookup/SKIP/SKIP-1/SKIP-1-3-11.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 4839th most used character in Classical Chinese (beyond the vault's local ~4000-entry corpus excerpt — absent from all four `lookup/CC/CC *.md` files, but retained as real long-tail data per policy). Ancient [[Lookup/CC/initials/聲 知|ʈ]] + [[Lookup/CC/finals/韻 麥開|ɣɛk]] → [ㄉㄚㄎ](../syllables/ㄉㄚㄎ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 50
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 奥.
 >For the word, see [奥](../words/奥.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 會意: 匊 ("rice," no character page exists for it in this vault) + 𠬞 ("hands," no character page exists for it in this vault) — hands storing/concealing rice inside a house, "the innermost, hidden corner of a room" (the oldest, architectural sense), extended to "deep, profound, abstruse." (Shuowen's alternate 形聲 analysis is explicitly noted by Wiktionary as not widely accepted.)
+- 會意: 匊 ("rice," no character page exists for it in this vault) + 𠬞 ("hands," no character page exists for it in this vault) — hands storing/concealing rice inside a house, "the innermost, hidden corner of a room" (the oldest, architectural sense), extended to "deep, profound, abstruse." (Shuowen's alternate 形聲 analysis is explicitly noted by Wiktionary as not widely accepted.) ([Wiktionary: 奥](https://en.wiktionary.org/wiki/奥); [Wiktionary: 奧](https://en.wiktionary.org/wiki/奧); [Wiktionary: 澳](https://en.wiktionary.org/wiki/澳)).
 - [SKIP-2-9-3](../lookup/SKIP/SKIP-2/SKIP-2-9-3.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 2369th most used character in Classical Chinese (recorded in the corpus under its traditional form 奧). Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 屋三|ɨuk]] → [ㄨㄎ](../syllables/ㄨㄎ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)
@@ -52,10 +52,10 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 奧
-Traditional form (kyūjitai) of 奥, "inner, depths". SKIP 2-10-3; 13 strokes. It ranks 2369 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form (kyūjitai) of 奥, "inner, depths". SKIP 2-10-3; 13 strokes. It ranks 2369 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 澳
-氵 + 奧, "bay, inlet"; built on 奧 as phonetic and kept as an alias. SKIP 1-3-13; 15 strokes. Radical 085 水. It has no rank of its own in the Classical Chinese lists.
+氵 + 奧, "bay, inlet"; built on 奧 as phonetic. SKIP 1-3-13; 15 strokes. Radical 085 水. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[奥]]<rt>ㄨㄎ</rt></ruby> "deep" (stand-in for 奥)

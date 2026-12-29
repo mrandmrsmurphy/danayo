@@ -31,7 +31,7 @@ graphemic_classification: "象形"
 stand_in: "米"
 aliases:
 注音: "ㄇㄝㄧ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 80
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): depicts scattered grains of husked rice, the four dots/strokes around a central cross representing individual kernels.
+- [List of 象形](../lookup/List%20of%20象形.md): depicts scattered grains of husked rice, the four dots/strokes around a central cross representing individual kernels. ([Wiktionary: 米](https://en.wiktionary.org/wiki/米)).
 - [SKIP-4-6-3](../lookup/SKIP/SKIP-4/SKIP-4-6-3.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 1319th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 齊開|ei]] → [ㄇㄝㄧ](../syllables/ㄇㄝㄧ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

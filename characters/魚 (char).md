@@ -31,7 +31,7 @@ stand_in: 魚
 aliases:
   - 鱼
 注音: ⼄
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 35
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a fish (OC \*ŋa). A conservative variant is 𤋳.
+- [List of 象形](../lookup/List%20of%20象形.md): a fish (OC \*ŋa). A conservative variant is 𤋳. ([Wiktionary: 魚](https://en.wiktionary.org/wiki/魚); [Wiktionary: 鱼](https://en.wiktionary.org/wiki/鱼)).
 - [SKIP-2-2-9](../lookup/SKIP/SKIP-2/SKIP-2-2-9.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 551st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 魚|ɨʌ]] → [⼄](../syllables/⼄.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

@@ -38,7 +38,7 @@ aliases:
   - 荫
   - 侌
 注音: ㄧㄇ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -52,7 +52,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 形声 (OC *qrɯm): semantic [[Radical 170|阜]] ("mound") + phonetic 侌 (itself [[今]] + 云, "cloud") — the shady side of a hill; shade, darkness, the yin principle.
+- 形声 (OC *qrɯm): semantic [[Radical 170|阜]] ("mound") + phonetic 侌 (itself [[今]] + 云, "cloud") — the shady side of a hill; shade, darkness, the yin principle. ([Wiktionary: 陰](https://en.wiktionary.org/wiki/陰); [Wiktionary: 阴](https://en.wiktionary.org/wiki/阴); [Wiktionary: 蔭](https://en.wiktionary.org/wiki/蔭); [Wiktionary: 荫](https://en.wiktionary.org/wiki/荫); [Wiktionary: 侌](https://en.wiktionary.org/wiki/侌)).
 - [SKIP-1-3-8](../lookup/SKIP/SKIP-1/SKIP-1-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 158th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 侵B|ɣiɪm]] → [ㄧㄇ](../syllables/ㄧㄇ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

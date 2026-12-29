@@ -31,7 +31,7 @@ stand_in: 草
 aliases:
   - 艸
 注音: ㄑㄚㄨ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*sʰuːʔ): semantic [[Radical 140|艸]] ("grass") + phonetic [[早 (char)|早]] (OC \*ʔsuːʔ) — originally the name of a specific bitter plant (and a loan for 皂).
+- 形声 (OC \*sʰuːʔ): semantic [[Radical 140|艸]] ("grass") + phonetic [[早 (char)|早]] (OC \*ʔsuːʔ) — originally the name of a specific bitter plant (and a loan for 皂). ([Wiktionary: 草](https://en.wiktionary.org/wiki/草); [Wiktionary: 艸](https://en.wiktionary.org/wiki/艸)).
 - [SKIP-2-3-6](../lookup/SKIP/SKIP-2/SKIP-2-3-6.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 590th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 清|t͡sʰ]] + [[Lookup/CC/finals/韻 豪|ɑu]] → [ㄑㄚㄨ](../syllables/ㄑㄚㄨ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

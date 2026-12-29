@@ -41,7 +41,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 蔑.
 >For the word, see [蔑](../words/蔑.md)
@@ -51,7 +51,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 會意 (OC \*meːd): 𦰋 ("person," no character page exists for it in this vault) + [[戈]] ("dagger-axe") — a weapon striking down at a person's lower leg, "to obliterate," extended to "to disdain, scorn, treat with contempt."
+- 會意 (OC \*meːd): 𦰋 ("person," no character page exists for it in this vault) + [[戈]] ("dagger-axe") — a weapon striking down at a person's lower leg, "to obliterate," extended to "to disdain, scorn, treat with contempt." ([Wiktionary: 蔑](https://en.wiktionary.org/wiki/蔑); [Wiktionary: 衊](https://en.wiktionary.org/wiki/衊)).
 - [SKIP-2-3-11](../lookup/SKIP/SKIP-2/SKIP-2-3-11.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 2221st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 屑開|et]] → [ㄇㄝㄊ](../syllables/ㄇㄝㄊ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅁ](../lookup/Korean/Korean%20Name%20ㅁ.md)
@@ -59,7 +59,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 衊
-血 + 蔑, "to smear"; built on 蔑 and kept as an alias. SKIP 1-6-14 (computed: EDRDG does not list it); 20 strokes. Radical 143 血. It has no rank of its own in the Classical Chinese lists.
+血 + 蔑, "to smear"; built on 蔑. SKIP 1-6-14 (computed: EDRDG does not list it); 20 strokes. Radical 143 血. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[蔑]]<rt>ㄇㄝㄊ</rt></ruby> "scorn" (stand-in for 蔑)

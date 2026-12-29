@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-21
+date-last-perfect: 2026-12-27
 size: 3387
 language: 単亜語
 tags:

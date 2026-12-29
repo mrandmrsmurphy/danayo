@@ -1,7 +1,7 @@
 ---
 size: 8
 stroke_count: 13
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 skip_number: 2-6-7
 tags: [lookup]
 
@@ -20,7 +20,6 @@ tags: [lookup]
 8. <ruby>[豊](/characters/豊.md)<rt>ㄆㄨㄫ</rt></ruby> "abundant; rich; plentiful"
 
 ### Aliases
-- 筺 --> 筐
 - 畵 --> 画
 - 简 --> 簡
 - 筩 --> 筒
@@ -31,7 +30,7 @@ tags: [lookup]
 ### Forbidden
 - 筽 - 국자: 한문교육용기초한자/이름, 버들고리 오 (beodeulgori o), a willow trunk; also a hamper made of wicker
 - 筷 - 官话: 'chopsticks' --> 箸.  HSK/2
-- 筺 - 異体字: Variant of 筐, 'bamboo basket or chest'
+- ¡筺! - 違法字
 
 ## Datacheck
 ```dataview

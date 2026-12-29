@@ -32,7 +32,7 @@ kwin: false
 tags:
   - character
 boundedness: 35
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 凹.
 >For the word, see [凹](../words/凹.md)
@@ -42,7 +42,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 象形: a pictogram of a dented, sunken surface — "concave." Compare its opposite [[凸]] ("convex, protruding"). Semantically close to but unrelated in reading and derivation to [[窪]] ("hollow, pit, depression") — kept as fully separate words.
+- 象形: a pictogram of a dented, sunken surface — "concave." Compare its opposite [[凸]] ("convex, protruding"). Semantically close to but unrelated in reading and derivation to [[窪]] ("hollow, pit, depression"). ([Wiktionary: 凹](https://en.wiktionary.org/wiki/凹)).
 - [SKIP-4-5-1](../lookup/SKIP/SKIP-4/SKIP-4-5-1.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 9390th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 豪|ɑu]] → [ㄚㄨ](../syllables/ㄚㄨ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 捻.
 >For the word, see [捻](../words/捻.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*nɯːb): semantic [[手 (char)|手]] ("hand") + phonetic [[念]] (OC \*nɯːms) — "to twist."
+- 形声 (OC \*nɯːb): semantic [[手 (char)|手]] ("hand") + phonetic [[念]] (OC \*nɯːms) — "to twist." ([Wiktionary: 捻](https://en.wiktionary.org/wiki/捻); Vietnamese [hvdic](https://hvdic.thivien.net/whv/捻); Korean gloss [Daum hanja 捻](https://dic.daum.net/search.do?dic=hanja&q=%E6%8D%BB)).
 - [SKIP-1-3-8](../lookup/SKIP/SKIP-1/SKIP-1-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 7476th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 泥|n]] + [[Lookup/CC/finals/韻 帖|ep]] → [ㄋㄝㄆ](../syllables/ㄋㄝㄆ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄴ](../lookup/Korean/Korean%20Name%20ㄴ.md)

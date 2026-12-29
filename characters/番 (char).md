@@ -56,7 +56,7 @@ boundedness: 70
 ## Aliases
 
 ### 鄱
-No link to 番 found on either Wiktionary page beyond its structure (番 + 阝, a county and lake in Jiangxi); 鄱 is a separate place-name character built on 番 as its phonetic, kept as an alias for searchers. SKIP 1-12-3; 14 strokes. Radical 163 邑. It has no rank of its own in the Classical Chinese lists.
+No link to 番 found on either Wiktionary page beyond its structure (番 + 阝, a county and lake in Jiangxi); 鄱 is a separate place-name character built on 番 as its phonetic. SKIP 1-12-3; 14 strokes. Radical 163 邑. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[番]]<rt>ㄈㄚㄋ</rt></ruby> "time; turn; occasion" (stand-in for 番)

@@ -30,7 +30,7 @@ mc_id: 0
 graphemic_classification: "末"
 stand_in: "抹"
 注音: "ㄇㄚㄊ"
-date-last-perfect: 2026-11-05
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*maːd): semantic [[Radical 064|手]] ("hand") + phonetic [[末]] (OC \*maːd) — to pass the hand over the tip/end of something, i.e. to rub or wipe.
+- 形声 (OC \*maːd): semantic [[Radical 064|手]] ("hand") + phonetic [[末]] (OC \*maːd) — to pass the hand over the tip/end of something, i.e. to rub or wipe. ([Wiktionary: 抹](https://en.wiktionary.org/wiki/抹); Vietnamese [hvdic](https://hvdic.thivien.net/whv/抹); Korean gloss [Daum hanja 抹](https://dic.daum.net/search.do?dic=hanja&q=%E6%8A%B9)).
 - [SKIP-1-3-5](../lookup/SKIP/SKIP-1/SKIP-1-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - Not ranked in the Classical Chinese frequency corpus. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 末|uɑt]] → [ㄇㄚㄊ](../syllables/ㄇㄚㄊ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅁ](../lookup/Korean/Korean%20Name%20ㅁ.md)

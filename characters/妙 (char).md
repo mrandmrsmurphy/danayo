@@ -42,7 +42,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 妙.
 >For the word, see [妙](../words/妙.md)
@@ -52,7 +52,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic [[女 (char)|女]] ("woman") + phonetic [[少 (char)|少]] (OC \*hmjewʔ) — "mysterious, subtle, exquisite."
+- 形声: semantic [[女 (char)|女]] ("woman") + phonetic [[少 (char)|少]] (OC \*hmjewʔ) — "mysterious, subtle, exquisite." ([Wiktionary: 妙](https://en.wiktionary.org/wiki/妙); [Wiktionary: 玅](https://en.wiktionary.org/wiki/玅)).
 - [SKIP-1-3-4](../lookup/SKIP/SKIP-1/SKIP-1-3-4.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 2130th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 宵A|iᴇu]] → [ㄇ⼄ㄨ](../syllables/ㄇ⼄ㄨ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

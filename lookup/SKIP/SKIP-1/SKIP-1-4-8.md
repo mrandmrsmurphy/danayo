@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 stroke_count: 12
 size: 35
 skip_number: 1-4-8
@@ -52,7 +52,7 @@ tags:
 - 掰 - 官话: HSK/4, recent Mandarin coinage.
 - 椦 - 幽霊文字: 'bowl' also 棬
 - 𪰪 - 国字: 'dawn' (日 + 來)
-- 椙 - 国字: 'Japanese cedar' (Cryptomeria japonica)
+- ¡椙! - 違法字
 - 椣 - 国字: 'hornbeam'; also used in the place name Shidehara, Nara Prefecture
 - 椥 - 国字: 'Nageia nagi'; used in place names in Kyoto Prefecture
 - 﨓 - 国字: An alternative form of 椨
@@ -63,7 +63,6 @@ tags:
 - 腑 --> 府
 - 琰 --> 炎
 - 㷇 --> 恢
-- 椙 --> 杉
 - 晽 --> 林
 - 棧 --> 桟
 - 萷 --> 梢

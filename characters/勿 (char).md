@@ -37,7 +37,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 勿.
 >For the word, see [勿](../words/勿.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): blood on a knife; the original character of 刎 (OC \*mɯnʔ, "to cut"). Later jiajie (假借) for 勿 (OC \*mɯd, "do not") since the time of the oracle bone script. As a negative imperative, more emphatic than [[別]].
+- [List of 象形](../lookup/List%20of%20象形.md): blood on a knife; the original character of 刎 (OC \*mɯnʔ, "to cut"). Later jiajie (假借) for 勿 (OC \*mɯd, "do not") since the time of the oracle bone script. As a negative imperative, more emphatic than [[別]]. ([Wiktionary: 勿](https://en.wiktionary.org/wiki/勿)).
 - [SKIP-3-2-2](../lookup/SKIP/SKIP-3/SKIP-3-2-2.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 585th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 微|ɱ]] + [[Lookup/CC/finals/韻 物|ɨut]] → [ㄇㄨㄊ](../syllables/ㄇㄨㄊ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

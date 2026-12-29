@@ -29,7 +29,7 @@ stand_in: "頗"
 aliases:
   - 颇
 注音: "ㄈㄚ"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*pʰaːl, \*pʰaːlʔ, \*pʰaːls): semantic [[Radical 181|頁]] ("head") + phonetic [[皮]] (shares initial and vowel pattern in Old Chinese) — very, quite; skewed.
+- 形声 (OC \*pʰaːl, \*pʰaːlʔ, \*pʰaːls): semantic [[Radical 181|頁]] ("head") + phonetic [[皮]] — very, quite; skewed. ([Wiktionary: 頗](https://en.wiktionary.org/wiki/頗); [Wiktionary: 颇](https://en.wiktionary.org/wiki/颇); Korean gloss [Daum hanja 頗](https://dic.daum.net/search.do?dic=hanja&q=%E9%A0%97)).
 - [SKIP-1-5-9](../lookup/SKIP/SKIP-1/SKIP-1-5-9.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 1176th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 滂|pʰ]] + [[Lookup/CC/finals/韻 戈一合|uɑ]] → [ㄈㄚ](../syllables/ㄈㄚ.md)
 - [Grade 1](../lookup/Grade%201.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

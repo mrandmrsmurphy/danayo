@@ -32,7 +32,7 @@ mc_id: 3380
 graphemic_classification: 圭
 stand_in: 佳
 注音: ㄍ⼘ㄧ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*kreː): semantic [[Radical 009|人]] ("man; person") + phonetic [[圭]] (OC \*kʷeː).
+- 形声 (OC \*kreː): semantic [[Radical 009|人]] ("man; person") + phonetic [[圭]] (OC \*kʷeː). ([Wiktionary: 佳](https://en.wiktionary.org/wiki/佳)).
 - [SKIP-1-2-6](../lookup/SKIP/SKIP-1/SKIP-1-2-6.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 3,380th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 佳開|ɣɛ]] → [ㄍ⼘ㄧ](../syllables/ㄍ⼘ㄧ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

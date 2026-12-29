@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 柏.
 >For the word, see [柏](../words/柏.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*praːɡ): semantic [[Radical 075|木]] (“tree”) + phonetic [[白 (char)|白]] (OC \*braːɡ).
+- 形声 (OC \*praːɡ): semantic [[Radical 075|木]] (“tree”) + phonetic [[白 (char)|白]] (OC \*braːɡ). ([Wiktionary: 柏](https://en.wiktionary.org/wiki/柏); [Wiktionary: 栢](https://en.wiktionary.org/wiki/栢); Korean gloss [Daum hanja 柏](https://dic.daum.net/search.do?dic=hanja&q=%E6%9F%8F)).
 - [SKIP-1-4-5](../lookup/SKIP/SKIP-1/SKIP-1-4-5.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 1594th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 幫|p]] + [[Lookup/CC/finals/韻 陌二開|ɣæk]] → [ㄅ⼘ㄎ](../syllables/ㄅ⼘ㄎ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅂ](../lookup/Korean/Korean%20Name%20ㅂ.md)

@@ -29,7 +29,7 @@ stand_in: 雪
 aliases:
   - 鱈
 注音: ㄙ⼔ㄊ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*sqʰʷed): an ancient simplification of 䨮 (already listed as an alias), itself semantic [[Radical 173|雨]] ("rain") + phonetic [[彗]] — snow.
+- 形声 (OC \*sqʰʷed): an ancient simplification of 䨮, itself semantic [[Radical 173|雨]] ("rain") + phonetic [[彗]] — snow. ([Wiktionary: 雪](https://en.wiktionary.org/wiki/雪); [Wiktionary: 鱈](https://en.wiktionary.org/wiki/鱈)).
 - [SKIP-2-8-3](../lookup/SKIP/SKIP-2/SKIP-2-8-3.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 1547th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 薛A三合|iuᴇt]] → [ㄙ⼔ㄊ](../syllables/ㄙ⼔ㄊ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -51,7 +51,7 @@ boundedness: 80
 ## Aliases
 
 ### 鱈
-魚 + 雪, "codfish"; the fish whose name is written with 雪 (the Japanese kokuji reading is tara), kept as an alias of 雪. SKIP 1-11-11; 22 strokes. Radical 195 魚. It has no rank of its own in the Classical Chinese lists.
+魚 + 雪, "codfish"; the fish whose name is written with 雪 (the Japanese kokuji reading is tara). SKIP 1-11-11; 22 strokes. Radical 195 魚. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[雪]]<rt>ㄙ⼔ㄊ</rt></ruby> "snow" (stand-in for 雪)

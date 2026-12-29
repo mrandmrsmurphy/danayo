@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 牧.
 >For the word, see [牧](../words/牧.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- 会意 of [[Radical 093|牛]] ("cow") + [[Radical 066|攴]] ("a whip, a hand holding a stick") — to herd cattle with a whip.
+- 会意 of [[Radical 093|牛]] ("cow") + [[Radical 066|攴]] ("a whip, a hand holding a stick") — to herd cattle with a whip. ([Wiktionary: 牧](https://en.wiktionary.org/wiki/牧)).
 - [SKIP-1-4-4](../lookup/SKIP/SKIP-1/SKIP-1-4-4.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 888th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 屋三|ɨuk]] → [ㄇㄨㄎ](../syllables/ㄇㄨㄎ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

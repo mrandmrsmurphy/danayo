@@ -100,7 +100,7 @@ def main():
         if rn and rn!=mrad: txt+=f" Radical {rn:03d} {radchar(rn)}."
         r=cc.get(a)
         if r:
-            if r==newmc and r<(mainrank or 10**9): txt+=f" It ranks {r} in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`."
+            if r==newmc and r<(mainrank or 10**9): txt+=f" It ranks {r} in the Classical Chinese lists, the lowest among the page's forms."
             else: txt+=f" It ranks {r} in the Classical Chinese lists, a higher number than the page's `mc_id`."
         else: txt+=" It has no rank of its own in the Classical Chinese lists."
         secs.append((a,txt,skip,strokes,rn if rn and rn!=mrad else None))

@@ -1,7 +1,7 @@
 ---
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 stroke_count: 15
-size: 22
+size: 23
 skip_number: 1-7-8
 tags:
   - lookup
@@ -29,9 +29,10 @@ tags:
 17. <ruby>[賭](characters/賭.md)<rt>ㄉㄛ</rt></ruby> "gamble"
 18. <ruby>[踏](characters/踏.md)<rt>ㄊㄚㄆ</rt></ruby> "step on"
 19. <ruby>[踪](characters/踪.md)<rt>ㄐㄛㄫ</rt></ruby> "remains, footprints"
-20. <ruby>[輪](characters/輪%20(char).md)<rt>ㄌㄨㄋ</rt></ruby> "wheel, circle, ring, loop"
-21. <ruby>[醇](characters/醇.md)<rt>ㄙㄨㄋ</rt></ruby> "good wine"
-22. <ruby>[鋒](characters/鋒.md)<rt>ㄈㄛㄫ</rt></ruby> "point of a spear"
+20. <ruby>[踝](characters/踝.md)<rt>ㄏ⺢</rt></ruby> "ankle"
+21. <ruby>[輪](characters/輪%20(char).md)<rt>ㄌㄨㄋ</rt></ruby> "wheel, circle, ring, loop"
+22. <ruby>[醇](characters/醇.md)<rt>ㄙㄨㄋ</rt></ruby> "good wine"
+23. <ruby>[鋒](characters/鋒.md)<rt>ㄈㄛㄫ</rt></ruby> "point of a spear"
 
 ### Forbidden
 - 踢 - 官话: HSK/1, but use 蹴 instead.

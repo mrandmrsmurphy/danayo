@@ -29,7 +29,7 @@ mc_id: 87
 graphemic_classification: 象形
 stand_in: 若
 注音: ㄋ⼘
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 55
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a person combing their hair, symbolizing obedience or compliance. Later 口 was added and the original pictographic component came to be written separately as 叒; the modern glyph's apparent 艹+右 decomposition reflects this evolved written form, not the original depiction. **Corrected here**: the field previously stored `會意`, but Wiktionary's classification is unambiguously 象形.
+- [List of 象形](../lookup/List%20of%20象形.md): a person combing their hair, symbolizing obedience or compliance. Later 口 was added and the original pictographic component came to be written separately as 叒; the modern glyph's apparent 艹+右 decomposition reflects this evolved written form, not the original depiction. ([Wiktionary: 若](https://en.wiktionary.org/wiki/若)).
 - [SKIP-2-3-5](../lookup/SKIP/SKIP-2/SKIP-2-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 87th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 日|ȵ]] + [[Lookup/CC/finals/韻 麻三開|ia]] → [ㄋ⼘](../syllables/ㄋ⼘.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

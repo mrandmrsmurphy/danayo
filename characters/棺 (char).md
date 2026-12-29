@@ -31,7 +31,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-26
 ---
 >[!tip] This is a page about the character 棺.
 >For the word, see [棺](../words/棺.md)
@@ -41,7 +41,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*koːn): semantic [[木 (char)|木]] ("wood") + phonetic [[官]] — "coffin."
+- 形声 (OC \*koːn): semantic [[木 (char)|木]] ("wood") + phonetic [[官]] — "coffin." ([Wiktionary: 棺](https://en.wiktionary.org/wiki/棺); Vietnamese [hvdic](https://hvdic.thivien.net/whv/棺)).
 - [SKIP-1-4-8](../lookup/SKIP/SKIP-1/SKIP-1-4-8.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 1542nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 桓|uɑn]] → [ㄍ⺢ㄋ](../syllables/ㄍ⺢ㄋ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

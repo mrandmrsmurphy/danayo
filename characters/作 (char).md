@@ -31,7 +31,7 @@ stand_in: "作"
 aliases:
   - 做
 注音: "ㄐㄚㄎ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 80
 [[nav/char_info]]
 ```
 ## Notes
-- 形声 (OC \*ʔsaːɡs, \*ʔsaːɡs, \*ʔsaːɡ): semantic [[Radical 009|亻]] ("person") + phonetic [[乍]] (OC \*zraːɡs).
+- 形声 (OC \*ʔsaːɡs, \*ʔsaːɡs, \*ʔsaːɡ): semantic [[Radical 009|亻]] ("person") + phonetic [[乍]] (OC \*zraːɡs). ([Wiktionary: 作](https://en.wiktionary.org/wiki/作); [Wiktionary: 做](https://en.wiktionary.org/wiki/做)).
 - [SKIP-1-2-5](../lookup/SKIP/SKIP-1/SKIP-1-2-5.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 199th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 精|t͡s]] + [[Lookup/CC/finals/韻 鈬開|ɑk]] → [ㄐㄚㄎ](../syllables/ㄐㄚㄎ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

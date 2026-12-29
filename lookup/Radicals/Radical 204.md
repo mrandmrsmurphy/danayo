@@ -1,7 +1,7 @@
 ---
 size: 2
 radical: 黹
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 aliases:
   - 黹
 tags: [lookup]

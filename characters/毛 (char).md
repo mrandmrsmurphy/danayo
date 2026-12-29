@@ -28,7 +28,7 @@ mc_id: 951
 graphemic_classification: 象形
 stand_in: 毛
 注音: ㄇㄚㄨ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -42,7 +42,7 @@ boundedness: 100
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): feather or hair.
+- [List of 象形](../lookup/List%20of%20象形.md): feather or hair. ([Wiktionary: 毛](https://en.wiktionary.org/wiki/毛)).
 - [SKIP-4-4-3](../lookup/SKIP/SKIP-4/SKIP-4-4-3.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 951st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 豪|ɑu]] → [ㄇㄚㄨ](../syllables/ㄇㄚㄨ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

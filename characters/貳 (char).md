@@ -2,7 +2,8 @@
 mandarin: "èr"
 cantonese: ji6
 korean: "이"
-korean_native: "둘"
+korean_native:
+  - 두
 japanese:
   - NI
   - JI
@@ -39,7 +40,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 貳.
 >For the word, see [貳](../words/貳.md)
@@ -49,7 +50,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲 (OC \*njis): semantic [[Radical 154|貝]] ("shell; money") + phonetic [[二 (char)|弍]] (OC \*njis, "two") — a formal/financial variant of plain "two" (二); by extension, a "secondary" or "assistant" role with respect to money came to mean "unfaithful; disloyal" (loyalty given elsewhere, for a price).
+- 形聲 (OC \*njis): semantic [[Radical 154|貝]] ("shell; money") + phonetic [[二 (char)|弍]] (OC \*njis, "two") — a formal/financial variant of plain "two" (二); by extension, a "secondary" or "assistant" role with respect to money came to mean "unfaithful; disloyal" (loyalty given elsewhere, for a price). ([Wiktionary: 貳](https://en.wiktionary.org/wiki/貳); [Wiktionary: 贰](https://en.wiktionary.org/wiki/贰); [Wiktionary: 貮](https://en.wiktionary.org/wiki/貮); [Wiktionary: 弐](https://en.wiktionary.org/wiki/弐); Korean gloss [Daum hanja 貳](https://dic.daum.net/search.do?dic=hanja&q=%E8%B2%B3)).
 - [SKIP-3-3-9](../lookup/SKIP/SKIP-3/SKIP-3-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 1301st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 日|ȵ]] + [[Lookup/CC/finals/韻 脂A三開|iɪ]] → [ㄋㄧㄜ](../syllables/ㄋㄧㄜ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md). Dropped from the Korean MS list in 2000.

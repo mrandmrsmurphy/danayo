@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 size: 13
 radical: 子
 tags: [lookup]
@@ -31,6 +31,7 @@ tags: [lookup]
 - 孜 --> 滋
 
 ### +5 Strokes
+13. <ruby>[季](../../characters/季.md)<rt>ㄍㄨㄧ</rt></ruby> - season
 8. <ruby>[孟](../../characters/孟.md)<rt>ㄇㄚㄫ</rt></ruby> - first
 9. <ruby>[孤](../../characters/孤.md)<rt>ㄍㄛ</rt></ruby> - lone
 10. <ruby>[学](../../characters/学.md)<rt>ㄏㄚㄎ</rt></ruby> - learn
@@ -46,7 +47,6 @@ tags: [lookup]
 - 孰 --> 熟
 
 ### +10 Strokes
-13. <ruby>[季](../../characters/季.md)<rt>ㄍㄨㄧ</rt></ruby> - season
 
 ### +11 Strokes
 - 孵 --> 孚

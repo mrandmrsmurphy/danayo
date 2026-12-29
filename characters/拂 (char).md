@@ -40,7 +40,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 拂.
 >For the word, see [拂](../words/拂.md)
@@ -50,7 +50,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*pʰɯd): semantic [[Radical 064|扌]] ("hand") + phonetic [[弗]] (OC \*pɯd) — "to stroke, flick, brush off," extended (literary) to "to go against, defy." Dan'a'yo does not follow the shinjitai practice of replacing the component 弗 with 厶.
+- 形声 (OC \*pʰɯd): semantic [[Radical 064|扌]] ("hand") + phonetic [[弗]] (OC \*pɯd) — "to stroke, flick, brush off," extended (literary) to "to go against, defy." Dan'a'yo does not follow the shinjitai practice of replacing the component 弗 with 厶. ([Wiktionary: 拂](https://en.wiktionary.org/wiki/拂); [Wiktionary: 払](https://en.wiktionary.org/wiki/払)).
 - [SKIP-1-3-5](../lookup/SKIP/SKIP-1/SKIP-1-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 2020th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 敷|fʰ]] + [[Lookup/CC/finals/韻 物|ɨut]] → [ㄈㄨㄊ](../syllables/ㄈㄨㄊ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

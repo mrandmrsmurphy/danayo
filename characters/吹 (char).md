@@ -49,7 +49,7 @@ aliases:
   - 龡
   - 䶴
 注音: ㄑㄨㄧ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -63,7 +63,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 会意 (OC \*kʰjol) of [[Radical 030|口]] ("mouth") and [[欠 (char)|欠]] ("to open the mouth wide, to exhale") — the literal action of blowing air through an open mouth, combining iconically rather than phonetically.
+- 会意 (OC \*kʰjol) of [[Radical 030|口]] ("mouth") and [[欠 (char)|欠]] ("to open the mouth wide, to exhale") — the literal action of blowing air through an open mouth, combining iconically rather than phonetically. ([Wiktionary: 吹](https://en.wiktionary.org/wiki/吹); [Wiktionary: 䶳](https://en.wiktionary.org/wiki/䶳); [Wiktionary: 龡](https://en.wiktionary.org/wiki/龡); [Wiktionary: 䶴](https://en.wiktionary.org/wiki/䶴)).
 - [SKIP-1-3-4](../lookup/SKIP/SKIP-1/SKIP-1-3-4.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 1,838th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 昌|t͡ɕʰ]] + [[Lookup/CC/finals/韻 支三合|iuᴇ]] → [ㄑㄨㄧ](../syllables/ㄑㄨㄧ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

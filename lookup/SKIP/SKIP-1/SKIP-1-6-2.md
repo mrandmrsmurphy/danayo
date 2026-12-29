@@ -1,7 +1,7 @@
 ---
-size: 10
+size: 11
 stroke_count: 8
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 skip_number: 1-6-2
 tags: [lookup]
 
@@ -20,6 +20,7 @@ tags: [lookup]
 8. <ruby>[刮](/characters/刮.md)<rt>ㄍ⺢ㄊ</rt></ruby> "scrape"
 9. <ruby>[刹](/characters/刹.md)<rt>ㄑㄚㄊ</rt></ruby> "moment"
 10. <ruby>[劾](/characters/劾.md)<rt>ㄏㄚㄧ</rt></ruby> "accuse"
+11. <ruby>[制](characters/制.md)<rt>ㄐㄝㄧ</rt></ruby> "restrict"
 
 ### Forbidden
 - 籵 - 国字: Japanese-invented character for 十米 (decameter).

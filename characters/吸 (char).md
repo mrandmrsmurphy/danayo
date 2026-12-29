@@ -36,7 +36,7 @@ mc_id: 2349
 graphemic_classification: 及
 stand_in: 吸
 注音: ㄏㄧㄆ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -49,7 +49,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声: semantic [[Radical 030|口]] ("mouth") + phonetic [[及 (char)|及]] — to inhale through the mouth; 及 originally means "grab," hence "grab through the mouth."
+- 形声: semantic [[Radical 030|口]] ("mouth") + phonetic [[及 (char)|及]] — to inhale through the mouth; 及 originally means "grab," hence "grab through the mouth." ([Wiktionary: 吸](https://en.wiktionary.org/wiki/吸)).
 - [SKIP-1-3-3](../lookup/SKIP/SKIP-1/SKIP-1-3-3.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 2349th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 緝B三|ɣiɪp]] → [ㄏㄧㄆ](../syllables/ㄏㄧㄆ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

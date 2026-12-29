@@ -30,7 +30,7 @@ mc_id: 159
 graphemic_classification: 会意
 stand_in: 去
 注音: ㄎ⼄
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 100
 ```
 
 ## Notes
-- [List of 会意](../lookup/List%20of%20会意.md) of [[大]] ("man," simplified to 土) and 口 ("mouth, opening," simplified to 厶) — a man departing from an opening; "to go, to leave."
+- [List of 会意](../lookup/List%20of%20会意.md) of [[大]] ("man," simplified to 土) and 口 ("mouth, opening," simplified to 厶) — a man departing from an opening; "to go, to leave." ([Wiktionary: 去](https://en.wiktionary.org/wiki/去)).
 - [SKIP-2-3-2](../lookup/SKIP/SKIP-2/SKIP-2-3-2.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 159th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 魚|ɨʌ]] → [ㄎ⼄](../syllables/ㄎ⼄.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

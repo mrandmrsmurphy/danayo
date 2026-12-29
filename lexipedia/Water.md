@@ -153,6 +153,7 @@ Cross-listed from [Nature](../lexipedia/Nature.md), which carries the main rain 
   - **Note**: near-synonym of [[滴]] above — 淋 leans toward draining/pouring over, 滴 toward a single drop.
 - <ruby>[漏](../words/漏.md)<rt>ㄌㄛㄨ</rt></ruby>: to leak.
 - <ruby>[滲漏](../words/滲漏.md)<rt>ㄙㄛㄇㄌㄛㄨ</rt></ruby>: to seep, to leak — specifically leaking through a barrier rather than an open leak.
+- <ruby>[漏洩](../words/漏洩.md)<rt>ㄌㄛㄨㄙㄝㄊ</rt></ruby>: to leak, disclosure — used almost exclusively today for information rather than liquid (see Idiomatic uses below).
 - <ruby>[滲入](../words/滲入.md)<rt>ㄙㄛㄇㄋㄧㄆ</rt></ruby>: to seep into, soak in, infiltrate — liquid (or influence) working its way inward; the inward counterpart of [[滲出]]'s seeping out.
 - <ruby>[滲出](../words/滲出.md)<rt>ㄙㄛㄇㄑㄨㄊ</rt></ruby>: to seep out, exude — liquid slowly working its way outward through a surface; the outward counterpart of [[滲入]].
 - <ruby>[滲透](../words/滲透.md)<rt>ㄙㄛㄇㄊㄛㄨ</rt></ruby>: to seep through, permeate; osmosis — liquid passing all the way through a membrane or material, and figuratively an idea or influence permeating a society.

@@ -1,6 +1,6 @@
 ---
 size: 16
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 stroke_count: 5
 skip_number: 2-2-3
 tags: [lookup]
@@ -36,7 +36,6 @@ tags: [lookup]
 - 头 --> 頭
 - 仝 --> 同
 - 击 --> 撃
-- 㒱 --> 夢
 - 丝 --> 糸
 - 刍 --> 芻
 - 乐 --> 楽
@@ -44,7 +43,8 @@ tags: [lookup]
 ### Forbidden
 * 厼
 - 厼 - 口訣: Korean 구결 for '이', '며' and '너'
-- 㒱 - 국자: Korean variant of 夢 'dream'
+- ¡㒱! - 違法字
+
 
 ## Datacheck
 ```dataview

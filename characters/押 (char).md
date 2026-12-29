@@ -36,7 +36,7 @@ mc_id: 5284
 graphemic_classification: 甲
 stand_in: 押
 注音: ㄚㄆ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -50,7 +50,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*kraːb, \*qraːb): semantic [[Radical 064|手]] ("hand") + phonetic [[甲 (char)|甲]] (originally a pictogram of a shell/carapace/armor) — "to press, to mortgage/pawn, to seal"; cognate with 壓 ("to press down," no vault page). Distinct from 狎 (犬 semantic + 甲 phonetic, "to be intimate with, to trifle with," no vault page).
+- 形声 (OC \*kraːb, \*qraːb): semantic [[Radical 064|手]] ("hand") + phonetic [[甲 (char)|甲]] (originally a pictogram of a shell/carapace/armor) — "to press, to mortgage/pawn, to seal"; cognate with 壓 ("to press down," no vault page). Distinct from 狎 (犬 semantic + 甲 phonetic, "to be intimate with, to trifle with," no vault page). ([Wiktionary: 押](https://en.wiktionary.org/wiki/押); Korean gloss [Daum hanja 押](https://dic.daum.net/search.do?dic=hanja&q=%E6%8A%BC)).
 - [SKIP-1-3-5](../lookup/SKIP/SKIP-1/SKIP-1-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 5284th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 狎|ɣap]] → [ㄚㄆ](../syllables/ㄚㄆ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

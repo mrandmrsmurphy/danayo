@@ -1,7 +1,7 @@
 ---
 size: 3
 radical: 入
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 tags: [lookup]
 
 ---
@@ -14,13 +14,13 @@ tags: [lookup]
 1. <ruby>[入](../../characters/入%20(char).md)<rt>ㄋㄧㄆ</rt></ruby> - enter
 
 ### +1 Stroke
-- 𠓛 --> ancient variant of 集
+- 𠓛 --> 集
 
 ### +2 Strokes
-- 內 --> simplified/variant form of 内
+- 內 --> 内
 
 ### +3 Strokes
-- 㒰 --> ancient variant of 全
+- 㒰 --> 全
 - ¡㒱! - 違法字
 
 ### +4 Strokes
@@ -28,10 +28,10 @@ tags: [lookup]
 - 㒲 --> ancient variant of 財
 
 ### +5 Strokes
-- 㒳 --> ancient variant of 両
+- 㒳 --> 両
 
 ### +6 Strokes
-- 兩 --> ancient variant of 両
+- 兩 --> 両
 
 ### +7 Strokes
 3. <ruby>[兪](../../characters/兪%20(char).md)<rt>⼜ㄇ</rt></ruby> - agree to

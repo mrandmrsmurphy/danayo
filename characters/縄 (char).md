@@ -41,7 +41,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 縄.
 >For the word, see [縄](../words/縄.md)
@@ -51,7 +51,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*ɦbljɯŋ): semantic [[Radical 120|糸]] ("thread") + phonetic 黽 (no character page exists for it in this vault) — "a rope, cord, string."
+- 形声 (OC \*ɦbljɯŋ): semantic [[Radical 120|糸]] ("thread") + phonetic 黽 — "a rope, cord, string." ([Wiktionary: 縄](https://en.wiktionary.org/wiki/縄); [Wiktionary: 繩](https://en.wiktionary.org/wiki/繩); [Wiktionary: 绳](https://en.wiktionary.org/wiki/绳)).
 - [SKIP-1-6-9](../lookup/SKIP/SKIP-1/SKIP-1-6-9.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 1339th most used character in Classical Chinese (recorded in the corpus under its traditional form 繩). Ancient [[Lookup/CC/initials/聲 禪|d͡ʑ]] + [[Lookup/CC/finals/韻 蒸|ɨŋ]] → [ㄙㄜㄫ](../syllables/ㄙㄜㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean Name ㅅ](../lookup/Korean/Korean%20Name%20ㅅ.md)
@@ -59,7 +59,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 繩
-Traditional form (kyūjitai) of 縄, "rope". SKIP 1-6-13; 19 strokes. It ranks 1339 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form (kyūjitai) of 縄, "rope". SKIP 1-6-13; 19 strokes. It ranks 1339 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 绳
 Simplified Chinese form of 繩. SKIP 1-3-8 (computed: EDRDG does not list it); 11 strokes. It has no rank of its own in the Classical Chinese lists.

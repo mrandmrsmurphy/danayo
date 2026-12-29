@@ -33,7 +33,7 @@ stand_in: 力
 kwin: false
 tags:
   - character
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-27
 boundedness: 90
 ---
 >[!tip] This is a page about the character 力.
@@ -42,7 +42,7 @@ boundedness: 90
 [[nav/char_info]]
 ```
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): alternative interpretation, either an arm bending out from the side of the body, or a wooden plough. The original version was 𠠲 and the letter ㄌ in zhuyin alphabet was inspired by this character.
+- [List of 象形](../lookup/List%20of%20象形.md): alternative interpretation, either an arm bending out from the side of the body, or a wooden plough. The original version was 𠠲 and the letter ㄌ in zhuyin alphabet was inspired by this character. ([Wiktionary: 力](https://en.wiktionary.org/wiki/力)).
 - [SKIP-4-2-4](../lookup/SKIP/SKIP-4/SKIP-4-2-4.md) ([Stroke 02](../lookup/Stroke/Stroke%2002.md))
 - 300th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 職開|ɨk]] → [ㄌㄧㄎ](../syllables/ㄌㄧㄎ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

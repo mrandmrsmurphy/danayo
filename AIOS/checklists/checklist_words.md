@@ -51,6 +51,9 @@ lexipedia:             # structured mirror of the "- See [Domain]" Notes bullet 
   - DomainName
 ```
 
+**A forbidden character is never an alias** (user ruling 2026-12-27): no `aliases:` entry may be a character listed in `grammar/文法 - 98違法字.md`. `lint_characters.py` (C5) checks word pages too.
+
+
 ### `date-last-perfect`
 
 Set it once, and only once, a word page satisfies every criterion in this checklist: all required frontmatter present and correctly formatted (blank-optional fields omitted, not left empty), the meta-bind-embed first, a homophone callout if applicable (correct `[!warning]` form and placement), a real encyclopedic `## Notes` section (not just the character-linking bullet), and — added 2026-09-18, see [[AIOS/memory/feedback_lexipedia_semantic_differentiation.md]] — **lexipedia placement** (the word appears on at least one `lexipedia/` domain page, and its Notes states the word's own Dan'a'yo-specific sense; see "Lexipedia placement" under Body structure below). Leave it absent while any of that is still outstanding — don't stamp a word just because its frontmatter looks tidy.

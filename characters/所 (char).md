@@ -22,7 +22,7 @@ english:
   - -ee
 羅馬字: "sǝ"
 諺文: "스"
-joyo_level: "2"
+joyo_level: "3"
 hsk_level: "1"
 hanmun_edu_level: "中"
 danayo_id: 131
@@ -31,7 +31,7 @@ graphemic_classification: "戸"
 stand_in: "所"
 aliases:
 注音: "ㄙㄜ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*sqʰraʔ): semantic [[Radical 069|斤]] ("axe") + phonetic [[Radical 063|戶]] (OC \*ɡʷaːʔ) — the sound of logging (the definition given in Shuowen).
+- 形声 (OC \*sqʰraʔ): semantic [[Radical 069|斤]] ("axe") + phonetic [[Radical 063|戶]] (OC \*ɡʷaːʔ) — the sound of logging (the definition given in Shuowen). ([Wiktionary: 所](https://en.wiktionary.org/wiki/所)).
 - [SKIP-1-4-4](../lookup/SKIP/SKIP-1/SKIP-1-4-4.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 19th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 生|ʃ]] + [[Lookup/CC/finals/韻 魚|ɨʌ]] → [ㄙㄜ](../syllables/ㄙㄜ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

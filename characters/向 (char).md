@@ -37,7 +37,7 @@ aliases:
   - 曏
   - 嚮
 注音: ㄏ⼘ㄫ
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -51,7 +51,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 会意 of [[Radical 040|宀]] ("house") and [[Radical 030|口]] ("mouth") — echoes in a place; the original form of 響 (OC *qʰaŋʔ), later borrowed to represent 嚮 (this page's own alias). The mouth here does not represent an opening as in [[高 (char)|高]] and [[谷 (char)|谷]]; compare 冋.
+- 会意 of [[Radical 040|宀]] ("house") and [[Radical 030|口]] ("mouth") — echoes in a place; the original form of 響 (OC *qʰaŋʔ), later borrowed to represent 嚮 (this page's own alias). The mouth here does not represent an opening as in [[高 (char)|高]] and [[谷 (char)|谷]]; compare 冋. ([Wiktionary: 向](https://en.wiktionary.org/wiki/向); [Wiktionary: 曏](https://en.wiktionary.org/wiki/曏); [Wiktionary: 嚮](https://en.wiktionary.org/wiki/嚮)).
 - [SKIP-3-3-3](../lookup/SKIP/SKIP-3/SKIP-3-3-3.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 792nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 陽開|ɨɐŋ]] → [ㄏ⼘ㄫ](../syllables/ㄏ⼘ㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

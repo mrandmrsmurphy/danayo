@@ -35,7 +35,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 蟻.
 >For the word, see [蟻](../words/蟻.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-11-10
 ```
 
 ## Notes
-- 形声: semantic [[Radical 142|虫]] ("insect") + phonetic [[義]] — "ant."
+- 形声: semantic [[Radical 142|虫]] ("insect") + phonetic [[義]] — "ant." ([Wiktionary: 蟻](https://en.wiktionary.org/wiki/蟻); [Wiktionary: 蚁](https://en.wiktionary.org/wiki/蚁); [Wiktionary: 螘](https://en.wiktionary.org/wiki/螘)).
 - [SKIP-1-6-13](../lookup/SKIP/SKIP-1/SKIP-1-6-13.md) ([Stroke 19](../lookup/Stroke/Stroke%2019.md))
 - 2918th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 支B三開|ɣiᴇ]] → [ㄜㄧ](../syllables/ㄜㄧ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

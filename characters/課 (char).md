@@ -35,7 +35,7 @@ stand_in: "課"
 aliases:
   - 课
 注音: "ㄎ⺢ㄇ"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -49,7 +49,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*kʰloːl, \*kʰloːls): semantic [[Radical 149|言]] ("to say") + phonetic [[果]] (OC \*kloːlʔ) — to assess; to examine.
+- 形声 (OC \*kʰloːl, \*kʰloːls): semantic [[Radical 149|言]] ("to say") + phonetic [[果]] (OC \*kloːlʔ) — to assess; to examine. ([Wiktionary: 課](https://en.wiktionary.org/wiki/課); [Wiktionary: 课](https://en.wiktionary.org/wiki/课); Korean gloss [Daum hanja 課](https://dic.daum.net/search.do?dic=hanja&q=%E8%AA%B2)).
 - [SKIP-1-7-8](../lookup/SKIP/SKIP-1/SKIP-1-7-8.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 2401st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 戈一合|uɑ]] → [ㄎ⺢ㄇ](../syllables/ㄎ⺢ㄇ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

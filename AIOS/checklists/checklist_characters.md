@@ -232,6 +232,8 @@ Real corpus values are always the full strings above (`高等`, `表外字`, `�
 
 ## `## Aliases` section
 
+**A forbidden character is never an alias** (user ruling 2026-12-27). Before adding any alias, check that it has no `####` entry in `grammar/文法 - 98違法字.md`. If it has one, it goes only under `### Forbidden` on the lookup pages: no `aliases:` entry, no `### X` subsection, no `X --> main` redirect. `lint_characters.py` (C5) checks this.
+
 Every page whose frontmatter has `aliases:` gets an `## Aliases` section between `## Notes` and `## Words` (user ruling 2026-11-04). A page that has aliases is **not perfected until it has this section** (user ruling 2026-11-07): the perfecting loop builds it for every character it touches, together with the alias redirects on the Stroke, SKIP and Radical pages. A page that has not been through the loop yet and lacks one is only a to-do. Notes describe the character's **current shape**; the history and facts of each variant live here, with at most a little overlap.
 
 One `### X` subsection per alias, in the same order as `aliases:`. Each says, in a few sentences:

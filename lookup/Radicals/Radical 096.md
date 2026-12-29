@@ -1,7 +1,7 @@
 ---
 size: 38
 radical: 玉
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 tags:
   - lookup
 ---

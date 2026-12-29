@@ -27,7 +27,7 @@ mc_id: 1130
 graphemic_classification: "象形"
 stand_in: "竹"
 注音: "ㄐㄨㄎ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -41,7 +41,7 @@ boundedness: 30
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): two bamboo stalks with leaves; earlier forms resembled 个+个, the current form resembles ケ+ケ.
+- [List of 象形](../lookup/List%20of%20象形.md): two bamboo stalks with leaves; earlier forms resembled 个+个, the current form resembles ケ+ケ. ([Wiktionary: 竹](https://en.wiktionary.org/wiki/竹)).
 - [SKIP-1-3-3](../lookup/SKIP/SKIP-1/SKIP-1-3-3.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 1130th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 知|ʈ]] + [[Lookup/CC/finals/韻 屋三|ɨuk]] → [ㄐㄨㄎ](../syllables/ㄐㄨㄎ.md)
 - [Grade 1](../lookup/Grade%201.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

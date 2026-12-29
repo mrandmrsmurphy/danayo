@@ -30,7 +30,7 @@ stand_in: 際
 aliases:
   - 际
 注音: ㄐㄝ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 形声 (OC \*ʔsleds): semantic [[Radical 170|阜]] ("mound") + phonetic [[祭]] (OC \*ʔsreːds, \*ʔsleds) — related to 接 ("to connect, contact"); "border, boundary, edge; occasion."
+- 形声 (OC \*ʔsleds): semantic [[Radical 170|阜]] ("mound") + phonetic [[祭]] (OC \*ʔsreːds, \*ʔsleds) — related to 接 ("to connect, contact"); "border, boundary, edge; occasion." ([Wiktionary: 際](https://en.wiktionary.org/wiki/際); [Wiktionary: 际](https://en.wiktionary.org/wiki/际); Korean gloss [Daum hanja 際](https://dic.daum.net/search.do?dic=hanja&q=%E9%9A%9B)).
 - [SKIP-1-3-11](../lookup/SKIP/SKIP-1/SKIP-1-3-11.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 1592nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 精|t͡s]] + [[Lookup/CC/finals/韻 祭A三開|iᴇi]] → [ㄐㄝ](../syllables/ㄐㄝ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

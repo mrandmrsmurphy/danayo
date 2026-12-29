@@ -30,7 +30,7 @@ stand_in: 丈
 aliases:
   - 𠀋
 注音: ㄑㄚㄫ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 80
 ```
 
 ## Notes
-- [List of 会意](../lookup/List%20of%20会意.md): [[Radical 024|十]] ("ten") + [[Radical 029|又]] ("hand") – ten ceg (尺) is one cang (丈). Similar but unrelated to 支. Also listed under [Radical 001](../lookup/Radicals/Radical%20001.md) for Kangxi-indexing purposes.
+- [List of 会意](../lookup/List%20of%20会意.md): [[Radical 024|十]] ("ten") + [[Radical 029|又]] ("hand") – ten ceg (尺) is one cang (丈). Similar but unrelated to 支. Also listed under [Radical 001](../lookup/Radicals/Radical%20001.md) for Kangxi-indexing purposes. ([Wiktionary: 丈](https://en.wiktionary.org/wiki/丈); [Wiktionary: 𠀋](https://en.wiktionary.org/wiki/𠀋)).
 - [SKIP-4-3-4](../lookup/SKIP/SKIP-4/SKIP-4-3-4.md) ([Stroke 03](../lookup/Stroke/Stroke%2003.md))
 - 881st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 澄|ɖ]] + [[Lookup/CC/finals/韻 陽開|ɨɐŋ]] → [ㄑㄚㄫ](../syllables/ㄑㄚㄫ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

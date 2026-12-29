@@ -2,7 +2,8 @@
 mandarin: "zhé"
 cantonese: zat6
 korean: "칩"
-korean_native: "동면할"
+korean_native:
+  - 숨을
 japanese:
   - CHITSU
   - CHUU
@@ -37,7 +38,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 蟄.
 >For the word, see [蟄](../words/蟄.md)
@@ -47,7 +48,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (Zhengzhang OC \*dib): semantic [[Radical 142|虫]] ("insect") + phonetic [[執]] (OC \*tjib) — insects lying dormant.
+- 形声 (Zhengzhang OC \*dib): semantic [[Radical 142|虫]] ("insect") + phonetic [[執]] (OC \*tjib) — insects lying dormant. ([Wiktionary: 蟄](https://en.wiktionary.org/wiki/蟄); [Wiktionary: 蛰](https://en.wiktionary.org/wiki/蛰); Korean gloss [Daum hanja 蟄](https://dic.daum.net/search.do?dic=hanja&q=%E8%9F%84)).
 - [SKIP-2-11-6](../lookup/SKIP/SKIP-2/SKIP-2-11-6.md) ([Stroke 17](../lookup/Stroke/Stroke%2017.md))
 - 2303rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 澄|ɖ]] + [[Lookup/CC/finals/韻 緝B三|ɣiɪp]] → [ㄑㄧㄆ](../syllables/ㄑㄧㄆ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅊ](../lookup/Korean/Korean%20Name%20ㅊ.md)

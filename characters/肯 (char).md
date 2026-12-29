@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 肯.
 >For the word, see [肯](../words/肯.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 會意: abbreviated 冎 ("bone"; no vault page for this component) + [[Radical 130|肉]] ("meat") — meat attached to bone; extended to "willing, agree."
+- 會意: abbreviated 冎 ("bone"; no vault page for this component) + [[Radical 130|肉]] ("meat") — meat attached to bone; extended to "willing, agree." ([Wiktionary: 肯](https://en.wiktionary.org/wiki/肯); Vietnamese [hvdic](https://hvdic.thivien.net/whv/肯); Korean gloss [Daum hanja 肯](https://dic.daum.net/search.do?dic=hanja&q=%E8%82%AF)).
 - [SKIP-2-4-4](../lookup/SKIP/SKIP-2/SKIP-2-4-4.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 1049th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 登開|əŋ]] → [ㄎㄨㄫ](../syllables/ㄎㄨㄫ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

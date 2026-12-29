@@ -23,7 +23,7 @@ stroke_count: 9
 radical: 火
 skip_number: 4-9-4
 grade_level: "3"
-pos: 系詞
+pos: 関詞
 english:
   - namely
 羅馬字: "'wen"
@@ -39,7 +39,7 @@ aliases:
   - 爲
   - 为
 注音: ⼔ㄋ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -53,7 +53,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 会意 of [[Radical 087|爪]] ("hand," originally 又) and [[象]] ("elephant") — a hand leading an elephant (Shuowen alternatively reads it as a female macaque); the original sense "to do, to make," later grammaticalized into a broad copulative/purposive function word.
+- 会意 of [[Radical 087|爪]] ("hand," originally 又) and [[象]] ("elephant") — a hand leading an elephant (Shuowen alternatively reads it as a female macaque); the original sense "to do, to make," later grammaticalized into a broad copulative/purposive function word. ([Wiktionary: 為](https://en.wiktionary.org/wiki/為); [Wiktionary: 爲](https://en.wiktionary.org/wiki/爲); [Wiktionary: 为](https://en.wiktionary.org/wiki/为)).
 - [SKIP-4-9-4](../lookup/SKIP/SKIP-4/SKIP-4-9-4.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 7th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 云|ø]] + [[Lookup/CC/finals/韻 支B三合|ɣiuᴇ]] → [⼔ㄋ](../syllables/⼔ㄋ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

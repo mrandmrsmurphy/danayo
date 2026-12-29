@@ -34,7 +34,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 環.
 >For the word, see [環](../words/環.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic [[Radical 096|玉]] ("jade") + phonetic 睘 (OC \*ɡʷeŋ; no vault page) — overall OC \*ɡʷraːn.
+- 形声: semantic [[Radical 096|玉]] ("jade") + phonetic 睘 (OC \*ɡʷeŋ) — overall OC \*ɡʷraːn. ([Wiktionary: 環](https://en.wiktionary.org/wiki/環); [Wiktionary: 环](https://en.wiktionary.org/wiki/环); Korean gloss [Daum hanja 環](https://dic.daum.net/search.do?dic=hanja&q=%E7%92%B0)).
 - [SKIP-1-4-13](../lookup/SKIP/SKIP-1/SKIP-1-4-13.md) ([Stroke 17](../lookup/Stroke/Stroke%2017.md))
 - 1493rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 刪合|ɣuan]] → [ㄏ⺢ㄋ](../syllables/ㄏ⺢ㄋ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

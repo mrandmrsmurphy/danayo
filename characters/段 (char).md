@@ -2,7 +2,8 @@
 mandarin: "duàn"
 cantonese: dyun6
 korean: "단"
-korean_native: "조각"
+korean_native:
+  - 구분
 japanese:
   - DAN
   - TAN
@@ -39,7 +40,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 段.
 >For the word, see [段](../words/段.md)
@@ -49,7 +50,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- Bronze-script phono-semantic/ideogrammic compound (OC *doːns): phonetic [[Radical 027|厂]] ("cliff") + semantic [[Radical 079|殳]] ("hammer, to strike") — a hammer in hand breaking off a fragment of stone; "section, piece."
+- Bronze-script phono-semantic/ideogrammic compound (OC *doːns): phonetic [[Radical 027|厂]] ("cliff") + semantic [[Radical 079|殳]] ("hammer, to strike") — a hammer in hand breaking off a fragment of stone; "section, piece." ([Wiktionary: 段](https://en.wiktionary.org/wiki/段); Korean gloss [Daum hanja 段](https://dic.daum.net/search.do?dic=hanja&q=%E6%AE%B5)).
 - [SKIP-1-5-4](../lookup/SKIP/SKIP-1/SKIP-1-5-4.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 1790th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 桓|uɑn]] → [ㄉ⺢ㄋ](../syllables/ㄉ⺢ㄋ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

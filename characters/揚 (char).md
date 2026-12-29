@@ -36,7 +36,7 @@ stand_in: "揚"
 aliases:
   - 扬
 注音: "⼘ㄫ"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -50,7 +50,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC *laŋ): semantic [[Radical 064|扌]] ("hand") + phonetic [[昜]] (OC *laŋ, an exact match) — to lift, to raise; to scatter, to hurl.
+- 形声 (OC *laŋ): semantic [[Radical 064|扌]] ("hand") + phonetic [[昜]] (OC *laŋ, an exact match) — to lift, to raise; to scatter, to hurl. ([Wiktionary: 揚](https://en.wiktionary.org/wiki/揚); [Wiktionary: 扬](https://en.wiktionary.org/wiki/扬)).
 - [SKIP-1-3-9](../lookup/SKIP/SKIP-1/SKIP-1-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 921st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 陽開|ɨɐŋ]] → [⼘ㄫ](../syllables/⼘ㄫ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

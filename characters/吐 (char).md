@@ -37,7 +37,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 吐.
 >For the word, see [吐](../words/吐.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*t̪ʰaːʔ): semantic [[Radical 030|口]] ("mouth") + phonetic [[土 (char)|土]] (OC \*l̥ʰaːʔ) — "to spit, vomit."
+- 形声 (OC \*t̪ʰaːʔ): semantic [[Radical 030|口]] ("mouth") + phonetic [[土 (char)|土]] (OC \*l̥ʰaːʔ) — "to spit, vomit." ([Wiktionary: 吐](https://en.wiktionary.org/wiki/吐); Vietnamese [hvdic](https://hvdic.thivien.net/whv/吐); Korean gloss [Daum hanja 吐](https://dic.daum.net/search.do?dic=hanja&q=%E5%90%90)).
 - [SKIP-1-3-3](../lookup/SKIP/SKIP-1/SKIP-1-3-3.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 1524th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 模|uo]] → [ㄊㄛ](../syllables/ㄊㄛ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

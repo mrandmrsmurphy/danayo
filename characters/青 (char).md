@@ -32,7 +32,7 @@ aliases:
   - 𤯞
   - 菁
 注音: ㄑㄝㄫ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声: phonetic [[生]] — the original form depicted 丹 ("cinnabar, mineral pigment") beneath 生, giving the color sense; "blue-green, verdant."
+- 形声: phonetic [[生]] — the original form depicted 丹 ("cinnabar, mineral pigment") beneath 生, giving the color sense; "blue-green, verdant." ([Wiktionary: 青](https://en.wiktionary.org/wiki/青); [Wiktionary: 靑](https://en.wiktionary.org/wiki/靑); [Wiktionary: 𤯞](https://en.wiktionary.org/wiki/𤯞); [Wiktionary: 菁](https://en.wiktionary.org/wiki/菁)).
 - [SKIP-2-4-4](../lookup/SKIP/SKIP-2/SKIP-2-4-4.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 674th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 清|t͡sʰ]] + [[Lookup/CC/finals/韻 青開|eŋ]] → [ㄑㄝㄫ](../syllables/ㄑㄝㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

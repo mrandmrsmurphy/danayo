@@ -29,7 +29,7 @@ stand_in: 里
 aliases:
   - 哩
 注音: ㄌㄧ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -42,7 +42,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 会意 of [[田]] ("field") + [[土]] ("soil; earth") — a measure of land and fields; mile; place.
+- 会意 of [[田]] ("field") + [[土]] ("soil; earth") — a measure of land and fields; mile; place. ([Wiktionary: 里](https://en.wiktionary.org/wiki/里); [Wiktionary: 哩](https://en.wiktionary.org/wiki/哩)).
 - [SKIP-4-7-1](../lookup/SKIP/SKIP-4/SKIP-4-7-1.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 212th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 之|ɨ]] → [ㄌㄧ](../syllables/ㄌㄧ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

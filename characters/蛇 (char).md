@@ -54,10 +54,10 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 它
-The original form of 蛇 (now "it"); kept as an alias. SKIP 2-3-2 (computed: EDRDG does not list it); 5 strokes. Radical 040 宀. It ranks 1559 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+The original form of 蛇 (now "it"). SKIP 2-3-2 (computed: EDRDG does not list it); 5 strokes. Radical 040 宀. It ranks 1559 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ### 鮀
-魚 + 它, "catfish"; built on 它, the phonetic of 蛇, and kept as an alias. SKIP 1-11-5 (computed: EDRDG does not list it); 16 strokes. Radical 195 魚. It has no rank of its own in the Classical Chinese lists.
+魚 + 它, "catfish"; built on 它, the phonetic of 蛇. SKIP 1-11-5 (computed: EDRDG does not list it); 16 strokes. Radical 195 魚. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[蛇]]<rt>ㄊㄚ</rt></ruby> "snake" (stand-in for 蛇)

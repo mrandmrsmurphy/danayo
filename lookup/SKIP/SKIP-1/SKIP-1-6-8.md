@@ -1,8 +1,8 @@
 ---
 stroke_count: 14
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 skip_number: 1-6-8
-size: 18
+size: 17
 tags: [lookup]
 
 ---
@@ -27,8 +27,7 @@ tags: [lookup]
 14. <ruby>[聡](/characters/聡.md)<rt>ㄑㄛㄫ</rt></ruby> "clever"
 15. <ruby>[蜘](/characters/蜘.md)<rt>ㄐㄧ</rt></ruby> "spider"
 16. <ruby>[蠟](/characters/蠟.md)<rt>ㄌㄚㄆ</rt></ruby> "wax"
-17. <ruby>[踝](/characters/踝.md)<rt>ㄏ⺢</rt></ruby> "ankle"
-18. <ruby>[雑](/characters/雑%20(char).md)<rt>ㄐㄚㄆ</rt></ruby> "miscellaneous"
+17. <ruby>[雑](/characters/雑%20(char).md)<rt>ㄐㄚㄆ</rt></ruby> "miscellaneous"
 
 ## Aliases
 - 蝋 --> 蠟

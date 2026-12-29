@@ -28,7 +28,7 @@ danayo_id: 7319
 mc_id: 1977
 graphemic_classification: 危
 stand_in: 跪
-date-last-perfect: 2026-10-23
+date-last-perfect: 2026-12-26
 注音: ㄎ⼔ㄧ
 kwin: false
 tags:
@@ -43,7 +43,7 @@ boundedness: 65
 ```
 
 ## Notes
-- 形声 (OC \*kʰrolʔ, \*ɡrolʔ): semantic [[Radical 157|足]] ("foot") + phonetic [[危]] (OC \*ŋrol) — to kneel.
+- 形声 (OC \*kʰrolʔ, \*ɡrolʔ): semantic [[Radical 157|足]] ("foot") + phonetic [[危]] (OC \*ŋrol) — to kneel. ([Wiktionary: 跪](https://en.wiktionary.org/wiki/跪); Vietnamese [hvdic](https://hvdic.thivien.net/whv/跪); Korean gloss [Daum hanja 跪](https://dic.daum.net/search.do?dic=hanja&q=%E8%B7%AA)).
 - [SKIP-1-7-6](../lookup/SKIP/SKIP-1/SKIP-1-7-6.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 1977th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 支B三合|ɣiuᴇ]] → [ㄎ⼔ㄧ](../syllables/ㄎ⼔ㄧ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Missing](../lookup/Korean/Korean%20Missing.md)

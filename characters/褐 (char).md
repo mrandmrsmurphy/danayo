@@ -2,7 +2,8 @@
 mandarin: hè
 cantonese: hot3
 korean: 갈
-korean_native: 미투리
+korean_native:
+  - 털옷
 japanese:
   - KATSU
   - KACHI
@@ -34,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 褐.
 >For the word, see [褐](../words/褐.md)
@@ -44,7 +45,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*ɡaːd): semantic [[衣]] ("clothing") + phonetic [[曷 (char)|曷]] — "brown, dull, dark" (originally coarse clothing dyed a drab color).
+- 形声 (OC \*ɡaːd): semantic [[衣]] ("clothing") + phonetic [[曷 (char)|曷]] — "brown, dull, dark" (originally coarse clothing dyed a drab color). ([Wiktionary: 褐](https://en.wiktionary.org/wiki/褐); Vietnamese [hvdic](https://hvdic.thivien.net/whv/褐); Korean gloss [Daum hanja 褐](https://dic.daum.net/search.do?dic=hanja&q=%E8%A4%90)).
 - [SKIP-1-5-8](../lookup/SKIP/SKIP-1/SKIP-1-5-8.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 2411th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 曷|ɑt]] → [ㄏㄚㄊ](../syllables/ㄏㄚㄊ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

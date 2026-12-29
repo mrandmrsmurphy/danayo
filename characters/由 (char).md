@@ -16,7 +16,7 @@ stroke_count: 5
 radical: 田
 skip_number: 4-5-2
 grade_level: "2"
-pos: 後置詞
+pos: 格助詞
 english:
   - from
   - since
@@ -32,7 +32,7 @@ stand_in: 由
 aliases:
   - 柚
 注音: ⼜ㄛ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a sprout (丨) emerging from a field ([[Radical 102|田]]) — "to grow from; origin."
+- [List of 象形](../lookup/List%20of%20象形.md): a sprout (丨) emerging from a field ([[Radical 102|田]]) — "to grow from; origin." ([Wiktionary: 由](https://en.wiktionary.org/wiki/由); [Wiktionary: 柚](https://en.wiktionary.org/wiki/柚)).
 - [SKIP-4-5-2](../lookup/SKIP/SKIP-4/SKIP-4-5-2.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 377th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 尤|ɨu]] → [⼜ㄛ](../syllables/⼜ㄛ.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -54,7 +54,7 @@ boundedness: 90
 ## Aliases
 
 ### 柚
-木 + 由, "pomelo"; built on 由 and kept as an alias. SKIP 1-4-5; 9 strokes. Radical 075 木. It ranks 3561 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+木 + 由, "pomelo"; built on 由. SKIP 1-4-5; 9 strokes. Radical 075 木. It ranks 3561 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ## Words
 - <ruby>[[由]]<rt>⼜ㄛ</rt></ruby> "from; since" (stand-in for 由)

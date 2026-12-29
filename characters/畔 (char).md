@@ -33,7 +33,7 @@ kwin: true
 tags:
   - character
 boundedness: 30
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 畔.
 >For the word, see [畔](../words/畔.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲 (OC \*baːns): semantic [[Radical 102|田]] ("field") + phonetic [[半 (char)|半]] (OC \*paːns, a close match) — the boundary path dividing fields; a boundary, limit; side, bank (e.g., 耳畔, "at one's ear").
+- 形聲 (OC \*baːns): semantic [[Radical 102|田]] ("field") + phonetic [[半 (char)|半]] (OC \*paːns, a close match) — the boundary path dividing fields; a boundary, limit; side, bank (e.g., 耳畔, "at one's ear"). ([Wiktionary: 畔](https://en.wiktionary.org/wiki/畔); Vietnamese [hvdic](https://hvdic.thivien.net/whv/畔); Korean gloss [Daum hanja 畔](https://dic.daum.net/search.do?dic=hanja&q=%E7%95%94)).
 - [SKIP-1-5-5](../lookup/SKIP/SKIP-1/SKIP-1-5-5.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 1364th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 並|b]] + [[Lookup/CC/finals/韻 桓|uɑn]] → [ㄅㄚㄋ](../syllables/ㄅㄚㄋ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅂ](../lookup/Korean/Korean%20Name%20ㅂ.md)

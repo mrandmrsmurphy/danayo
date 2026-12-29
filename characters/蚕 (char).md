@@ -1,8 +1,8 @@
 ---
 mandarin: "cán"
 cantonese: caam4
-korean: "천"
-korean_native: "지렁이"
+korean: "잠"
+korean_native: "누에"
 japanese:
   - SAN
   - TEN
@@ -32,11 +32,11 @@ stand_in: "蚕"
 aliases:
   - 蠶
 注音: "ㄐㄚㄇ"
-kwin: false
+kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-28
 ---
 >[!tip] This is a page about the character 蚕.
 >For the word, see [蚕](../words/蚕.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic [[Radical 142|虫]] ("insect") + phonetic [[天 (char)|天]] (a shape-based shinjitai/simplified substitution for the traditional phonetic 朁, not a sound-preserving component) — "silkworm." 蠶 is the traditional form.
+- 形声: semantic [[Radical 142|虫]] ("insect") + phonetic [[天 (char)|天]] (a shape-based shinjitai/simplified substitution for the traditional phonetic 朁, not a sound-preserving component) — "silkworm." 蠶 is the traditional form. ([Wiktionary: 蚕](https://en.wiktionary.org/wiki/蚕); [Wiktionary: 蠶](https://en.wiktionary.org/wiki/蠶); Korean 잠 [Wiktionary 蚕](https://en.wiktionary.org/wiki/蚕); 누에 "silkworm" [Wiktionary 누에](https://en.wiktionary.org/wiki/누에)).
 - [SKIP-2-4-6](../lookup/SKIP/SKIP-2/SKIP-2-4-6.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 1906th most used character in Classical Chinese (recorded under the traditional form 蠶). Ancient [[Lookup/CC/initials/聲 從|d͡z]] + [[Lookup/CC/finals/韻 覃|ʌm]] → [ㄐㄚㄇ](../syllables/ㄐㄚㄇ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean Name ㅊ](../lookup/Korean/Korean%20Name%20ㅊ.md)
@@ -53,7 +53,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 蠶
-Traditional form of 蚕, "silkworm". SKIP 2-12-12 (computed: EDRDG does not list it); 24 strokes. It ranks 1906 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form of 蚕, "silkworm". SKIP 2-12-12 (computed: EDRDG does not list it); 24 strokes. It ranks 1906 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[蚕]]<rt>ㄐㄚㄇ</rt></ruby> "silkworm" (stand-in for 蚕 (char))

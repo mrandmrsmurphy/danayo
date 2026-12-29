@@ -32,7 +32,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 尿.
 >For the word, see [尿](../words/尿.md)
@@ -42,7 +42,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 會意 (OC \*neːwɢs): in seal script, 尾 ("tail") + 水 ("water"); 尾 later simplified into the character's modern (and now purely formal) radical 尸 — "urine," extended to "to urinate."
+- 會意 (OC \*neːwɢs): in seal script, 尾 ("tail") + 水 ("water"); 尾 later simplified into the character's modern (and now purely formal) radical 尸 — "urine," extended to "to urinate." ([Wiktionary: 尿](https://en.wiktionary.org/wiki/尿)).
 - [SKIP-3-3-4](../lookup/SKIP/SKIP-3/SKIP-3-3-4.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 5597th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 泥|n]] + [[Lookup/CC/finals/韻 蕭|eu]] → [ㄋ⼘ㄨ](../syllables/ㄋ⼘ㄨ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄴ](../lookup/Korean/Korean%20Name%20ㄴ.md)

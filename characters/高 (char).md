@@ -29,7 +29,7 @@ graphemic_classification: 象形
 stand_in: 高
 aliases:
 注音: ㄍㄚㄨ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): depicts a tall building; itself the Kangxi radical [[Radical 189|高]] (compare [[京]], a similar tower pictograph that is not itself a Kangxi radical).
+- [List of 象形](../lookup/List%20of%20象形.md): depicts a tall building; itself the Kangxi radical [[Radical 189|高]] (compare [[京]], a similar tower pictograph that is not itself a Kangxi radical). ([Wiktionary: 高](https://en.wiktionary.org/wiki/高)).
 - [SKIP-2-2-8](../lookup/SKIP/SKIP-2/SKIP-2-2-8.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 150th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 豪|ɑu]] → [ㄍㄚㄨ](../syllables/ㄍㄚㄨ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

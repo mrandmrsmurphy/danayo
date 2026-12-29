@@ -31,7 +31,7 @@ stand_in: "糧"
 aliases:
   - 粮
 注音: "ㄌ⼘ㄫ"
-date-last-perfect: 2026-11-05
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*raŋ): semantic [[Radical 119|米]] ("rice, grain") + phonetic [[量]] (OC \*raŋ, "to measure") — grain measured out for provisions; "rations, provisions."
+- 形声 (OC \*raŋ): semantic [[Radical 119|米]] ("rice, grain") + phonetic [[量]] (OC \*raŋ, "to measure") — grain measured out for provisions; "rations, provisions." ([Wiktionary: 糧](https://en.wiktionary.org/wiki/糧); [Wiktionary: 粮](https://en.wiktionary.org/wiki/粮)).
 - [SKIP-1-6-12](../lookup/SKIP/SKIP-1/SKIP-1-6-12.md) ([Stroke 18](../lookup/Stroke/Stroke%2018.md))
 - 1340th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 陽開|ɨɐŋ]] → [ㄌ⼘ㄫ](../syllables/ㄌ⼘ㄫ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

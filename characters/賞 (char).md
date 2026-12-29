@@ -19,7 +19,7 @@ english:
   - reward
 羅馬字: syang
 諺文: "샹"
-joyo_level: "4"
+joyo_level: "5"
 hsk_level: "3"
 hanmun_edu_level: "中"
 danayo_id: 3248
@@ -29,7 +29,7 @@ stand_in: "賞"
 aliases:
   - 赏
 注音: "ㄙ⼘ㄫ"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC *hjaŋʔ): phonetic [[商]] (OC *hljaŋ) + semantic [[貝]] ("cowry") — a reward.
+- 形声 (OC *hjaŋʔ): phonetic [[商]] (OC *hljaŋ) + semantic [[貝]] ("cowry") — a reward. ([Wiktionary: 賞](https://en.wiktionary.org/wiki/賞); [Wiktionary: 赏](https://en.wiktionary.org/wiki/赏)).
 - [SKIP-2-5-10](../lookup/SKIP/SKIP-2/SKIP-2-5-10.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 439th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 書|ɕ]] + [[Lookup/CC/finals/韻 陽開|ɨɐŋ]] → [ㄙ⼘ㄫ](../syllables/ㄙ⼘ㄫ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

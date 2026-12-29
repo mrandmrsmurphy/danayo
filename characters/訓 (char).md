@@ -40,7 +40,7 @@ kwin: true
 tags:
   - character
 boundedness: 50
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 訓.
 >For the word, see [訓](../words/訓.md)
@@ -50,7 +50,7 @@ date-last-perfect: 2026-11-08
 ```
 
 ## Notes
-- 形声 (OC \*qʰuns): semantic [[言 (char)|言]] ("speech") + phonetic [[川 (char)|川]] (OC \*kʰjon) — preaching a teaching.
+- 形声 (OC \*qʰuns): semantic [[言 (char)|言]] ("speech") + phonetic [[川 (char)|川]] (OC \*kʰjon) — preaching a teaching. ([Wiktionary: 訓](https://en.wiktionary.org/wiki/訓); [Wiktionary: 训](https://en.wiktionary.org/wiki/训)).
 - [SKIP-1-7-3](../lookup/SKIP/SKIP-1/SKIP-1-7-3.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 1273rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 文|ɨun]] → [ㄏㄨㄋ](../syllables/ㄏㄨㄋ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

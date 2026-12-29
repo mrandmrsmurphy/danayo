@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 坑.
 >For the word, see [坑](../words/坑.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*kʰraːŋ): semantic [[土 (char)|土]] ("earth") + phonetic [[亢]] — "pit, hole, hollow," extended to "tunnel, mine shaft" and (literary) "to bury alive."
+- 形声 (OC \*kʰraːŋ): semantic [[土 (char)|土]] ("earth") + phonetic [[亢]] — "pit, hole, hollow," extended to "tunnel, mine shaft" and (literary) "to bury alive." ([Wiktionary: 坑](https://en.wiktionary.org/wiki/坑)).
 - [SKIP-1-3-4](../lookup/SKIP/SKIP-1/SKIP-1-3-4.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 3186th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 庚二開|ɣæŋ]] → [ㄎㄚㄫ](../syllables/ㄎㄚㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

@@ -1,7 +1,7 @@
 ---
 size: 39
 radical: 刀
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 tags:
   - lookup
 ---
@@ -47,6 +47,7 @@ tags:
 - 删 --> 刪
 
 ### +6 Strokes
+33. <ruby>[制](../../characters/制.md)<rt>ㄐㄝㄧ</rt></ruby> - restrict
 14. <ruby>[刮](../../characters/刮.md)<rt>ㄍ⺢ㄊ</rt></ruby> - scrape
 15. <ruby>[到](../../characters/到.md)<rt>ㄉㄚㄨ</rt></ruby> - arrive
 16. <ruby>[刷](../../characters/刷%20(char).md)<rt>ㄙ⺢ㄊ</rt></ruby> - brush
@@ -82,7 +83,6 @@ tags:
 32. <ruby>[剰](../../characters/剰.md)<rt>ㄙㄧㄫ</rt></ruby> - remainder
 
 ### +10 Strokes
-33. <ruby>[制](../../characters/制.md)<rt>ㄐㄝㄧ</rt></ruby> - restrict
 34. <ruby>[刺](../../characters/刺%20(char).md)<rt>ㄑㄧㄎ</rt></ruby> - stab
 35. <ruby>[割](../../characters/割%20(char).md)<rt>ㄍㄚㄊ</rt></ruby> - cut
 36. <ruby>[創](../../characters/創.md)<rt>ㄑ⺢ㄫ</rt></ruby> - originate

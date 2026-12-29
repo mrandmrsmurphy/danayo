@@ -31,7 +31,7 @@ kwin: false
 tags:
   - character
 boundedness: 35
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 尉.
 >For the word, see [尉](../words/尉.md)
@@ -41,7 +41,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 會意 (possibly): 𡰥 + [[Radicals/Radical 041|寸]] ("hand") + [[火 (char)|火]] ("fire") — "official position, officer."
+- 會意 (possibly): 𡰥 + [[Radicals/Radical 041|寸]] ("hand") + [[火 (char)|火]] ("fire") — "official position, officer." ([Wiktionary: 尉](https://en.wiktionary.org/wiki/尉)).
 - [SKIP-1-8-3](../lookup/SKIP/SKIP-1/SKIP-1-8-3.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 256th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 物|ɨut]] → [ㄨㄊ](../syllables/ㄨㄊ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

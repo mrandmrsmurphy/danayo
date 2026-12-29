@@ -2,7 +2,8 @@
 mandarin: děng
 cantonese: dang2
 korean: 등
-korean_native: 가지런할
+korean_native:
+  - 등급
 japanese:
   - TOU
 japanese_native: ひと-しい
@@ -30,7 +31,7 @@ mc_id: 291
 graphemic_classification: 寺
 stand_in: 等
 注音: ㄉㄨㄫ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +44,7 @@ boundedness: 75
 ```
 
 ## Notes
-- 形声 (OC \*tɯːʔ, \*tɯːŋʔ, two distinct Middle Chinese pronunciations /tʌi/ and /təŋ/ reflecting the two Old Chinese readings): semantic [[Radical 118|竹]] ("bamboo") + phonetic [[寺]] (OC \*ljɯs).
+- 形声 (OC \*tɯːʔ, \*tɯːŋʔ, two distinct Middle Chinese pronunciations /tʌi/ and /təŋ/ reflecting the two Old Chinese readings): semantic [[Radical 118|竹]] ("bamboo") + phonetic [[寺]] (OC \*ljɯs). ([Wiktionary: 等](https://en.wiktionary.org/wiki/等); Korean gloss [Daum hanja 等](https://dic.daum.net/search.do?dic=hanja&q=%E7%AD%89)).
 - [SKIP-2-6-6](../lookup/SKIP/SKIP-2/SKIP-2-6-6.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 291st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 端|t]] + [[Lookup/CC/finals/韻 登開|əŋ]] → [ㄉㄨㄫ](../syllables/ㄉㄨㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

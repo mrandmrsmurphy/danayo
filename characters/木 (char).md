@@ -30,7 +30,7 @@ mc_id: 290
 graphemic_classification: 象形
 stand_in: 木
 注音: ㄇㄛㄎ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 tags:
   - character
 kwin: true
@@ -44,7 +44,7 @@ boundedness: 40
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a tree: branches on top, roots on the bottom (more visible in earlier forms).
+- [List of 象形](../lookup/List%20of%20象形.md): a tree: branches on top, roots on the bottom (more visible in earlier forms). ([Wiktionary: 木](https://en.wiktionary.org/wiki/木)).
 - [SKIP-4-4-3](../lookup/SKIP/SKIP-4/SKIP-4-4-3.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 290th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 屋一|uk]] → [ㄇㄛㄎ](../syllables/ㄇㄛㄎ.md)
 - [Grade 1](../lookup/Grade%201.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

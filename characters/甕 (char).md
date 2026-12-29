@@ -40,7 +40,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-10-26
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 甕.
 >For the word, see [甕](../words/甕.md)
@@ -50,7 +50,7 @@ date-last-perfect: 2026-10-26
 ```
 
 ## Notes
-- 形声: semantic [[Radical 098|瓦]] ("earthenware") + phonetic [[雍]] (yōng) — a large earthenware jar, urn. Dual-source confirmed (en.Wiktionary and zh.Wiktionary).
+- 形声: semantic [[Radical 098|瓦]] ("earthenware") + phonetic [[雍]] (yōng) — a large earthenware jar, urn. Dual-source confirmed (en.Wiktionary and zh.Wiktionary). ([Wiktionary: 甕](https://en.wiktionary.org/wiki/甕); Vietnamese [hvdic](https://hvdic.thivien.net/whv/甕); Korean gloss [Daum hanja 甕](https://dic.daum.net/search.do?dic=hanja&q=%E7%94%95)).
 - [SKIP-2-2-16](../lookup/SKIP/SKIP-2/SKIP-2-2-16.md) ([Stroke 18](../lookup/Stroke/Stroke%2018.md))
 - 3266th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 東一|uŋ]] → [ㄛㄫ](../syllables/ㄛㄫ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

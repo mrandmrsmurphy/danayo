@@ -31,7 +31,7 @@ stand_in: "解"
 aliases:
   - 獬
 注音: "ㄍ⼘ㄧ"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 会意 of [[Radical 148|角]] ("horn") + [[刀]] ("knife") + [[牛]] ("cow") — a knife separates a horn from a cow, i.e. "to cut up (an ox)," extended to "loosen, explain, understand."
+- 会意 of [[Radical 148|角]] ("horn") + [[刀]] ("knife") + [[牛]] ("cow") — a knife separates a horn from a cow, i.e. "to cut up (an ox)," extended to "loosen, explain, understand." ([Wiktionary: 解](https://en.wiktionary.org/wiki/解); [Wiktionary: 獬](https://en.wiktionary.org/wiki/獬); Korean gloss [Daum hanja 解](https://dic.daum.net/search.do?dic=hanja&q=%E8%A7%A3)).
 - [SKIP-1-7-6](../lookup/SKIP/SKIP-1/SKIP-1-7-6.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 466th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 佳開|ɣɛ]] → [ㄍ⼘ㄧ](../syllables/ㄍ⼘ㄧ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -53,7 +53,7 @@ boundedness: 100
 ## Aliases
 
 ### 獬
-犭 + 解, "fabulous monster" (獬豸); built on 解 as phonetic and kept as an alias. SKIP 1-3-13; 16 strokes. Radical 094 犬. It has no rank of its own in the Classical Chinese lists.
+犭 + 解, "fabulous monster" (獬豸); built on 解 as phonetic. SKIP 1-3-13; 16 strokes. Radical 094 犬. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[解]]<rt>ㄍ⼘ㄧ</rt></ruby> "explain" (stand-in for 解)

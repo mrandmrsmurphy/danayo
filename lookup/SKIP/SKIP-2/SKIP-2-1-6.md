@@ -1,6 +1,6 @@
 ---
 stroke_count: 7
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 skip_number: 2-1-6
 size: 4
 tags: [lookup]
@@ -17,6 +17,7 @@ tags: [lookup]
 4. <ruby>[豆](characters/豆%20(char).md)<rt>ㄉㄛㄨ</rt></ruby> "bean"
 
 ### Aliases
+- 丽 --> 麗
 
 ## Datacheck
 ```dataview

@@ -2,7 +2,8 @@
 mandarin: lán
 cantonese: laam4
 korean: 람
-korean_native: 쪽빛
+korean_native:
+  - 쪽
 japanese:
   - RAN
 japanese_native:
@@ -36,7 +37,7 @@ kwin: true
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 藍.
 >For the word, see [藍](../words/藍.md)
@@ -46,7 +47,7 @@ date-last-perfect: 2026-11-08
 ```
 
 ## Notes
-- 形声 (OC \*ɡ·raːm): semantic [[Radical 140|艸]] ("grass") + phonetic [[監]] (OC \*kraːm, \*kraːms).
+- 形声 (OC \*ɡ·raːm): semantic [[Radical 140|艸]] ("grass") + phonetic [[監]] (OC \*kraːm, \*kraːms). ([Wiktionary: 藍](https://en.wiktionary.org/wiki/藍); [Wiktionary: 蓝](https://en.wiktionary.org/wiki/蓝); [Wiktionary: 襤](https://en.wiktionary.org/wiki/襤); [Wiktionary: 褴](https://en.wiktionary.org/wiki/褴); Korean gloss [Daum hanja 藍](https://dic.daum.net/search.do?dic=hanja&q=%E8%97%8D)).
 - [SKIP-2-3-15](../lookup/SKIP/SKIP-2/SKIP-2-3-15.md) ([Stroke 18](../lookup/Stroke/Stroke%2018.md))
 - 2348th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 談|ɑm]] → [ㄌㄚㄇ](../syllables/ㄌㄚㄇ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄹ](../lookup/Korean/Korean%20Name%20ㄹ.md)

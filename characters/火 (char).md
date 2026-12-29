@@ -30,7 +30,7 @@ stand_in: 火
 aliases:
   - 灬
 注音: ㄏ⺢
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): pictographic representation of a fire. Written as 灬 when at the bottom of a character, but still seen in the original form in the character 灸.
+- [List of 象形](../lookup/List%20of%20象形.md): pictographic representation of a fire. Written as 灬 when at the bottom of a character, but still seen in the original form in the character 灸. ([Wiktionary: 火](https://en.wiktionary.org/wiki/火); [Wiktionary: 灬](https://en.wiktionary.org/wiki/灬)).
 - [SKIP-4-4-4](../lookup/SKIP/SKIP-4/SKIP-4-4-4.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 388th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 戈一合|uɑ]] → [ㄏ⺢](../syllables/ㄏ⺢.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -52,7 +52,7 @@ boundedness: 90
 ## Aliases
 
 ### 灬
-The Kangxi radical 86 in its lower form; kept as an alias of 火. SKIP 1-1-3; 4 strokes. It has no rank of its own in the Classical Chinese lists.
+The Kangxi radical 86 in its lower form. SKIP 1-1-3; 4 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[火]]<rt>ㄏ⺢</rt></ruby> "fire" (stand-in for 火)

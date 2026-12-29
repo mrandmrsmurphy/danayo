@@ -2,7 +2,8 @@
 mandarin: pū
 cantonese: pok3
 korean: 박
-korean_native: 치다
+korean_native:
+  - 칠
 japanese:
   - BOKU
   - HAKU
@@ -39,7 +40,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 撲.
 >For the word, see [撲](../words/撲.md)
@@ -49,7 +50,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*pʰoːɡ): semantic [[Radical 064|手]] ("hand") + phonetic 菐 (no character page exists for it in this vault) — "to strike, hit," extended to "to rush at, pounce on."
+- 形声 (OC \*pʰoːɡ): semantic [[Radical 064|手]] ("hand") + phonetic 菐 — "to strike, hit," extended to "to rush at, pounce on." ([Wiktionary: 撲](https://en.wiktionary.org/wiki/撲); [Wiktionary: 扑](https://en.wiktionary.org/wiki/扑); Korean gloss [Daum hanja 撲](https://dic.daum.net/search.do?dic=hanja&q=%E6%92%B2)).
 - [SKIP-1-3-12](../lookup/SKIP/SKIP-1/SKIP-1-3-12.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 2959th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 滂|pʰ]] + [[Lookup/CC/finals/韻 屋一|uk]] → [ㄆㄛㄎ](../syllables/ㄆㄛㄎ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅂ](../lookup/Korean/Korean%20Name%20ㅂ.md)

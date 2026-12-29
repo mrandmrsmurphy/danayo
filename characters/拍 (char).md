@@ -40,7 +40,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 拍.
 >For the word, see [拍](../words/拍.md)
@@ -50,7 +50,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- 形声 (OC *pʰraːɡ): semantic [[Radical 064|手]] ("hand") + phonetic [[白 (char)|白]] (OC *braːɡ) — to strike with the hand; to clap, to tap, a beat.
+- 形声 (OC *pʰraːɡ): semantic [[Radical 064|手]] ("hand") + phonetic [[白 (char)|白]] (OC *braːɡ) — to strike with the hand; to clap, to tap, a beat. ([Wiktionary: 拍](https://en.wiktionary.org/wiki/拍)).
 - [SKIP-1-3-5](../lookup/SKIP/SKIP-1/SKIP-1-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 5516th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 滂|pʰ]] + [[Lookup/CC/finals/韻 陌二開|ɣæk]] → [ㄆㄚㄎ](../syllables/ㄆㄚㄎ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

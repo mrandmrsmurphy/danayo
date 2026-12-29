@@ -1,6 +1,6 @@
 ---
 stroke_count: 7
-date-last-perfect: 2026-11-12
+date-last-perfect: 2026-12-26
 size: 18
 tags: [lookup]
 

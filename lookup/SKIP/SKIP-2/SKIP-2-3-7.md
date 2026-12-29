@@ -1,7 +1,7 @@
 ---
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 stroke_count: 10
-size: 28
+size: 29
 skip_number: 2-3-7
 tags:
   - lookup
@@ -38,6 +38,7 @@ tags:
 26. <ruby>[貢](characters/貢.md)<rt>ㄍㄛㄫ</rt></ruby> "tribute"
 27. <ruby>[韋](characters/韋.md)<rt>ㄨㄧ</rt></ruby> "tanned leather"
 28. <ruby>[莽](characters/莽.md)<rt>ㄇㄚㄫ</rt></ruby> "poisonous"
+29. <ruby>[莫](characters/莫%20(char).md)<rt>ㄇㄚㄎ</rt></ruby> "not exist"
 
 ### Aliases
 - 羔 --> 皐

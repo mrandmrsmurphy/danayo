@@ -20,7 +20,7 @@ english:
   - after
 羅馬字: huo
 諺文: 훗
-joyo_level: "6"
+joyo_level: "2"
 hsk_level: "1"
 hanmun_edu_level: 中
 danayo_id: 171
@@ -28,7 +28,7 @@ mc_id: 60
 graphemic_classification: 会意
 stand_in: 後
 注音: ㄏㄨㄛ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 会意 (oracle bone form): [[Radical 052|幺]] ("thread") + [[Radical 035|夊]] ("foot") — a foot bound by a rope, thus lagging behind; [[Radical 060|彳]] ("step") was added later to emphasize the action of walking. To trail behind; after. Distinct from [[后]] (会意, "empress") — the two are etymologically unrelated characters that happen to share the modern Mandarin reading hòu; 后 was adopted as this character's simplified substitute in PRC orthography, not followed in Dan'a'yo, which keeps both as fully separate words with distinct readings.
+- 会意 (oracle bone form): [[Radical 052|幺]] ("thread") + [[Radical 035|夊]] ("foot") — a foot bound by a rope, thus lagging behind; [[Radical 060|彳]] ("step") was added later to emphasize the action of walking. To trail behind; after. Distinct from [[后]] (会意, "empress") — the two are etymologically unrelated characters that happen to share the modern Mandarin reading hòu; 后 was adopted as this character's simplified substitute in PRC orthography, not followed in Dan'a'yo, which keeps both as fully separate words with distinct readings. ([Wiktionary: 後](https://en.wiktionary.org/wiki/後)).
 - [SKIP-1-3-6](../lookup/SKIP/SKIP-1/SKIP-1-3-6.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 60th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 侯|əu]] → [ㄏㄨㄛ](../syllables/ㄏㄨㄛ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

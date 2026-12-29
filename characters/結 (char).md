@@ -35,7 +35,7 @@ stand_in: "結"
 aliases:
   - 结
 注音: "ㄍㄝㄊ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -49,7 +49,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC *kiːd): semantic [[糸]] ("silk, thread") + phonetic [[吉]] (OC *klid) — to tie, to bind.
+- 形声 (OC *kiːd): semantic [[糸]] ("silk, thread") + phonetic [[吉]] (OC *klid) — to tie, to bind. ([Wiktionary: 結](https://en.wiktionary.org/wiki/結); [Wiktionary: 结](https://en.wiktionary.org/wiki/结)).
 - [SKIP-1-6-6](../lookup/SKIP/SKIP-1/SKIP-1-6-6.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 750th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 屑開|et]] → [ㄍㄝㄊ](../syllables/ㄍㄝㄊ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 1](../lookup/HSK/Old%20HSK%201.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

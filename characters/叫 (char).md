@@ -30,7 +30,7 @@ mc_id: 3564
 graphemic_classification: "丩"
 stand_in: "叫"
 注音: "ㄍ⼘"
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC *kewʔ): semantic [[Radical 030|口]] ("mouth") + phonetic [[糾 (char)|丩]] (OC *kiw) — to shout.
+- 形声 (OC *kewʔ): semantic [[Radical 030|口]] ("mouth") + phonetic [[糾 (char)|丩]] (OC *kiw) — to shout. ([Wiktionary: 叫](https://en.wiktionary.org/wiki/叫); Vietnamese [hvdic](https://hvdic.thivien.net/whv/叫)).
 - [SKIP-1-3-2](../lookup/SKIP/SKIP-1/SKIP-1-3-2.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 3564th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 蕭|eu]] → [ㄍ⼘](../syllables/ㄍ⼘.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

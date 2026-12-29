@@ -34,7 +34,7 @@ tags:
   - hapax
 kwin: false
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 矣.
 >For the word, see [矣](../words/矣.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC *ɢlɯʔ): semantic [[Radical 111|矢]] ("arrow") + phonetic [[以 (char)|以]] (via its old form 㠯, OC *lɯʔ) — a sentence-final particle expressing completion or emphasis ("indeed"), comparable to 了 or 啦 in Mandarin. Variants *𠤘*/*𢦕*/*𡗞* confirmed via Chinese Wiktionary; excluded 欸, a distinct derived character (phonetic 矣 + semantic 欠, an interjection) rather than a variant of 矣 itself; it is an alias of [[唉 (char)|唉]].
+- 形声 (OC *ɢlɯʔ): semantic [[Radical 111|矢]] ("arrow") + phonetic [[以 (char)|以]] (via its old form 㠯, OC *lɯʔ) — a sentence-final particle expressing completion or emphasis ("indeed"), comparable to 了 or 啦 in Mandarin. Variants *𠤘*/*𢦕*/*𡗞* confirmed via Chinese Wiktionary; excluded 欸, a distinct derived character (phonetic 矣 + semantic 欠, an interjection) rather than a variant of 矣 itself; it is an alias of [[唉 (char)|唉]]. ([Wiktionary: 矣](https://en.wiktionary.org/wiki/矣)).
 - [SKIP-2-2-5](../lookup/SKIP/SKIP-2/SKIP-2-2-5.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 皆開|ɣɛi]] → [⼔](../syllables/⼔.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Hyōgai](../lookup/Japanese/Hyōgai.md)

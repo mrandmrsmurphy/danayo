@@ -34,7 +34,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 置.
 >For the word, see [置](../words/置.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic 网 ("net"; no vault page) + phonetic [[直]] (OC \*tɯɡs) — "to put, place."
+- 形声: semantic 网 ("net") + phonetic [[直]] (OC \*tɯɡs) — "to put, place." ([Wiktionary: 置](https://en.wiktionary.org/wiki/置); [Wiktionary: 寘](https://en.wiktionary.org/wiki/寘); Korean gloss [Daum hanja 置](https://dic.daum.net/search.do?dic=hanja&q=%E7%BD%AE)).
 - [SKIP-2-5-8](../lookup/SKIP/SKIP-2/SKIP-2-5-8.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 433rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 知|ʈ]] + [[Lookup/CC/finals/韻 之|ɨ]] → [ㄑㄧ](../syllables/ㄑㄧ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

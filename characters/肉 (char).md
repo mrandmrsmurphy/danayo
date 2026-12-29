@@ -28,7 +28,7 @@ mc_id: 589
 graphemic_classification: "象形"
 stand_in: "肉"
 注音: "ㄋㄨㄎ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -41,7 +41,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): the ribs of an animal's torso, or a slice of meat; stylized into 月 when placed next to a phonetic component.
+- [List of 象形](../lookup/List%20of%20象形.md): the ribs of an animal's torso, or a slice of meat; stylized into 月 when placed next to a phonetic component. ([Wiktionary: 肉](https://en.wiktionary.org/wiki/肉)).
 - [SKIP-3-4-2](../lookup/SKIP/SKIP-3/SKIP-3-4-2.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 589th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 日|ȵ]] + [[Lookup/CC/finals/韻 屋三|ɨuk]] → [ㄋㄨㄎ](../syllables/ㄋㄨㄎ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

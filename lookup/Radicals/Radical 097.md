@@ -1,6 +1,6 @@
 ---
 size: 2
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 radical: 瓜
 tags: [lookup]
 

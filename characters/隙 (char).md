@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 隙.
 >For the word, see [隙](../words/隙.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*kʰraɡ): semantic [[阜]] ("mound") + phonetic 𡭴 (no vault page; Taiwan variant 𡮂) — "a hole or gap in a wall; fissure, grudge."
+- 形声 (OC \*kʰraɡ): semantic [[阜]] ("mound") + phonetic 𡭴 (Taiwan variant 𡮂) — "a hole or gap in a wall; fissure, grudge." ([Wiktionary: 隙](https://en.wiktionary.org/wiki/隙); Vietnamese [hvdic](https://hvdic.thivien.net/whv/隙)).
 - [SKIP-1-3-10](../lookup/SKIP/SKIP-1/SKIP-1-3-10.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 1895th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 陌三開|ɣiæk]] → [ㄎㄝㄎ](../syllables/ㄎㄝㄎ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

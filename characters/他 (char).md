@@ -33,7 +33,6 @@ mc_id: 1055
 graphemic_classification: 也
 stand_in: 他
 aliases:
-  - 她
   - 牠
   - 祂
   - 沱
@@ -59,14 +58,11 @@ boundedness: 50
 
 ## Aliases
 
-### 她
-The Chinese character for "she" (女 + 也), coined to tell she from he; kept as an alias of 他, which Dan'a'yo uses for all genders. SKIP 1-3-3; 6 strokes. Radical 038 女. It has no rank of its own in the Classical Chinese lists.
-
 ### 牠
-The Chinese character for an animal "it" (牛 + 也); kept as an alias of 他. SKIP 1-4-3; 7 strokes. Radical 093 牛. It has no rank of its own in the Classical Chinese lists.
+The Chinese character for an animal "it" (牛 + 也). SKIP 1-4-3; 7 strokes. Radical 093 牛. It has no rank of its own in the Classical Chinese lists.
 
 ### 祂
-The Chinese character for a deity "He" (礻 + 也); kept as an alias of 他. SKIP 1-4-3 (computed: EDRDG does not list it); 7 strokes. Radical 113 示. It has no rank of its own in the Classical Chinese lists.
+The Chinese character for a deity "He" (礻 + 也). SKIP 1-4-3 (computed: EDRDG does not list it); 7 strokes. Radical 113 示. It has no rank of its own in the Classical Chinese lists.
 
 ### 沱
 No connection to 他 found on Wiktionary; 沱 (氵 + 它) is a small bay in a river. SKIP 1-3-5; 8 strokes. Radical 085 水. It ranks 3175 in the Classical Chinese lists, a higher number than the page's `mc_id`, so the page keeps its own rank.

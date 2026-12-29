@@ -30,7 +30,7 @@ stand_in: 酸
 aliases:
   - 夋
 注音: ㄙ⺢ㄋ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -42,11 +42,10 @@ boundedness: 100
 [[nav/char_info]]
 ```
 ## Notes
-- 形声 (OC \*sloːn): semantic [[Radical 164|酉]] ("wine, alcohol vessel") + phonetic *夋* (OC \*sʰlun) — the sharp, sour taste of fermenting wine.
+- 形声 (OC \*sloːn): semantic [[Radical 164|酉]] ("wine, alcohol vessel") + phonetic *夋* (OC \*sʰlun) — the sharp, sour taste of fermenting wine. ([Wiktionary: 酸](https://en.wiktionary.org/wiki/酸); [Wiktionary: 夋](https://en.wiktionary.org/wiki/夋); Korean gloss [Daum hanja 酸](https://dic.daum.net/search.do?dic=hanja&q=%E9%85%B8)).
 - [SKIP-1-7-7](../lookup/SKIP/SKIP-1/SKIP-1-7-7.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 1717th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 桓|uɑn]] → [ㄙ⺢ㄋ](../syllables/ㄙ⺢ㄋ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean Name ㅅ](../lookup/Korean/Korean%20Name%20ㅅ.md)
-- Dropped from the Korean HS list in 2000.
 
 ## Aliases
 

@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 鈍.
 >For the word, see [鈍](../words/鈍.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*duːns): semantic [[金 (char)|金]] ("metal") + phonetic [[屯 (char)|屯]] — "dull, blunt, not sharp," extended to "dull-witted, slow-witted." 鈍 stands alone as a word because it is a common, productive adjective across all daughters (dull, blunt, dull-witted — 鈍感, 遅鈍, 鈍器, 鈍痛) and a real predicative adjective in Mandarin (这刀很钝) and Cantonese (呢把刀好鈍), not a name-restricted character.
+- 形声 (OC \*duːns): semantic [[金 (char)|金]] ("metal") + phonetic [[屯 (char)|屯]] — "dull, blunt, not sharp," extended to "dull-witted, slow-witted." ([Wiktionary: 鈍](https://en.wiktionary.org/wiki/鈍); [Wiktionary: 钝](https://en.wiktionary.org/wiki/钝)).
 - [SKIP-1-8-4](../lookup/SKIP/SKIP-1/SKIP-1-8-4.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 3558th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 魂|uən]] → [ㄉㄛㄋ](../syllables/ㄉㄛㄋ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

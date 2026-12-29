@@ -38,7 +38,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 剃.
 >For the word, see [剃](../words/剃.md)
@@ -48,7 +48,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*tʰiːls): semantic [[Radical 018|刀]] ("knife") + phonetic [[弟 (char)|弟]] — possibly a post-Han variant of 剔, this page's alias (OC \*l̥ʰeːɡ).
+- 形声 (OC \*tʰiːls): semantic [[Radical 018|刀]] ("knife") + phonetic [[弟 (char)|弟]] — possibly a post-Han variant of 剔, this page's alias (OC \*l̥ʰeːɡ). ([Wiktionary: 剃](https://en.wiktionary.org/wiki/剃); [Wiktionary: 鬀](https://en.wiktionary.org/wiki/鬀); [Wiktionary: 鬄](https://en.wiktionary.org/wiki/鬄); [Wiktionary: 薙](https://en.wiktionary.org/wiki/薙); [Wiktionary: 剔](https://en.wiktionary.org/wiki/剔); Korean gloss [Daum hanja 剃](https://dic.daum.net/search.do?dic=hanja&q=%E5%89%83)).
 - [SKIP-1-7-2](../lookup/SKIP/SKIP-1/SKIP-1-7-2.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 7175th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 齊開|ei]] → [ㄊㄝㄧ](../syllables/ㄊㄝㄧ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅊ](../lookup/Korean/Korean%20Name%20ㅊ.md)

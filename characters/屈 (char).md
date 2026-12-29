@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 屈.
 >For the word, see [屈](../words/屈.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲 (OC \*klud/\*kʰlud): semantic [[尾 (char)|尾]] ("tail" — this component became 尸 in clerical script, the radical stored above) + phonetic [[出 (char)|出]] (OC \*kʰljuds/\*kʰljud) — "to bend; to flex; to crouch."
+- 形聲 (OC \*klud/\*kʰlud): semantic [[尾 (char)|尾]] ("tail" — this component became 尸 in clerical script, the radical stored above) + phonetic [[出 (char)|出]] (OC \*kʰljuds/\*kʰljud) — "to bend; to flex; to crouch." ([Wiktionary: 屈](https://en.wiktionary.org/wiki/屈)).
 - [SKIP-3-3-5](../lookup/SKIP/SKIP-3/SKIP-3-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 923rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 物|ɨut]] → [ㄎㄨㄊ](../syllables/ㄎㄨㄊ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

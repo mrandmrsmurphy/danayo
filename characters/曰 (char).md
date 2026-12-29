@@ -31,7 +31,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-26
 ---
 >[!tip] This is a page about the character 曰.
 >For the word, see [曰](../words/曰.md)
@@ -41,7 +41,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- [List of 指事](../lookup/List%20of%20指事.md): a mouth ([[Radical 030|口]]) with breath or a word (一) coming out — "to say."
+- [List of 指事](../lookup/List%20of%20指事.md): a mouth ([[Radical 030|口]]) with breath or a word (一) coming out — "to say." ([Wiktionary: 曰](https://en.wiktionary.org/wiki/曰); Vietnamese [hvdic](https://hvdic.thivien.net/whv/曰)).
 - [SKIP-3-3-1](../lookup/SKIP/SKIP-3/SKIP-3-3-1.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 8th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 云|ø]] + [[Lookup/CC/finals/韻 月合|ʉɐt]] → [⼔ㄊ](../syllables/⼔ㄊ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

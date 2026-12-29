@@ -1,7 +1,7 @@
 ---
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 stroke_count: 9
-size: 22
+size: 23
 skip_number: 2-3-6
 tags:
   - lookup
@@ -32,6 +32,7 @@ tags:
 20. <ruby>[荒](characters/荒.md)<rt>ㄏ⺢ㄫ</rt></ruby> "laid waste"
 21. <ruby>[荘](characters/荘.md)<rt>ㄐ⺢ㄫ</rt></ruby> "villa"
 22. <ruby>[壴](/characters/壴%20(char).md)<rt>ㄊㄨㄛ</rt></ruby> "to drum"
+23. <ruby>[茨](characters/茨.md)<rt>ㄐㄧㄜ</rt></ruby> "thorn"
 
 ### Aliases
 - 药 --> 薬

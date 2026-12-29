@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 蜂.
 >For the word, see [蜂](../words/蜂.md)
@@ -46,7 +46,8 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲: semantic [[Radical 142|虫]] ("insect") + phonetic [[豊|夆]] (OC \*pʰoŋ/\*boŋ; an alias of [[豊]], per its own `aliases` field) — "bee; wasp; hornet." Simplified from 蠭. `aliases` lists 蚌 (pageless in this vault), whose own primary sense is "bivalve mollusc" but which is separately documented as a genuine, if rare, variant form of 蜂 (Etymology 3).
+- 形聲: semantic [[Radical 142|虫]] ("insect") + phonetic [[豊|夆]] (OC \*pʰoŋ/\*boŋ; an alias of [[豊]], per its own `aliases` field) — "bee; wasp; hornet." Simplified from 蠭. `aliases` lists 蚌, whose own primary sense is "bivalve mollusc" but which is separately documented as a genuine, if rare, variant form of 蜂 (Etymology 3). ([Wiktionary: 蜂](https://en.wiktionary.org/wiki/蜂); [Wiktionary: 蚌](https://en.wiktionary.org/wiki/蚌)).
+- Wiktionary analyses the character as phono-semantic, with 虫 giving the meaning and 夆 the sound.
 - [SKIP-1-5-8](../lookup/SKIP/SKIP-1/SKIP-1-5-8.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 2804th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 敷|fʰ]] + [[Lookup/CC/finals/韻 鍾|ɨoŋ]] → [ㄈㄛㄫ](../syllables/ㄈㄛㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
@@ -54,7 +55,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 蚌
-虫 + 丰, "clam, bivalve"; built on 丰, the phonetic of 蜂, and kept as an alias. SKIP 1-6-4 (computed: EDRDG does not list it); 10 strokes. It has no rank of its own in the Classical Chinese lists.
+虫 + 丰, "clam, bivalve"; built on 丰, the phonetic of 蜂. SKIP 1-6-4 (computed: EDRDG does not list it); 10 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[蜂]]<rt>ㄈㄛㄫ</rt></ruby> "bee; wasp; hornet" (stand-in for 蜂)

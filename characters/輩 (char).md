@@ -32,7 +32,7 @@ stand_in: 輩
 aliases:
   - 辈
 注音: ㄈㄛㄧ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声: semantic [[Radical 159|車]] ("carriage") + phonetic [[Radical 175|非]] — a row of carriages moving in the same direction; a class or cohort of people, a generation.
+- 形声: semantic [[Radical 159|車]] ("carriage") + phonetic [[Radical 175|非]] — a class or cohort of people, a generation. ([Wiktionary: 輩](https://en.wiktionary.org/wiki/輩); [Wiktionary: 辈](https://en.wiktionary.org/wiki/辈)).
 - [SKIP-2-8-7](../lookup/SKIP/SKIP-2/SKIP-2-8-7.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - Not found in the local mirrors of the Classical Chinese usage ranking (which cover only the top ~4000 ranks; `mc_id` left blank rather than invented). Ancient [[Lookup/CC/initials/聲 幫|p]] + [[Lookup/CC/finals/韻 灰|uʌi]] → [ㄈㄛㄧ](../syllables/ㄈㄛㄧ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

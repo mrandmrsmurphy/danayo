@@ -39,7 +39,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 班.
 >For the word, see [班](../words/班.md)
@@ -49,7 +49,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- 会意 of 珏 ("two pieces of jade," the conservative full form of [[Radical 096|玉]]; no character page of its own in this vault) + [[Radical 018|刀]] ("knife") — cutting jade into pieces; extended to "to divide, to allot," and further to "a group, a section."
+- 会意 of 珏 ("two pieces of jade," the conservative full form of [[Radical 096|玉]]) + [[Radical 018|刀]] ("knife") — cutting jade into pieces; extended to "to divide, to allot," and further to "a group, a section." ([Wiktionary: 班](https://en.wiktionary.org/wiki/班)).
 - [SKIP-1-4-6](../lookup/SKIP/SKIP-1/SKIP-1-4-6.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 1402nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 幫|p]] + [[Lookup/CC/finals/韻 刪開|ɣan]] → [ㄆㄚㄋ](../syllables/ㄆㄚㄋ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

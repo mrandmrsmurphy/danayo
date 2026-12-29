@@ -37,7 +37,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 池.
 >For the word, see [池](../words/池.md)
@@ -47,7 +47,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- 形声 (OC \*l'al): semantic [[Radical 085|氵]] ("water") + phonetic [[也 (char)|也]] — a pond, reservoir.
+- 形声 (OC \*l'al): semantic [[Radical 085|氵]] ("water") + phonetic [[也 (char)|也]] — a pond, reservoir. ([Wiktionary: 池](https://en.wiktionary.org/wiki/池); Korean gloss [Daum hanja 池](https://dic.daum.net/search.do?dic=hanja&q=%E6%B1%A0)).
 - [SKIP-1-3-3](../lookup/SKIP/SKIP-1/SKIP-1-3-3.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 1070th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 澄|ɖ]] + [[Lookup/CC/finals/韻 支B三開|ɣiᴇ]] → [ㄐㄨㄧ](../syllables/ㄐㄨㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

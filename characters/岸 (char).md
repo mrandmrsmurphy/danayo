@@ -34,7 +34,7 @@ aliases:
   - 屽
   - 厈
 注音: ㄚㄋ
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -48,7 +48,7 @@ boundedness: 65
 ```
 
 ## Notes
-- 形声 (OC \*ŋɡaːns, Zhengzhang): semantic 屵 ("cliff," no character page of its own in this vault) + phonetic [[干]] (OC \*kaːn) — the edge of the land, proto-form 屵. Confirmed in en.Wiktionary.
+- 形声 (OC \*ŋɡaːns, Zhengzhang): semantic 屵 ("cliff," no character page of its own in this vault) + phonetic [[干]] (OC \*kaːn) — the edge of the land, proto-form 屵. Confirmed in en.Wiktionary. ([Wiktionary: 岸](https://en.wiktionary.org/wiki/岸); [Wiktionary: 屽](https://en.wiktionary.org/wiki/屽); [Wiktionary: 厈](https://en.wiktionary.org/wiki/厈)).
 - [SKIP-2-3-5](../lookup/SKIP/SKIP-2/SKIP-2-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 2159th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 寒|ɑn]] → [ㄚㄋ](../syllables/ㄚㄋ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

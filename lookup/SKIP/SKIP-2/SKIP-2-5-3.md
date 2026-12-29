@@ -1,8 +1,8 @@
 ---
-size: 10
+size: 12
 stroke_count: 8
 skip_number: 2-5-3
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 tags: [lookup]
 
 ---
@@ -20,6 +20,8 @@ tags: [lookup]
 8. <ruby>[奉](/characters/奉.md)<rt>ㄅㄛㄫ</rt></ruby> "serve; wait upon"
 9. <ruby>[夌](/characters/夌.md)<rt>ㄌ⼜ㄫ</rt></ruby> "dawdle"
 10. <ruby>[咅](/characters/咅.md)<rt>ㄆ⼄ㄨ</rt></ruby> "spit"
+11. <ruby>[咎](/characters/咎.md)<rt>ㄍ⼜</rt></ruby> "calamity"
+12. <ruby>[季](/characters/季.md)<rt>ㄍㄨㄧ</rt></ruby> "season"
 
 ### Aliases
 - 靑 --> 青

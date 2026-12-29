@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 慧.
 >For the word, see [慧](../words/慧.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲: semantic [[Radical 061|心]] ("heart") + phonetic [[彗]] — bright, intelligent, wise; keen discernment (a Buddhist term, prajñā, "wisdom," in compounds like 智慧).
+- 形聲: semantic [[Radical 061|心]] ("heart") + phonetic [[彗]] — bright, intelligent, wise; keen discernment (a Buddhist term, prajñā, "wisdom," in compounds like 智慧). ([Wiktionary: 慧](https://en.wiktionary.org/wiki/慧)).
 - [SKIP-2-8-7](../lookup/SKIP/SKIP-2/SKIP-2-8-7.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 齊合|wei]] → [ㄏ⼔ㄧ](../syllables/ㄏ⼔ㄧ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

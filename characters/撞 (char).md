@@ -32,7 +32,7 @@ graphemic_classification: 童
 stand_in: 撞
 aliases:
 注音: ㄊ⺢ㄫ
-date-last-perfect: 2026-11-06
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*rdoːŋ, \*rdoːŋs): semantic [[Radical 064|扌]] ("hand") + phonetic [[童]] (OC \*doːŋ) — to strike or collide with the hand or an object.
+- 形声 (OC \*rdoːŋ, \*rdoːŋs): semantic [[Radical 064|扌]] ("hand") + phonetic [[童]] (OC \*doːŋ) — to strike or collide with the hand or an object. ([Wiktionary: 撞](https://en.wiktionary.org/wiki/撞); Korean gloss [Daum hanja 撞](https://dic.daum.net/search.do?dic=hanja&q=%E6%92%9E)).
 - [SKIP-1-3-12](../lookup/SKIP/SKIP-1/SKIP-1-3-12.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 3136th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 澄|ɖ]] + [[Lookup/CC/finals/韻 江|ɣʌŋ]] → [ㄊ⺢ㄫ](../syllables/ㄊ⺢ㄫ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㄷ](../lookup/Korean/Korean%20Name%20ㄷ.md)

@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 100
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 却.
 >For the word, see [却](../words/却.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic 卩 ("seal, kneeling figure"; no vault page) + phonetic 𧮫 (unencoded, no vault page) — OC \*kaɡ, \*kʰaɡ; "to withdraw, retreat," extended to contrastive "but, yet, however."
+- 形声: semantic 卩 ("seal, kneeling figure") + phonetic 𧮫 (unencoded) — OC \*kaɡ, \*kʰaɡ; "to withdraw, retreat," extended to contrastive "but, yet, however." ([Wiktionary: 却](https://en.wiktionary.org/wiki/却); [Wiktionary: 卻](https://en.wiktionary.org/wiki/卻); Korean gloss [Daum hanja 却](https://dic.daum.net/search.do?dic=hanja&q=%E5%8D%B4)).
 - [SKIP-1-5-2](../lookup/SKIP/SKIP-1/SKIP-1-5-2.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 1275th most used character in Classical Chinese, the rank of its alias 卻 (却 (char) itself is not on the lists). Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 藥開|ɨɐk]] → [ㄎ⼘ㄎ](../syllables/ㄎ⼘ㄎ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
@@ -54,7 +54,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 卻
-Traditional form (kyūjitai) of 却, "to withdraw". SKIP 1-7-2; 9 strokes. It ranks 1275 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form (kyūjitai) of 却, "to withdraw". SKIP 1-7-2; 9 strokes. It ranks 1275 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[却]]<rt>ㄎ⼘ㄎ</rt></ruby> "but, still, rather, all the more" (stand-in for 却)

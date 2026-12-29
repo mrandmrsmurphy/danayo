@@ -36,7 +36,7 @@ stand_in: 四
 aliases:
   - 亖
   - 泗
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-26
 注音: ㄙㄧㄜ
 kwin: false
 tags:
@@ -50,7 +50,7 @@ boundedness: 75
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): originally depicted breath dispersing from a mouth — [[Radical 030|口]] ("mouth") + 八 ("to divide, to disperse") — the original form of 呬 (OC \*hrids, "to exhale"). Before the Western Zhou, "four" was instead written 亖 (four stacked strokes, on the model of 一/二/三); this glyph was borrowed for its phonetic value (OC \*hljids) to write "four" during the late Spring and Autumn period, replacing 亖 to avoid confusion with 二/三 in vertical text, and was standardized in the Qin dynasty. The bronze-script breath glyph was repositioned inside 口, later reanalyzed into the modern [[Radical 031|囗]]+儿 shape — a Kangxi-indexing artifact of the squared-off form, not the original composition. Compare 只 and 曰.
+- [List of 象形](../lookup/List%20of%20象形.md): depicts a nose exhaling, the original form of 呬. "Four" was written 亖 before the Western Zhou; this glyph was later borrowed for its sound (OC \*hljids) to write "four", appearing in the late Spring and Autumn period and preventing confusion of 亖 with 二 and 三. ([Wiktionary: 四](https://en.wiktionary.org/wiki/四); [Wiktionary: 亖](https://en.wiktionary.org/wiki/亖); [Wiktionary: 泗](https://en.wiktionary.org/wiki/泗); Vietnamese [hvdic](https://hvdic.thivien.net/whv/四)).
 - [SKIP-3-3-2](../lookup/SKIP/SKIP-3/SKIP-3-3-2.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 48th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 脂A三開|iɪ]] → [ㄙㄧㄜ](../syllables/ㄙㄧㄜ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -63,7 +63,7 @@ boundedness: 75
 An archaic form of 四, "four" (four horizontal strokes). SKIP 2-1-3; 4 strokes. Radical 007 二. It has no rank of its own in the Classical Chinese lists.
 
 ### 泗
-氵 + 四, "nasal mucus" and a river name; built on 四 as phonetic and kept as an alias. SKIP 1-3-5; 8 strokes. Radical 085 水. It ranks 2018 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+氵 + 四, "nasal mucus" and a river name; built on 四 as phonetic. SKIP 1-3-5; 8 strokes. Radical 085 水. It ranks 2018 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ## Words
 - <ruby>[[四]]<rt>ㄙㄧㄜ</rt></ruby> "four" (stand-in for 四)

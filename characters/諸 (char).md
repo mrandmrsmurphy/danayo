@@ -32,7 +32,7 @@ stand_in: "諸"
 aliases:
   - 诸
 注音: "ㄐㄚ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 75
 ```
 
 ## Notes
-- 形声 (OC \*tjaː, \*tja): semantic [[Radical 149|言]] ("speech, words") + phonetic [[者]] (OC \*tjaːʔ) — originally a dependent pronoun/determiner ("many, all, various"), gradually displacing 多 in this function.
+- 形声 (OC \*tjaː, \*tja): semantic [[Radical 149|言]] ("speech, words") + phonetic [[者]] (OC \*tjaːʔ) — originally a dependent pronoun/determiner ("many, all, various"), gradually displacing 多 in this function. ([Wiktionary: 諸](https://en.wiktionary.org/wiki/諸); [Wiktionary: 诸](https://en.wiktionary.org/wiki/诸)).
 - [SKIP-1-7-8](../lookup/SKIP/SKIP-1/SKIP-1-7-8.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 77th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 章|t͡ɕ]] + [[Lookup/CC/finals/韻 麻三開|ia]] → [ㄐㄚ](../syllables/ㄐㄚ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

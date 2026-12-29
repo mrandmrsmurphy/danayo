@@ -33,7 +33,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 柄.
 >For the word, see [柄](../words/柄.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*praŋʔ, \*praŋs): semantic [[木 (char)|木]] ("wood") + phonetic [[丙 (char)|丙]] — "handle" (of a tool), extended to "stem" (of a flower) and, figuratively, "power, authority; to wield, control."
+- 形声 (OC \*praŋʔ, \*praŋs): semantic [[木 (char)|木]] ("wood") + phonetic [[丙 (char)|丙]] — "handle" (of a tool), extended to "stem" (of a flower) and, figuratively, "power, authority; to wield, control." ([Wiktionary: 柄](https://en.wiktionary.org/wiki/柄); Korean gloss [Daum hanja 柄](https://dic.daum.net/search.do?dic=hanja&q=%E6%9F%84)).
 - [SKIP-1-4-5](../lookup/SKIP/SKIP-1/SKIP-1-4-5.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 1881st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 幫|p]] + [[Lookup/CC/finals/韻 庚三開|ɣiæŋ]] → [ㄅ⼶ㄫ](../syllables/ㄅ⼶ㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅂ](../lookup/Korean/Korean%20Name%20ㅂ.md)

@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 軛.
 >For the word, see [軛](../words/軛.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC *qreːɡ): semantic [[Radical 159|車]] ("chariot") + phonetic [[厄]] — 厄 originally referred to this word ("yoke"); 車 was added to differentiate.
+- 形声 (OC *qreːɡ): semantic [[Radical 159|車]] ("chariot") + phonetic [[厄]] — 厄 originally referred to this word ("yoke"); 車 was added to differentiate. ([Wiktionary: 軛](https://en.wiktionary.org/wiki/軛); [Wiktionary: 轭](https://en.wiktionary.org/wiki/轭); Korean gloss [Daum hanja 軛](https://dic.daum.net/search.do?dic=hanja&q=%E8%BB%9B)).
 - [SKIP-1-7-4](../lookup/SKIP/SKIP-1/SKIP-1-7-4.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 4283rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 麥開|ɣɛk]] → [ㄚㄎ](../syllables/ㄚㄎ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Missing](../lookup/Korean/Korean%20Missing.md)

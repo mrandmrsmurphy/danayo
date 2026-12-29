@@ -32,7 +32,7 @@ mc_id: 614
 graphemic_classification: 会意
 stand_in: 赤
 注音: ㄑㄝㄎ
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 80
 [[nav/char_info]]
 ```
 ## Notes
-- [List of 会意](../lookup/List%20of%20会意.md): 大 (“person, big”) + 火 (“fire”) – the color of fire (a person by a fire). The original version is 𤆍.
+- [List of 会意](../lookup/List%20of%20会意.md): 大 (“person, big”) + 火 (“fire”) – the color of fire (a person by a fire). The original version is 𤆍. ([Wiktionary: 赤](https://en.wiktionary.org/wiki/赤)).
 - [SKIP-2-3-4](../lookup/SKIP/SKIP-2/SKIP-2-3-4.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 614th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 昌|t͡ɕʰ]] + [[Lookup/CC/finals/韻 昔開|iᴇk]] → [ㄑㄝㄎ](../syllables/ㄑㄝㄎ.md)
 - [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Grade 2](../lookup/Grade%202.md)

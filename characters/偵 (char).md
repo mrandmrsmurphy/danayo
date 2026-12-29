@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 偵.
 >For the word, see [偵](../words/偵.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声/会意 (OC \*tʰeŋ, \*tʰeŋs): semantic [[Radical 009|人]] ("person") + phonetic [[貞]] ("to inquire, divine") — "to spy, reconnoiter."
+- 形声/会意 (OC \*tʰeŋ, \*tʰeŋs): semantic [[Radical 009|人]] ("person") + phonetic [[貞]] ("to inquire, divine") — "to spy, reconnoiter." ([Wiktionary: 偵](https://en.wiktionary.org/wiki/偵); [Wiktionary: 侦](https://en.wiktionary.org/wiki/侦)).
 - [SKIP-1-2-9](../lookup/SKIP/SKIP-1/SKIP-1-2-9.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 5621st most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 徹|ʈʰ]] + [[Lookup/CC/finals/韻 清開|iᴇŋ]] → [ㄊㄧㄫ](../syllables/ㄊㄧㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 6](../lookup/HSK/Old%20HSK%206.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)

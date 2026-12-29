@@ -28,7 +28,7 @@ mc_id: 140
 graphemic_classification: 指事
 stand_in: 小
 注音: ㄙㄛ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -42,7 +42,7 @@ boundedness: 80
 ```
 
 ## Notes
-- [List of 指事](../lookup/List%20of%20指事.md): three small dots = small.
+- [List of 指事](../lookup/List%20of%20指事.md): three small dots = small. ([Wiktionary: 小](https://en.wiktionary.org/wiki/小)).
 - [SKIP-1-1-2](../lookup/SKIP/SKIP-1/SKIP-1-1-2.md) ([Stroke 03](../lookup/Stroke/Stroke%2003.md))
 - 140th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 宵A|iᴇu]] → [ㄙㄛ](../syllables/ㄙㄛ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

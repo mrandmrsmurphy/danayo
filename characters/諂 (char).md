@@ -30,7 +30,7 @@ stand_in: "諂"
 aliases:
   - 谄
 注音: "ㄑㄝㄇ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 75
 ```
 
 ## Notes
-- 形声 (OC \*l̥ʰomʔ): semantic [[Radical 149|言]] ("speech") + phonetic [[陥 (char)|臽]] (OC \*kʰloːmʔ, \*ɡroːms — no character page of its own in this vault, an alias of [[陥 (char)|陥]]) — to flatter, fawn with words.
+- 形声 (OC \*l̥ʰomʔ): semantic [[Radical 149|言]] ("speech") + phonetic [[陥 (char)|臽]] (OC \*kʰloːmʔ, \*ɡroːms, an alias of [[陥 (char)|陥]]) — to flatter, fawn with words. ([Wiktionary: 諂](https://en.wiktionary.org/wiki/諂); [Wiktionary: 谄](https://en.wiktionary.org/wiki/谄); Korean gloss [Daum hanja 諂](https://dic.daum.net/search.do?dic=hanja&q=%E8%AB%82)).
 - [SKIP-1-7-8](../lookup/SKIP/SKIP-1/SKIP-1-7-8.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 1904th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 徹|ʈʰ]] + [[Lookup/CC/finals/韻 鹽B三|ɣiᴇm]] → [ㄑㄝㄇ](../syllables/ㄑㄝㄇ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅊ](../lookup/Korean/Korean%20Name%20ㅊ.md)

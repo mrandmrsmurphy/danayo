@@ -45,7 +45,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 掛.
 >For the word, see [掛](../words/掛.md)
@@ -55,7 +55,7 @@ date-last-perfect: 2026-11-08
 ```
 
 ## Notes
-- 形声 (OC *kʷreːs): semantic [[Radical 064|手]] ("hand") + phonetic [[卦 (char)|卦]] (OC *kʷreːs) — to hook or hang something with the hand; 掛 itself originated as a popular variant of 挂 (already listed on this page's own `aliases:` field, not a separate character).
+- 形声 (OC *kʷreːs): semantic [[Radical 064|手]] ("hand") + phonetic [[卦 (char)|卦]] (OC *kʷreːs) — to hook or hang something with the hand; 掛 itself originated as a popular variant of 挂. ([Wiktionary: 掛](https://en.wiktionary.org/wiki/掛); [Wiktionary: 挂](https://en.wiktionary.org/wiki/挂)).
 - [SKIP-1-3-8](../lookup/SKIP/SKIP-1/SKIP-1-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 4330th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 佳合|ɣuɛ]] → [ㄍ⺢ㄧ](../syllables/ㄍ⺢ㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

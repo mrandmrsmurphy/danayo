@@ -30,7 +30,7 @@ graphemic_classification: 会意
 stand_in: 秀
 aliases:
 注音: ㄙㄨㄛ
-date-last-perfect: 2026-11-06
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 50
 ```
 
 ## Notes
-- 会意 of [禾](../lookup/Radicals/Radical%20115.md) ("rice plant") and 引 ("to draw out") — the blooming of a rice plant, extended to "outstanding, excellent."
+- 会意 of [禾](../lookup/Radicals/Radical%20115.md) ("rice plant") and 引 ("to draw out") — the blooming of a rice plant, extended to "outstanding, excellent." ([Wiktionary: 秀](https://en.wiktionary.org/wiki/秀)).
 - [SKIP-2-5-2](../lookup/SKIP/SKIP-2/SKIP-2-5-2.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 2139th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 尤|ɨu]] → [ㄙㄨㄛ](../syllables/ㄙㄨㄛ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

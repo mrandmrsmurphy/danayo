@@ -330,7 +330,7 @@ One rank below [域階](../words/域階.md) ("Domain") itself, Dan'a'yo already 
 - <ruby>[羊駝](../words/羊駝.md)<rt>⼘ㄫㄉㄚ</rt></ruby>: alpaca.
 - <ruby>[翅鞘](../words/翅鞘.md)<rt>ㄙㄧㄙㄛ</rt></ruby>: elytron; wing case.
 - <ruby>[花栗鼠](../words/花栗鼠.md)<rt>ㄏ⺢ㄌㄧㄊㄙ⼄</rt></ruby>: chipmunk.
-- <ruby>[蒼路](../words/蒼路.md)<rt>ㄑ⺢ㄫㄌㄛ</rt></ruby>: crane.
+- <ruby>[蒼路](../words/蒼路.md)<rt>ㄑ⺢ㄫㄌㄛ</rt></ruby>: gray heron.
 - <ruby>[虱](../words/虱.md)<rt>ㄙㄛㄊ</rt></ruby>: louse (lice).
 - <ruby>[虹尊](../words/虹尊.md)<rt>ㄏㄛㄫㄐㄛㄋ</rt></ruby>: rainbow trout.
 - <ruby>[蛾](../words/蛾.md)<rt>ㄚ</rt></ruby>: moth.

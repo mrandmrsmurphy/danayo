@@ -32,7 +32,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 亦.
 >For the word, see [亦](../words/亦.md)
@@ -42,7 +42,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- [List of 指事](../lookup/List%20of%20指事.md): a human figure (大, no character page in this vault) with emphasis marks on the armpits — the original form of 腋 ("armpit," also pageless), later phonetically borrowed to write "too; also."
+- [List of 指事](../lookup/List%20of%20指事.md): a human figure (大) with emphasis marks on the armpits — the original form of 腋 ("armpit," also pageless), later phonetically borrowed to write "too; also." ([Wiktionary: 亦](https://en.wiktionary.org/wiki/亦); Korean gloss [Daum hanja 亦](https://dic.daum.net/search.do?dic=hanja&q=%E4%BA%A6)).
 - [SKIP-2-2-4](../lookup/SKIP/SKIP-2/SKIP-2-2-4.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 120th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 昔開|iᴇk]] → [ㄜㄎ](../syllables/ㄜㄎ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

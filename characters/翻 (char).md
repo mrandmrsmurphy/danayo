@@ -2,7 +2,8 @@
 mandarin: fān
 cantonese: faan1
 korean: 번
-korean_native: 펄럭일
+korean_native:
+  - 날
 japanese:
   - HON
   - HAN
@@ -38,7 +39,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 翻.
 >For the word, see [翻](../words/翻.md)
@@ -48,7 +49,7 @@ date-last-perfect: 2026-11-08
 ```
 
 ## Notes
-- 形声 (OC \*pʰan): semantic [[羽]] ("wings") + phonetic [[番 (char)|番]] (OC \*paːl, \*paːls, \*pʰaːn, \*pʰan, \*ban) — fluttering, waving motion.
+- 形声 (OC \*pʰan): semantic [[羽]] ("wings") + phonetic [[番 (char)|番]] (OC \*paːl, \*paːls, \*pʰaːn, \*pʰan, \*ban) — fluttering, waving motion. ([Wiktionary: 翻](https://en.wiktionary.org/wiki/翻); [Wiktionary: 飜](https://en.wiktionary.org/wiki/飜); Korean gloss [Daum hanja 翻](https://dic.daum.net/search.do?dic=hanja&q=%E7%BF%BB)).
 - [SKIP-1-12-6](../lookup/SKIP/SKIP-1/SKIP-1-12-6.md) ([Stroke 18](../lookup/Stroke/Stroke%2018.md))
 - 4924th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 敷|fʰ]] + [[Lookup/CC/finals/韻 元合|ʉɐn]] → [ㄈㄛㄋ](../syllables/ㄈㄛㄋ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

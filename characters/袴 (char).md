@@ -38,7 +38,7 @@ kwin: false
 tags:
   - character
 boundedness: 55
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 袴.
 >For the word, see [袴](../words/袴.md)
@@ -48,7 +48,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (Zhengzhang OC \*kʰʷaːs): semantic [[Radical 145|衣]] ("clothing") + phonetic [[誇 (char)|夸]] (OC \*kʰʷraː) — a variant/relative of 絝 (this page's alias), another 夸-phonetic word for trousers.
+- 形声 (Zhengzhang OC \*kʰʷaːs): semantic [[Radical 145|衣]] ("clothing") + phonetic [[誇 (char)|夸]] (OC \*kʰʷraː) — a variant/relative of 絝, another 夸-phonetic word for trousers. ([Wiktionary: 袴](https://en.wiktionary.org/wiki/袴); [Wiktionary: 褲](https://en.wiktionary.org/wiki/褲); [Wiktionary: 絝](https://en.wiktionary.org/wiki/絝)).
 - [SKIP-1-5-6](../lookup/SKIP/SKIP-1/SKIP-1-5-6.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 4149th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 模|uo]] → [ㄎㄛ](../syllables/ㄎㄛ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)
@@ -59,7 +59,7 @@ date-last-perfect: 2026-10-20
 衣 + 庫, the usual written form of "pants, trousers" in Chinese; 袴 is the variant with 夸 for 庫. SKIP 1-5-10; 15 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ### 絝
-糸 + 夸, "pants, trousers" (Wiktionary: an alternative form of 褲), as in 紈絝 ("fine silk pants; rich kid"). It has the same derived Dan'a'yo sound as 袴, ㄎㄛ (MC `kʰ` + `uo`), and the same meaning, so it is an alias of 袴. SKIP 1-6-6; 12 strokes. Radical 120 糸. It has no rank of its own in the Classical Chinese lists.
+糸 + 夸, "pants, trousers" (Wiktionary: an alternative form of 褲), as in 紈絝 ("fine silk pants; rich kid"). SKIP 1-6-6; 12 strokes. Radical 120 糸. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[袴]]<rt>ㄎㄛ</rt></ruby> "pants; trousers"

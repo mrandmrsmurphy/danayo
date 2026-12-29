@@ -30,7 +30,7 @@ mc_id: 56
 graphemic_classification: 象形
 stand_in: 月
 注音: ⼔ㄊ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 80
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): depicts a crescent moon, with a stroke inside representing shading or a marking on its surface.
+- [List of 象形](../lookup/List%20of%20象形.md): depicts a crescent moon, with a stroke inside representing shading or a marking on its surface. ([Wiktionary: 月](https://en.wiktionary.org/wiki/月)).
 - [SKIP-3-2-2](../lookup/SKIP/SKIP-3/SKIP-3-2-2.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 56th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 疑|ŋ]] + [[Lookup/CC/finals/韻 月合|ʉɐt]] → [⼔ㄊ](../syllables/⼔ㄊ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

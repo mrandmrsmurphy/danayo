@@ -30,7 +30,6 @@ mc_id: 8991
 graphemic_classification: "占"
 stand_in: "鮎"
 aliases:
-  - 鯰
   - 鲇
 注音: "ㄋㄝㄇ"
 kwin: false
@@ -53,9 +52,6 @@ date-last-perfect: 2026-11-09
 - [Grade Name](../lookup/Grade%20Name.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)
 
 ## Aliases
-
-### 鯰
-魚 + 念, "catfish"; a related fish name (Japanese namazu), kept as an alias of 鮎 on the same derived sound. SKIP 1-11-8; 19 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ### 鲇
 Simplified Chinese form of 鮎. SKIP 1-8-5 (computed: EDRDG does not list it); 13 strokes. It has no rank of its own in the Classical Chinese lists.

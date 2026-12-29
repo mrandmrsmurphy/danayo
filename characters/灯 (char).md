@@ -1,7 +1,7 @@
 ---
 mandarin: "dēng"
 cantonese: dang1
-korean: "정"
+korean: "등"
 korean_native: "불"
 japanese:
   - TOU

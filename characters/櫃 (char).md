@@ -31,7 +31,7 @@ graphemic_classification: "匱"
 stand_in: "櫃"
 注音: "ㄍ⼔"
 kwin: true
-date-last-perfect: 2026-11-01
+date-last-perfect: 2026-12-27
 tags:
   - character
   - hapax
@@ -45,7 +45,7 @@ boundedness: 70
 ```
 
 ## Notes
-- Composition ⿰木匱: [[Radical 075|木]] ("tree, wood") beside 匱 (a phonetic that is not a character in this vault) — "cabinet; cupboard; wardrobe", and in Chinese also "counter"; in Japanese read ひつ, "a chest, an item of furniture used for storage". English Wiktionary glosses it as above and adds, for Hong Kong and Taiwan, a short form of 貨櫃, "shipping container".
+- Composition ⿰木匱: [[Radical 075|木]] ("tree, wood") beside 匱 (a phonetic that is not a character in this vault) — "cabinet; cupboard; wardrobe", and in Chinese also "counter"; in Japanese read ひつ, "a chest, an item of furniture used for storage". English Wiktionary glosses it as above and adds, for Hong Kong and Taiwan, a short form of 貨櫃, "shipping container". ([Wiktionary: 櫃](https://en.wiktionary.org/wiki/櫃)).
 - [SKIP-1-4-14](../lookup/SKIP/SKIP-1/SKIP-1-4-14.md) ([Stroke 18](../lookup/Stroke/Stroke%2018.md))
 - Not present in the Classical Chinese usage ranking. Ancient [[Lookup/CC/initials/聲 群|g]] + [[Lookup/CC/finals/韻 脂B合|ɣiuɪ]] → [ㄍ⼔](../syllables/ㄍ⼔.md), the otherwise unused syllable *gwe*; the regular outcome ㄍㄨㄧ already holds 貴, 愧 and others.
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

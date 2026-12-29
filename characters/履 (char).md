@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 履.
 >For the word, see [履](../words/履.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 會意 of [[Radical 044|尸]] ("body") and [[復]] ("return") — modern simplification of an older Shuowen analysis combining 尸 ("person"), 彳 ("road"), 夊 ("foot"), and 舟 ("shoe-shaped boat"), depicting the act of walking in footwear — "to tread on/with; footwear."
+- 會意 of [[Radical 044|尸]] ("body") and [[復]] ("return") — modern simplification of an older Shuowen analysis combining 尸 ("person"), 彳 ("road"), 夊 ("foot"), and 舟 ("shoe-shaped boat"), depicting the act of walking in footwear — "to tread on/with; footwear." ([Wiktionary: 履](https://en.wiktionary.org/wiki/履); Korean gloss [Daum hanja 履](https://dic.daum.net/search.do?dic=hanja&q=%E5%B1%A5)).
 - [SKIP-3-3-12](../lookup/SKIP/SKIP-3/SKIP-3-3-12.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 996th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 脂A三開|iɪ]] → [ㄌㄧㄜ](../syllables/ㄌㄧㄜ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

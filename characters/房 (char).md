@@ -29,7 +29,7 @@ mc_id: 980
 graphemic_classification: "方"
 stand_in: "房"
 注音: "ㄅㄚㄫ"
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -43,7 +43,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC *baŋ): semantic [[Radical 063|戶]] ("door") + phonetic [[方]] (OC *paŋ) — a side room adjoining the main hall; room, chamber.
+- 形声 (OC *baŋ): semantic [[Radical 063|戶]] ("door") + phonetic [[方]] (OC *paŋ) — a side room adjoining the main hall; room, chamber. ([Wiktionary: 房](https://en.wiktionary.org/wiki/房)).
 - [SKIP-2-1-7](../lookup/SKIP/SKIP-2/SKIP-2-1-7.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 980th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 奉|v]] + [[Lookup/CC/finals/韻 唐開|ɑŋ]] → [ㄅㄚㄫ](../syllables/ㄅㄚㄫ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

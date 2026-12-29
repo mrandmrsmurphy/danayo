@@ -35,7 +35,7 @@ graphemic_classification: 及
 stand_in: 急
 aliases:
 注音: ㄍㄧㄆ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -49,7 +49,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*krɯb, \*ɡrɯb): semantic [[Radical 061|心]] ("heart") + phonetic [[及]] (OC \*ɡrɯb) — urgency felt in the heart; rapid, pressing.
+- 形声 (OC \*krɯb, \*ɡrɯb): semantic [[Radical 061|心]] ("heart") + phonetic [[及]] (OC \*ɡrɯb) — urgency felt in the heart; rapid, pressing. ([Wiktionary: 急](https://en.wiktionary.org/wiki/急)).
 - [SKIP-2-2-7](../lookup/SKIP/SKIP-2/SKIP-2-2-7.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 588th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 緝B三|ɣiɪp]] → [ㄍㄧㄆ](../syllables/ㄍㄧㄆ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

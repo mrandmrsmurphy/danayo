@@ -34,7 +34,7 @@ kwin: true
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 毀.
 >For the word, see [毀](../words/毀.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- [List of 会意](../lookup/List%20of%20会意.md): [[臼 (char)|臼]] ("cracked skull") + [[工]] ("tool") + 殳 ("hand action," no vault page) — a man being struck in the head, "to destroy," extended to "to slander, defame." 毁 is the standard simplified form.
+- [List of 会意](../lookup/List%20of%20会意.md, following Sears; other analyses exist): [[臼 (char)|臼]] ("cracked skull") + [[工]] ("tool") + 殳 ("hand action," no vault page) — a man being struck in the head, "to destroy," extended to "to slander, defame." 毁 is the standard simplified form. ([Wiktionary: 毀](https://en.wiktionary.org/wiki/毀); [Wiktionary: 毁](https://en.wiktionary.org/wiki/毁); Korean gloss [Daum hanja 毀](https://dic.daum.net/search.do?dic=hanja&q=%E6%AF%80)).
 - [SKIP-1-9-4](../lookup/SKIP/SKIP-1/SKIP-1-9-4.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 855th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 支B三合|ɣiuᴇ]] → [ㄏ⼔ㄧ](../syllables/ㄏ⼔ㄧ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

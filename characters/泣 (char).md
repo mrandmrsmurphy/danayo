@@ -40,7 +40,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 泣.
 >For the word, see [泣](../words/泣.md)
@@ -50,7 +50,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- 形声 (OC \*kʰrɯb): semantic [[Radical 085|氵]] ("water") + phonetic [[立 (char)|立]] (OC \*rɯb) — originally "tears," extended to "to cry, to sob."
+- 形声 (OC \*kʰrɯb): semantic [[Radical 085|氵]] ("water") + phonetic [[立 (char)|立]] (OC \*rɯb) — originally "tears," extended to "to cry, to sob." ([Wiktionary: 泣](https://en.wiktionary.org/wiki/泣); Vietnamese [hvdic](https://hvdic.thivien.net/whv/泣)).
 - [SKIP-1-3-5](../lookup/SKIP/SKIP-1/SKIP-1-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 1039th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 緝B三|ɣiɪp]] → [ㄎㄧㄆ](../syllables/ㄎㄧㄆ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

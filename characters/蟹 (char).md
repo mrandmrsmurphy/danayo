@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 蟹.
 >For the word, see [蟹](../words/蟹.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声: semantic [[Radical 142|虫]] ("insect") + phonetic [[解 (char)]] — "crab."
+- 形声: semantic [[Radical 142|虫]] ("insect") + phonetic [[解 (char)]] — "crab." ([Wiktionary: 蟹](https://en.wiktionary.org/wiki/蟹); [Wiktionary: 蠏](https://en.wiktionary.org/wiki/蠏)).
 - [SKIP-2-6-13](../lookup/SKIP/SKIP-2/SKIP-2-6-13.md) ([Stroke 19](../lookup/Stroke/Stroke%2019.md))
 - 3999th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 佳開|ɣɛ]] → [ㄏ⼘ㄧ](../syllables/ㄏ⼘ㄧ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅎ](../lookup/Korean/Korean%20Name%20ㅎ.md)

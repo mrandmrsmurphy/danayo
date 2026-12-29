@@ -39,7 +39,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-05
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 捌.
 >For the word, see [捌](../words/捌.md)
@@ -49,7 +49,7 @@ date-last-perfect: 2026-11-05
 ```
 
 ## Notes
-- 形聲 (OC \*preːd, \*praːd): semantic [[Radical 064|手]] ("hand") + phonetic [[別 (char)|別]] (OC \*pred, a close match) — to break apart, disentangle; a formal financial numeral form of 八 ("eight," used in official documents to prevent alteration/fraud, alongside 壹貳參肆伍陸柒玖拾); of goods, to sell well.
+- 形聲 (OC \*preːd, \*praːd): semantic [[Radical 064|手]] ("hand") + phonetic [[別 (char)|別]] (OC \*pred, a close match) — to break apart, disentangle; a formal financial numeral form of 八 ("eight," used in official documents to prevent alteration/fraud, alongside 壹貳參肆伍陸柒玖拾); of goods, to sell well. ([Wiktionary: 捌](https://en.wiktionary.org/wiki/捌); Korean gloss [Daum hanja 捌](https://dic.daum.net/search.do?dic=hanja&q=%E6%8D%8C)).
 - [SKIP-1-3-7](../lookup/SKIP/SKIP-1/SKIP-1-3-7.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - Not among the top ~4000 most-used characters in Classical Chinese tracked by this vault's `CC 0000`–`CC 3000` lookup lists (`mc_id: 8402`, not independently verifiable against a lookup page). Ancient [[Lookup/CC/initials/聲 幫|p]] + [[Lookup/CC/finals/韻 鎋開|ɣɛt]] → [ㄅㄚㄊ](../syllables/ㄅㄚㄊ.md) (the same syllable as 八, which it replaces in financial documents; the plain MC outcome for 幫, not the minority ㄆ)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅍ](../lookup/Korean/Korean%20Name%20ㅍ.md)

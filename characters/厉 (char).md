@@ -2,7 +2,8 @@
 mandarin: lì
 cantonese: lai6
 korean: 려
-korean_native: 엄할/숫돌
+korean_native:
+  - 사나울
 japanese:
   - REI
 japanese_native:
@@ -40,7 +41,7 @@ aliases:
   - 癘
   - 疠
 注音: ㄌㄝ
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -52,7 +53,7 @@ boundedness: 75
 [[nav/char_info]]
 ```
 ## Notes
-- 形声 (OC \*m·rads): semantic [[Radical 027|厂]] + abbreviated phonetic [万](../characters/万.md) (OC \*m̥ʰraːds), also had semantic 石.
+- 形声 (OC \*m·rads): semantic [[Radical 027|厂]] + abbreviated phonetic [万](../characters/万.md) (OC \*m̥ʰraːds), also had semantic 石. ([Wiktionary: 厉](https://en.wiktionary.org/wiki/厉); [Wiktionary: 厲](https://en.wiktionary.org/wiki/厲); [Wiktionary: 蛎](https://en.wiktionary.org/wiki/蛎); [Wiktionary: 蠣](https://en.wiktionary.org/wiki/蠣); [Wiktionary: 蠇](https://en.wiktionary.org/wiki/蠇); [Wiktionary: 癩](https://en.wiktionary.org/wiki/癩); [Wiktionary: 癘](https://en.wiktionary.org/wiki/癘); [Wiktionary: 疠](https://en.wiktionary.org/wiki/疠); Korean gloss [Daum hanja 厉](https://dic.daum.net/search.do?dic=hanja&q=%E5%8E%89)).
 - [SKIP-3-2-3](../lookup/SKIP/SKIP-3/SKIP-3-2-3.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 770th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 祭A三開|iᴇi]] → [ㄌㄝ](../syllables/ㄌㄝ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Korean Name ㄹ](../lookup/Korean/Korean%20Name%20ㄹ.md)
@@ -64,22 +65,22 @@ boundedness: 75
 ## Aliases
 
 ### 厲
-Traditional form of 厉, "fierce, stern"; this is the form the Classical Chinese lists rank. SKIP 3-2-13; 15 strokes. It ranks 770 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form of 厉, "fierce, stern"; this is the form the Classical Chinese lists rank. SKIP 3-2-13; 15 strokes. It ranks 770 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 蛎
-虫 + 厉, "oyster" (Japanese shinjitai of 蠣); built on 厉 as its phonetic, kept as an alias of 厉 on the same derived sound. SKIP 1-6-5; 11 strokes. Radical 142 虫. It has no rank of its own in the Classical Chinese lists.
+虫 + 厉, "oyster" (Japanese shinjitai of 蠣); built on 厉 as its phonetic. SKIP 1-6-5; 11 strokes. Radical 142 虫. It has no rank of its own in the Classical Chinese lists.
 
 ### 蠣
-虫 + 厲, "oyster"; a separate word built on 厲 as its phonetic, kept as an alias of 厉 on the same derived sound. SKIP 1-6-14; 20 strokes. Radical 142 虫. It has no rank of its own in the Classical Chinese lists.
+虫 + 厲, "oyster"; a separate word built on 厲 as its phonetic. SKIP 1-6-14; 20 strokes. Radical 142 虫. It has no rank of its own in the Classical Chinese lists.
 
 ### 蠇
 Variant form of 蠣, "oyster". SKIP 1-6-12 (computed: EDRDG does not list it); 18 strokes. Radical 142 虫. It has no rank of its own in the Classical Chinese lists.
 
 ### 癩
-疒 + 賴, "leprosy"; a separate word kept as an alias of 厉 by an earlier decision on the shared derived sound. SKIP 3-5-16; 21 strokes. Radical 104 疒. It has no rank of its own in the Classical Chinese lists.
+疒 + 賴, "leprosy"; a separate word. SKIP 3-5-16; 21 strokes. Radical 104 疒. It has no rank of its own in the Classical Chinese lists.
 
 ### 癘
-疒 + 厲, "sore, pestilence"; a separate word built on 厲 as its phonetic, kept as an alias of 厉 on the same derived sound. SKIP 3-5-12; 17 strokes. Radical 104 疒. It ranks 3135 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+疒 + 厲, "sore, pestilence"; a separate word built on 厲 as its phonetic. SKIP 3-5-12; 17 strokes. Radical 104 疒. It ranks 3135 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ### 疠
 Simplified Chinese form of 癘. SKIP 3-5-3 (computed: EDRDG does not list it); 8 strokes. Radical 104 疒. It has no rank of its own in the Classical Chinese lists.

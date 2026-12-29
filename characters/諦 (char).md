@@ -34,7 +34,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 諦.
 >For the word, see [諦](../words/諦.md)
@@ -44,7 +44,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲: semantic [[Radical 149|言]] ("speech") + phonetic [[帝]] — to examine, to scrutinize; (Buddhism) truth, ultimate principle. Simplified form *谛* confirmed via both English and Chinese Wiktionary.
+- 形聲: semantic [[Radical 149|言]] ("speech") + phonetic [[帝]] — to examine, to scrutinize; (Buddhism) truth, ultimate principle. ([Wiktionary: 諦](https://en.wiktionary.org/wiki/諦); [Wiktionary: 谛](https://en.wiktionary.org/wiki/谛); Korean gloss [Daum hanja 諦](https://dic.daum.net/search.do?dic=hanja&q=%E8%AB%A6)).
 - [SKIP-1-7-9](../lookup/SKIP/SKIP-1/SKIP-1-7-9.md) ([Stroke 16](../lookup/Stroke/Stroke%2016.md))
 - Ancient [[Lookup/CC/initials/聲 端|t]] + [[Lookup/CC/finals/韻 齊開|ei]] → [ㄊㄝㄧ](../syllables/ㄊㄝㄧ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅊ](../lookup/Korean/Korean%20Name%20ㅊ.md)

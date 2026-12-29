@@ -32,7 +32,7 @@ stand_in: 出
 aliases:
   - 齣
 注音: ㄑㄨㄊ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 tags:
   - character
 kwin: true
@@ -45,7 +45,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 会意](../lookup/List%20of%20会意.md) of [[止]] ("foot") + [[Radical 017|凵]] ("cave") — to step out of a cave; to exit.
+- [List of 会意](../lookup/List%20of%20会意.md) of [[止]] ("foot") + [[Radical 017|凵]] ("cave") — to step out of a cave; to exit. ([Wiktionary: 出](https://en.wiktionary.org/wiki/出); [Wiktionary: 齣](https://en.wiktionary.org/wiki/齣)).
 - [SKIP-4-5-2](../lookup/SKIP/SKIP-4/SKIP-4-5-2.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 73rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 昌|t͡ɕʰ]] + [[Lookup/CC/finals/韻 術|iuɪt]] → [ㄑㄨㄊ](../syllables/ㄑㄨㄊ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

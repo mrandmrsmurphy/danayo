@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 恋.
 >For the word, see [恋](../words/恋.md)
@@ -45,7 +45,8 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲 (OC \*b·rons): semantic [[Radical 061|心]] ("heart") + phonetic [[乱|䜌]] (OC \*b·roːn/\*b·ron/\*b·rons; an alias of [[乱]], per its own `aliases` field) — "romance; romantic love." Shinjitai for traditional *戀* (listed among this character's `aliases`).
+- 形聲 (OC \*b·rons): semantic [[Radical 061|心]] ("heart") + phonetic [[乱|䜌]] (OC \*b·roːn/\*b·ron/\*b·rons; an alias of [[乱]], per its own `aliases` field) — "romance; romantic love." Shinjitai for traditional *戀* (listed among this character's `aliases`). ([Wiktionary: 恋](https://en.wiktionary.org/wiki/恋); [Wiktionary: 戀](https://en.wiktionary.org/wiki/戀)).
+- Wiktionary analyses the character as phono-semantic, with 心 giving the meaning and 䜌 the sound.
 - [SKIP-2-2-8](../lookup/SKIP/SKIP-2/SKIP-2-2-8.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 3591st most used character in Classical Chinese, recorded under the alias *戀*. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 仙A三合|iuᴇn]] → [ㄌㄝㄋ](../syllables/ㄌㄝㄋ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
@@ -53,7 +54,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 戀
-Traditional form (kyūjitai) of 恋, "to love". SKIP 2-19-4; 23 strokes. It ranks 3591 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form (kyūjitai) of 恋, "to love". SKIP 2-19-4; 23 strokes. It ranks 3591 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[恋]]<rt>ㄌㄝㄋ</rt></ruby> "romance; romantic love" (stand-in for 恋)

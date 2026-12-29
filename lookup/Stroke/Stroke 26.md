@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-04
+date-last-perfect: 2026-12-26
 stroke_count: 26
 size: 1
 tags: [lookup]
@@ -16,7 +16,7 @@ tags: [lookup]
 - 驢 --> 馿
 
 ### Forbidden
-- 鱶 - 国字: 国字 for 'shark', ふか
+- ¡鱶! - 違法字
 - ¡龤! - 違法字
 - ¡龥! - 違法字
 

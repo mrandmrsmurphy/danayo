@@ -32,7 +32,7 @@ aliases:
   - 擧
   - 举
 注音: ㄍ⼄
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,8 @@ boundedness: 60
 ```
 
 ## Notes
-- 形声 (OC \*klaʔ): semantic [[Radical 064|手]] ("hand") + phonetic [[与 (char)|與]] — "to raise, to lift up"; extended to "to elect; to start, initiate."
+- 形声 (OC \*klaʔ): semantic [[Radical 064|手]] ("hand") + phonetic [[与 (char)|與]] — "to raise, to lift up"; extended to "to elect; to start, initiate." ([Wiktionary: 挙](https://en.wiktionary.org/wiki/挙); [Wiktionary: 舉](https://en.wiktionary.org/wiki/舉); [Wiktionary: 擧](https://en.wiktionary.org/wiki/擧); [Wiktionary: 举](https://en.wiktionary.org/wiki/举)).
+- Wiktionary analyses the character as phono-semantic, with 手 giving the meaning and 與 the sound.
 - [SKIP-2-4-6](../lookup/SKIP/SKIP-2/SKIP-2-4-6.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 227th most used character in Classical Chinese, the rank of its alias 舉 (挙 itself is not on the lists). Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 魚|ɨʌ]] → [ㄍ⼄](../syllables/ㄍ⼄.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
@@ -54,7 +55,7 @@ boundedness: 60
 ## Aliases
 
 ### 舉
-The traditional form used in traditional Chinese ("to raise, lift up"); Wiktionary's 舉 page lists 挙 among its forms. It carries the classical rank of 227, which is the page's `mc_id`. SKIP 2-11-5; 16 strokes. Radical 134 臼. It ranks 227 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+The traditional form used in traditional Chinese ("to raise, lift up"); Wiktionary's 舉 page lists 挙 among its forms. SKIP 2-11-5; 16 strokes. Radical 134 臼. It ranks 227 in the Classical Chinese lists, the lowest among the page's forms.
 
 ### 擧
 The Japanese kyūjitai form of 挙, the preferred form in Korean hanja and a variant traditional form in modern Chinese; Wiktionary calls 挙 its Japanese shinjitai. SKIP 2-11-6; 18 strokes. It has no rank of its own in the Classical Chinese lists.

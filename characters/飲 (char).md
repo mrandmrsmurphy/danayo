@@ -35,7 +35,7 @@ aliases:
   - 飮
   - 饮
 注音: ㄨㄇ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -49,7 +49,8 @@ boundedness: 75
 ```
 
 ## Notes
-- 形声 (OC *qrɯmʔ, *qrɯms): semantic [[Radical 076|欠]] ("yawn") + phonetic 酓 (OC *qʰɯːm) — originally a 会意 of a person bending over a bottle of alcohol to drink; the modern left half is 食 ("eat"), swapped in for 酓 in the clerical script.
+- 形声 (OC *qrɯmʔ, *qrɯms): semantic [[Radical 076|欠]] ("yawn") + phonetic 酓 (OC *qʰɯːm) — originally a 会意 of a person bending over a bottle of alcohol to drink; the modern left half is 食 ("eat"), swapped in for 酓 in the clerical script. ([Wiktionary: 飲](https://en.wiktionary.org/wiki/飲); [Wiktionary: 飮](https://en.wiktionary.org/wiki/飮); [Wiktionary: 饮](https://en.wiktionary.org/wiki/饮)).
+- Wiktionary analyses the character as a compound of meanings, 酉 + 人 + 口.
 - [SKIP-1-9-4](../lookup/SKIP/SKIP-1/SKIP-1-9-4.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 472nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 侵B|ɣiɪm]] → [ㄨㄇ](../syllables/ㄨㄇ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

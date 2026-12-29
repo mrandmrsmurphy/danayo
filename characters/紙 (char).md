@@ -31,7 +31,7 @@ aliases:
   - 纸
   - 帋
 注音: ㄐㄝ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 75
 ```
 
 ## Notes
-- 形声 (OC \*kjeʔ): semantic [[Radical 120|糸]] ("silk") + phonetic [[氏]] (OC \*kjeʔ) — paper; the semantic shift from silk to paper likely reflects paper's early manufacture from silk waste/rag fiber before plant-fiber processes became standard.
+- 形声 (OC \*kjeʔ): semantic [[Radical 120|糸]] ("silk") + phonetic [[氏]] (OC \*kjeʔ) — paper; the semantic shift from silk to paper likely reflects paper's early manufacture from silk waste/rag fiber before plant-fiber processes became standard. ([Wiktionary: 紙](https://en.wiktionary.org/wiki/紙); [Wiktionary: 纸](https://en.wiktionary.org/wiki/纸); [Wiktionary: 帋](https://en.wiktionary.org/wiki/帋)).
 - [SKIP-1-6-4](../lookup/SKIP/SKIP-1/SKIP-1-6-4.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 4708th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 章|t͡ɕ]] + [[Lookup/CC/finals/韻 支三開|iᴇ]] → [ㄐㄝ](../syllables/ㄐㄝ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

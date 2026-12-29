@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 60
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 悩.
 >For the word, see [悩](../words/悩.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲 (OC \*nuːʔ): semantic [[Radical 061|忄]] ("heart") + phonetic [[𡿺]] — "angered; vexed; irritated."
+- 形聲 (OC \*nuːʔ): semantic [[Radical 061|忄]] ("heart") + phonetic [[𡿺]] — "angered; vexed; irritated." ([Wiktionary: 悩](https://en.wiktionary.org/wiki/悩); [Wiktionary: 惱](https://en.wiktionary.org/wiki/惱)).
 - [SKIP-1-3-7](../lookup/SKIP/SKIP-1/SKIP-1-3-7.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - Not among the top ~4000 most-used characters in Classical Chinese tracked by this vault's `CC 0000`–`CC 3000` lookup lists (`mc_id: 7693`, not independently verifiable against a lookup page). Ancient [[Lookup/CC/initials/聲 泥|n]] + [[Lookup/CC/finals/韻 豪|ɑu]] → [ㄋㄚㄨ](../syllables/ㄋㄚㄨ.md)
 - [Grade 6](../lookup/Grade%206.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

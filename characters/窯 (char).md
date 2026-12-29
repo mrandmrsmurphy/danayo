@@ -2,7 +2,8 @@
 mandarin: "yáo"
 cantonese: "jiu4"
 korean: "요"
-korean_native: "가마, 오지그릇"
+korean_native:
+  - 가마
 japanese:
   - YOU
 japanese_native: かま
@@ -35,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 窯.
 >For the word, see [窯](../words/窯.md)
@@ -45,7 +46,8 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*luː): semantic [[Radical 116|穴]] ("hole, cave") + phonetic [[䍃]] — "a kiln." (Wiktionary's own etymology for 窯 names phonetic 羔 instead, OC \*kluː — nearly identical to 䍃's own \*law and to 窯's own reading. No character page exists for 羔 in this vault, while [[䍃]] does and is itself independently documented as related to this character's alias 窰, so kept as the graphemic_classification rather than switching to the pageless alternative.)
+- 形声 (OC \*luː): semantic [[Radical 116|穴]] ("hole, cave") + phonetic [[䍃]] — "a kiln." (Wiktionary's own etymology for 窯 names phonetic 羔 instead, OC \*kluː — nearly identical to 䍃's own \*law and to 窯's own reading. No character page exists for 羔 in this vault, while [[䍃]] does and is itself independently documented as related to this character's alias 窰, so kept as the graphemic_classification rather than switching to the pageless alternative.) ([Wiktionary: 窯](https://en.wiktionary.org/wiki/窯); [Wiktionary: 窑](https://en.wiktionary.org/wiki/窑); [Wiktionary: 窰](https://en.wiktionary.org/wiki/窰); Korean gloss [Daum hanja 窯](https://dic.daum.net/search.do?dic=hanja&q=%E7%AA%AF)).
+- Wiktionary analyses the character as phono-semantic, with 穴 giving the meaning and 羔 the sound.
 - [SKIP-2-3-12](../lookup/SKIP/SKIP-2/SKIP-2-3-12.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - 6273rd most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 宵A|iᴇu]] → [⼄ㄨ](../syllables/⼄ㄨ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

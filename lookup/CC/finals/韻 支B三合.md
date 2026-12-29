@@ -1,7 +1,7 @@
 ---
 size: 11
 middle_chinese_final: ɣiuᴇ
-date-last-perfect: 2026-11-13
+date-last-perfect: 2026-12-26
 tags: [lookup]
 ---
 > [Classical Chinese](../Classical%20Chinese.md)

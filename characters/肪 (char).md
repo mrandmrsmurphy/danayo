@@ -2,7 +2,8 @@
 mandarin: fáng
 cantonese: fong1
 korean: 방
-korean_native: 살질
+korean_native:
+  - 기름
 japanese:
   - BOU
   - HOU
@@ -34,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 肪.
 >For the word, see [肪](../words/肪.md)
@@ -44,7 +45,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (OC \*paŋ, \*baŋ): semantic [[肉 (char)|肉]] ("flesh") + phonetic [[方]] — "fat, obese."
+- 形声 (OC \*paŋ, \*baŋ): semantic [[肉 (char)|肉]] ("flesh") + phonetic [[方]] — "fat, obese." ([Wiktionary: 肪](https://en.wiktionary.org/wiki/肪); Vietnamese [hvdic](https://hvdic.thivien.net/whv/肪); Korean gloss [Daum hanja 肪](https://dic.daum.net/search.do?dic=hanja&q=%E8%82%AA)).
 - [SKIP-1-4-4](../lookup/SKIP/SKIP-1/SKIP-1-4-4.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 9251st most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 非|f]] + [[Lookup/CC/finals/韻 陽合|ʉɐŋ]] → [ㄈㄚㄫ](../syllables/ㄈㄚㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 6](../lookup/HSK/Old%20HSK%206.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅂ](../lookup/Korean/Korean%20Name%20ㅂ.md)

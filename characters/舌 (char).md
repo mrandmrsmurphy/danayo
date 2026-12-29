@@ -30,7 +30,7 @@ mc_id: 1457
 graphemic_classification: "象形"
 stand_in: "舌"
 注音: "ㄙㄝㄊ"
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 35
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a snake's tongue emerging upwards from a mouth ([[口]]) — oracle-bone script showed a mouth plus a forked snake tongue, later variants adding a horizontal stroke at the base that often evolved into a second fork (double-forked).
+- [List of 象形](../lookup/List%20of%20象形.md): a snake's tongue emerging upwards from a mouth ([[口]]) — oracle-bone script showed a mouth plus a forked snake tongue, later variants adding a horizontal stroke at the base that often evolved into a second fork (double-forked). ([Wiktionary: 舌](https://en.wiktionary.org/wiki/舌)).
 - [SKIP-2-3-3](../lookup/SKIP/SKIP-2/SKIP-2-3-3.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 1457th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 禪|d͡ʑ]] + [[Lookup/CC/finals/韻 薛A三開|iᴇt]] → [ㄙㄝㄊ](../syllables/ㄙㄝㄊ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md) — promoted from Korean HS to MS in 2000.

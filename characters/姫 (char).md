@@ -52,7 +52,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 姬
-Traditional form of 姫, "princess". SKIP 1-3-7 (computed: EDRDG does not list it); 10 strokes. It ranks 780 in the Classical Chinese lists, the lowest among the page's forms, so it sets the page's `mc_id`.
+Traditional form of 姫, "princess". SKIP 1-3-7 (computed: EDRDG does not list it); 10 strokes. It ranks 780 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[姫]]<rt>ㄍㄧ</rt></ruby> "princess"

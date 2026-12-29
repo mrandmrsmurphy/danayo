@@ -34,7 +34,7 @@ aliases:
   - 圆
   - 円
 注音: ⼔ㄋ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC \*ɢon): semantic [[Radical 031|囗]] ("enclosure") + phonetic [[員]] (OC \*ɢon, \*ɢun) — the interior 口 is really 〇, the original ideogram for "circle"; 鼎 and 囗 were added later.
+- 形声 (OC \*ɢon): semantic [[Radical 031|囗]] ("enclosure") + phonetic [[員]] (OC \*ɢon, \*ɢun) — the interior 口 is really 〇, the original ideogram for "circle"; 鼎 and 囗 were added later. ([Wiktionary: 圓](https://en.wiktionary.org/wiki/圓); [Wiktionary: 圆](https://en.wiktionary.org/wiki/圆); [Wiktionary: 円](https://en.wiktionary.org/wiki/円)).
 - [SKIP-3-3-10](../lookup/SKIP/SKIP-3/SKIP-3-3-10.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 1870th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 云|ø]] + [[Lookup/CC/finals/韻 仙A三合|iuᴇn]] → [⼔ㄋ](../syllables/⼔ㄋ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

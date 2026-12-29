@@ -33,7 +33,7 @@ kwin: true
 tags:
   - character
 boundedness: 95
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 巴.
 >For the word, see [巴](../words/巴.md)
@@ -43,15 +43,16 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- [象形](../lookup/List%20of%20象形.md) (Zhengzhang OC \*praː): oracle-bone form ⿴巳丨, of uncertain original depiction.
+- [象形](../lookup/List%20of%20象形.md) (Zhengzhang OC \*praː): oracle-bone form ⿴巳丨, of uncertain original depiction. ([Wiktionary: 巴](https://en.wiktionary.org/wiki/巴); [Wiktionary: 笆](https://en.wiktionary.org/wiki/笆); Korean gloss [Daum hanja 巴](https://dic.daum.net/search.do?dic=hanja&q=%E5%B7%B4)).
+- Wiktionary analyses the character as phono-semantic, with 艸 giving the meaning and 巴 the sound.
 - [SKIP-4-4-1](../lookup/SKIP/SKIP-4/SKIP-4-4-1.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 1565th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 幫|p]] + [[Lookup/CC/finals/韻 麻二開|ɣa]] → [ㄆㄚ](../syllables/ㄆㄚ.md)
-- [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅍ](Lookup/Korean/Korean%20Name%20ㅍ.md)
+- [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅍ](../lookup/Korean/Korean%20Name%20ㅍ.md)
 
 ## Aliases
 
 ### 笆
-竹 + 巴, "bamboo fence"; built on 巴 as phonetic and kept as an alias. SKIP 2-6-4; 10 strokes. Radical 118 竹. It has no rank of its own in the Classical Chinese lists.
+竹 + 巴, "bamboo fence"; built on 巴 as phonetic. SKIP 2-6-4; 10 strokes. Radical 118 竹. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
 - <ruby>[[巴]]<rt>ㄆㄚ</rt></ruby> "tomoe"

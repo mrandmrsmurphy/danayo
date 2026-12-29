@@ -2,7 +2,8 @@
 mandarin: "lín"
 cantonese: "lam4"
 korean: "림"
-korean_native: "젖을"
+korean_native:
+  - 물 뿌릴
 japanese:
   - RIN
 japanese_native: さび
@@ -37,7 +38,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 淋.
 >For the word, see [淋](../words/淋.md)
@@ -47,7 +48,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形聲 (OC \*ɡ·rɯm): semantic [[Radical 085|水]] ("water") + phonetic [[林 (char)|林]] (a loose match) — to pour, to drip, to dribble liquid; to flow rapidly, to gush; to drench, to soak.
+- 形聲 (OC \*ɡ·rɯm): semantic [[Radical 085|水]] ("water") + phonetic [[林 (char)|林]] (a loose match) — to pour, to drip, to dribble liquid; to flow rapidly, to gush; to drench, to soak. ([Wiktionary: 淋](https://en.wiktionary.org/wiki/淋); Korean gloss [Daum hanja 淋](https://dic.daum.net/search.do?dic=hanja&q=%E6%B7%8B)).
 - [SKIP-1-3-8](../lookup/SKIP/SKIP-1/SKIP-1-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 4258th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 侵A|iɪm]] → [ㄌㄧㄇ](../syllables/ㄌㄧㄇ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㄹ](../lookup/Korean/Korean%20Name%20ㄹ.md)

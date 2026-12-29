@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-10-29
+date-last-perfect: 2026-12-26
 size: 144
 radical: 人
 tags:

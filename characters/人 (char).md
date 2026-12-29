@@ -32,7 +32,7 @@ aliases:
   - 亻
   - 𠂉
 注音: ㄋㄧㄋ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 75
 ```
 
 ## Notes
-- Pictogram ([List of 象形](../lookup/List%20of%20象形.md)) – side view of a standing man, highlighting an arm and a leg. 
+- Pictogram ([List of 象形](../lookup/List%20of%20象形.md)) – side view of a standing man, highlighting an arm and a leg. ([Wiktionary: 人](https://en.wiktionary.org/wiki/人); [Wiktionary: 亻](https://en.wiktionary.org/wiki/亻); [Wiktionary: 𠂉](https://en.wiktionary.org/wiki/𠂉)).
 - [SKIP-4-2-4](../lookup/SKIP/SKIP-4/SKIP-4-2-4.md) ([Stroke 02](../lookup/Stroke/Stroke%2002.md)) - [ㄋㄧㄋ](../syllables/ㄋㄧㄋ.md)
 - [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Grade 1](../lookup/Grade%201.md)
 - 10th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 日|ȵ]] + [[Lookup/CC/finals/韻 眞A開|iɪn]] → [ㄋㄧㄋ](../syllables/ㄋㄧㄋ.md)
@@ -59,7 +59,7 @@ boundedness: 75
 ## Aliases
 
 ### 亻
-The side form of 人 and Kangxi radical 9; kept as an alias of 人. SKIP 4-2-4 (computed: EDRDG does not list it); 2 strokes. It has no rank of its own in the Classical Chinese lists.
+The side form of 人 and Kangxi radical 9. SKIP 4-2-4 (computed: EDRDG does not list it); 2 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ### 𠂉
 An older "person" component, similar to 亻 and 人. SKIP 4-2-4 (computed: EDRDG does not list it); 2 strokes. Radical 004 丿. It has no rank of its own in the Classical Chinese lists.

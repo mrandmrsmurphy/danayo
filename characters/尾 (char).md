@@ -32,7 +32,7 @@ mc_id: 1232
 graphemic_classification: "会意"
 stand_in: "尾"
 注音: "ㄇㄨㄧ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 会意 of [[Radical 044|尸]] ("crouching body, animal viewed from the side") and [[Radical 082|毛]] ("hair, fur") — depicts the tufted hair at the rear of an animal's body, i.e. a tail.
+- 会意 of [[Radical 044|尸]] ("crouching body, animal viewed from the side") and [[Radical 082|毛]] ("hair, fur") — depicts the tufted hair at the rear of an animal's body, i.e. a tail. ([Wiktionary: 尾](https://en.wiktionary.org/wiki/尾)).
 - [SKIP-3-3-4](../lookup/SKIP/SKIP-3/SKIP-3-3-4.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 1232nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 微|ɱ]] + [[Lookup/CC/finals/韻 微合|ʉi]] → [ㄇㄨㄧ](../syllables/ㄇㄨㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

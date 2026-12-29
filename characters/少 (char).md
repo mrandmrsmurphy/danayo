@@ -33,7 +33,7 @@ mc_id: 189
 graphemic_classification: "小"
 stand_in: "少"
 注音: "ㄙㄛㄨ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): four dots, perhaps three grains of sand (see 沙), to indicate "a few, a little". Phonetically borrowed from 小 (OC *smewʔ, “small”), which is depicted by three dots.
+- [List of 象形](../lookup/List%20of%20象形.md): four dots, perhaps three grains of sand (see 沙), to indicate "a few, a little". Phonetically borrowed from 小 (OC *smewʔ, “small”), which is depicted by three dots. ([Wiktionary: 少](https://en.wiktionary.org/wiki/少)).
 - [SKIP-4-4-4](../lookup/SKIP/SKIP-4/SKIP-4-4-4.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 189th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 書|ɕ]] + [[Lookup/CC/finals/韻 宵A|iᴇu]] → [ㄙㄛㄨ](../syllables/ㄙㄛㄨ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

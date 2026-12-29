@@ -32,7 +32,7 @@ stand_in: 紅
 aliases:
   - 红
 注音: ㄏㄛㄫ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 65
 ```
 
 ## Notes
-- 形声 (OC \*ɡoːŋ): semantic [[Radical 120|糸]] ("silk") + phonetic [[工]] (OC \*koːŋ) — originally referred to lighter shades of red; gradually replaced 赤 as the primary word for "red."
+- 形声 (OC \*ɡoːŋ): semantic [[Radical 120|糸]] ("silk") + phonetic [[工]] (OC \*koːŋ) — originally referred to lighter shades of red; gradually replaced 赤 as the primary word for "red." ([Wiktionary: 紅](https://en.wiktionary.org/wiki/紅); [Wiktionary: 红](https://en.wiktionary.org/wiki/红)).
 - [SKIP-1-6-3](../lookup/SKIP/SKIP-1/SKIP-1-6-3.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 2561st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 東一|uŋ]] → [ㄏㄛㄫ](../syllables/ㄏㄛㄫ.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

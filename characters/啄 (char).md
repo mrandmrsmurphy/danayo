@@ -30,7 +30,7 @@ mc_id: 2962
 graphemic_classification: "豖"
 stand_in: "啄"
 注音: "ㄊㄛㄎ"
-date-last-perfect: 2026-11-04
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 65
 ```
 
 ## Notes
-- 形声 (OC \*toːɡ): semantic [[Radical 030|口]] ("mouth") + phonetic 豖 (OC \*tʰoɡ, "castrated male pig," a relative of [[豕]] "pig" — no character page of its own in this vault) — the mouth striking repeatedly like a pig rooting; "to peck at."
+- 形声 (OC \*toːɡ): semantic [[Radical 030|口]] ("mouth") + phonetic 豖 (OC \*tʰoɡ, "castrated male pig," a relative of [[豕]] "pig") — the mouth striking repeatedly like a pig rooting; "to peck at." ([Wiktionary: 啄](https://en.wiktionary.org/wiki/啄); Korean gloss [Daum hanja 啄](https://dic.daum.net/search.do?dic=hanja&q=%E5%95%84)).
 - [SKIP-1-3-7](../lookup/SKIP/SKIP-1/SKIP-1-3-7.md) ([Stroke 10](../lookup/Stroke/Stroke%2010.md))
 - 2962nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 端|t]] + [[Lookup/CC/finals/韻 屋一|uk]] → [ㄊㄛㄎ](../syllables/ㄊㄛㄎ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅌ](../lookup/Korean/Korean%20Name%20ㅌ.md)

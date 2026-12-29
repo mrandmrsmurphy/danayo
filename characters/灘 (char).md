@@ -36,7 +36,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 灘.
 >For the word, see [灘](../words/灘.md)
@@ -46,10 +46,10 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC *n̥ʰaːn, *naːns): semantic [[Radical 085|水]] ("water") + phonetic [[難]] — a river shoal or bank.
-- [SKIP-1-3-18](Lookup/SKIP/SKIP-1/SKIP-1-3-18.md) ([Stroke 21](Lookup/Stroke/Stroke%2021.md))
+- 形声 (OC *n̥ʰaːn, *naːns): semantic [[Radical 085|水]] ("water") + phonetic [[難]] — a river shoal or bank. ([Wiktionary: 灘](https://en.wiktionary.org/wiki/灘); [Wiktionary: 滩](https://en.wiktionary.org/wiki/滩); [Wiktionary: 潬](https://en.wiktionary.org/wiki/潬)).
+- [SKIP-1-3-18](../lookup/SKIP/SKIP-1/SKIP-1-3-18.md) ([Stroke 21](../lookup/Stroke/Stroke%2021.md))
 - 5301st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 寒|ɑn]] → [ㄊㄚㄋ](../syllables/ㄊㄚㄋ.md)
-- [Grade Advanced](Lookup/Grade%20Advanced.md), [Old HSK 3](Lookup/HSK/Old%20HSK%203.md), [Jinmeiyō](Lookup/Japanese/Jinmeiyō.md), [Korean Name ㅌ](Lookup/Korean/Korean%20Name%20ㅌ.md)
+- [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅌ](../lookup/Korean/Korean%20Name%20ㅌ.md)
 
 ## Aliases
 

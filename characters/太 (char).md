@@ -31,7 +31,7 @@ graphemic_classification: 指事
 stand_in: 太
 注音: ㄊㄚㄧ
 kwin: true
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 90
@@ -43,7 +43,8 @@ boundedness: 90
 ```
 
 ## Notes
-- [List of 指事](../lookup/List%20of%20指事.md): [[Radical 037|大]] ("great person with arms spread") with [[Radical 003|丶]] marking the utmost degree — the emphatic and superlative form of 大, denoting excess or the extreme of a quality. The original written form of 泰; compare 天.
+- [List of 指事](../lookup/List%20of%20指事.md): [[Radical 037|大]] ("great person with arms spread") with [[Radical 003|丶]] marking the utmost degree — the emphatic and superlative form of 大, denoting excess or the extreme of a quality. The original written form of 泰; compare 天. ([Wiktionary: 太](https://en.wiktionary.org/wiki/太)).
+- Wiktionary marks the origin of the form as uncertain or disputed.
 - [SKIP-2-3-1](../lookup/SKIP/SKIP-2/SKIP-2-3-1.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 53rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 泰開|ɑi]] → [ㄊㄚㄧ](../syllables/ㄊㄚㄧ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

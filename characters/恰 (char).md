@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-26
 ---
 >[!tip] This is a page about the character 恰.
 >For the word, see [恰](../words/恰.md)
@@ -43,10 +43,10 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 形声 (Zhengzhang OC \*kʰruːb): semantic [[Radical 061|忄]] ("heart") + phonetic [[合 (char)|合]] (OC \*kuːb, \*ɡuːb).
+- 形声 (Zhengzhang OC \*kʰruːb): semantic [[Radical 061|忄]] ("heart") + phonetic [[合 (char)|合]] (OC \*kuːb, \*ɡuːb). ([Wiktionary: 恰](https://en.wiktionary.org/wiki/恰); Vietnamese [hvdic](https://hvdic.thivien.net/whv/恰); Korean gloss [Daum hanja 恰](https://dic.daum.net/search.do?dic=hanja&q=%E6%81%B0)).
 - [SKIP-1-3-6](../lookup/SKIP/SKIP-1/SKIP-1-3-6.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 8219th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 洽|ɣɛp]] → [ㄎㄚㄆ](../syllables/ㄎㄚㄆ.md)
-- [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅎ](Lookup/Korean/Korean%20Name%20ㅎ.md)
+- [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅎ](../lookup/Korean/Korean%20Name%20ㅎ.md)
 
 ## Words
 - <ruby>[[恰]]<rt>ㄎㄚㄆ</rt></ruby> "exactly, just"

@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 70
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 欠.
 >For the word, see [欠](words/欠.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- [List of 象形](../lookup/List%20of%20象形.md): a kneeling person with mouth open for various reasons (e.g., begging 欠, speaking and/or spitting while speaking 次, blowing 吹, singing 歌, desiring 欲, being tired 軟, vomiting 歐...).
+- [List of 象形](../lookup/List%20of%20象形.md): a kneeling person with mouth open for various reasons (e.g., begging 欠, speaking and/or spitting while speaking 次, blowing 吹, singing 歌, desiring 欲, being tired 軟, vomiting 歐...). ([Wiktionary: 欠](https://en.wiktionary.org/wiki/欠)).
 - [SKIP-2-2-2](../lookup/SKIP/SKIP-2/SKIP-2-2-2.md) ([Stroke 04](../lookup/Stroke/Stroke%2004.md))
 - 2640th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 嚴|ɨam]] → [ㄎ⼘ㄇ](../syllables/ㄎ⼘ㄇ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean Name ㅎ](../lookup/Korean/Korean%20Name%20ㅎ.md)

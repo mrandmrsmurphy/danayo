@@ -35,7 +35,7 @@ kwin: true
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 術.
 >For the word, see [術](../words/術.md)
@@ -45,7 +45,7 @@ date-last-perfect: 2026-11-08
 ```
 
 ## Notes
-- 形声 (OC \*ɦljud): semantic [[Radical 144|行]] ("street, path") + phonetic [[朮]] (OC \*l'ud, \*ɦljud).
+- 形声 (OC \*ɦljud): semantic [[Radical 144|行]] ("street, path") + phonetic [[朮]] (OC \*l'ud, \*ɦljud). ([Wiktionary: 術](https://en.wiktionary.org/wiki/術); [Wiktionary: 术](https://en.wiktionary.org/wiki/术)).
 - [SKIP-1-3-8](../lookup/SKIP/SKIP-1/SKIP-1-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 522nd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 禪|d͡ʑ]] + [[Lookup/CC/finals/韻 術|iuɪt]] → [ㄙㄨㄊ](../syllables/ㄙㄨㄊ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

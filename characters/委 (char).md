@@ -36,7 +36,7 @@ stand_in: "委"
 aliases:
 注音: "⼔ㄧ"
 kwin: false
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 tags:
   - character
 boundedness: 95
@@ -49,7 +49,7 @@ boundedness: 95
 ```
 
 ## Notes
-- 形声: semantic [[Radical 038|女]] ("woman") + phonetic [[Radical 115|禾]] ("grain") — to entrust. In the oracle-bone inscriptions there was 𠃊 instead of the kneeling woman.
+- 形声: semantic [[Radical 038|女]] ("woman") + phonetic [[Radical 115|禾]] ("grain") — to entrust. In the oracle-bone inscriptions there was 𠃊 instead of the kneeling woman. ([Wiktionary: 委](https://en.wiktionary.org/wiki/委)).
 - [SKIP-2-5-3](../lookup/SKIP/SKIP-2/SKIP-2-5-3.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 1045th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 影|ʔ]] + [[Lookup/CC/finals/韻 支B三合|ɣiuᴇ]] → [⼔ㄧ](../syllables/⼔ㄧ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

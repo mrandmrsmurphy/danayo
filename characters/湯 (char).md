@@ -31,7 +31,7 @@ stand_in: "湯"
 aliases:
   - 汤
 注音: "ㄊㄚㄫ"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -45,7 +45,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC *l̥ʰaːŋ, *l̥ʰaːŋs): semantic [[Radical 085|氵]] ("water") + phonetic [[昜]] — steam, hot liquid; hot water.
+- 形声 (OC *l̥ʰaːŋ, *l̥ʰaːŋs): semantic [[Radical 085|氵]] ("water") + phonetic [[昜]] — steam, hot liquid; hot water. ([Wiktionary: 湯](https://en.wiktionary.org/wiki/湯); [Wiktionary: 汤](https://en.wiktionary.org/wiki/汤)).
 - [SKIP-1-3-9](../lookup/SKIP/SKIP-1/SKIP-1-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 409th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 唐開|ɑŋ]] → [ㄊㄚㄫ](../syllables/ㄊㄚㄫ.md)
 - [Grade 3](../lookup/Grade%203.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

@@ -36,7 +36,7 @@ stand_in: 興
 aliases:
   - 兴
 注音: ㄏㄜㄫ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 tags:
   - character
 kwin: true
@@ -50,7 +50,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 会意 (OC \*qʰɯŋs) of 舁 ("four hands lifting," no vault page) + [[凡]] ("a frame or litter") — originally a pictograph of four hands raising a stretcher; the Shuowen's small-seal analysis instead reads the lower component as [[同]] ("shared strength"). "To rise, raise; to prosper."
+- 会意 (OC \*qʰɯŋs) of 舁 ("four hands lifting," no vault page) + [[凡]] ("a frame or litter") — originally a pictograph of four hands raising a stretcher; the Shuowen's small-seal analysis instead reads the lower component as [[同]] ("shared strength"). "To rise, raise; to prosper." ([Wiktionary: 興](https://en.wiktionary.org/wiki/興); [Wiktionary: 兴](https://en.wiktionary.org/wiki/兴)).
 - [SKIP-2-14-2](../lookup/SKIP/SKIP-2/SKIP-2-14-2.md) ([Stroke 16](../lookup/Stroke/Stroke%2016.md))
 - 315th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 蒸|ɨŋ]] → [ㄏㄜㄫ](../syllables/ㄏㄜㄫ.md)
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

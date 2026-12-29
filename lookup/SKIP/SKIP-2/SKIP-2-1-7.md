@@ -1,7 +1,7 @@
 ---
 size: 2
 stroke_count: 8
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-26
 skip_number: 2-1-7
 tags: [lookup]
 
@@ -15,7 +15,6 @@ tags: [lookup]
 
 ### Aliases
 - 丧 --> 喪
-- 丽 --> 麗
 
 ## Datacheck
 ```dataview

@@ -33,7 +33,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 兜.
 >For the word, see [兜](../words/兜.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- 會意: 𠑹 ("cover," pageless in this vault) + 皃 ("head," pageless in this vault) — a helmet, a head covering; by extension, to wrap around, to encircle; to canvass, to solicit; to peddle.
+- 會意: 𠑹 ("cover," pageless in this vault) + 皃 ("head," pageless in this vault) — a helmet, a head covering; by extension, to wrap around, to encircle; to canvass, to solicit; to peddle. ([Wiktionary: 兜](https://en.wiktionary.org/wiki/兜); Vietnamese [hvdic](https://hvdic.thivien.net/whv/兜); Korean gloss [Daum hanja 兜](https://dic.daum.net/search.do?dic=hanja&q=%E5%85%9C)).
 - [SKIP-2-9-2](../lookup/SKIP/SKIP-2/SKIP-2-9-2.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 3025th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 定|d]] + [[Lookup/CC/finals/韻 侯|əu]] → [ㄉㄨ](../syllables/ㄉㄨ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㄷ](../lookup/Korean/Korean%20Name%20ㄷ.md)

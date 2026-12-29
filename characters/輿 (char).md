@@ -35,7 +35,7 @@ kwin: false
 tags:
   - character
 boundedness: 70
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 輿.
 >For the word, see [輿](../words/輿.md)
@@ -45,7 +45,8 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲: semantic [[Radical 159|車]] ("cart") + phonetic [[与 (char)|与]] — cart, carriage; sedan chair, palanquin; (figurative) land, territory; public, popular (as in 輿論, "public opinion"). Simplified form *舆* confirmed via English Wiktionary.
+- 形聲: semantic [[Radical 159|車]] ("cart") + phonetic [[与 (char)|与]] — cart, carriage; sedan chair, palanquin; (figurative) land, territory; public, popular (as in 輿論, "public opinion"). Simplified form *舆* confirmed via English Wiktionary. ([Wiktionary: 輿](https://en.wiktionary.org/wiki/輿); [Wiktionary: 舆](https://en.wiktionary.org/wiki/舆); Korean gloss [Daum hanja 輿](https://dic.daum.net/search.do?dic=hanja&q=%E8%BC%BF)).
+- Wiktionary analyses the character as phono-semantic, with 車 giving the meaning and 舁 the sound.
 - [SKIP-2-15-2](../lookup/SKIP/SKIP-2/SKIP-2-15-2.md) ([Stroke 17](../lookup/Stroke/Stroke%2017.md))
 - Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 魚|ɨʌ]] → [⼄](../syllables/⼄.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)

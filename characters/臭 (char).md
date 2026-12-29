@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 100
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 臭.
 >For the word, see [臭](../words/臭.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- [List of 会意](../lookup/List%20of%20会意.md): [[Radical 132|自]] ("nose") + [[Radical 094|犬]] ("dog") — a dog's nose, the keenest smeller — "smell; stinky." 臭 doubles as the formula abbreviation for 臭素 "bromine" in periodic-table formulae — see [[Periodic Table]].
+- [List of 会意](../lookup/List%20of%20会意.md): [[Radical 132|自]] ("nose") + [[Radical 094|犬]] ("dog") — a dog's nose, the keenest smeller — "smell; stinky." 臭 doubles as the formula abbreviation for 臭素 "bromine" in periodic-table formulae — see [[Periodic Table]]. ([Wiktionary: 臭](https://en.wiktionary.org/wiki/臭)).
 - [SKIP-2-6-3](../lookup/SKIP/SKIP-2/SKIP-2-6-3.md) ([Stroke 09](../lookup/Stroke/Stroke%2009.md))
 - 1773rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 昌|t͡ɕʰ]] + [[Lookup/CC/finals/韻 尤|ɨu]] → [ㄑㄨ](../syllables/ㄑㄨ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

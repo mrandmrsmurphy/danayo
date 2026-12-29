@@ -36,7 +36,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 粥.
 >For the word, see [粥](../words/粥.md)
@@ -46,7 +46,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 會意: a reduced form of 鬻 (pageless in this vault; ⿲弓米弓, an ideogrammic compound, the original character for "congee") — congee, rice gruel, porridge.
+- 會意: a reduced form of 鬻 (⿲弓米弓, an ideogrammic compound, the original character for "congee") — congee, rice gruel, porridge. ([Wiktionary: 粥](https://en.wiktionary.org/wiki/粥); [Wiktionary: 鬻](https://en.wiktionary.org/wiki/鬻)).
 - [SKIP-1-3-9](../lookup/SKIP/SKIP-1/SKIP-1-3-9.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 2081st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 章|t͡ɕ]] + [[Lookup/CC/finals/韻 屋三|ɨuk]] → [ㄐㄨㄎ](../syllables/ㄐㄨㄎ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)
@@ -54,7 +54,7 @@ date-last-perfect: 2026-11-09
 ## Aliases
 
 ### 鬻
-"To sell" (literary); built on 粥, which was originally its component, and kept as an alias. SKIP 2-12-10; 22 strokes. Radical 193 鬲. It ranks 2179 in the Classical Chinese lists, a higher number than the page's `mc_id`.
+"To sell" (literary); built on 粥, which was originally its component. SKIP 2-12-10; 22 strokes. Radical 193 鬲. It ranks 2179 in the Classical Chinese lists, a higher number than the page's `mc_id`.
 
 ## Words
 - <ruby>[[粥]]<rt>ㄐㄨㄎ</rt></ruby> "congee" (stand-in for 粥)

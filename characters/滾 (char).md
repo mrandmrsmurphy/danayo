@@ -33,7 +33,7 @@ stand_in: 滾
 aliases:
   - 滚
 注音: ㄍ⺢ㄋ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -48,7 +48,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*kluːnʔ): semantic [[Radical 085|水]] ("water") + phonetic 袞 (OC \*kluːnʔ, "royal/dragon robe" — no character page of its own in this vault) — the tumbling motion of boiling water; used of both water and people (a person "rolling" through a crowd, etc.).
+- 形声 (OC \*kluːnʔ): semantic [[Radical 085|水]] ("water") + phonetic 袞 (OC \*kluːnʔ, "royal/dragon robe") — the tumbling motion of boiling water; used of both water and people (a person "rolling" through a crowd, etc.). ([Wiktionary: 滾](https://en.wiktionary.org/wiki/滾); [Wiktionary: 滚](https://en.wiktionary.org/wiki/滚); Korean gloss [Daum hanja 滾](https://dic.daum.net/search.do?dic=hanja&q=%E6%BB%BE)).
 - [SKIP-1-3-11](../lookup/SKIP/SKIP-1/SKIP-1-3-11.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - Not present in the Classical Chinese usage ranking. Ancient [[Lookup/CC/initials/聲 見|k]] + [[Lookup/CC/finals/韻 魂|uən]] → [ㄍ⺢ㄋ](../syllables/ㄍ⺢ㄋ.md). Note: this Middle Chinese derivation is an editorial best guess, not independently sourced.
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

@@ -35,7 +35,7 @@ stand_in: "鎖"
 aliases:
   - 锁
 注音: "ㄙ⺢"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -49,7 +49,7 @@ boundedness: 75
 ```
 
 ## Notes
-- 形声 (OC \*soːlʔ): semantic [[金]] ("metal") + phonetic 𧴪 (no vault page) — "lock, padlock; chain, shackles."
+- 形声 (OC \*soːlʔ): semantic [[金]] ("metal") + phonetic 𧴪 — "lock, padlock; chain, shackles." ([Wiktionary: 鎖](https://en.wiktionary.org/wiki/鎖); [Wiktionary: 锁](https://en.wiktionary.org/wiki/锁); Korean gloss [Daum hanja 鎖](https://dic.daum.net/search.do?dic=hanja&q=%E9%8E%96)).
 - [SKIP-1-8-10](../lookup/SKIP/SKIP-1/SKIP-1-8-10.md) ([Stroke 18](../lookup/Stroke/Stroke%2018.md))
 - 5055th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 心|s]] + [[Lookup/CC/finals/韻 戈一合|uɑ]] → [ㄙ⺢](../syllables/ㄙ⺢.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

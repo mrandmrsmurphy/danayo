@@ -34,7 +34,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 幟.
 >For the word, see [幟](../words/幟.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形聲 (OC \*tjɯɡs): semantic [[Radical 050|巾]] ("cloth") + phonetic 戠 (no character page in this vault, OC \*tjɯɡ, an exact match) — a flag, banner, or pennant used as a marker or signal.
+- 形聲 (OC \*tjɯɡs): semantic [[Radical 050|巾]] ("cloth") + phonetic 戠 (no character page in this vault, OC \*tjɯɡ, an exact match) — a flag, banner, or pennant used as a marker or signal. ([Wiktionary: 幟](https://en.wiktionary.org/wiki/幟); [Wiktionary: 帜](https://en.wiktionary.org/wiki/帜); Korean gloss [Daum hanja 幟](https://dic.daum.net/search.do?dic=hanja&q=%E5%B9%9F)).
 - [SKIP-1-3-12](../lookup/SKIP/SKIP-1/SKIP-1-3-12.md) ([Stroke 15](../lookup/Stroke/Stroke%2015.md))
 - Ancient [[Lookup/CC/initials/聲 昌|t͡ɕʰ]] + [[Lookup/CC/finals/韻 之|ɨ]] → [ㄑㄧ](../syllables/ㄑㄧ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅊ](../lookup/Korean/Korean%20Name%20ㅊ.md)

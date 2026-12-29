@@ -30,7 +30,7 @@ mc_id: 895
 graphemic_classification: "付"
 stand_in: "附"
 注音: "ㄅㄨ"
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 kwin: true
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 75
 ```
 
 ## Notes
-- 形声 (OC \*bos): semantic [[Radical 170|阜]] ("mound, hill") + phonetic [[付]] (OC \*pos) — an alternative form of 付; "to affix, to adhere, to attach."
+- 形声 (OC \*bos): semantic [[Radical 170|阜]] ("mound, hill") + phonetic [[付]] (OC \*pos) — an alternative form of 付; "to affix, to adhere, to attach." ([Wiktionary: 附](https://en.wiktionary.org/wiki/附)).
 - [SKIP-1-3-5](../lookup/SKIP/SKIP-1/SKIP-1-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 895th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 奉|v]] + [[Lookup/CC/finals/韻 虞|ɨo]] → [ㄅㄨ](../syllables/ㄅㄨ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

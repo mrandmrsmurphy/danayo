@@ -44,7 +44,7 @@ kwin: true
 tags:
   - character
 boundedness: 50
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 演.
 >For the word, see [演](../words/演.md)
@@ -54,7 +54,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- 形声 (OC \*lanʔ): semantic [[Radical 085|水]] ("water") + phonetic [[寅]] (OC \*ɢin) — water spreading out over a long course, extended to unfolding or developing an idea, action, or performance over time.
+- 形声 (OC \*lanʔ): semantic [[Radical 085|水]] ("water") + phonetic [[寅]] (OC \*ɢin) — water spreading out over a long course, extended to unfolding or developing an idea, action, or performance over time. ([Wiktionary: 演](https://en.wiktionary.org/wiki/演)).
 - [SKIP-1-3-11](../lookup/SKIP/SKIP-1/SKIP-1-3-11.md) ([Stroke 14](../lookup/Stroke/Stroke%2014.md))
 - 2807th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 以|j]] + [[Lookup/CC/finals/韻 仙A三開|iᴇn]] → [⼶ㄋ](../syllables/⼶ㄋ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

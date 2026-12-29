@@ -32,7 +32,7 @@ mc_id: 359
 graphemic_classification: "井"
 stand_in: "形"
 注音: "ㄏㄝㄫ"
-date-last-perfect: 2026-11-04
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -46,7 +46,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*ɡeːŋ): semantic [[Radical 059|彡]] ("lines, pattern, decoration") + phonetic [[井]] (which later corrupted into 开/幵, as in [[刑]]) — a decorative pattern or outline; "shape, form, type."
+- 形声 (OC \*ɡeːŋ): semantic [[Radical 059|彡]] ("lines, pattern, decoration") + phonetic [[井]] (which later corrupted into 开/幵, as in [[刑]]) — a decorative pattern or outline; "shape, form, type." ([Wiktionary: 形](https://en.wiktionary.org/wiki/形)).
 - [SKIP-1-4-3](../lookup/SKIP/SKIP-1/SKIP-1-4-3.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 359th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 青開|eŋ]] → [ㄏㄝㄫ](../syllables/ㄏㄝㄫ.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

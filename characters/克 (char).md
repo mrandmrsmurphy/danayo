@@ -33,7 +33,7 @@ stand_in: 克
 aliases:
   - 剋
 注音: ㄎㄨㄎ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -47,7 +47,7 @@ boundedness: 100
 ```
 
 ## Notes
-- 会意 of 由 and [[Radical 107|皮]] ("skin") — "to defeat, to vanquish"; also the simplification of 剋. The gram unit is a loan from French gramme.
+- 会意 of 由 and [[Radical 107|皮]] ("skin") — "to defeat, to vanquish"; also the simplification of 剋. The gram unit is a loan from French gramme. ([Wiktionary: 克](https://en.wiktionary.org/wiki/克); [Wiktionary: 剋](https://en.wiktionary.org/wiki/剋)).
 - [SKIP-2-2-5](../lookup/SKIP/SKIP-2/SKIP-2-2-5.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 729th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 德開|ək]] → [ㄎㄨㄎ](../syllables/ㄎㄨㄎ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

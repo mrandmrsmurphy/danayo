@@ -28,7 +28,7 @@ mc_id: 446
 graphemic_classification: "串"
 stand_in: "患"
 注音: "ㄏ⺢ㄇ"
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -42,7 +42,7 @@ boundedness: 90
 ```
 
 ## Notes
-- 形声 (OC *ɡroːns): semantic [[Radical 061|心]] ("heart") + phonetic [[串 (char)|串]] (OC *kroːns) — a heart pierced through by worry; affliction, to suffer from.
+- 形声 (OC *ɡroːns): semantic [[Radical 061|心]] ("heart") + phonetic [[串 (char)|串]] (OC *kroːns) — a heart pierced through by worry; affliction, to suffer from. ([Wiktionary: 患](https://en.wiktionary.org/wiki/患)).
 - [SKIP-2-7-4](../lookup/SKIP/SKIP-2/SKIP-2-7-4.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 446th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 刪合|ɣuan]] → [ㄏ⺢ㄇ](../syllables/ㄏ⺢ㄇ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

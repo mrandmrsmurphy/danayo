@@ -2,7 +2,8 @@
 mandarin: "lóng"
 cantonese: lung4
 korean: "롱"
-korean_native: "농, 새장"
+korean_native:
+  - 대그릇
 japanese:
   - ROU
 japanese_native: かご
@@ -37,7 +38,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 籠.
 >For the word, see [籠](../words/籠.md)
@@ -47,7 +48,7 @@ date-last-perfect: 2026-11-09
 ```
 
 ## Notes
-- 形声 (OC \*roːŋ): semantic [[Radical 118|竹]] ("bamboo") + phonetic [[龍 (char)|龍]] — "a bamboo basket, cage."
+- 形声 (OC \*roːŋ): semantic [[Radical 118|竹]] ("bamboo") + phonetic [[龍 (char)|龍]] — "a bamboo basket, cage." ([Wiktionary: 籠](https://en.wiktionary.org/wiki/籠); [Wiktionary: 笼](https://en.wiktionary.org/wiki/笼); Korean gloss [Daum hanja 籠](https://dic.daum.net/search.do?dic=hanja&q=%E7%B1%A0)).
 - [SKIP-2-6-16](../lookup/SKIP/SKIP-2/SKIP-2-6-16.md) ([Stroke 22](../lookup/Stroke/Stroke%2022.md))
 - 2734th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 東一|uŋ]] → [ㄌㄛㄫ](../syllables/ㄌㄛㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄹ](../lookup/Korean/Korean%20Name%20ㄹ.md)

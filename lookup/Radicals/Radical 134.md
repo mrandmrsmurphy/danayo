@@ -3,7 +3,7 @@ size: 3
 radical: 臼
 tags:
   - lookup
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 ---
 > [[Radicals]]
 > Radical 134 is 臼, "mortar", 6 strokes. It is a pictograph of a stone mortar for hulling and pounding grain. Of the three characters filed here, 舅 "maternal uncle" takes 臼 as its sound, while in 興 "entertain" the 臼 belongs to 舁, two pairs of hands lifting together.

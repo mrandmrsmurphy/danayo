@@ -30,7 +30,7 @@ mc_id: 2716
 graphemic_classification: "咅"
 stand_in: "陪"
 注音: "ㄅㄛㄧ"
-date-last-perfect: 2026-11-05
+date-last-perfect: 2026-12-27
 kwin: false
 tags:
   - character
@@ -44,7 +44,7 @@ boundedness: 80
 ```
 
 ## Notes
-- 形声 (OC \*bɯː): semantic [[Radical 170|阜]] ("mound, hill" — by extension, a place one stands alongside) + phonetic [[咅]] (OC \*pʰɯʔ) — to stand alongside a mound or a person, hence "to accompany."
+- 形声 (OC \*bɯː): semantic [[Radical 170|阜]] ("mound, hill" — by extension, a place one stands alongside) + phonetic [[咅]] (OC \*pʰɯʔ) — to stand alongside a mound or a person, hence "to accompany." ([Wiktionary: 陪](https://en.wiktionary.org/wiki/陪); Korean gloss [Daum hanja 陪](https://dic.daum.net/search.do?dic=hanja&q=%E9%99%AA)).
 - [SKIP-1-3-8](../lookup/SKIP/SKIP-1/SKIP-1-3-8.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 2716th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 並|b]] + [[Lookup/CC/finals/韻 灰|uʌi]] → [ㄅㄛㄧ](../syllables/ㄅㄛㄧ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅂ](../lookup/Korean/Korean%20Name%20ㅂ.md)

@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-11
+date-last-perfect: 2026-12-26
 size: 23
 radical: 足
 tags:
@@ -42,12 +42,12 @@ tags:
 
 ### +7 Strokes
 13. <ruby>[踊](../../characters/踊.md)<rt>⼄ㄫ</rt></ruby> - jump
-14. <ruby>[踝](../../characters/踝.md)<rt>ㄏ⺢</rt></ruby> - ankle
 - 䟺 --> 狽
 - 踁 --> 脛
 - 踆 --> 蹲
 
 ### +8 Strokes
+14. <ruby>[踝](../../characters/踝.md)<rt>ㄏ⺢</rt></ruby> - ankle
 15. <ruby>[踏](../../characters/踏.md)<rt>ㄊㄚㄆ</rt></ruby> - step on
 16. <ruby>[踪](../../characters/踪.md)<rt>ㄐㄛㄫ</rt></ruby> - remains
 - 踐 --> 践

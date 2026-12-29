@@ -31,7 +31,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 鼎.
 >For the word, see [鼎](../words/鼎.md)
@@ -41,10 +41,10 @@ date-last-perfect: 2026-10-20
 ```
 
 ## Notes
-- [象形](../lookup/List%20of%20象形.md) (Zhengzhang OC \*kleːŋʔ): depicts an ancient bronze tripod cauldron with three legs, used for cooking sacrificial offerings and as a symbol of state authority.
+- [象形](../lookup/List%20of%20象形.md) (Zhengzhang OC \*kleːŋʔ): depicts an ancient bronze tripod cauldron with three legs, used for cooking sacrificial offerings and as a symbol of state authority. ([Wiktionary: 鼎](https://en.wiktionary.org/wiki/鼎); Korean gloss [Daum hanja 鼎](https://dic.daum.net/search.do?dic=hanja&q=%E9%BC%8E)).
 - [SKIP-4-13-1](../lookup/SKIP/SKIP-4/SKIP-4-13-1.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 836th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 端|t]] + [[Lookup/CC/finals/韻 青開|eŋ]] → [ㄉㄧㄫ](../syllables/ㄉㄧㄫ.md)
-- [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅈ](Lookup/Korean/Korean%20Name%20ㅈ.md)
+- [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)
 
 ## Words
 - <ruby>[[鼎]]<rt>ㄉㄧㄫ</rt></ruby> "tripod"

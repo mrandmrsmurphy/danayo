@@ -33,7 +33,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-27
 ---
 >[!tip] This is a page about the character 至.
 >For the word, see [至](../words/至.md)
@@ -43,7 +43,7 @@ date-last-perfect: 2026-10-15
 ```
 
 ## Notes
-- [List of 指事](../lookup/List%20of%20指事.md): an arrow stuck into the ground — to arrive, to reach; the point of utmost arrival. (Folk etymology reads the whole glyph as an eagle catching prey.)
+- [List of 指事](../lookup/List%20of%20指事.md): an arrow stuck into the ground — to arrive, to reach; the point of utmost arrival. (Folk etymology reads the whole glyph as an eagle catching prey.) ([Wiktionary: 至](https://en.wiktionary.org/wiki/至); Korean gloss [Daum hanja 至](https://dic.daum.net/search.do?dic=hanja&q=%E8%87%B3)).
 - [SKIP-2-3-3](../lookup/SKIP/SKIP-2/SKIP-2-3-3.md) ([Stroke 6](../lookup/Stroke/Stroke%2006.md))
 - 47th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 章|t͡ɕ]] + [[Lookup/CC/finals/韻 脂A三開|iɪ]] → [ㄐㄧㄜ](../syllables/ㄐㄧㄜ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
