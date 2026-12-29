@@ -77,3 +77,4 @@ Answered 2026-12-28: mixed Japanese readings (leave them); 海粛 (かいしょ�
 - 玻璃版 and 玻璃: korean 유리판 / 유리 writes the reading of 琉璃; under 'compose, do not borrow' they would be 파리판 / 파리. Change?
 - 大象: japanese is ゾウ (the reading of 象 alone); compose as たいぞう (or だいぞう)?
 - 今日安: its mandarin, cantonese, japanese, korean and vietnamese fields hold each language's 'hello' (nǐhǎo is 你好, another spelling); keep these greetings, or compose from 今日安 (jīnrì'ān ...)? Page left unstamped.
+- 烏龍麺: japanese うどん and korean 우동 are the reading of 饂飩, another spelling; keep them as loan names, or compose from the characters (うりゅうめん, 오룡면)? Page left unstamped.

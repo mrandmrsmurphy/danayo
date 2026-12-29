@@ -4,6 +4,11 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-28
 
+- **Loop section 8, batch 8.016 [AI]:** 19 word pages given meaning Notes from opened entries and stamped; 麦茶 japanese ばくちゃ and korean 맥다 (readings of its characters); unsourced remarks removed from 佐理 and 貳; 烏龍麺 held for a decision.
+- **Loop section 8, batch 8.015 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 十一 japanese corrected from じゅうい to じゅういち; working remarks removed from 丹麦.
+- **Loop section 8, batch 8.014 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 佛教 vietnamese field cleaned to Phật giáo, 佛敎 added as an alias.
+- **Loop section 8, batch 8.013 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; unsourced remarks on everyday Vietnamese numerals removed from 六十 and 八十.
+- **Loop section 8, batch 8.012 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 凹凸 cantonese aau3 dat6 (readings of the character pages).
 - **Loop section 8, batch 8.011 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 豚肉 japanese とんにく (composed reading, ぶたにく moved to Notes).
 - **Loop section 8, batch 8.010 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 薬丸 readings now those of its own order (やくがん, 약환, dược hoàn; kwin true), 蚕箔 korean 잠박 (reading of the 蚕 page; kwin true).
 - **Loop section 8, batch 8.009 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 出血 mandarin chūxuè (reading of the 血 page), 博士 japanese はくし (reading for the PhD sense).
