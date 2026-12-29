@@ -72,3 +72,8 @@ Answered 2026-12-28: compounds (change native compounds only); 過量/蓋 (keep)
 
 Answered 2026-12-28: mixed Japanese readings (leave them); 海粛 (かいしょう, keep 粛); 万乗 (keep wànchéng); 蚕 (잠). No questions open from this list.
 - 遺 (word): pos is 性詞 but the meaning (lose, leave behind) is a verb; change to 事詞?
+- 貝 (character): korean is 배, but the usual Sino-Korean of 貝 is 패 (조개 패, checked at https://en.wiktionary.org/wiki/貝), which would also make 貝類 패류, not 배류; change?
+- 誇 (word): pos is 性詞 but the meaning (boast, exaggerate) is a verb; change to 事詞?
+- 玻璃版 and 玻璃: korean 유리판 / 유리 writes the reading of 琉璃; under 'compose, do not borrow' they would be 파리판 / 파리. Change?
+- 大象: japanese is ゾウ (the reading of 象 alone); compose as たいぞう (or だいぞう)?
+- 今日安: its mandarin, cantonese, japanese, korean and vietnamese fields hold each language's 'hello' (nǐhǎo is 你好, another spelling); keep these greetings, or compose from 今日安 (jīnrì'ān ...)? Page left unstamped.

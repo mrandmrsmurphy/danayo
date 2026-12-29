@@ -4,6 +4,13 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-28
 
+- **Loop section 8, batch 8.008 [AI]:** 19 word pages given meaning Notes from opened entries and stamped; 今日安 held for a decision.
+- **Loop section 8, batch 8.007 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 蘭花 japanese らんか and 芦葦 japanese ろい (composed readings, native words moved to Notes).
+- **Loop section 8, batch 8.006 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 蚊帳 korean 문장 (Sino reading, 모기장 moved to Notes).
+- **Loop section 8, batch 8.005 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 麒麟羚羊 broken component links fixed.
+- **Loop section 8, batch 8.004 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 詞彙 blank japanese and korean filled with composed readings (しい, 사휘).
+- **Loop section 8, batch 8.003 [AI]:** 20 word pages given meaning Notes from opened entries and stamped; 茄子 japanese かし and korean 가자 (Sino readings, native なす/가지 moved to Notes).
+- **Loop section 8, batch 8.002 [AI]:** 20 word pages given meaning Notes from opened entries, stand-in notes kept in plain words, and stamped.
 - **Loop section 8, batch 8.001 [AI]:** 20 thin word pages given Notes from opened entries and stamped; 瑠球’s Book of Sui line now sourced.
 - **Reading decisions (user) [AI]:** [[words/棍棒|棍棒]] Vietnamese côn búng → côn bổng; 腰骨 keeps the gloss "hip bone"; 虚 효, 員 운 and 唇 진 kept.
 - **Loop tier 7, batch 7.261 [AI]:** 7 word pages rewritten from opened entries and stamped, completing tier 7; 穹蒼 readings now those of its own characters (蒼穹 readings dropped); its false claim that 穹蒼 is the standard Chinese rendering in Genesis 1 replaced by the checked Psalm 19 one.
