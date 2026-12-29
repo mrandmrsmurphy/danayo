@@ -71,3 +71,4 @@ Answered 2026-12-28: compounds (change native compounds only); 過量/蓋 (keep)
 - Mixed Japanese readings (about 170 compounds, part native and part Sino): 日曜日 にちようび, 七十 ななじゅう, 茶色 ちゃいろ, 豚肉 ぶたにく, 口紅 くちべに. You chose "native compounds only", so these are untouched. Change them too?
 
 Answered 2026-12-28: mixed Japanese readings (leave them); 海粛 (かいしょう, keep 粛); 万乗 (keep wànchéng); 蚕 (잠). No questions open from this list.
+- 遺 (word): pos is 性詞 but the meaning (lose, leave behind) is a verb; change to 事詞?

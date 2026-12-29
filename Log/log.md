@@ -4,6 +4,7 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-28
 
+- **Loop section 8, batch 8.001 [AI]:** 20 thin word pages given Notes from opened entries and stamped; 瑠球’s Book of Sui line now sourced.
 - **Reading decisions (user) [AI]:** [[words/棍棒|棍棒]] Vietnamese côn búng → côn bổng; 腰骨 keeps the gloss "hip bone"; 虚 효, 員 운 and 唇 진 kept.
 - **Loop tier 7, batch 7.261 [AI]:** 7 word pages rewritten from opened entries and stamped, completing tier 7; 穹蒼 readings now those of its own characters (蒼穹 readings dropped); its false claim that 穹蒼 is the standard Chinese rendering in Genesis 1 replaced by the checked Psalm 19 one.
 - **Loop tier 7, batch 7.260 [AI]:** 20 word pages rewritten from opened entries and stamped.
