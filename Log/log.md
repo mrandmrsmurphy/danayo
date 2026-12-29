@@ -4,6 +4,14 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-29
 
+- **Words marked unverified (batches 12.009–12.010, section 12 done).** Sourced and stamped [[意義]], [[懶惰]], [[豚井]], [[鋒芒]], [[赦免]], [[瘋顚]], [[接頭辞]], [[論理]], [[法律]], [[放腐]], [[石灰]], [[賢淑]], [[弓道]]. Removed unsourced claims, including the NBA-tanking and Taiwan-usage accounts of 摆烂, the Zhang Shizhao story on 論理, and the early lime uses on 石灰.
+
+- **Words marked unverified (batch 12.008).** Sourced and stamped [[運動]], [[草地]], [[鉦鼓]], [[輪回]], [[茫茫]], [[檳榔屿]], [[金門]], [[苹果]], [[臘八節]], [[洞穴]], [[急速]]. Confirmed きんもん (Japanese Wikipedia) and the saying 過了臘八就是年. Removed history, homophone and kwin remarks and unsourced usage claims; replaced commercial dictionary links on 運動.
+
+- **Words marked unverified (batch 12.007).** Sourced and stamped [[貢品]], [[飛]], [[近郊]], [[連合]], [[酵母]], [[並行]], [[塊]], [[輸送]], [[文科]], [[間歇]], [[軣軣]], [[趣味]], [[蹴球]], [[遷移]], [[邪心]]. Replaced commercial dictionary links with Wiktionary and Daum. Corrected 塊 (Wiktionary does list the reading khỏi) and 邪心 (Korean "selfish motive" is 私心, not 邪心). Removed an unsourced Vietnamese school-track claim on 文科. The 遷移 "transition" question is resolved by the Japanese sense.
+
+- **Words marked unverified (batch 12.006).** Sourced and stamped [[連濁]], [[開墾]], [[部位]], [[跳梁]], [[鄭国]], [[正体字]], [[其人等]], [[適応]], [[送還]], [[開啓]], [[大水]], [[坑]], [[臘八粥]]. Replaced commercial dictionary links with Wiktionary and primary texts; removed unsourced remarks (跳梁 loan reading, 大水 usage and Mandate of Heaven paragraph, 其等); corrected 坑, where ganh is listed by Wiktionary as a Nôm reading and is not spurious.
+
 - **Words marked unverified (batch 12.005).** Sourced and stamped [[観音]], [[史学者]], [[衛生]], [[辞職]], [[家禽]], [[仮定]], [[賠償]], [[軍事]], [[交友]], [[邁金]], [[列車]], [[達金]]. Removed unchecked remarks; replaced HanziHero, Trainchinese and How To Say Guide links with Wiktionary; corrected the 交友 Middle Chinese claim (友 is 云母, not 以母, per Wiktionary).
 
 - **Words marked unverified (batch 12.004).** Sourced and stamped [[膨大]], [[透析]], [[萎蕤]], [[長上]], [[斯文]], [[贖罪]], [[辟歴]], [[錐子]]. Confirmed Korean 위유 (萎蕤) and 사문 (斯文, Confucian) in Daum, and the Analects line at Wikisource. Replaced Cambridge, JLearn, Linguee and OMG Chinese links with Wiktionary; corrected the 膨大 Chinese gloss.
