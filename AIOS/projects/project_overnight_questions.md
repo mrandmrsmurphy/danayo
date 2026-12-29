@@ -23,7 +23,6 @@ The unattended loop does not stop to ask. It records each question here (batch, 
 - **Batch 1.003, `characters/両 (char)`:** `japanese_native` てる is not among Wiktionary's readings for 両; `cantonese` loeng2 versus compounds' loeng5 is still the old open sense split. Unstamped.
 - **Batch 2.001, `words/十分` and `words/套`:** each names a lexipedia domain (Time; Containers) whose page does not link the word. Add the links on those pages, or drop the placement? Unstamped. 套 also has long claims not yet source-checked.
 - **Batch 2.001, `words/柊木`:** its Treeworld source sits behind a bot check I did not pass, and "flowers from October to December" was not confirmed (English Wikipedia says autumn). Unstamped.
-- **Tier 4, chengyu Cultural Notes (affects most chengyu):** the quotations on 21 of 22 tier-4 pages were re-matched to their linked sources (重文軽武's 二刻拍案驚奇 reading site no longer opens). But their Cultural Notes make uncited claims about how Chinese, Japanese, Korean and Vietnamese use the idiom, and `checklist_chengyu.md` asks for a note per language. Cut what cannot be sourced (leaving some languages unaddressed), or keep it pending a source? None stamped. The same applies to the 12 coinages stamped earlier in the evening, whose general background remarks were not checked.
 - **hvdic refused access at about 01:01 on 2026-12-27** ("truy cập của bạn đã bị từ chối"). No more requests are being sent to it; the site gives thivien.contact@gmail.com for questions. Pages stamped after that check Vietnamese against Wiktionary only and do not cite hvdic. The 490 stamped before it had all loaded their hvdic page.
 - **`陳` classification:** `graphemic_classification` says 会意, but Wiktionary analyses it as 阜 + phonetic 東 (形声). The note now says so; change the field?
 - **Vocabulary for "exponentiation":** a note on `乗` listed 累乘 / 冪乗 / 指数乗 as candidates, none created. Which, if any? (The note was removed from the page.)
@@ -71,12 +70,6 @@ Answered 2026-12-28: compounds (change native compounds only); 過量/蓋 (keep)
 - Mixed Japanese readings (about 170 compounds, part native and part Sino): 日曜日 にちようび, 七十 ななじゅう, 茶色 ちゃいろ, 豚肉 ぶたにく, 口紅 くちべに. You chose "native compounds only", so these are untouched. Change them too?
 
 Answered 2026-12-28: mixed Japanese readings (leave them); 海粛 (かいしょう, keep 粛); 万乗 (keep wànchéng); 蚕 (잠). No questions open from this list.
-- 遺 (word): pos is 性詞 but the meaning (lose, leave behind) is a verb; change to 事詞?
-- 貝 (character): korean is 배, but the usual Sino-Korean of 貝 is 패 (조개 패, checked at https://en.wiktionary.org/wiki/貝), which would also make 貝類 패류, not 배류; change?
-- 誇 (word): pos is 性詞 but the meaning (boast, exaggerate) is a verb; change to 事詞?
-- 玻璃版 and 玻璃: korean 유리판 / 유리 writes the reading of 琉璃; under 'compose, do not borrow' they would be 파리판 / 파리. Change?
-- 大象: japanese is ゾウ (the reading of 象 alone); compose as たいぞう (or だいぞう)?
-- 今日安: its mandarin, cantonese, japanese, korean and vietnamese fields hold each language's 'hello' (nǐhǎo is 你好, another spelling); keep these greetings, or compose from 今日安 (jīnrì'ān ...)? Page left unstamped. The same choice covers 今夜安 (good night) and 今晩安 (good evening), also left unstamped.
-- 烏龍麺: japanese うどん and korean 우동 are the reading of 饂飩, another spelling; keep them as loan names, or compose from the characters (うりゅうめん, 오룡면)? Page left unstamped.
-- 釈珈文尼: mandarin, cantonese, korean (석가모니) and vietnamese read 釈迦牟尼, while this spelling composes as Shìjiāwénní, 석가문니 (Wiktionary lists 釋迦文尼 as an alternative form). Keep the usual name, or compose? Page left unstamped.
-- 杜選: the fields read 杜撰 (dùzhuàn, dou6 zaan6, ずさん, 두찬, đỗ soạn), but the page says 撰 is read with 選's sound. Compose (dùxuǎn, dou6 syun2, とせん, 두선, đỗ tuyển) or keep? Page left unstamped.
+
+
+Answered 2026-12-29 (chengyu Cultural Notes): keep the claims, stamp the pages, and list what needs a source, by language, in `chengyu/Sources Needed - Chengyu.md` (the user owns several books on chengyu). Apply to every chengyu pass from here.

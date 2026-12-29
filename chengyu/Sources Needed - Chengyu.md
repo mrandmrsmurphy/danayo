@@ -1,0 +1,89 @@
+# Sources needed for chengyu
+
+A to-do list of statements on chengyu pages that have no source yet, grouped by the language whose source is needed. The statements are still on their pages. When you find a source, add it to the page and delete the line here.
+
+## Chinese (Mandarin, Cantonese, classical)
+
+- [ ] [[欣喜雀躍]]: common in Mandarin for reactions to sudden good news
+- [ ] [[誠心誠意]]: common in formal and everyday registers
+- [ ] [[蒼海桑田]]: Daoist, Buddhist, Confucian and literary readings of the image
+- [ ] [[諸法無我]]: technical term tied to 空 and 緣起 in Chinese Buddhism
+- [ ] [[文質彬彬]]: modern Mandarin use as a compliment, especially of a young man or scholar
+- [ ] [[朝三暮四]]: Chinese usage leans to manipulation by rewording
+- [ ] [[自由自在]]: Chinese sense of ease and lack of constraint
+- [ ] [[旗幟鮮明]]: common in modern political and ideological contexts
+- [ ] [[茫然自失]]: colloquially common in Mandarin; more written in Cantonese
+- [ ] [[意味深長]]: literary term of appreciation; 耐人尋味 as the everyday near-synonym
+- [ ] [[波乱万丈]]: more literary than 跌宕起伏 in modern Chinese
+- [ ] [[朽木糞牆]]: sharp classical-register insult; 朽木不可雕 quoted more often
+
+## Japanese
+
+- [ ] [[欣喜雀躍]]: understood but literary
+- [ ] [[誠心誠意]]: frequent in apologies and customer service (誠心誠意対応させていただきます)
+- [ ] [[諸法無我]]: 無我 (muga) influencing ideas of selflessness
+- [ ] [[文質彬彬]]: recognised but not in active use
+- [ ] [[朝三暮四]]: centres on inconsistent plans or policies
+- [ ] [[自由自在]]: shades to complete control or mastery
+- [ ] [[旗幟鮮明]]: same sense of an explicit public position
+- [ ] [[茫然自失]]: used constantly for reactions to shocking news
+- [ ] [[意味深長]]: formal full form; colloquial short form 意味深 (いみしん)
+- [ ] [[波乱万丈]]: very high frequency, 波乱万丈の人生
+- [ ] [[朽木糞牆]]: mainly classical studies; 朽木は彫るべからず as the more natural form
+
+## Korean
+
+- [ ] [[欣喜雀躍]]: four-character form less common than the image
+- [ ] [[誠心誠意]]: 성심성의껏, devoted effort
+- [ ] [[諸法無我]]: 제법무아 a standard doctrinal expression
+- [ ] [[文質彬彬]]: literary and academic only
+- [ ] [[朝三暮四]]: 조삼모사 also describes gullibility
+- [ ] [[自由自在]]: 자유자재 stresses skilful control
+- [ ] [[旗幟鮮明]]: same sense of an explicit public position
+- [ ] [[茫然自失]]: somewhat written or formal
+- [ ] [[意味深長]]: formal and literary; 뜻깊다 as the everyday word
+- [ ] [[波乱万丈]]: 파란만장 standard in biography (파란만장한 삶을 살았다)
+- [ ] [[朽木糞牆]]: 후목분장 literary vocabulary in Analects commentary
+
+## Vietnamese
+
+- [ ] [[茫然自失]]: somewhat written or formal
+- [ ] [[意味深長]]: ý vị thâm trường literary, in poetry commentary and scholarly prose
+- [ ] [[波乱万丈]]: literary; thăng trầm and sóng gió cuộc đời more common
+
+## Other (history, religion, general)
+
+- [ ] [[朝鮮正音]]: (language not at issue) the statement that the sound system draws on Middle Korean
+- [ ] [[風声鶴唳]]: 草木皆兵 from the same chapter of 晉書, to be re-read; modern regional use
+- [ ] [[自暴自棄]]: modern use across the region
+- [ ] [[画龍点睛]]: modern use across the region
+- [ ] [[愛主耳錐]]: use in sermons; no fixed idiom found in Chinese, Japanese or Korean
+- [ ] [[殺姦窃偽]]: use in catechesis; no fixed idiom found in Chinese, Japanese or Korean
+- [ ] [[金城湯池]]: modern use in political and business writing
+- [ ] [[蒼海桑田]]: when the four-character form first appears
+- [ ] [[自暴自棄]]: when the four-character form first appears
+- [ ] [[画龍点睛]]: when the four-character form first appears
+- [ ] [[茫然自失]]: the context of the 列子 story before the quoted line, to be re-read
+- [ ] [[重文軽武]]: Song-dynasty usage by historians; the parallels with Greek and Biblical thought; a better text of 二刻拍案驚奇 卷十七
+
+## Pages with no note yet for a language
+
+- [ ] [[朝鮮正音]]: Chinese, Japanese, Korean, Vietnamese
+- [ ] [[覧昭和決]]: Chinese, Japanese, Korean, Vietnamese
+- [ ] [[銀盤呈首]]: Chinese, Japanese, Korean, Vietnamese
+- [ ] [[風声鶴唳]]: each language separately
+- [ ] [[欣喜雀躍]]: Vietnamese
+- [ ] [[誠心誠意]]: Vietnamese
+- [ ] [[自暴自棄]]: each language separately
+- [ ] [[画龍点睛]]: each language separately
+- [ ] [[愛主耳錐]]: each language separately
+- [ ] [[金城湯池]]: each language separately
+- [ ] [[殺姦窃偽]]: each language separately
+- [ ] [[蒼海桑田]]: Japanese, Korean, Vietnamese
+- [ ] [[諸法無我]]: Vietnamese
+- [ ] [[文質彬彬]]: Vietnamese
+- [ ] [[朝三暮四]]: Vietnamese
+- [ ] [[自由自在]]: Vietnamese
+- [ ] [[旗幟鮮明]]: Vietnamese
+- [ ] [[重文軽武]]: each language separately
+- [ ] [[朽木糞牆]]: Vietnamese

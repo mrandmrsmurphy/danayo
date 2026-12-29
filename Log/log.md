@@ -2,6 +2,11 @@
 
 Changes to the vault, newest first. History lives here and nowhere else — pages hold only the working content. Older entries are in the archive files beside this one (`Log/log YYYY-MM-DD to YYYY-MM-DD.md`); the log rolls over to a new file at about 300 KB.
 
+## 2026-12-29
+
+- **Chengyu, tier 4 [AI]:** 22 pages stamped with their Cultural Notes kept (user decision: keep, stamp, and list what needs a source). New to-do page [Sources Needed - Chengyu](../chengyu/Sources%20Needed%20-%20Chengyu.md), by language.
+- **Morning answers [AI]:** 遺 and 誇 pos 事詞; 貝 korean 패 (kwin false) and 貝類 패류, after [Wiktionary 貝](https://en.wiktionary.org/wiki/%E8%B2%9D); 玻璃 and 玻璃版 korean 파리 / 파리판; 大象 keeps ゾウ; 今日安, 今夜安 and 今晩安 keep the everyday greetings and 烏龍麺 the loan names; 釈珈文尼 and 杜選 read from their own characters. 今日安, 今夜安, 今晩安, 烏龍麺, 釈珈文尼 and 杜選 rewritten and stamped (user decisions).
+
 ## 2026-12-28
 
 - **Loop section 8, batch 8.035 [AI]:** 官人, 困難, 勅令, 安慰 and 浅浅 given meaning Notes from opened entries and stamped. Correction to batch 8.034: 嗚咽 readings restored to wūyè, wu1 jit3, おえつ, 오열 (word follows sense). Section 8 done except the greetings held for a question.
