@@ -364,7 +364,6 @@ The user confirmed every row up to 2026-11-08 (spot-checked and eyeballed; no of
 | 彦 | 彥 | 3-6-3 | computed from its parts |
 | 征 | 徵 | 1-3-12 | computed from its parts |
 | 徳 (char) | 德 | 1-3-12 | computed from its parts |
-| 忌 | 㤅 | 2-3-5 | computed from its parts |
 | 忝 | 㤁 | 2-3-5 | computed from its parts |
 | 恢 | 㷇 | 1-4-8 | computed from its parts |
 | 恢 | 烣 | 1-4-6 | computed from its parts |

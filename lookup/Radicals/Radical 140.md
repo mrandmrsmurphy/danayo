@@ -216,7 +216,6 @@ tags:
 89. <ruby>[蕉](../../characters/蕉.md)<rt>ㄐㄛㄨ</rt></ruby> - banana
 - 藂 --> 叢
 - 薶 --> 埋
-- 藉 --> 謝
 - 藉 --> 借
 
 ### +12 Strokes

@@ -58,7 +58,7 @@ boundedness: 65
 The simplified Chinese form of 處; Wiktionary lists 處, 処 and 处 together as one character. SKIP 2-3-2 (computed: EDRDG does not list it); 5 strokes. Radical 034 夂. It has no rank of its own in the Classical Chinese lists.
 
 ### 處
-The traditional form (虍 added); Wiktionary lists 處, 処 and 处 together as forms of one character. It ranks 323 in the Classical Chinese lists, the lowest among the page's forms.
+The traditional form (虍 added); Wiktionary lists 處, 処 and 处 together as forms of one character. SKIP 3-4-7; 11 strokes. Radical 141 虍. It ranks 323 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
 - <ruby>[[処]]<rt>ㄑㄛ</rt></ruby> "place" (stand-in for 処)

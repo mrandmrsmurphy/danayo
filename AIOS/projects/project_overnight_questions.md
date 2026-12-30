@@ -11,13 +11,6 @@ The unattended loop does not stop to ask. It records each question here (batch, 
 ## Open
 
 - **hvdic refused access at about 01:01 on 2026-12-27** ("truy cập của bạn đã bị từ chối"). No more requests are being sent to it; the site gives thivien.contact@gmail.com for questions. Pages stamped after that check Vietnamese against Wiktionary only and do not cite hvdic. The 490 stamped before it had all loaded their hvdic page.
-- **`陳` classification:** `graphemic_classification` says 会意, but Wiktionary analyses it as 阜 + phonetic 東 (形声). The note now says so; change the field?
-- **Vocabulary for "exponentiation":** a note on `乗` listed 累乘 / 冪乗 / 指数乗 as candidates, none created. Which, if any? (The note was removed from the page.)
-- **藉 is listed as an alias on two pages**, `借 (char)` and `謝`. Should it stay on both, or only one? (借 would be the natural home: Wiktionary gives 借 as the simplified form of 藉 "rely on".)
-- **憤 phonetic:** `graphemic_classification` says 奔, but the Wiktionary entry analyzes 憤 as 心 + 賁. The note now reports 賁; the field is unchanged. Should it become 賁?
-- **串 pronunciation flag:** a note said "Pronunciation is altered", with no record of what was altered. The sentence was removed from the page. Is there an alteration you want documented?
-- **㤅 is listed as an alias on both `愛` and `忌`:** Wiktionary gives it as the original form of 愛, and also as a form of 忌 (modal particle). Which page should keep it? I recommend 愛.
-- `沙悟浄`: vietnamese field is "Sa Ngộ Tĩnh", while Wikipedia Sha Wujing gives "Sa Ngộ Tịnh". Follow the 浄 character page, or change both to Tịnh? (Recommend: tịnh, if the character page allows.)
 
 ## 2026-12-28: tier 7 batches 7.045–7.115 need re-checking
 
@@ -29,7 +22,6 @@ My batch command filtered `wcheck.py` output to the headword and English lines, 
 - 軟口蓋: same 蓋 conflict as 硬口蓋 (page koi3, Wiktionary goi3).
 - Japanese field with native readings: 69 one-character word pages hold the same kun reading as the character page's japanese_native (for example 膿 う, 遅 おく, 猫, 箸, 蟹), though the rule is the Sino-Japanese reading. Change them to on'yomi (膿 のう, 遅 ち), or keep native readings for words that stand alone?
 - Same question for Korean: some word fields hold native words, for example 下顎 턱 (Sino-Korean 하악) and 三猿 세 원숭이.
-- 烏賊: the Korean field is 오징어, which Wiktionary gives as squid in the South but octopus in North Korea. Keep it, or use the North Korean squid word or the Sino-Korean reading 오적?
 
 ### Answered 2026-12-28
 Stamps stay; native readings become Sino readings; 沈 Cantonese cam4; 灯 Korean 등.
@@ -46,3 +38,7 @@ Answered 2026-12-28: mixed Japanese readings (leave them); 海粛 (かいしょ�
 
 
 Answered 2026-12-29 (chengyu Cultural Notes): keep the claims, stamp the pages, and list what needs a source, by language, in `chengyu/Sources Needed - Chengyu.md` (the user owns several books on chengyu). Apply to every chengyu pass from here.
+
+## 2026-12-29
+
+- **109 blank `mc_id` pages:** none of these characters or their aliases is on `lookup/CC/CC 0000-3000` (top 4000). Some pages carry long-tail ranks above 4000 from a fuller source ranking. Where is that list? Or should these stay blank, or be set to 0 ("not present in the ranking")?

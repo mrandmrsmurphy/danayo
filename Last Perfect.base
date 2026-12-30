@@ -14,8 +14,6 @@ views:
       - file.size
       - size
     sort:
-      - property: file.mtime
-        direction: DESC
       - property: date-last-perfect
         direction: ASC
       - property: file.size

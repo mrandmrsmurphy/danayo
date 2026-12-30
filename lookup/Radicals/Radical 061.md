@@ -43,7 +43,6 @@ tags: [lookup]
 17. <ruby>[怪](../../characters/怪.md)<rt>ㄍ⺢ㄧ</rt></ruby> - strange
 18. <ruby>[怯](../../characters/怯%20(char).md)<rt>ㄎㄚㄆ</rt></ruby> - cowardly
 - 态 --> 態
-- 㤅 --> 忌
 - 㤁 --> 忝
 - 怳 --> 恍
 - 怫 --> 悖
