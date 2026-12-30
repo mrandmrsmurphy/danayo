@@ -8,7 +8,6 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[朽木糞牆]]: sharp classical-register insult; 朽木不可雕 quoted more often
 - [ ] [[一長一短]]: that the figurative "pros and cons" four-character form is a modern idiom built on the 楚辭 idea
 - [ ] [[舎本逐末]]: that the four-character form crystallized later from the root-and-branch vocabulary
-- [ ] [[空中楼閣]]: that the "baseless" sense developed after the Song and was common in Qing fiction and prose
 - [ ] [[断章取義]]: that 断章取義 is a later condensation of the 左傳 line
 - [ ] [[春秋鼎盛]]: that reading 鼎 as the sovereign's cauldron is a later picture
 - [ ] [[跳梁跋扈]]: that the compound is applied to rebels and warlords in Ming and Qing prose
@@ -37,7 +36,7 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[一日三秋]]: earliest text with the fixed form 一日三秋
 - [ ] [[羊頭狗肉]]: whether an earlier Chan text than 《無門關》 has the saying
 - [ ] [[李下瓜田]]: date of the 古辭
-- [ ] [[一攫千金]]: earliest text with 一攫千金; whether the 《史記》 has it
+- [ ] [[一攫千金]]: earliest text with 一攫千金
 - [ ] [[孤立無援]]: earlier occurrences of 孤立無援
 - [ ] [[乾坤一擲]]: Zhang Liang and Chen Ping as persuaders; first fixed use; circumstances of the poem
 - [ ] [[千差万別]]: date of the 《指月錄》 line; earlier Buddhist uses
@@ -52,7 +51,6 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[百聞不如一見]]: whether an earlier use exists
 - [ ] [[言行一致]]: 《元城語録》, 《仕學規範》, 《自警編》; an earlier occurrence
 - [ ] [[種瓜得瓜]]: the 《涅槃經》 fascicle attributed by 《通俗編》; earliest use
-- [ ] [[玩世不恭]]: the text of 《雪蓑道人傳》
 - [ ] [[生机勃勃]]: early 生機 and Ming–Qing uses of the pairing; modern Christian writers' use
 - [ ] [[盛衰栄辱]]: Zdic entry, the 《文會疏》 and Mao uses, first joining of the four characters
 - [ ] [[人山人海]]: the Hangzhou 瓦子 reading; uses in other novels; earlier occurrences
@@ -67,14 +65,13 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[春夏秋冬]]: the account that early reckoning used only spring and autumn
 - [ ] [[不打不成器]]: earliest written occurrence
 - [ ] [[少即是多]]: how much Mies owed to Browning's line
-- [ ] [[無為而治]]: 文景之治 described as 無為而治
 - [ ] [[天圓地方]]: first use
 - [ ] [[弱不禁風]]: date of 陸游's poem; 紅樓夢 remaining 20 chapters
 - [ ] [[結髪夫妻]]: earliest use of 結髮夫妻; whether the 玉臺新詠 attribution to 蘇武 is sound
 - [ ] [[単刀直入]]: uses earlier than 961
 - [ ] [[因小失大]]: earliest occurrence
 - [ ] [[天衣無縫]]: author of 《靈怪集》; earliest use of 天衣無縫
-- [ ] [[空前絶後]]: source of the phrase
+- [ ] [[空前絶後]]: earliest text with 空前絕後
 - [ ] [[暴飲暴食]]: earlier 暴飲 / 暴食; first use of the compound
 - [ ] [[大同小異]]: earliest occurrence; register and frequency remarks
 - [ ] [[森羅万象]]: earliest occurrence of the four-character form
@@ -86,10 +83,8 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[臥薪嘗胆]]: earlier occurrences
 - [ ] [[焚書坑儒]]: first appearance of the compound
 - [ ] [[海闊天空]]: earlier uses; Daoist and Confucian Cultural Notes
-- [ ] [[無為而治]]: 文景之治 described as 無為而治
 - [ ] [[尊王攘夷]]: earliest occurrence of the four characters
 - [ ] [[臥薪嘗胆]]: earlier occurrences
-- [ ] [[空中楼閣]]: a Buddhist source for the image
 - [ ] [[信達雅化]]: the account of Yan Fu's triad in later translation theory
 
 ## Japanese
@@ -252,7 +247,7 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[一長一短]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[舎本逐末]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[守株待兎]]: no note on how any of the four languages uses it (only which dictionary entries exist)
-- [ ] [[空中楼閣]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[空中楼閣]]: no note on how Japanese, Korean, or Vietnamese uses it
 - [ ] [[一字千金]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[国士無双]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[戦戦恐恐]]: no note on how any of the four languages uses it (only which dictionary entries exist)
