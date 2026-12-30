@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **The three chengyu list pages (Misc., Dan'a'yo, Biblical) re-checked and stamped** (武明帥 approved): six glosses corrected on the lists.
+
+- **The eight `lookup/Grade …` files re-checked and stamped** (武明帥 approved): Grade 1 type counts corrected (114 形声, 71 象形), the 嬴 gloss completed and a species name fixed under 菅 on Grade Name.
+
 - **The seven `lookup/List of …` pages re-checked and stamped** (武明帥 approved): 声 moved from 会意 to 象形 (its note reworded), 集 added to 会意, five entries moved to the right stroke heading, four unit words added to 単位詞, and the missing neologisms added to 新語 (new Clans and Kinship sections).
 
 - **`grammar/Bopomofo.md` re-checked and stamped** (武明帥 approved): consonant-naming sentence, ㄑ origin (畎), narrow-IPA note, and the ㄪ/ㄈ allowance for 釩.

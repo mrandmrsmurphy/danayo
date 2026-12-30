@@ -1,5 +1,6 @@
 ---
 language: 単亜語
+date-last-perfect: 2026-12-30
 size: 829
 tags: [lookup]
 ---
@@ -140,7 +141,7 @@ tags: [lookup]
 127. <ruby>[[媽]]<rt>ㄇㄚ</rt></ruby> - maidservant
 128. <ruby>[[嫁]]<rt>ㄍㄚ</rt></ruby> - give in marriage
 129. <ruby>[[嬉]]<rt>ㄏㄧ</rt></ruby> - enjoy, play, amuse oneself with
-130. <ruby>[[嬴]]<rt>⼶ㄫ</rt></ruby> - Yingzhou
+130. <ruby>[[嬴]]<rt>⼶ㄫ</rt></ruby> - Yingzhou, Ying (the capital of Chu), Ying (the Qin royal surname)
 131. <ruby>[[嬰]]<rt>ㄧㄫ</rt></ruby> - infant
 132. <ruby>[[孚]]<rt>ㄈㄨ</rt></ruby> - confident, sincere, to hatch, to brood over eggs
 133. <ruby>[[孟]]<rt>ㄇㄚㄫ</rt></ruby> - first, great
@@ -582,7 +583,7 @@ tags: [lookup]
 569. <ruby>[[莉]]<rt>ㄌㄝㄧ</rt></ruby> - white jasmin
 570. <ruby>[[莱]]<rt>ㄌㄚㄧ</rt></ruby> - Penglai
 571. <ruby>[[萄]]<rt>ㄉㄚㄨ</rt></ruby> - grapes
-572. <ruby>[[菅]]<rt>ㄍㄚㄋ</rt></ruby> - coarse grass, Themeda forskaliǝ
+572. <ruby>[[菅]]<rt>ㄍㄚㄋ</rt></ruby> - coarse grass, Themeda forskalii
 573. <ruby>[[菱 (char)|菱]]<rt>ㄌㄜㄫ</rt></ruby> - water chestnut
 574. <ruby>[[菩]]<rt>ㄅㄛ</rt></ruby> - bodhisattva, herb
 575. <ruby>[[菫]]<rt>ㄍㄧㄋ</rt></ruby> - violet, celery, aconite

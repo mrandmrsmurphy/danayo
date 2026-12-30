@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-30
 size: 159
 tags:
   - chengyu
@@ -25,7 +25,7 @@ tags:
 - <ruby>[一朝一夕](chengyu/一朝一夕.md)<rt>ㄧㄊㄐㄚㄨ·ㄧㄊㄙㄝㄎ</rt></ruby> - one morning one evening
 - <ruby>[一期一会](chengyu/一期一会.md)<rt>ㄧㄊㄎㄧㄧㄊㄏ⼔</rt></ruby> - one lifetime, one meeting
 - <ruby>[一目瞭然](chengyu/一目瞭然.md)<rt>ㄧㄊㄇㄨㄎㄌ⼘ㄨㄋ⼶ㄋ</rt></ruby> - obvious
-- <ruby>[八紘一宇](chengyu/八紘一宇.md)<rt>ㄅㄚㄊㄏ⼔ㄫㄧㄊ·ㄨ</rt></ruby> - Manifest Destiny
+- <ruby>[八紘一宇](chengyu/八紘一宇.md)<rt>ㄅㄚㄊㄏ⼔ㄫㄧㄊ·ㄨ</rt></ruby> - Manifest Destiny of Japan
 - <ruby>[一石二鳥](chengyu/一石二鳥.md)<rt>ㄧㄊㄙㄝㄎㄋㄧㄜㄑㄛㄨ</rt></ruby> - two birds with one stone
 - <ruby>[日月星辰](chengyu/日月星辰.md)<rt>ㄋㄧㄊ⼔ㄊㄙㄝㄫㄙㄧㄋ</rt></ruby> - Sun, moon, stars, constellations
 - <ruby>[一触即発](chengyu/一触即発.md)<rt>ㄧㄊㄑㄛㄎㄐㄜㄎㄈㄚㄊ</rt></ruby> - touch and go
@@ -72,7 +72,7 @@ tags:
 - <ruby>[呉牛喘月](chengyu/呉牛喘月.md)<rt>ㄛ·ㄋ⼜ㄑㄝㄋ⼔ㄊ</rt></ruby> - excessive fear
 - <ruby>[呉越同舟](chengyu/呉越同舟.md)<rt>ㄛ⼔ㄊㄉㄛㄫㄐㄨ</rt></ruby> - bitter enemies meet and have to work together
 - <ruby>[周章狼狽](chengyu/周章狼狽.md)<rt>ㄐㄨㄛㄐㄚㄫㄌㄚㄫㄅㄚㄧ</rt></ruby> - flustered and thrown into complete disarray
-- <ruby>[呵呵大笑](chengyu/呵呵大笑.md)<rt>ㄏㄚㄏㄚㄉㄚㄧㄙ⼄ㄨ</rt></ruby> - guffaw, to laugh a ringing laugh, to have a hearty laugh, laugh uproariously
+- <ruby>[呵呵大笑](chengyu/呵呵大笑.md)<rt>ㄏㄚㄏㄚㄉㄚㄧㄙ⼄ㄨ</rt></ruby> - to guffaw, to laugh heartily and loudly
 - <ruby>[哀鴻遍野](chengyu/哀鴻遍野.md)<rt>ㄚㄧㄏㄛㄫㄅㄝㄋ·⼘</rt></ruby> - mournful wanderers fill the land
 - <ruby>[唇亡歯寒](chengyu/唇亡歯寒.md)<rt>ㄙㄨㄋㄇㄚㄫㄑㄧㄏㄚㄋ</rt></ruby> - when the lips are gone, the teeth feel cold
 - <ruby>[喜怒哀楽](chengyu/喜怒哀楽.md)<rt>ㄏㄧ·ㄋㄛㄚㄧㄌㄚㄎ</rt></ruby> - the full range of human emotion
@@ -100,7 +100,7 @@ tags:
 - <ruby>[文質彬彬](chengyu/文質彬彬.md)<rt>ㄇㄨㄋㄐㄧㄊㄆㄧㄋㄆㄧㄋ</rt></ruby> - [well balanced between refinement and substance, cultivated without affectation]
 - <ruby>[断章取義](chengyu/断章取義.md)<rt>ㄉ⺢ㄋㄐㄚㄫㄑㄛㄨㄜㄧ</rt></ruby> - take out of context
 - <ruby>[旗幟鮮明](chengyu/旗幟鮮明.md)<rt>ㄎㄧㄑㄧㄙ⼶ㄇㄇ⼶ㄫ</rt></ruby> - to take a clear and unmistakable stand
-- <ruby>[春夏秋冬](chengyu/春夏秋冬.md)<rt>ㄑㄨㄋㄏ⼘ㄑㄨㄛㄊㄛㄫ</rt></ruby> - four season, all year
+- <ruby>[春夏秋冬](chengyu/春夏秋冬.md)<rt>ㄑㄨㄋㄏ⼘ㄑㄨㄛㄊㄛㄫ</rt></ruby> - four seasons, all year
 - <ruby>[春秋鼎盛](chengyu/春秋鼎盛.md)<rt>ㄑㄨㄋㄑㄨㄛㄉㄧㄫㄙㄧㄫ</rt></ruby> - in the prime of life; at the height of one's powers
 - <ruby>[時代錯誤](chengyu/時代錯誤.md)<rt>ㄙㄧㄉㄚㄧㄑㄚㄎ·ㄛ</rt></ruby> - anachronism
 - <ruby>[暴飲暴食](chengyu/暴飲暴食.md)<rt>ㄅㄛㄎ·ㄨㄇㄅㄛㄎㄙㄧㄎ</rt></ruby> - excessive eating and drinking; bingeing on food and drink
@@ -112,7 +112,7 @@ tags:
 - <ruby>[東奔西走](chengyu/東奔西走.md)<rt>ㄉㄛㄫㄅㄛㄋㄙㄝㄧㄙㄛㄨ</rt></ruby> - to rush about everywhere, to run around busily from place to place
 - <ruby>[森羅万象](chengyu/森羅万象.md)<rt>ㄙㄨㄇㄌㄛ·ㄇㄛㄋㄙ⼘ㄫ</rt></ruby> - everything that exists
 - <ruby>[欣喜雀躍](chengyu/欣喜雀躍.md)<rt>ㄏㄧㄋㄏㄧㄐㄚㄎ·⼘ㄎ</rt></ruby> - jump for joy
-- <ruby>[欲求不満](chengyu/欲求不満.md)<rt>⼄ㄎㄍ⼜ㄛㄅㄛㄊㄇㄚㄋ</rt></ruby> - anxiety, sexual frustrated
+- <ruby>[欲求不満](chengyu/欲求不満.md)<rt>⼄ㄎㄍ⼜ㄛㄅㄛㄊㄇㄚㄋ</rt></ruby> - frustration, dissatisfaction
 - <ruby>[沈魚落雁](chengyu/沈魚落雁.md)<rt>ㄑㄧㄇ·⼄ㄌㄚㄎ·ㄚㄋ</rt></ruby> - so beautiful that fish sink and geese descend
 - <ruby>[波乱万丈](chengyu/波乱万丈.md)<rt>ㄅㄚㄌㄚㄋㄇㄛㄋㄑㄚㄫ</rt></ruby> - full of dramatic ups and downs; turbulent and eventful
 - <ruby>[流言飛語](chengyu/流言飛語.md)<rt>ㄌ⼜ㄝㄋㄈㄝㄧ⼄</rt></ruby> - baseless rumors, gossip spreading unchecked

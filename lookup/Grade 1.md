@@ -1,14 +1,14 @@
 ---
 language: 単亜語
-date-last-perfect: 2026-11-04
+date-last-perfect: 2026-12-30
 size: 250
 tags: [lookup]
 ---
 **<ruby>第一<rt>ㄉㄝㄧㄧㄊ</rt></ruby><ruby>等級<rt>ㄉㄨㄫㄍㄧㄆ</rt></ruby>** <ruby>包含<rt>ㄅ⼘ㄨㄏㄚㄇ</rt></ruby> <ruby>字<rt>ㄐㄧ</rt></ruby><ruby>二百<rt>ㄋㄧㄜㄅㄚㄎ</rt></ruby><ruby>五十<rt>ㄛㄙㄧㄆ</rt></ruby><ruby>個<rt>ㄍㄜ</rt></ruby>.
 
 <ruby>種類<rt>ㄐㄛㄫㄌㄨㄧ</rt></ruby>:
-- <ruby>形声<rt>ㄏㄝㄫㄙㄧㄫ</rt></ruby><ruby>字<rt>ㄐㄧ</rt></ruby><ruby>一百<rt>ㄧㄊㄅㄚㄎ</rt></ruby><ruby>十五<rt>ㄙㄧㄆ·ㄛ</rt></ruby><ruby>個<rt>ㄍㄜ</rt></ruby>
-- <ruby>象形<rt>ㄙ⼘ㄫㄏㄝㄫ</rt></ruby><ruby>字<rt>ㄐㄧ</rt></ruby><ruby>七十<rt>ㄑㄧㄊㄙㄧㄆ</rt></ruby><ruby>個<rt>ㄍㄜ</rt></ruby>
+- <ruby>形声<rt>ㄏㄝㄫㄙㄧㄫ</rt></ruby><ruby>字<rt>ㄐㄧ</rt></ruby><ruby>一百<rt>ㄧㄊㄅㄚㄎ</rt></ruby><ruby>十四<rt>ㄙㄧㄆㄙㄧㄜ</rt></ruby><ruby>個<rt>ㄍㄜ</rt></ruby>
+- <ruby>象形<rt>ㄙ⼘ㄫㄏㄝㄫ</rt></ruby><ruby>字<rt>ㄐㄧ</rt></ruby><ruby>七十<rt>ㄑㄧㄊㄙㄧㄆ</rt></ruby><ruby>一<rt>ㄧㄊ</rt></ruby><ruby>個<rt>ㄍㄜ</rt></ruby>
 - <ruby>会意<rt>ㄏ⼔ㄜ</rt></ruby><ruby>字<rt>ㄐㄧ</rt></ruby><ruby>五十<rt>ㄛㄙㄧㄆ</rt></ruby><ruby>個<rt>ㄍㄜ</rt></ruby>
 - <ruby>指事<rt>ㄐㄧㄜㄐㄧ</rt></ruby><ruby>字<rt>ㄐㄧ</rt></ruby><ruby>十五<rt>ㄙㄧㄆ·ㄛ</rt></ruby><ruby>個<rt>ㄍㄜ</rt></ruby>
 

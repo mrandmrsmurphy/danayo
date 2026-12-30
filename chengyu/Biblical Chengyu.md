@@ -1,5 +1,5 @@
 ---
-date-last-perfect: 2026-10-29
+date-last-perfect: 2026-12-30
 size: 54
 tags:
   - chengyu
@@ -13,7 +13,7 @@ tags:
 - <ruby>[血誓盟約](chengyu/血誓盟約.md)<rt>ㄏ⼔ㄊㄙㄝ·ㄇ⼶ㄫ⼘ㄎ</rt></ruby> - the blood of the covenant
 - <ruby>[心性意力](chengyu/心性意力.md)<rt>ㄙㄧㄇㄙㄧㄫㄜㄌㄧㄎ</rt></ruby> - heart soul mind and strength
 - <ruby>[愛隣如自](chengyu/愛隣如自.md)<rt>ㄚㄧㄌㄧㄋㄋ⼄ㄐㄧㄜ</rt></ruby> - love your neighbor as yourself
-- <ruby>[数数衡分](chengyu/数数衡分.md)<rt>ㄙㄨㄙㄨㄏㄚㄫㄅㄨㄋ</rt></ruby> - mene, mene, tekel, upharsim
+- <ruby>[数数衡分](chengyu/数数衡分.md)<rt>ㄙㄨㄙㄨㄏㄚㄫㄅㄨㄋ</rt></ruby> - mene, mene, tekel, upharsin
 - <ruby>[帰塵帰土](chengyu/帰塵帰土.md)<rt>ㄍㄨㄧㄐㄧㄋㄍㄨㄧㄊㄛ</rt></ruby> - ashes to ashes, dust to dust
 - <ruby>[汗食帰泥](chengyu/汗食帰泥.md)<rt>ㄏㄚㄋㄙㄧㄎㄍㄨㄧㄋㄝㄧ</rt></ruby> - by the sweat of your brow
 - <ruby>[腹行食塵](chengyu/腹行食塵.md)<rt>ㄈㄨㄎㄏㄚㄫㄙㄧㄎㄐㄧㄋ</rt></ruby> - crawl belly eat dust

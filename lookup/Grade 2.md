@@ -1,5 +1,6 @@
 ---
 language: 単亜語
+date-last-perfect: 2026-12-30
 size: 280
 tags: [lookup]
 ---
