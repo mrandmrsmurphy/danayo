@@ -67,6 +67,7 @@ Containers vocabulary covers vessels and holders of every kind — boxes, bags, 
 - <ruby>[筒](../words/筒.md)<rt>ㄉㄛㄫ</rt></ruby>: a cylinder, tube.
 - <ruby>[金庫](../words/金庫.md)<rt>ㄍㄧㄇㄎㄛ</rt></ruby>: a safe, treasury.
 - <ruby>[倉庫](../words/倉庫.md)<rt>ㄑ⺢ㄫㄎㄛ</rt></ruby>: a warehouse, storehouse.
+- <ruby>[套](../words/套.md)<rt>ㄊㄛㄨ</rt></ruby>: a case, cover or sheath; also a set.
 
 ### Bags, Baskets & Luggage
 

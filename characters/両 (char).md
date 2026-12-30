@@ -37,7 +37,7 @@ aliases:
   - 魎
   - 魉
 注音: ㄌ⼘ㄫ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-29
 tags:
   - character
 kwin: true
@@ -51,7 +51,8 @@ boundedness: 90
 ```
 
 ## Notes
-- 会意 of [[Radical 001|一]] ("one") and 㒳 (an archaic glyph for a joined pair) — two things joined together, "both, a pair." Bronze-script forms also resemble two [[丙 (char)|丙]] (OC \*praŋʔ) joined (Baxter 1992), from which 丙 is sometimes cited as an incidental phonetic; whole-character OC reconstructions: \*raŋʔ (Zhengzhang), \*p.raŋʔ (Baxter–Sagart).
+- 会意 of [[Radical 001|一]] ("one") and 㒳 (an archaic glyph for a joined pair) — two things joined together, "both, a pair." Bronze-script forms also resemble two [[丙 (char)|丙]] (OC \*praŋʔ) joined (Baxter 1992), from which 丙 is sometimes cited as an incidental phonetic.
+- Glyph analysis of 兩: [Wiktionary 兩](https://en.wiktionary.org/wiki/%E5%85%A9).
 - [SKIP-4-6-1](../lookup/SKIP/SKIP-4/SKIP-4-6-1.md) ([Stroke 6](../lookup/Stroke/Stroke%2006.md))
 - 349th most used character in Classical Chinese, the rank of its alias 兩 (両 itself is not on the lists). Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 陽開|ɨɐŋ]] → [ㄌ⼘ㄫ](../syllables/ㄌ⼘ㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

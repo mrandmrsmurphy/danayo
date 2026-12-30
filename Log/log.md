@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-29
 
+- **Decisions by the user.** Extra readings on [[麗]], 下, [[世]], 両, [[専]], [[亜]] and [[鑽]] are kept. Ruby may be dropped under constraint ([[文音共決]] reworded). [[檸檬]] Vietnamese is chanh vàng; [[荷蘭]] Korean is 네데를란드 (Wiktionary). [[十分]] added to [[lexipedia/Time]] and [[套]] to [[lexipedia/Containers]]. Source links added and pages stamped.
+
 - **Held component and stroke-count pages.** Under the user's standing answers (vault analysis and count win, the other is noted), 36 characters stamped; notes added where Wiktionary or Unihan differ.
 
 - **Decisions by the user: held readings.** Korean changed to Daum's reading on [[特]], 妊, 賃, [[浣]], [[虻]], 蛇 and [[胆]]; 29 Cantonese or Mandarin readings changed to Wiktionary's on their character pages, and 5 Yale spellings rewritten as Jyutping (凄, 桌, 駅, 薬, 穂). Words that use them updated, kwin flags corrected, 58 held pages stamped.

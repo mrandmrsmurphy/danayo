@@ -11,17 +11,6 @@ The unattended loop does not stop to ask. It records each question here (batch, 
 ## Open
 
 - **`chengyu/修飾先行`:** says Mandarin commonly postposes relative clauses; believed wrong, not yet checked against a source.
-- **`chengyu/文音共決` vs `chengyu/声形和決`:** the first makes ruby mandatory without exception, the second lets it be dropped under constraint. Which is the rule?
-- **Batch 1.001, `characters/麗`:** the page classes it 会意; https://en.wiktionary.org/wiki/麗 calls it a pictogram (a deer with antlers). Also `RI` / `うら` were not found in that page's Japanese readings (らい, れい only). Change the classification and readings, or keep? Page left unstamped (its alias 丽 stroke count was fixed).
-- **Batch 1.001, `characters/下 (char)`:** `vietnamese` lists `xuống`, which neither Wiktionary nor hvdic gives as a reading of 下 (they give há, hạ). It is the native word for "down". Remove, or keep as a kun-like gloss?
-- **Batch 1.001, `characters/世`:** classed 象形; https://en.wiktionary.org/wiki/世 calls it a variant of 枼 (the old form of 葉) with the tree removed, and gives the three-tens reading as the Shuowen's. Reclassify? `japanese_native` とし is a name reading (the kun is よ). Its alias 丗 is 4 strokes by Unihan, 5 on the page: which count?
-- **Batch 1.002, `characters/労`:** the page says 会意 (abbreviated 熒 + 力, the traditional Shuowen analysis); https://en.wiktionary.org/wiki/勞 gives it as phono-semantic, with a different phonetic. Change `graphemic_classification`, or keep? Unstamped.
-- **Batch 1.002, `characters/鑽`:** `korean_native` 끌 found in no source opened (Wiktionary gives 찬 only). Supply a source or a replacement? Unstamped.
-- **Batch 1.002, `characters/叢`:** alias stroke counts for 菆 (12) and 藂 (17) disagree with Unihan's 14 and 20, which count 艸 as six; 菆 counted the Japanese way would be 11. Also `japanese` SU is not in Wiktionary's readings (ず, そう, ぞう) and `korean_native` 떨기 is unconfirmed. Unstamped.
-- **Batch 1.002, `characters/亜`:** `japanese` ATSU and OU are commented out on Wiktionary's 亜 page. Remove? Unstamped.
-- **Batch 1.002, `characters/専`:** `japanese_native` ほしいまま not among Wiktionary's readings (もっぱら). Remove? Unstamped.
-- **Batch 1.003, `characters/両 (char)`:** `japanese_native` てる is not among Wiktionary's readings for 両; `cantonese` loeng2 versus compounds' loeng5 is still the old open sense split. Unstamped.
-- **Batch 2.001, `words/十分` and `words/套`:** each names a lexipedia domain (Time; Containers) whose page does not link the word. Add the links on those pages, or drop the placement? Unstamped. 套 also has long claims not yet source-checked.
 - **Batch 2.001, `words/柊木`:** its Treeworld source sits behind a bot check I did not pass, and "flowers from October to December" was not confirmed (English Wikipedia says autumn). Unstamped.
 - **hvdic refused access at about 01:01 on 2026-12-27** ("truy cập của bạn đã bị từ chối"). No more requests are being sent to it; the site gives thivien.contact@gmail.com for questions. Pages stamped after that check Vietnamese against Wiktionary only and do not cite hvdic. The 490 stamped before it had all loaded their hvdic page.
 - **`陳` classification:** `graphemic_classification` says 会意, but Wiktionary analyses it as 阜 + phonetic 東 (形声). The note now says so; change the field?
@@ -30,9 +19,6 @@ The unattended loop does not stop to ask. It records each question here (batch, 
 - **憤 phonetic:** `graphemic_classification` says 奔, but the Wiktionary entry analyzes 憤 as 心 + 賁. The note now reports 賁; the field is unchanged. Should it become 賁?
 - **串 pronunciation flag:** a note said "Pronunciation is altered", with no record of what was altered. The sentence was removed from the page. Is there an alteration you want documented?
 - **㤅 is listed as an alias on both `愛` and `忌`:** Wiktionary gives it as the original form of 愛, and also as a form of 忌 (modal particle). Which page should keep it? I recommend 愛.
-- **`characters/雷`:** classed 会意, but https://en.wiktionary.org/wiki/雷 gives the original 靁 as phono-semantic (雨 + phonetic 畾), and the note now says 会意. Change `graphemic_classification` to 畾? I recommend yes. Unstamped.
-- **`words/檸檬`:** `vietnamese` is `chanh`, which Wiktionary glosses "lime"; the lemon is chanh vàng or chanh tây (https://vi.wikipedia.org/wiki/Chanh_vàng). Change the field to `chanh vàng`? I recommend yes. Unstamped.
-- **`words/荷蘭`:** `korean` is 네덜란드, which Wiktionary marks as South Korean, while the field normally holds North Korean readings (화란 is the hanja-based name Wiktionary also lists). Keep 네덜란드? Unstamped.
 - `沙悟浄`: vietnamese field is "Sa Ngộ Tĩnh", while Wikipedia Sha Wujing gives "Sa Ngộ Tịnh". Follow the 浄 character page, or change both to Tịnh? (Recommend: tịnh, if the character page allows.)
 - **Characters still held (reading, 81):** `娃` `笭` `脆` `蹠` `霫` `柿` `妊 (char)` `潗` `虻` `竿` `䏜` `皀` `檬` `汎 (char)` `妥` `劭` `翏` `䒦` `例` `朮` `特` `尼` `嫡 (char)` `院` `印` `品 (char)` `䍃` `金 (char)` `浣` `嵐` `凍` `賄` `錆` `檸` `楊` `軋` `蹲 (char)` `紗` `賃 (char)` `諾 (char)` `嘱` `姫 (char)` `胆` `茎 (char)` `戻` `穂 (char)` `貝` `灯 (char)` `桌 (char)` `橙` `虚 (char)` `𦚖 (char)` `駄 (char)` `瀕` `曽 (char)` `第 (char)` `仮` `番 (char)` `杴` `鹸 (char)` `純` `駅 (char)` `廠` `缶` `喀` `諌` `瀧` `凄` `犠` `屿` `薬 (char)` `汚 (char)` `蛇 (char)` `辺` `𡈼` `𡿺` `鶏 (char)` `尽` `芸` `員` `豊`
 - **Characters still held (Korean gloss, 2):** `妠` `唵 (char)`

@@ -32,7 +32,7 @@ stand_in: 下
 aliases:
   - 丅
 注音: ㄏㄚ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-29
 kwin: true
 tags:
   - character
@@ -46,6 +46,7 @@ boundedness: 100
 
 ## Notes
 - [List of 指事](../lookup/List%20of%20指事.md): a horizontal stroke placed below a base line, marking the concept of "below"; the original form was a shorter stroke set beneath a longer one, 𠄟.
+- Glyph analysis: [Wiktionary 下](https://en.wiktionary.org/wiki/%E4%B8%8B).
 - [SKIP-4-3-1](../lookup/SKIP/SKIP-4/SKIP-4-3-1.md) ([Stroke 03](../lookup/Stroke/Stroke%2003.md))
 - 21st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 麻二開|ɣa]] → [ㄏㄚ](../syllables/ㄏㄚ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

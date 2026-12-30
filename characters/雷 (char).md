@@ -36,7 +36,7 @@ kwin: true
 tags:
   - character
 boundedness: 70
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 雷.
 >For the word, see [雷](../words/雷.md)
@@ -47,6 +47,7 @@ date-last-perfect: 2026-10-20
 
 ## Notes
 - [List of 会意](../lookup/List%20of%20会意.md): [[Radical 173|雨]] ("rain") + 畾 ("rumbling thunder") — "thunder."
+- [Wiktionary 雷](https://en.wiktionary.org/wiki/%E9%9B%B7) gives the old form 靁 as phono-semantic, 雨 with the phonetic 畾.
 - The on reading `RUI` is not among those Jisho lists for 雷, which gives only ライ ([Jisho: 雷](https://jisho.org/search/%E9%9B%B7%20%23kanji)).
 - [SKIP-2-8-5](../lookup/SKIP/SKIP-2/SKIP-2-8-5.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 989th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 來|l]] + [[Lookup/CC/finals/韻 灰|uʌi]] → [ㄌㄛㄧ](../syllables/ㄌㄛㄧ.md)
