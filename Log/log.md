@@ -2,6 +2,10 @@
 
 Changes to the vault, newest first. History lives here and nowhere else — pages hold only the working content. Older entries are in the archive files beside this one (`Log/log YYYY-MM-DD to YYYY-MM-DD.md`); the log rolls over to a new file at about 300 KB.
 
+## 2026-12-30
+
+- **Re-check, oldest words, batch 4.** `摂`, `摘`, `撇`, `撤`, `撲`, `整`, `早`, `昆`, `昧`, `是`, `晒`, `暑`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared; no discrepancies. Removed a repeated sentence on `摂`. Stamped.
+
 ## 2026-12-29
 
 - **Re-check, oldest words, batch 3.** `姫`, `将`, `已`, `彼`, `惑`, `或`, `抜`, `捌`, `排`, `掲`, `揚`, `換`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared. One correction on `捌` (Jisho senses). Stamped.
