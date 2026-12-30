@@ -4,8 +4,6 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 
 ## Chinese (Mandarin, Cantonese, classical)
 
-- [ ] [[朝三暮四]]: Chinese usage leans to manipulation by rewording
-- [ ] [[茫然自失]]: colloquially common in Mandarin; more written in Cantonese
 - [ ] [[波乱万丈]]: more literary than 跌宕起伏 in modern Chinese
 - [ ] [[朽木糞牆]]: sharp classical-register insult; 朽木不可雕 quoted more often
 - [ ] [[一長一短]]: that the figurative "pros and cons" four-character form is a modern idiom built on the 楚辭 idea
@@ -18,18 +16,13 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[兎死狐悲]]: usage in newspaper commentary with a faint sneer; contrast with 物傷其類 and 唇亡齒寒; the 宋史 page on Wikisource is only 25% proofread, so check the quotation in print
 - [ ] [[枯木生花]]: the Chan reading of the dead tree, and later use for revival and unexpected good fortune
 - [ ] [[緑林豪客]]: the outlaw as stock figure from 水滸傳 on; modern neutral or jocular use
-- [ ] [[一衣帯水]]: that the line is often loosely attributed to the 隋書
 - [ ] [[千編一律]]: that the phrase crystallized as a critics' set phrase in the Ming and Qing
 - [ ] [[芒刺在背]]: usage for the pressure of being watched; the 漢書 page on Wikisource is only partly proofread, so check the quotation in print
 - [ ] [[一朝一夕]]: that it is naturalised across the four languages, mostly in the negative
-- [ ] [[光明正大]]: Chinese usage, and the contrast with 公明正大
 - [ ] [[周章狼狽]]: that 周章 came to mean flustered movement from the older sense of roaming
 - [ ] [[刻舟求剣]]: when 刻舟求劍 first appears as a set phrase; its use in the four languages today
-- [ ] [[一刀両断]]: the 《繡襦記》 use of 一刀兩斷
 - [ ] [[不遠千里]]: register and use across the four languages
 - [ ] [[嬴書燕説]]: usage in essays and reading discussion; pairing with 牽強附會
-- [ ] [[世仇宿敵]]: ordinary usage of 世仇 and 宿敵
-- [ ] [[因果報応]]: usage and tone in Chinese
 - [ ] [[不共戴天]]: when the four-character form first appears; use across the four languages
 - [ ] [[四面楚歌]]: when the four-character form first appears; use across the four languages
 - [ ] [[一触即発]]: the 原性堂記 quotation (check in 《李中麓閒居集》); later use across the region
@@ -37,37 +30,28 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[千山萬水]]: register across the languages; 宋之問's exile circumstances
 - [ ] [[一網打尽]]: use across the four languages today
 - [ ] [[傍若無人]]: usage and register across the languages today
-- [ ] [[孤軍奮闘]]: Chinese usage; when 孤軍奮戰 / 孤軍奮鬥 first appear
+- [ ] [[孤軍奮闘]]: when 孤軍奮戰 / 孤軍奮鬥 first appear
 - [ ] [[魑魅罔両]]: the shamanic, Daoist and Confucian readings and the Chinese figurative use
-- [ ] [[不言不語]]: Chinese register and the 不X不X pattern
+- [ ] [[不言不語]]: the 不X不X pattern
 - [ ] [[臥虎蔵龍]]: earliest use of 臥虎藏龍 / 藏龍臥虎; the 《永慶昇平前傳》 and 《清稗類鈔》 occurrences
 - [ ] [[鰥寡孤独]]: how the order 鰥寡孤獨 became fixed
 - [ ] [[一日三秋]]: earliest text with the fixed form 一日三秋
 - [ ] [[羊頭狗肉]]: whether an earlier Chan text than 《無門關》 has the saying
 - [ ] [[李下瓜田]]: date of the 古辭
 - [ ] [[一攫千金]]: earliest text with 一攫千金; whether the 《史記》 has it
-- [ ] [[羊衣餓狼]]: 聖經新譯本 wording; also the KJV and Greek text quoted
 - [ ] [[孤立無援]]: the 《史記》 uses of 孤立 and 無援; earlier occurrences of 孤立無援
 - [ ] [[乾坤一擲]]: Zhang Liang and Chen Ping as persuaders; first fixed use; circumstances of the poem
-- [ ] [[荊棘荻蓬]]: 聖經新譯本 wording and the ESV text
 - [ ] [[千差万別]]: date of the 《指月錄》 line; earlier Buddhist uses
 - [ ] [[電光石火]]: earliest use of the order 電光石火
 - [ ] [[乳蜜流地]]: history of 魚米之鄉
-- [ ] [[轄魚鳥牲]]: 聖經新譯本 wording and the KJV text
-- [ ] [[造人像形]]: 現代標點和合本 and 聖經新譯本 wording; the KJV text
 - [ ] [[一帆風順]]: the Qing fiction quotations; the Ministry attribution and Meng Jiao lines
 - [ ] [[厚顔無恥]]: earliest use of 厚顔無恥; links for 巧言 and 北山移文
-- [ ] [[邪心常悪]]: 聖經新譯本 wording and the KJV text
 - [ ] [[起死回生]]: earliest use of the four characters 起死回生
 - [ ] [[対牛弾琴]]: date of 《牟子理惑論》; first use of 對牛彈琴; later Buddhist adoption
 - [ ] [[万物生長]]: an early text with the string 萬物生長; origin of 萬物生長靠太陽
-- [ ] [[詛地哀食]]: 聖經新譯本 wording and the KJV text
 - [ ] [[呵呵大笑]]: use of 呵呵大笑 before the 景德傳燈錄
-- [ ] [[招災引禍]]: 招災惹禍 in Li Yu's 《巧團圓》
-- [ ] [[貪官汚吏]]: the Ministry of Education 典源 entry itself
 - [ ] [[百聞不如一見]]: whether an earlier use exists
 - [ ] [[言行一致]]: 《元城語録》, 《仕學規範》, 《自警編》; an earlier occurrence
-- [ ] [[東奔西走]]: the 《青崖集》 poem title; the 西遊記 passage in the primary text
 - [ ] [[種瓜得瓜]]: the source passage and fascicle; earliest use
 - [ ] [[玩世不恭]]: the text of 《雪蓑道人傳》
 - [ ] [[生机勃勃]]: early 生機 and Ming–Qing uses of the pairing; modern Christian writers' use
@@ -75,22 +59,16 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[人山人海]]: the Hangzhou 瓦子 reading; clauses before the 水滸傳 line; uses in other novels; earlier occurrences
 - [ ] [[金科玉律]]: earliest occurrence of 金科玉律
 - [ ] [[日月星辰]]: the early cosmology account and the Buddhist reading
-- [ ] [[不可思議]]: the Lotus Sūtra passages
 - [ ] [[公明正大]]: earlier occurrences; 陳確《翠薄山房帖》
-- [ ] [[道活墨殺]]: 聖經新譯本 and 中文標準譯本 wordings, KJV and Greek
 - [ ] [[粉骨砕身]]: the account of Yu Qian's unjust execution
-- [ ] [[成家立業]]: the dictionary quotations against their texts; 《禮記·昏義》 line
-- [ ] [[論功行賞]]: the 《史記·蕭相國世家》 and 《三國志》 uses; earliest use
-- [ ] [[三綱五常]]: the 白虎通義 and 春秋繁露 quotations in the texts; order of 君、夫、父
+- [ ] [[論功行賞]]: earliest use
 - [ ] [[鏡花水月]]: earliest use of 鏡花水月
-- [ ] [[白頭偕老]]: 〈女曰雞鳴〉 occurrence; earliest merger of the two halves
-- [ ] [[画蛇添足]]: middle sentences and the Zhao Yang framing against the text; first use as a set phrase
-- [ ] [[春夏秋冬]]: 春秋冬夏 order and the two-season account; 《詩經·出車》 line; 春秋代序
+- [ ] [[白頭偕老]]: earliest merger of the two halves; the Ministry's Ming and Qing citations against the texts
+- [ ] [[画蛇添足]]: first use of 畫蛇添足 as a set phrase
+- [ ] [[春夏秋冬]]: the account that early reckoning used only spring and autumn
 - [ ] [[不打不成器]]: earliest written occurrence
-- [ ] [[少即是多]]: Browning's poem line and how much Mies owed to it
-- [ ] [[涅盤寂静]]: the 寂靜涅槃 wording in 《根本說一切有部毘奈耶》
+- [ ] [[少即是多]]: how much Mies owed to Browning's line
 - [ ] [[無為而治]]: 文景之治 described as 無為而治
-- [ ] [[禍延子孫]]: 聖經新譯本 wording and the KJV text
 - [ ] [[天圓地方]]: 《周髀算經》 and 晉書 account; first use; 上圓下方
 - [ ] [[弱不禁風]]: date of 陸游's poem; 紅樓夢 remaining 20 chapters
 - [ ] [[結髪夫妻]]: earliest use of 結髮夫妻; the attribution of 〈留別妻〉; the poem's ending
@@ -100,20 +78,18 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[空前絶後]]: source of the phrase
 - [ ] [[暴飲暴食]]: earlier 暴飲 / 暴食; first use of the compound
 - [ ] [[大同小異]]: earliest occurrence; register and frequency remarks
-- [ ] [[森羅万象]]: the 法句經 line in a primary text; earliest occurrence
+- [ ] [[森羅万象]]: earliest occurrence of the four-character form
 - [ ] [[沈魚落雁]]: source text of the Four Beauties pairing
 - [ ] [[焚琴煮鶴]]: the attribution; when 焚 replaced 燒
-- [ ] [[尊王攘夷]]: earliest occurrence; the 論語 passage link
+- [ ] [[尊王攘夷]]: earliest occurrence of the four characters
 - [ ] [[自業自得]]: earliest occurrence
 - [ ] [[大器晩成]]: the Han–Tang–Song sense shift
 - [ ] [[臥薪嘗胆]]: earlier occurrences
 - [ ] [[焚書坑儒]]: first appearance of the compound
-- [ ] [[色即是空]]: Kumārajīva's earlier translation and the 649 CE date
-- [ ] [[海闊天空]]: the poem in 《庾子山集注》; the listed later uses; earlier uses
-- [ ] [[招災引禍]]: 招災惹禍 in 《巧團圓》
-- [ ] [[糟糠之妻]]: the 其意 / 竭 variant in another edition
+- [ ] [[色即是空]]: the 649 CE date of Xuanzang's translation
+- [ ] [[海闊天空]]: earlier uses; Daoist and Confucian Cultural Notes
 - [ ] [[無為而治]]: 文景之治 described as 無為而治
-- [ ] [[尊王攘夷]]: earliest occurrence; the 論語 passage link
+- [ ] [[尊王攘夷]]: earliest occurrence of the four characters
 - [ ] [[臥薪嘗胆]]: earlier occurrences
 - [ ] [[空中楼閣]]: a Buddhist source for the image
 - [ ] [[信達雅化]]: the account of Yan Fu's triad in later translation theory
