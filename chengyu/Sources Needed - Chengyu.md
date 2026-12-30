@@ -155,7 +155,7 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 ## Other (history, religion, general)
 
 - [ ] [[朝鮮正音]]: (language not at issue) the statement that the sound system draws on Middle Korean
-- [ ] [[風声鶴唳]]: 草木皆兵 from the same chapter of 晉書, to be re-read; modern regional use
+- [ ] [[風声鶴唳]]: when 草木皆兵 first appears as a four-character form; modern regional use
 - [ ] [[自暴自棄]]: modern use across the region
 - [ ] [[画龍点睛]]: modern use across the region
 - [ ] [[愛主耳錐]]: use in sermons; no fixed idiom found in Chinese, Japanese or Korean
@@ -164,15 +164,12 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[蒼海桑田]]: when the four-character form first appears
 - [ ] [[自暴自棄]]: when the four-character form first appears
 - [ ] [[画龍点睛]]: when the four-character form first appears
-- [ ] [[茫然自失]]: the context of the 列子 story before the quoted line, to be re-read
 - [ ] [[重文軽武]]: Song-dynasty usage by historians; the parallels with Greek and Biblical thought; a better text of 二刻拍案驚奇 卷十七
 - [ ] [[自給自足]]: that the four-character form appears only in modern texts
-- [ ] [[愛偕者神]]: that observant Jews recite the Shema twice daily
 - [ ] [[財愛悪根]]: the Buddhist 貪 and Confucian 見利忘義 background
 - [ ] [[多召少選]]: the theological reading of the verse (election and calling)
 - [ ] [[勿妄称名]]: Jewish avoidance of the Tetragrammaton and the Christian broadening of the commandment
 - [ ] [[引出奴家]]: Exodus 20:2 as a covenant preamble and the Exodus as a type of salvation
-- [ ] [[尊敬父母]]: that Hebrew kabbēd means "to give weight to"; first commandment with a promise
 - [ ] [[事事皆旧]]: the reading of the verse against East Asian cyclical views of history
 - [ ] [[豹斑改乎]]: that the image is widely intuitive across cultures
 - [ ] [[勿貪隣物]]: the Christian and Pauline reading of the commandment
@@ -180,12 +177,10 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[塩地光世]]: salt and light symbolism in the ancient world
 - [ ] [[主宰万物]]: 主宰 in East Asian philosophical debate compared with the Christian sense
 - [ ] [[飲食歓楽]]: the Epicurean parallel and the Christian reading
-- [ ] [[数数衡分]]: that "the writing on the wall" is proverbial in English
 - [ ] [[石山盈界]]: the Christian messianic reading of the stone
 - [ ] [[六作一止]]: Jewish and Christian Sabbath practice; the work-life balance citation
 - [ ] [[世間罪盛]]: the Buddhist resonance of 世間
 - [ ] [[孝親天賜]]: Paul universalising the land promise
-- [ ] [[帰塵帰土]]: the Book of Common Prayer burial formula and its relation to Genesis 3:19
 - [ ] [[世仇宿敵]]: the protoevangelium reading
 - [ ] [[血誓盟約]]: the Sinai and Last Supper typology
 - [ ] [[金銀銅鉄]]: the two identifications of the four kingdoms
@@ -201,23 +196,14 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[銀盤呈首]]: Chinese, Japanese, Korean, Vietnamese
 - [ ] [[風声鶴唳]]: each language separately
 - [ ] [[欣喜雀躍]]: Vietnamese
-- [ ] [[誠心誠意]]: Vietnamese
 - [ ] [[自暴自棄]]: each language separately
 - [ ] [[画龍点睛]]: each language separately
 - [ ] [[愛主耳錐]]: each language separately
 - [ ] [[金城湯池]]: each language separately
 - [ ] [[殺姦窃偽]]: each language separately
-- [ ] [[蒼海桑田]]: Japanese, Korean, Vietnamese
-- [ ] [[諸法無我]]: Vietnamese
-- [ ] [[文質彬彬]]: Vietnamese
-- [ ] [[朝三暮四]]: Vietnamese
-- [ ] [[自由自在]]: Vietnamese
 - [ ] [[旗幟鮮明]]: Vietnamese
 - [ ] [[重文軽武]]: each language separately
 - [ ] [[朽木糞牆]]: Vietnamese
-- [ ] [[時代錯誤]]: no note on how any of the four languages uses it (only which dictionary entries exist)
-- [ ] [[神経衰弱]]: no note on how any of the four languages uses it (only which dictionary entries exist)
-- [ ] [[落花流水]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[虎視耽耽]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[自給自足]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[上下無偶]]: Chinese, Japanese, Korean, Vietnamese
@@ -234,13 +220,11 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[戦戦恐恐]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[五風十雨]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[断章取義]]: no note on how any of the four languages uses it (only which dictionary entries exist)
-- [ ] [[喜怒哀楽]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[春秋鼎盛]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[澈頭澈尾]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[跳梁跋扈]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[盛者必衰]]: no note on how any of the four languages uses it (only which dictionary entries exist)
-- [ ] [[優柔不断]]: no note on how any of the four languages uses it (only which dictionary entries exist)
-- [ ] [[温故知新]]: no note on how any of the four languages uses it (only which dictionary entries exist)
+- [ ] [[優柔不断]]: Vietnamese
 - [ ] [[切磋琢磨]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[天長地久]]: no note on how any of the four languages uses it (only which dictionary entries exist)
 - [ ] [[唇亡歯寒]]: no note on how any of the four languages uses it (only which dictionary entries exist)
