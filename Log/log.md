@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **Re-sourcing pages with dead links, batch 4 (last).** `絶後`, `網語体`, `繋辞`, `蓋然`, `迂回語`, `関詞`, `闊葉`, `雑言語`, `面田`, `黙黙`: sources added from Moedict, Jisho and the grammar pages. All 40 pages are done. Stamped.
+
 - **Re-sourcing pages with dead links, batch 3.** `机会`, `槐月`, `汚璃他雲`, `無家`, `発財`, `硼沙`, `社会科`, `禁獵`, `紀元後`, `絞捻`: sources added from Moedict and Jisho; readings not covered by them are noted as composed. Stamped.
 
 - **Re-sourcing pages with dead links, batch 2.** `単字`, `将帥`, `将然`, `小行星帯`, `数万`, `文学者`, `旬日`, `時相`, `太陰年`, `四分之一`: sources added (Jisho, Moedict, Japanese and Chinese Wikipedia, the grammar's 形態 page); readings not covered by them are noted as composed. Stamped.
