@@ -121,7 +121,7 @@ After the homophone callout (or after the meta-bind-embed if there is none), add
 - When a component is a meaningful compound word in its own right (e.g. 世紀), also link to its word page in the same directory: `[世紀](世紀.md)`.
 - If this word is the `stand_in` that legitimizes one of its own constituent characters, append that fact to this bullet — see [[AIOS/memory/feedback_standin_note.md]].
 
-**Prose rules for Notes** (user rulings 2026-10-21; see [[AIOS/memory/feedback_notes_prose_rules.md]]):
+**Prose rules for Notes** (user rulings 2026-10-21; see [[feedback_notes_content]]):
 - **Keep** the stand-in note on the opening bullet whenever this word is the `stand_in` of one of its constituent characters, including a single-character word that stands in for its own bound character (e.g. `— stand-in for [[川]], which cannot appear independently`). It is explanatory content, not process commentary.
 - **Do not write `kwin` prose.** `kwin` is a bare boolean; verify it, but add no sentence or paragraph explaining it.
 - **Do not write "no homophones" remarks.** A real homophone gets the callout above; the absence of one needs no sentence.

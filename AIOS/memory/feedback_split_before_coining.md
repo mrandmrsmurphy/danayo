@@ -7,7 +7,7 @@ metadata:
 
 **Prefer two words to a coined compound (user, 2026-10-02).** On `文法 - 02音韻論`, a red link like 無声音 ("voiceless sound") is really "voiceless consonant", so write it as two ruby'd words, 無声子音 — don't coin the compound. The user's gloss: "we're really talking about voiceless consonants, so [[無声]][[子音]]".
 
-**Why:** the semi-productive-suffix policy (see [[feedback_affix_policy_pointer]]) makes each `-音`/`-語` coinage an authority-reviewed decision, and many are better said with a head noun the vault already has. It also keeps the word inventory smaller.
+**Why:** the semi-productive-suffix policy (see [[feedback_affix_naming_and_productivity]]) makes each `-音`/`-語` coinage an authority-reviewed decision, and many are better said with a head noun the vault already has. It also keeps the word inventory smaller.
 
 **How to apply:** before proposing a coinage for a red link, test for a split into existing words: X音 meaning "X consonant" → X子音; "X stop" → X塞音 (塞音 is the vault's word for stop; also 声門塞音 not 声門閉鎖音); a stray 音 inside a longer term just drops (無声音歯擦音 → 無声歯擦音); use an existing near-synonym already on the page (拗音 → 介音). Coin only when no split exists (kept coined on 音韻論: 弾音, 流音, 内破音). Bold goes on the definition site, not the first incidental occurrence.
 

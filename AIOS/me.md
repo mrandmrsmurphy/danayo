@@ -13,7 +13,7 @@ type: user
 **Interests visible in the work:** historical Chinese phonology (Middle Chinese initials/finals, Old Chinese reconstructions), comparative CJKV vocabulary and semantic drift across the five languages, classical/literary registers, and etymology — he wants Notes sections to read as genuine encyclopedia entries, not glosses (see [[feedback_notes_style]]).
 
 **Working style:**
-- Comfortable handing off long batches of mechanical-but-careful work ("go to town and create everything you can...") — but wants periodic checkpoints, not one giant unsupervised run (see [[feedback_session_pacing]])
+- Comfortable handing off long batches of mechanical-but-careful work ("go to town and create everything you can...") — but wants periodic checkpoints, not one giant unsupervised run (see [[feedback_loop_rules]])
 - Terse, direct instructions ("continue", "stop after 31-40") — he expects me to infer intent from context rather than asking for clarification on small things
 - Notices and corrects format drift quickly and precisely (stroke-link padding, BC/AD, YAML list formatting) — these corrections are durable rules, not one-off nitpicks
 - Values data portability and durability — prompted the migration of standing memory into the vault itself (this AIOS/ system) specifically because neither the external `~/.claude/projects/.../memory/` no `~/.kimi/.../` locations are backed up or portable the way the git-tracked vault is

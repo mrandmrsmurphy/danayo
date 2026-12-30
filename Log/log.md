@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **`lexipedia/China.md` re-perfected** (武明帥 approved). Traditional forms in running ruby changed to vault forms (広西, 壮族, 西蔵, 区域, 回紇, 国語); four "from memory" notes replaced after checking (Ürümqi, Wuding River, Wei, Fuyang); 九龍 added; Hefei, Taiyuan, Xining and Ürümqi moved into the regional city list and the remainder renamed "Other places"; 希州 noted as a stand-in. `words/偪陽.md` records the Fúyáng reading. Re-stamped.
+
+- **AIOS notes pruned** (武明帥). Overlapping notes merged (alias fiat, alias selection, Notes content, variant checks, change log, scripted-check traps); finished or superseded notes deleted (triage list, reading pass, lexipedia format migration and YAML backfill, session pacing, affix pointer); `AIOS/memory-index.md` rebuilt, grouped by topic.
+
 - **AIOS housekeeping** (武明帥: keep no memory outside AIOS; delete finished items). 82 outside notes moved into `AIOS/memory/` and `AIOS/projects/` and indexed; finished notes, the China translation tools, `vault-reportage-request.md`, a dated analysis and twelve closed project files deleted; nine loop rules merged into `AIOS/memory/feedback_loop_rules.md`; `AIOS/projects.md` cut to open items; `AIOS/facts.yaml` regenerated.
 
 - **User decisions on the saved questions.** `太平`, `光州`, `得楽` and their Vietnam lexipedia lines updated for the 2025–2026 mergers. `羅倫金`, `美洲金`, `西博金` Vietnamese fields changed to lorenxi, Amerixi, sibogi (Wiktionary translation tables), international spellings noted. Blank `mc_id` accepted as "not on lookup/CC" (lint_characters no longer lists it). hvdic: the user will contact the site.

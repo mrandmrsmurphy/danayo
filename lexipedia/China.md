@@ -7,7 +7,7 @@ related_domains:
   - "[[Government]]"
   - "[[Society]]"
 status: complete
-date-last-perfect: 2026-10-11
+date-last-perfect: 2026-12-30
 ---
 <ruby>[中国](../words/中国.md)<rt>ㄐㄨㄫㄍㄛㄎ</rt></ruby>: China. This page gathers vocabulary specific to China: its famous people, places, provinces, historical states and ancient geography. Words shared across the Sinosphere stay in their own domains, such as [Geography](Geography.md) and [Government](Government.md).
 
@@ -60,14 +60,14 @@ The provinces of China, grouped by region as in the city list below, each given 
 
 ### Autonomous regions
 The five autonomous regions, each written here as separate words rather than as one long compound: the region's name, the people it is named for where there is one, then <ruby>[自治](../words/自治.md)<rt>ㄐㄧㄜㄑㄧ</rt></ruby> ("self-government") and <ruby>[区域](../words/区域.md)<rt>ㄎㄨ·ㄨㄧㄎ</rt></ruby> ("area, district"), the word that stands in for the bound character <ruby>区<rt>ㄎㄨ</rt></ruby> (the official Chinese names end in 自治區). The peoples are existing words, and <ruby>内<rt>ㄋㄛㄧ</rt></ruby> "inner" is likewise carried by its stand-in <ruby>[内部](../words/内部.md)<rt>ㄋㄛㄧㄅㄛㄨ</rt></ruby>.
-- <ruby>[廣西](../words/広西.md)<rt>ㄍ⺢ㄫㄙㄝㄧ</rt></ruby> <ruby>[壯族](../words/壮族.md)<rt>ㄐ⺢ㄫㄐㄛㄎ</rt></ruby> <ruby>自治<rt>ㄐㄧㄜㄑㄧ</rt></ruby> <ruby>區域<rt>ㄎㄨ·ㄨㄧㄎ</rt></ruby>: Guangxi Zhuang Autonomous Region.
-- <ruby>内部<rt>ㄋㄛㄧㄅㄛㄨ</rt></ruby> <ruby>[蒙古](../words/蒙古.md)<rt>ㄇㄛㄫㄍㄛ</rt></ruby> <ruby>自治<rt>ㄐㄧㄜㄑㄧ</rt></ruby> <ruby>區域<rt>ㄎㄨ·ㄨㄧㄎ</rt></ruby>: Inner Mongolia Autonomous Region.
-- <ruby>[寧夏](../words/寧夏.md)<rt>ㄋㄝㄫㄏ⼘</rt></ruby> <ruby>[回族](../words/回族.md)<rt>ㄏㄛㄧㄐㄛㄎ</rt></ruby> <ruby>自治<rt>ㄐㄧㄜㄑㄧ</rt></ruby> <ruby>區域<rt>ㄎㄨ·ㄨㄧㄎ</rt></ruby>: Ningxia Hui Autonomous Region.
-- <ruby>[西藏](../words/西蔵.md)<rt>ㄙㄝㄧㄑㄚㄫ</rt></ruby> <ruby>自治<rt>ㄐㄧㄜㄑㄧ</rt></ruby> <ruby>區域<rt>ㄎㄨ·ㄨㄧㄎ</rt></ruby>: Tibet Autonomous Region.
-- <ruby>[新疆](../words/新疆.md)<rt>ㄙㄧㄋㄍ⼘ㄋ</rt></ruby> <ruby>[維吾爾](../words/回紇.md)<rt>ㄏㄛㄧㄏㄜㄊ</rt></ruby> <ruby>自治<rt>ㄐㄧㄜㄑㄧ</rt></ruby> <ruby>區域<rt>ㄎㄨ·ㄨㄧㄎ</rt></ruby>: Xinjiang Uyghur Autonomous Region.
+- <ruby>[広西](../words/広西.md)<rt>ㄍ⺢ㄫㄙㄝㄧ</rt></ruby> <ruby>[壮族](../words/壮族.md)<rt>ㄐ⺢ㄫㄐㄛㄎ</rt></ruby> <ruby>自治<rt>ㄐㄧㄜㄑㄧ</rt></ruby> <ruby>区域<rt>ㄎㄨ·ㄨㄧㄎ</rt></ruby>: Guangxi Zhuang Autonomous Region.
+- <ruby>内部<rt>ㄋㄛㄧㄅㄛㄨ</rt></ruby> <ruby>[蒙古](../words/蒙古.md)<rt>ㄇㄛㄫㄍㄛ</rt></ruby> <ruby>自治<rt>ㄐㄧㄜㄑㄧ</rt></ruby> <ruby>区域<rt>ㄎㄨ·ㄨㄧㄎ</rt></ruby>: Inner Mongolia Autonomous Region.
+- <ruby>[寧夏](../words/寧夏.md)<rt>ㄋㄝㄫㄏ⼘</rt></ruby> <ruby>[回族](../words/回族.md)<rt>ㄏㄛㄧㄐㄛㄎ</rt></ruby> <ruby>自治<rt>ㄐㄧㄜㄑㄧ</rt></ruby> <ruby>区域<rt>ㄎㄨ·ㄨㄧㄎ</rt></ruby>: Ningxia Hui Autonomous Region.
+- <ruby>[西蔵](../words/西蔵.md)<rt>ㄙㄝㄧㄑㄚㄫ</rt></ruby> <ruby>自治<rt>ㄐㄧㄜㄑㄧ</rt></ruby> <ruby>区域<rt>ㄎㄨ·ㄨㄧㄎ</rt></ruby>: Tibet Autonomous Region.
+- <ruby>[新疆](../words/新疆.md)<rt>ㄙㄧㄋㄍ⼘ㄋ</rt></ruby> <ruby>[回紇](../words/回紇.md)<rt>ㄏㄛㄧㄏㄜㄊ</rt></ruby> <ruby>自治<rt>ㄐㄧㄜㄑㄧ</rt></ruby> <ruby>区域<rt>ㄎㄨ·ㄨㄧㄎ</rt></ruby>: Xinjiang Uyghur Autonomous Region.
 
 ### Other major cities
-Major cities beyond the four municipalities, grouped by region of China (north-east, north, east, centre, south, south-west, north-west). Each is a provincial or regional capital unless noted; Hefei, Taiyuan, Xining and Urumqi are listed under Provinces and cities below. Each city is given in its one Dan'a'yo spelling only.
+Major cities beyond the four municipalities, grouped by region of China (north-east, north, east, centre, south, south-west, north-west). Each is a provincial or regional capital unless noted. Each city is given in its one Dan'a'yo spelling only.
 
 **Northeast**
 - <ruby>[沈陽](../words/沈陽.md)<rt>ㄑㄧㄇ·⼘ㄫ</rt></ruby>: Shenyang, capital of Liaoning.
@@ -77,6 +77,7 @@ Major cities beyond the four municipalities, grouped by region of China (north-e
 
 **North**
 - <ruby>[石家荘](../words/石家荘.md)<rt>ㄙㄝㄎㄍㄚㄐ⺢ㄫ</rt></ruby>: Shijiazhuang, capital of Hebei.
+- <ruby>[太原](../words/太原.md)<rt>ㄊㄚㄧ⼔ㄋ</rt></ruby>: Taiyuan, the capital of Shanxi; the same spelling is Thai Nguyen in Vietnam, listed on Vietnam.
 - <ruby>[呼和浩特](../words/呼和浩特.md)<rt>ㄏㄛㄏ⺢ㄏㄚㄨㄉㄜㄎ</rt></ruby>: Hohhot, capital of Inner Mongolia; a phonetic spelling of the Mongolian for "blue city".
 
 **East**
@@ -85,6 +86,7 @@ Major cities beyond the four municipalities, grouped by region of China (north-e
 - <ruby>[抗州](../words/抗州.md)<rt>ㄏㄚㄫㄐㄨㄛ</rt></ruby>: Hangzhou, capital of Zhejiang.
 - <ruby>[済南](../words/済南.md)<rt>ㄐㄝㄧ·ㄋㄚㄇ</rt></ruby>: Jinan, capital of Shandong.
 - <ruby>[青島](../words/青島.md)<rt>ㄑㄝㄫㄊㄚㄨ</rt></ruby>: Qingdao, a port city of Shandong (not the capital).
+- <ruby>[合肥](../words/合肥.md)<rt>ㄍㄛㄆㄅㄨㄧ</rt></ruby>: Hefei, capital of Anhui.
 - <ruby>[福州](../words/福州.md)<rt>ㄈㄨㄎㄐㄨㄛ</rt></ruby>: Fuzhou, capital of Fujian, on the Min River.
 - <ruby>[廈門](../words/廈門.md)<rt>ㄏㄚ·ㄇㄛㄋ</rt></ruby>: Xiamen (Amoy), a port city of Fujian (not the capital).
 - <ruby>[南昌](../words/南昌.md)<rt>ㄋㄚㄇㄑ⺢ㄫ</rt></ruby>: Nanchang, capital of Jiangxi.
@@ -109,17 +111,16 @@ Major cities beyond the four municipalities, grouped by region of China (north-e
 **Northwest**
 - <ruby>[西安](../words/西安.md)<rt>ㄙㄝㄧㄚㄋ</rt></ruby>: Xi'an, capital of Shaanxi.
 - <ruby>[蘭州](../words/蘭州.md)<rt>ㄌㄚㄋㄐㄨㄛ</rt></ruby>: Lanzhou, capital of Gansu.
+- <ruby>[西寧](../words/西寧.md)<rt>ㄙㄝㄧㄋㄝㄫ</rt></ruby>: Xining, the capital of Qinghai; the same spelling is Tay Ninh in Vietnam, listed on Vietnam.
 - <ruby>[銀川](../words/銀川.md)<rt>ㄧㄋㄑ⺢ㄋ</rt></ruby>: Yinchuan, capital of Ningxia.
+- <ruby>[烏魯斉](../words/烏魯斉.md)<rt>ㄛㄌㄛㄇㄐㄝㄧ</rt></ruby>: Ürümqi, capital of Xinjiang, a shortened phonetic spelling; the name is explained either as Oirat (a Mongolic language) "beautiful pasture" or as Old Uyghur "white garrison" ([Wikipedia: Ürümqi](https://en.wikipedia.org/wiki/%C3%9Cr%C3%BCmqi)).
 
-### Provinces and cities
-- <ruby>[合肥](../words/合肥.md)<rt>ㄍㄛㄆㄅㄨㄧ</rt></ruby>: Hefei, capital of Anhui.
+### Other places
 - <ruby>[横店](../words/横店.md)<rt>ㄏ⺢ㄫㄉㄝㄇ</rt></ruby>: Hengdian, a town in Dongyang, Zhejiang, home of China's largest film and television studio base.
 - <ruby>[香港](../words/香港.md)<rt>ㄏ⼘ㄫㄏㄛㄫ</rt></ruby>: Hong Kong.
+- <ruby>[九龍](../words/九龍.md)<rt>ㄎ⼜ㄌ⼄ㄫ</rt></ruby>: Kowloon, the part of Hong Kong facing Hong Kong Island.
 - <ruby>[奥門](../words/奥門.md)<rt>ㄨㄎㄇㄛㄋ</rt></ruby>: Macau, written with <ruby>[奥](../words/奥.md)<rt>ㄨㄎ</rt></ruby> "deep" as its first character.
-- <ruby>[烏魯斉](../words/烏魯斉.md)<rt>ㄛㄌㄛㄇㄐㄝㄧ</rt></ruby>: Ürümqi, capital of Xinjiang, a phonetic spelling of the Mongolian name meaning "beautiful pasture" (from memory, not re-checked).
-- <ruby>[無定河](../words/無定河.md)<rt>ㄇㄜㄐㄝㄫㄏㄚ</rt></ruby>: Wuding River, a tributary of the Yellow River in Shaanxi and Inner Mongolia, known from Tang poetry (from memory, not re-checked); the name means "no fixed course".
-- <ruby>[太原](../words/太原.md)<rt>ㄊㄚㄧ⼔ㄋ</rt></ruby>: Taiyuan, the capital of Shanxi; the same spelling is Thai Nguyen in Vietnam, listed on Vietnam.
-- <ruby>[西寧](../words/西寧.md)<rt>ㄙㄝㄧㄋㄝㄫ</rt></ruby>: Xining, the capital of Qinghai; the same spelling is Tay Ninh in Vietnam, listed on Vietnam.
+- <ruby>[無定河](../words/無定河.md)<rt>ㄇㄜㄐㄝㄫㄏㄚ</rt></ruby>: Wuding River, a tributary of the Yellow River in Shaanxi and Inner Mongolia, the setting of a Tang battle poem by Chen Tao ([Wikipedia: Wuding River](https://en.wikipedia.org/wiki/Wuding_River)); the name means "no fixed course".
 - <ruby>[広南](../words/広南.md)<rt>ㄍ⺢ㄫㄋㄚㄇ</rt></ruby>: Guangnan, a county of Yunnan; the same spelling is Quang Nam in Vietnam, listed on Vietnam.
 - <ruby>[金門](../words/金門.md)<rt>ㄍㄧㄇㄇㄛㄋ</rt></ruby>: Kinmen, the island group off the coast of Fujian, administered by Taiwan; the county includes <ruby>[檳榔屿](../words/檳榔屿.md)<rt>ㄅㄧㄋㄌㄚㄫㄙ⼄</rt></ruby>, an islet that shares its name with Penang.
 - <ruby>[四水](../words/四水.md)<rt>ㄙㄧㄜㄙㄨ</rt></ruby>: the Si River of Shandong and Sishui, the county named for it; the same spelling is Surabaya in Indonesia, listed on Geography.
@@ -134,10 +135,10 @@ Major cities beyond the four municipalities, grouped by region of China (north-e
 - <ruby>[斉国](../words/斉国.md)<rt>ㄐㄝㄧㄍㄛㄎ</rt></ruby>: the state of Qi, a regional state of the Zhou dynasty in what is now Shandong, conquered by Qin in 221 BC.
 - <ruby>[鄭国](../words/鄭国.md)<rt>ㄐㄝㄫㄍㄛㄎ</rt></ruby>: Zheng, a minor state of the Zhou period in what is now Henan, whose "Airs of Zheng" survive in the <ruby>[詩経](../words/詩経.md)<rt>ㄙㄧㄍㄝㄫ</rt></ruby> and whose name gave the surname <ruby>鄭<rt>ㄐㄝㄫ</rt></ruby>; a historical state, not a modern country.
 - <ruby>[蜀国](../words/蜀国.md)<rt>ㄙㄛㄎㄍㄛㄎ</rt></ruby>: Shu, the kingdom centred on the Sichuan basin — the generic name for several historical states there (the early Shu conquered by Qin, Shu-Han of the Three Kingdoms, and the Five Dynasties Shu kingdoms); a historical state, not a modern country.
-- <ruby>[魏国](../words/魏国.md)<rt>ㄝㄍㄛㄎ</rt></ruby>: Wei, one of the Seven Warring States, which carved itself out of Jin in the fifth century BC (from memory, not re-checked); also the Cao Wei kingdom of the Three Kingdoms (220–266), and the Northern Wei, which are different states with the same name.
+- <ruby>[魏国](../words/魏国.md)<rt>ㄝㄍㄛㄎ</rt></ruby>: Wei, one of the Seven Warring States, which came out of the partition of Jin (453 BC), its years as a state usually counted from 403 BC ([Wikipedia: Wei](https://en.wikipedia.org/wiki/Wei_(state))); also the Cao Wei kingdom of the Three Kingdoms (220–266), and the Northern Wei, which are different states with the same name.
 - <ruby>[䔥国](../words/䔥国.md)<rt>ㄙ⼘ㄨㄍㄛㄎ</rt></ruby>: the State of Xiao, an ancient Chinese state; a historical state, not a modern country.
 - <ruby>[邾国](../words/邾国.md)<rt>ㄐㄨㄍㄛㄎ</rt></ruby>: the State of Zou, an ancient Chinese state; a historical state, not a modern country.
-- <ruby>[偪陽](../words/偪陽.md)<rt>ㄆㄧㄆ·⼘ㄫ</rt></ruby>: Fuyang (Bìyáng), a small state of the Spring and Autumn period, in what is now Shandong, captured by a coalition of Jin and its allies in 563 BC (from memory, not re-checked); not the Fuyang of Anhui, which is written differently.
+- <ruby>[偪陽](../words/偪陽.md)<rt>ㄆㄧㄆ·⼘ㄫ</rt></ruby>: Fuyang (Bīyáng), a small state of the Spring and Autumn period, in what is now Shandong, captured by a coalition of Jin and its allies in 563 BC ([Wiktionary: 偪陽](https://en.wiktionary.org/wiki/%E5%81%AA%E9%99%BD); [Chinese Wikipedia: 偪阳国](https://zh.wikipedia.org/wiki/%E5%81%AA%E9%98%B3%E5%9B%BD), citing the Zuo Zhuan, Duke Xiang 10); not the Fuyang of Anhui, which is written differently.
 - <ruby>[陳朝](../words/陳朝.md)<rt>ㄐㄧㄋㄐㄚㄨ</rt></ruby>: the Chen dynasty (557–589), the last of the Southern Dynasties; the same spelling is the Trần dynasty of Vietnam, listed on Vietnam.
 - <ruby>[安南](../words/安南.md)<rt>ㄚㄋㄋㄚㄇ</rt></ruby>: Annam, the Tang Protectorate General to Pacify the South in what is now northern Vietnam, and later the Chinese name for Vietnam; also Vietnamese, see Vietnam.
 - <ruby>[交址](../words/交址.md)<rt>ㄍ⼄ㄨㄐㄧ</rt></ruby>: Jiaozhi, the Han-dynasty commandery in northern Vietnam and a generic term for the lands south of the Five Ridges; also Vietnamese, see Vietnam.
@@ -187,7 +188,7 @@ Not every ancient polity survived to see that unification.  One of the earliest 
 - <ruby>漢語<rt>ㄏㄚㄋ·⼄</rt></ruby>: Chinese language(s), Sino-Japanese vocabulary.
 - <ruby>[広東語](../words/広東語.md)<rt>ㄍ⺢ㄫㄉㄛㄫ⼄</rt></ruby>: Cantonese, lit. "Guangdong language" (the Guangdong-based variety; compare <ruby>[粤語](../words/粤語.md)<rt>⼔ㄊ⼄</rt></ruby>, the Yue language as a whole).
 - <ruby>粤語<rt>⼔ㄊ⼄</rt></ruby>: Yue language, Cantonese as a whole.
-- <ruby>[国語](../words/国語.md)<rt>ㄍㄛㄎ·⼄</rt></ruby>: "national language" — in Taiwan (<ruby>國語<rt>ㄍㄛㄎ·⼄</rt></ruby>) Mandarin as the standard language, beside the PRC's <ruby>普通話<rt>ㄆㄛ·ㄊㄛㄫㄏ⺢ㄧ</rt></ruby>; the ambiguity of the term ("national language" vs a country's own modern language) is explained on its word page.
+- <ruby>[国語](../words/国語.md)<rt>ㄍㄛㄎ·⼄</rt></ruby>: "national language" — in Taiwan (<ruby>国語<rt>ㄍㄛㄎ·⼄</rt></ruby>) Mandarin as the standard language, beside the PRC's <ruby>普通話<rt>ㄆㄛ·ㄊㄛㄫㄏ⺢ㄧ</rt></ruby>; the ambiguity of the term ("national language" vs a country's own modern language) is explained on its word page.
 - <ruby>[注音符号](../words/注音符号.md)<rt>ㄐㄨㄨㄇㄅㄨㄏㄚㄨ</rt></ruby>: Bopomofo, the phonetic script devised in China in 1913 to write Mandarin syllables, and the notation Dan'a'yo adopted and extended for its own sounds; the page ruby text is written in it.
 
 ## Semantic Range Notes
@@ -196,7 +197,7 @@ Not every ancient polity survived to see that unification.  One of the earliest 
 
 **Written forms.** The vault uses one spelling per word, in the Japanese-style forms it has chosen (広東, 済南, 青海, 黒龍江), and other writings of a name are look-up aliases only, never used in running text. Characters outside Dan'a'yo, such as simplified forms, are not written on this page.
 
-**深川 and 抗州 are stand-ins.** The Chinese cities of Shenzhen and Hangzhou are written 深川 and 抗州 because the character each would need has no page of its own in the vault, so a neighbouring character stands in. Both are deliberate vault decisions, not mistakes in the page.
+**希州, 深川 and 抗州 are stand-ins.** The ancient province of Ji is written 希州, and the Chinese cities of Shenzhen and Hangzhou are written 深川 and 抗州, because the character each would need has no page of its own in the vault, so another character stands in. All three are deliberate vault decisions, not mistakes in the page.
 
 **Language names.** 中国語 is the full country-plus-語 name, 中文 and 普通話 are the Mandarin-side names, and 漢語 is the cover term (homophone of 韓語). 国語 means different things in Taiwan and in Japan and Korea, which its word page sets out.
 

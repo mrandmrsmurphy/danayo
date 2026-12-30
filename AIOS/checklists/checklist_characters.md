@@ -137,7 +137,7 @@ The Notes section contains exactly four bullets in this fixed order:
 - [Level links]
 ```
 
-**Prose rules for Notes bullets** (user rulings 2026-10-21; see [[AIOS/memory/feedback_notes_prose_rules.md]]):
+**Prose rules for Notes bullets** (user rulings 2026-10-21; see [[feedback_notes_content]]):
 - **Keep dual-source confirmation.** A clause saying an analysis or reading was confirmed in both en.Wiktionary and zh.Wiktionary is welcome; keep it and add it when true. State it as a plain fact.
 - **Do not write sweep or changelog sentences** ("corrected," "formerly," "`mc_id` bug found and fixed," "false alias removed," "previously missing," "this sweep"). Write the resulting fact only; the standard long-tail rank wording is "Not present in the Classical Chinese usage ranking" and "Nth most used character … (beyond the top ~4000 locally mirrored, trusted long-tail rank)".
 - **Do not write "no homophones" remarks.**

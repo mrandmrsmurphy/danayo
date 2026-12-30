@@ -7,7 +7,7 @@ What is open on the Dan'a'yo vault. Read at the start of a session. Finished wor
 - **Careful page-by-page work** (loop stopped 2026-12-30; rules in [[AIOS/memory/feedback_loop_rules.md]]). Words stamped 2026-12-24 have not had the second research check: `git grep -l '^date-last-perfect: 2026-12-24' -- words | wc -l`.
 - **Character `## Aliases` sections** (rolling out slowly): template `characters/伝.md`, rules in [[AIOS/checklists/checklist_characters.md]], notes in [[project_character_aliases_section]]. Guessed alias SKIP numbers await the user in [[AIOS/projects/project_alias_skip_guesses.md]].
 - **Chengyu sources:** the user's to-do list is `chengyu/Sources Needed - Chengyu.md`.
-- **Lexipedia:** migration to the tiered template ([[AIOS/projects/project_lexipedia_format_migration.md]]; page list not re-checked since 2026-09); country pages ([[project_country_lexipedia_pages]]); words with no `lexipedia:` key ([[project_lexipedia_yaml_property]]). Placement is required when a word is perfected.
+- **Lexipedia:** every domain page is in the tiered format; those still marked `status: partial` are open (`git grep -l "^status: partial" -- lexipedia`). Country pages: [[project_country_lexipedia_pages]]. Placement is required when a word is perfected.
 - **Lesson 04** is drafted and needs a checklist recertification pass. Object-less eventives remain in 05形態 (購買, 販売, 閲読) and in the booklets (食已, 食中, 食将); the 97品詞 向 row has unverified glosses.
 - **Dan'a'yo translations of grammar chapters:** `grammar/文法 - 02音韻論.md` still has mostly-English sentences; `文法 - 03文字法.md` has glossed pieces that are not yet words and English sentences to translate.
 
@@ -26,7 +26,3 @@ What is open on the Dan'a'yo vault. Read at the start of a session. Finished wor
 - `文法 - 98違法字.md`: summary list out of step with its detail blocks.
 - Radical pages: Radical 170 baseline; 舛 stroke count; openings written without sources; 208/213/214 alias claims.
 - Low priority: `broken links output.md` ([[AIOS/memory/feedback_broken_links_list.md]]).
-
-## Snapshots
-
-- [[AIOS/projects/project_triage_list.md]] and [[AIOS/projects/project_reading_pass.md]]: records of the December 2026 passes.

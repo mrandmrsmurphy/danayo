@@ -10,6 +10,6 @@ metadata:
 
 An alias that looks like a separate character (e.g. 交→胶/淆, 今→芩, 田→甸, 影→翳, 混→渾, 廠→厂) is deliberate. Trust it and move on.
 
-**Why:** user instruction 2026-10-13 ("When in doubt, trust the aliases"), after I kept raising alias oddities in every loop report. The alias system is the user's own design, and some aliases are fiat declarations (see [[feedback_alias_fiat_declaration]]).
+**Why:** user instruction 2026-10-13 ("When in doubt, trust the aliases"), after I kept raising alias oddities in every loop report. The alias system is the user's own design, and some aliases are fiat declarations (see [[feedback_alias_fiat]]).
 
 **How to apply:** don't list alias oddities under "Open" in loop reports and don't ask whether to remove them. Still never write an alias as running text or ruby (see [[feedback_alias_parent_form]]); link the real form and display the alias.

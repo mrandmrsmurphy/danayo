@@ -10,7 +10,7 @@ See also [[AIOS/memory/Character Inclusion Philosophy.md|Character Inclusion Phi
 
 **Why:** keeps the database from bloating with near-duplicates while still giving every name-character a path into the system. The alias is cleanest when the parent is *both* phonetic and semantic source (寄 [布 ← 佈] is cleaner than 蒔 ← 時, where 時 is only phonetic, not semantic, parent of 蒔).
 
-**How to apply:** before aliasing, confirm identical Dan'a'yo-relevant readings across Mandarin/Cantonese/Japanese/Korean/Vietnamese — examples: 蒔 (Jinmeiyō-only, 艹+時) → alias on 時; 佈 (traditional 布, names-only outside China, 亻+布) → alias on 布. See also [[feedback_session_pacing]]'s sibling project notes on alias judgment calls (legitimate aliasing requires both matching sound *and* a transparent meaning link — bad cases get reverted, e.g. 歇≠欠).
+**How to apply:** before aliasing, confirm identical Dan'a'yo-relevant readings across Mandarin/Cantonese/Japanese/Korean/Vietnamese — examples: 蒔 (Jinmeiyō-only, 艹+時) → alias on 時; 佈 (traditional 布, names-only outside China, 亻+布) → alias on 布. See also [[feedback_loop_rules]]'s sibling project notes on alias judgment calls (legitimate aliasing requires both matching sound *and* a transparent meaning link — bad cases get reverted, e.g. 歇≠欠).
 
 ---
 
