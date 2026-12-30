@@ -8,7 +8,7 @@ related_domains:
   - "[[Astronomy]]"
   - "[[Clothing]]"
 status: complete
-date-last-perfect: 2026-10-28
+date-last-perfect: 2026-12-30
 ---
 
 # Animals
@@ -29,19 +29,32 @@ English folk taxonomy sorts the animal kingdom mostly by size and danger — "an
 - <ruby>[兎](../words/兎.md)<rt>ㄊㄛ</rt></ruby>: rabbit.
 - <ruby>[蛇](../words/蛇.md)<rt>ㄊㄚ</rt></ruby>: snake.
 - <ruby>[老鼠](../words/老鼠.md)<rt>ㄌㄚㄨㄙ⼄</rt></ruby>: rat or mouse, either one.
+- <ruby>[綿羊](../words/綿羊.md)<rt>ㄇ⼶ㄋ·⼘ㄫ</rt></ruby>: sheep — literally "wool-sheep," the stand-in compound that legitimizes the bound character 羊.
+- <ruby>[山羊](../words/山羊.md)<rt>ㄙㄚㄋ·⼘ㄫ</rt></ruby>: goat — literally "mountain-sheep/goat"; 羊 itself is ambiguous between "sheep" and "goat," resolved by the 綿-/山- prefix in each compound (see Semantic Range Notes for a striking Korean/Vietnamese false-friend trap hiding in this word).
+- <ruby>[虎](../words/虎.md)<rt>ㄏㄛ</rt></ruby>: tiger.
+- <ruby>[熊](../words/熊.md)<rt>ㄨㄫ</rt></ruby>: bear.
+- <ruby>[狼](../words/狼.md)<rt>ㄌㄚㄫ</rt></ruby>: wolf.
+- <ruby>[鹿](../words/鹿.md)<rt>ㄌㄛㄎ</rt></ruby>: deer.
+- <ruby>[大象](../words/大象.md)<rt>ㄉㄚㄧㄙ⼘ㄫ</rt></ruby>: elephant — the stand-in compound that legitimizes the bound character 象.
+- <ruby>[獅子](../words/獅子.md)<rt>ㄙㄧㄜㄐㄜ</rt></ruby>: lion — also carries a secondary "bodhisattva" sense in this vault's own data (the lion is a recurring Buddhist iconographic symbol, e.g. 獅子吼 "lion's roar" for the Buddha's teaching), and shares an alias, 僧伽羅, with [獅子国](../words/獅子国.md) ("lion country," Sri Lanka).
+- <ruby>[猿猩](../words/猿猩.md)<rt>ㄛㄋㄙㄝㄫ</rt></ruby>: monkey, ape — the stand-in compound that legitimizes the bound character 猿.
 - <ruby>[鳥類](../words/鳥類.md)<rt>ㄑㄛㄨㄌㄨㄧ</rt></ruby>: bird, as a taxonomic class.
 - <ruby>[鳥](../words/鳥.md)<rt>ㄑㄛㄨ</rt></ruby>: bird (the plain, individual noun — contrast [鳥類](../words/鳥類.md) above, the class).
-- <ruby>[唳](../words/唳.md)<rt>ㄌ⼶</rt></ruby>: a bird's cry — almost always a crane's (鶴唳); survives mainly in the idiom 風聲鶴唳, "a state of extreme, self-generated paranoia."
-- <ruby>[啄](../words/啄.md)<rt>ㄊㄛㄎ</rt></ruby>: to peck at (啄木鳥, "woodpecker," literally "wood-pecking bird").
+- <ruby>[鴨](../words/鴨.md)<rt>ㄚㄆ</rt></ruby>: duck.
 - <ruby>[魚類](../words/魚類.md)<rt>⼄ㄌㄨㄧ</rt></ruby>: fish, as a taxonomic class.
 - <ruby>[魚](../words/魚.md)<rt>⼄</rt></ruby>: fish (the plain, individual noun — contrast [魚類](../words/魚類.md) above, the class).
-- <ruby>[鮎](../words/鮎.md)<rt>ㄋㄝㄇ</rt></ruby>: catfish and sweetfish alike; in Japanese the character names only the sweetfish (あゆ).
+- <ruby>[亀](../words/亀.md)<rt>ㄍㄨㄛ</rt></ruby>: turtle.
+- <ruby>[青蛙](../words/青蛙.md)<rt>ㄑㄝㄫ⺢</rt></ruby>: frog — literally "green frog," the stand-in compound that legitimizes the bound character 蛙.
 - <ruby>[昆虫](../words/昆虫.md)<rt>ㄍㄛㄋㄐㄨㄫ</rt></ruby>: insects and other creepy-crawlies, worms and snakes included; wider than English "insect".
-- <ruby>[蛞蝓](../words/蛞蝓.md)<rt>ㄎ⺢ㄊ⼜ㄇ</rt></ruby>: a slug — the formal/biological term.
-- <ruby>[尺蠖](../words/尺蠖.md)<rt>ㄑㄝㄎ·⺢ㄎ</rt></ruby>: an inchworm, looper.
+- <ruby>[蜂](../words/蜂.md)<rt>ㄈㄛㄫ</rt></ruby>: bee, wasp, hornet.
+- <ruby>[蟻](../words/蟻.md)<rt>ㄜㄧ</rt></ruby>: an ant.
+- <ruby>[蚊](../words/蚊.md)<rt>ㄇㄨㄋ</rt></ruby>: mosquito, gnat.
+- <ruby>[胡蝶](../words/胡蝶.md)<rt>ㄏㄛㄨㄉㄝㄆ</rt></ruby>: butterfly — the stand-in compound that legitimizes the bound character 蝶.
 - <ruby>[蚕](../words/蚕.md)<rt>ㄐㄚㄇ</rt></ruby>: a silkworm.
+- <ruby>[卵子](../words/卵子.md)<rt>ㄌㄚㄋㄐㄜ</rt></ruby>: egg, of any animal.
+- <ruby>[羽翼](../words/羽翼.md)<rt>ㄨㄧㄎ</rt></ruby>: wing.
+- <ruby>[鳥巣](../words/鳥巣.md)<rt>ㄑㄛㄨㄐㄚㄨ</rt></ruby>: nest, a bird's above all.
 - <ruby>[寵物](../words/寵物.md)<rt>ㄑㄛㄫㄇㄨㄊ</rt></ruby>: pet, favored animal.
-- <ruby>[匹](../words/匹.md)<rt>ㄆㄧㄊ</rt></ruby>: counter word for animals.
 
 ## Intermediate (B1–B2)
 
@@ -55,14 +68,12 @@ English folk taxonomy sorts the animal kingdom mostly by size and danger — "an
 
 ### Livestock — the Six Domestic Animals (六畜)
 
-Classical Sinitic culture organizes domesticated animals around a fixed traditional set rather than an open-ended "farm animal" category: horse, ox, sheep, chicken, dog, and pig. Dan'a'yo has a real word for all six: [馬](../words/馬.md), [牛](../words/牛.md), [鶏](../words/鶏.md), [犬](../words/犬.md), [豚](../words/豚.md) above, plus:
+Classical Sinitic culture organizes domesticated animals around a fixed traditional set rather than an open-ended "farm animal" category: horse, ox, sheep, chicken, dog, and pig. Dan'a'yo has a real word for all six: [馬](../words/馬.md), [牛](../words/牛.md), [鶏](../words/鶏.md), [犬](../words/犬.md), [豚](../words/豚.md) above, plus [綿羊](../words/綿羊.md) and [山羊](../words/山羊.md) above.
 
-- <ruby>[綿羊](../words/綿羊.md)<rt>ㄇ⼶ㄋ·⼘ㄫ</rt></ruby>: sheep — literally "wool-sheep," the stand-in compound that legitimizes the bound character 羊.
-- <ruby>[山羊](../words/山羊.md)<rt>ㄙㄚㄋ·⼘ㄫ</rt></ruby>: goat — literally "mountain-sheep/goat"; 羊 itself is ambiguous between "sheep" and "goat," resolved by the 綿-/山- prefix in each compound (see Semantic Range Notes for a striking Korean/Vietnamese false-friend trap hiding in this word).
+- <ruby>[匹](../words/匹.md)<rt>ㄆㄧㄊ</rt></ruby>: counter word for animals.
 
 ### Fowl
 
-- <ruby>[鴨](../words/鴨.md)<rt>ㄚㄆ</rt></ruby>: duck.
 - <ruby>[鴎](../words/鴎.md)<rt>ㄛㄨ</rt></ruby>: a seagull.
 - <ruby>[孔雀](../words/孔雀.md)<rt>ㄎㄛㄫㄐㄚㄎ</rt></ruby>: a peacock, peafowl.
 - <ruby>[盧玆](../words/盧玆.md)<rt>ㄌㄛㄐㄜ</rt></ruby>: a cormorant — written with 盧 and 玆 standing in for the rare 鸕鶿.
@@ -76,8 +87,6 @@ Classical Sinitic culture organizes domesticated animals around a fixed traditio
 - <ruby>[鴻鵠](../words/鴻鵠.md)<rt>ㄏㄛㄫㄏㄛㄎ</rt></ruby>: the swan of literature, above all a figure for high ambition.
 - <ruby>[白鳥](../words/白鳥.md)<rt>ㄅㄚㄎㄑㄛㄨ</rt></ruby>: any white bird (in Japanese and Korean, the swan).
 - <ruby>[天鵝](../words/天鵝.md)<rt>ㄊㄝㄋ·ㄚ</rt></ruby>: the swan; Cygnus.
-- <ruby>[天鼠](../words/天鼠.md)<rt>ㄊㄝㄋㄙ⼄</rt></ruby>: a bat — a poetic synonym of <ruby>[蝙蝠](../words/蝙蝠.md)<rt>ㄅㄝㄋㄈㄨㄎ</rt></ruby>, not the flying squirrel <ruby>[飛鼠](../words/飛鼠.md)<rt>ㄈㄝㄧㄙ⼄</rt></ruby>.
-- <ruby>[旅鼠](../words/旅鼠.md)<rt>ㄌ⼄ㄙ⼄</rt></ruby>: a lemming.
 - <ruby>[雉](../words/雉.md)<rt>ㄉㄧㄜ</rt></ruby>: green pheasant.
 - <ruby>[堅鳥](../words/堅鳥.md)<rt>ㄍㄝㄋㄑㄛㄨ</rt></ruby>: booby, the "bonito bird" — a seabird that follows schools of skipjack, named after the fish [堅魚](../words/堅魚.md).
 - <ruby>[禽鳥](../words/禽鳥.md)<rt>ㄎㄧㄇㄑㄛㄨ</rt></ruby>: birds, fowl (collective).
@@ -98,18 +107,27 @@ Classical Sinitic culture organizes domesticated animals around a fixed traditio
 - <ruby>[白頭就](../words/白頭就.md)<rt>ㄅㄚㄎㄊㄛㄨㄑ⺢ㄧ</rt></ruby>: bald eagle.
 - <ruby>[椋鳥](../words/椋鳥.md)<rt>ㄌ⼘ㄫㄑㄛㄨ</rt></ruby>: a starling, a small gregarious songbird (Japanese むくどり).
 - <ruby>[鶴](../words/鶴.md)<rt>ㄏㄚㄎ</rt></ruby>: a crane, the long-legged bird.
+- <ruby>[唳](../words/唳.md)<rt>ㄌ⼶</rt></ruby>: a bird's cry — almost always a crane's (鶴唳); survives mainly in the idiom 風聲鶴唳, "a state of extreme, self-generated paranoia."
+- <ruby>[烏鳥](../words/烏鳥.md)<rt>ㄛㄑㄛㄨ</rt></ruby>: crow; raven.
+- <ruby>[狙鳩](../words/狙鳩.md)<rt>ㄑㄛ·ㄎ⼜</rt></ruby>: osprey; royal-coot.
+- <ruby>[白路](../words/白路.md)<rt>ㄅㄚㄎㄌㄛ</rt></ruby>: egret.
+- <ruby>[紅鶴](../words/紅鶴.md)<rt>ㄏㄛㄫㄏㄚㄎ</rt></ruby>: flamingo.
+- <ruby>[蒼路](../words/蒼路.md)<rt>ㄑ⺢ㄫㄌㄛ</rt></ruby>: gray heron.
+- <ruby>[雛鳥](../words/雛鳥.md)<rt>ㄑㄨㄛㄑㄛㄨ</rt></ruby>: chick.
+- <ruby>[飛鳥](../words/飛鳥.md)<rt>ㄈㄝㄧㄑㄛㄨ</rt></ruby>: Asuka; flying bird.
+- <ruby>[鳩鳥](../words/鳩鳥.md)<rt>ㄎ⼜ㄑㄛㄨ</rt></ruby>: pigeon.
+- <ruby>[鵖鴔](../words/鵖鴔.md)<rt>ㄅㄨㄆㄅㄧㄆ</rt></ruby>: hoopoe.
+- <ruby>[鸛鶴](../words/鸛鶴.md)<rt>ㄍ⺢ㄋㄏㄚㄎ</rt></ruby>: stork.
+- <ruby>[麻雀鳥](../words/麻雀鳥.md)<rt>ㄇㄚㄐㄚㄎㄑㄛㄨ</rt></ruby>: sparrow.
 
 ### Insects, Arachnids & Small Creatures
 
 Folk-classified together here as "small creepy-crawlies," as [昆虫](../words/昆虫.md) itself is: insects, worms, snakes and spiders alike, far wider than the biological class Insecta.
 
-- <ruby>[蜂](../words/蜂.md)<rt>ㄈㄛㄫ</rt></ruby>: bee, wasp, hornet.
 - <ruby>[蜂蜜](../words/蜂蜜.md)<rt>ㄈㄛㄫㄇㄧㄊ</rt></ruby>: honey.
-- <ruby>[蟻](../words/蟻.md)<rt>ㄜㄧ</rt></ruby>: an ant.
 - <ruby>[悉率](../words/悉率.md)<rt>ㄙㄧㄊㄌㄨㄊ</rt></ruby>: a cricket — written with 悉 and 率 standing in for the rare 蟋蟀.
 - <ruby>[青廷](../words/青廷.md)<rt>ㄑㄝㄫㄉㄝㄫ</rt></ruby>: a dragonfly — written with 青 and 廷, the rare 蜻蜓 without its 虫 radicals.
 - <ruby>[皇虫](../words/皇虫.md)<rt>ㄏ⺢ㄫㄐㄨㄫ</rt></ruby>: a locust — written with 皇 standing in for the rare 蝗.
-- <ruby>[蚊](../words/蚊.md)<rt>ㄇㄨㄋ</rt></ruby>: mosquito, gnat.
 - <ruby>[家蝿](../words/家蝿.md)<rt>ㄍㄚㄧㄫ</rt></ruby>: housefly.
 - <ruby>[猩蝿](../words/猩蝿.md)<rt>ㄙㄝㄫㄧㄫ</rt></ruby>: fruit fly, *Drosophila* — a Dan'a'yo shortening of the Japanese 猩々蠅, the "red-ape fly" named for its red eyes.
 - <ruby>[蝉](../words/蝉.md)<rt>ㄙㄝㄋ</rt></ruby>: cicada.
@@ -117,7 +135,6 @@ Folk-classified together here as "small creepy-crawlies," as [昆虫](../words/�
 - <ruby>[蜘蛛](../words/蜘蛛.md)<rt>ㄐㄧㄐㄨ</rt></ruby>: spider — not an insect in zoology, but one of the 昆虫 in Dan'a'yo's broad sense.
 - <ruby>[蝎](../words/蝎.md)<rt>ㄏ⼶ㄊ</rt></ruby>: a scorpion — another arachnid, grouped alongside [蜘蛛](../words/蜘蛛.md).
 - <ruby>[螳螂](../words/螳螂.md)<rt>ㄉㄚㄫㄌㄚㄫ</rt></ruby>: mantis.
-- <ruby>[胡蝶](../words/胡蝶.md)<rt>ㄏㄛㄨㄉㄝㄆ</rt></ruby>: butterfly — the stand-in compound that legitimizes the bound character 蝶.
 - <ruby>[蛍](../words/蛍.md)<rt>ㄏㄧㄫ</rt></ruby> / <ruby>[蛍火虫](../words/蛍火虫.md)<rt>ㄏㄧㄫㄏ⺢ㄐㄨㄫ</rt></ruby>: firefly, glow-worm — bare and explicitly bug-suffixed forms of the same word.
 - <ruby>[螟蛉](../words/螟蛉.md)<rt>ㄇㄝㄫㄌㄝㄫ</rt></ruby>: stem borer larva; adopted son (literary) — the caterpillar of the Odes, whose supposed adoption by the sand wasp made the word the classical term for an adopted son.
 - <ruby>[蠕虫](../words/蠕虫.md)<rt>ㄋㄨㄐㄨㄫ</rt></ruby>: worm.
@@ -126,27 +143,53 @@ Folk-classified together here as "small creepy-crawlies," as [昆虫](../words/�
 - <ruby>[蛭](../words/蛭.md)<rt>ㄐㄧㄊ</rt></ruby>: a leech.
 - <ruby>[丘引](../words/丘引.md)<rt>ㄎ⼜ㄧㄋ</rt></ruby>: earthworm, the everyday word.
 - <ruby>[壁虱](../words/壁虱.md)<rt>ㄅㄝㄎㄙㄛㄊ</rt></ruby>: tick, mite, bedbug.
+- <ruby>[虱](../words/虱.md)<rt>ㄙㄛㄊ</rt></ruby>: louse (lice).
+- <ruby>[蛞蝓](../words/蛞蝓.md)<rt>ㄎ⺢ㄊ⼜ㄇ</rt></ruby>: a slug — the formal/biological term.
+- <ruby>[尺蠖](../words/尺蠖.md)<rt>ㄑㄝㄎ·⺢ㄎ</rt></ruby>: an inchworm, looper.
+- <ruby>[牛虻](../words/牛虻.md)<rt>ㄋ⼜·ㄇㄚㄫ</rt></ruby>: gadfly; horsefly.
+- <ruby>[翅鞘](../words/翅鞘.md)<rt>ㄙㄧㄙㄛ</rt></ruby>: elytron; wing case.
+- <ruby>[蛾](../words/蛾.md)<rt>ㄚ</rt></ruby>: moth.
+- <ruby>[蝸牛](../words/蝸牛.md)<rt>ㄍ⺢·ㄋ⼜</rt></ruby>: snail.
+- <ruby>[跳蚤](../words/跳蚤.md)<rt>ㄊㄛㄨㄐㄚㄨ</rt></ruby>: flea.
 
 ### Reptiles, Amphibians & Aquatic Creatures
 
-- <ruby>[亀](../words/亀.md)<rt>ㄍㄨㄛ</rt></ruby>: turtle.
+- <ruby>[爬虫](../words/爬虫.md)<rt>ㄅㄚㄐㄨㄫ</rt></ruby>: reptile.
+- <ruby>[恐龍](../words/恐龍.md)<rt>ㄎㄛㄫㄌ⼄ㄫ</rt></ruby>: a dinosaur.
+- <ruby>[鰐魚](../words/鰐魚.md)<rt>ㄚㄎ·⼄</rt></ruby>: crocodilian.
+- <ruby>[瞻余](../words/瞻余.md)<rt>ㄐㄝㄇ·⼄</rt></ruby>: toad.
 - <ruby>[草亀](../words/草亀.md)<rt>ㄑㄚㄨㄍㄨㄛ</rt></ruby>: Chinese pond turtle.
 - <ruby>[玳瑁](../words/玳瑁.md)<rt>ㄉㄚㄧㄇㄚㄨ</rt></ruby>: hawksbill sea turtle.
 - <ruby>[鼈](../words/鼈.md)<rt>ㄅㄝㄊ</rt></ruby>: *Pelodiscus sinensis*, a soft-shell turtle species.
 - <ruby>[海亀](../words/海亀.md)<rt>ㄏㄚㄧㄍㄨㄛ</rt></ruby>: sea turtle (general).
 - <ruby>[陸亀](../words/陸亀.md)<rt>ㄌㄨㄎㄍㄨㄛ</rt></ruby>: a tortoise, land turtle.
+- <ruby>[魶](../words/魶.md)<rt>ㄋㄨㄆ</rt></ruby>: a giant salamander.
 - <ruby>[安康魚](../words/安康魚.md)<rt>ㄚㄋㄎㄚㄫ⼄</rt></ruby>: an anglerfish.
 - <ruby>[捕鯨](../words/捕鯨.md)<rt>ㄅㄛㄍ⼶ㄫ</rt></ruby>: whaling.
 - <ruby>[鯨魚](../words/鯨魚.md)<rt>ㄍ⼶ㄫ⼄</rt></ruby>: a whale.
 - <ruby>[曼魚](../words/曼魚.md)<rt>ㄇㄚㄋ·⼄</rt></ruby>: an eel.
 - <ruby>[珊瑚](../words/珊瑚.md)<rt>ㄙㄚㄋㄏㄛㄨ</rt></ruby>: coral — a semantic doublet, both halves bound.
-- <ruby>[青蛙](../words/青蛙.md)<rt>ㄑㄝㄫ⺢</rt></ruby>: frog — literally "green frog," the stand-in compound that legitimizes the bound character 蛙.
-- <ruby>[魶](../words/魶.md)<rt>ㄋㄨㄆ</rt></ruby>: a giant salamander.
 - <ruby>[貝類](../words/貝類.md)<rt>ㄅㄚㄧㄌㄨㄧ</rt></ruby>: shellfish, clams — the stand-in compound that legitimizes the bound character 貝.
 - <ruby>[大蛤](../words/大蛤.md)<rt>ㄉㄚㄧㄍㄚㄆ</rt></ruby>: a clam (the stand-in compound that legitimizes the bound character 蛤).
 - <ruby>[牡厉](../words/牡厉.md)<rt>ㄇㄛㄨㄌㄝ</rt></ruby>: oyster — a phonetic-loan spelling of 牡蛎/牡蠣, standing in for the far rarer 蛎/蠣.
 - <ruby>[鮑](../words/鮑.md)<rt>ㄅㄚㄨ</rt></ruby>: an abalone.
 - <ruby>[蟹](../words/蟹.md)<rt>ㄏ⼘ㄧ</rt></ruby>: a crab.
+- <ruby>[龍蝦](../words/龍蝦.md)<rt>ㄌ⼄ㄫㄏㄚ</rt></ruby>: lobster.
+- <ruby>[章魚](../words/章魚.md)<rt>ㄐㄚㄫ⼄</rt></ruby>: octopus.
+- <ruby>[烏賊](../words/烏賊.md)<rt>ㄛㄐㄨㄎ</rt></ruby>: squid; cuttlefish.
+- <ruby>[鮫魚](../words/鮫魚.md)<rt>ㄍ⼄ㄨ⼄</rt></ruby>: shark.
+- <ruby>[鯖魚](../words/鯖魚.md)<rt>ㄑㄝㄫ⼄</rt></ruby>: mackerel.
+- <ruby>[鰌魚](../words/鰌魚.md)<rt>ㄑㄨ⼄</rt></ruby>: loach; weatherfish.
+- <ruby>[雪魚](../words/雪魚.md)<rt>ㄙ⼔ㄊ⼄</rt></ruby>: whiting; cod.
+- <ruby>[盧魚](../words/盧魚.md)<rt>ㄌㄛ⼄</rt></ruby>: perch; bass.
+- <ruby>[鮎](../words/鮎.md)<rt>ㄋㄝㄇ</rt></ruby>: catfish and sweetfish alike; in Japanese the character names only the sweetfish (あゆ).
+- <ruby>[虹尊](../words/虹尊.md)<rt>ㄏㄛㄫㄐㄛㄋ</rt></ruby>: rainbow trout.
+- <ruby>[尊魚](../words/尊魚.md)<rt>ㄐㄛㄋ·⼄</rt></ruby>: trout — like [堅魚](../words/堅魚.md), a 代用字 form: the phonetic 尊 stands for the rare 鱒.
+- <ruby>[三文魚](../words/三文魚.md)<rt>ㄙㄚㄇㄇㄨㄋ·⼄</rt></ruby>: salmon — a Cantonese-route transcription of the English word plus 魚.
+- <ruby>[周魚](../words/周魚.md)<rt>ㄐㄨㄛ⼄</rt></ruby>: sea bream.
+- <ruby>[鱏](../words/鱏.md)<rt>ㄏㄧㄇ</rt></ruby>: a ray, skate.
+- <ruby>[堅魚](../words/堅魚.md)<rt>ㄍㄝㄋ·⼄</rt></ruby>: skipjack tuna, bonito.
+- <ruby>[錦鯉](../words/錦鯉.md)<rt>ㄎㄛㄇㄌㄧ</rt></ruby>: koi.
 - <ruby>[海狗](../words/海狗.md)<rt>ㄏㄚㄧㄍㄛㄨ</rt></ruby> / <ruby>[腽肭](../words/腽肭.md)<rt>⺢ㄆㄋㄨㄊ</rt></ruby>: fur seal — two independently attested synonyms, the first descriptive ("sea-dog"), the second a dedicated compound.
 - <ruby>[海牛](../words/海牛.md)<rt>ㄏㄚㄧㄋ⼜</rt></ruby>: manatee, sea cow.
 - <ruby>[海豹](../words/海豹.md)<rt>ㄏㄚㄧㄅ⼘ㄨ</rt></ruby>: seal (the animal).
@@ -156,31 +199,26 @@ Folk-classified together here as "small creepy-crawlies," as [昆虫](../words/�
 - <ruby>[水獺](../words/水獺.md)<rt>ㄙㄨ·ㄊ⺢ㄊ</rt></ruby>: an otter — literally "water otter," the stand-in compound for the bound character 獺.
 - <ruby>[海馬](../words/海馬.md)<rt>ㄏㄚㄧㄇㄚ</rt></ruby>: seahorse.
 - <ruby>[海鼠](../words/海鼠.md)<rt>ㄏㄚㄧㄙ⼄</rt></ruby>: sea cucumber.
-- <ruby>[周魚](../words/周魚.md)<rt>ㄐㄨㄛ⼄</rt></ruby>: sea bream.
-- <ruby>[鱏](../words/鱏.md)<rt>ㄏㄧㄇ</rt></ruby>: a ray, skate.
-- <ruby>[堅魚](../words/堅魚.md)<rt>ㄍㄝㄋ·⼄</rt></ruby>: skipjack tuna, bonito.
-- <ruby>[尊魚](../words/尊魚.md)<rt>ㄐㄛㄋ·⼄</rt></ruby>: trout — like [堅魚](../words/堅魚.md), a 代用字 form: the phonetic 尊 stands for the rare 鱒.
-- <ruby>[三文魚](../words/三文魚.md)<rt>ㄙㄚㄇㄇㄨㄋ·⼄</rt></ruby>: salmon — a Cantonese-route transcription of the English word plus 魚.
 - <ruby>[水族](../words/水族.md)<rt>ㄙㄨㄐㄛㄎ</rt></ruby>: aquatic animals (collective).
 - <ruby>[魚鰭](../words/魚鰭.md)<rt>⼄ㄍㄧㄜ</rt></ruby>: fish fin.
 - <ruby>[鱗](../words/鱗.md)<rt>ㄌㄧㄋ</rt></ruby>: fish scale.
 
 ### Large & Notable Wild Mammals
 
-- <ruby>[虎](../words/虎.md)<rt>ㄏㄛ</rt></ruby>: tiger.
-- <ruby>[獅子](../words/獅子.md)<rt>ㄙㄧㄜㄐㄜ</rt></ruby>: lion — also carries a secondary "bodhisattva" sense in this vault's own data (the lion is a recurring Buddhist iconographic symbol, e.g. 獅子吼 "lion's roar" for the Buddha's teaching), and shares an alias, 僧伽羅, with [獅子国](../words/獅子国.md) ("lion country," Sri Lanka).
-- <ruby>[熊](../words/熊.md)<rt>ㄨㄫ</rt></ruby>: bear.
+- <ruby>[熊猫](../words/熊猫.md)<rt>ㄨㄫㄇ⼘ㄨ</rt></ruby>: panda.
 - <ruby>[袋熊](../words/袋熊.md)<rt>ㄉㄚㄧㄨㄫ</rt></ruby>: a wombat — the "bag-bear", named for its pouch; kept distinct from the koala [樹袋熊](../words/樹袋熊.md), with which it is sometimes loosely confused.
 - <ruby>[樹袋熊](../words/樹袋熊.md)<rt>ㄙㄨㄉㄚㄧㄨㄫ</rt></ruby>: a koala — the "tree bag-bear", the arboreal counterpart of [袋熊](../words/袋熊.md) (Japanese コアラ and Korean 코알라 are loanwords from English).
 - <ruby>[北極熊](../words/北極熊.md)<rt>ㄅㄨㄎㄍㄧㄎ·ㄨㄫ</rt></ruby> / <ruby>[白熊](../words/白熊.md)<rt>ㄅㄚㄎ·ㄨㄫ</rt></ruby>: polar bear — two independently attested synonyms ("arctic bear" and "white bear").
-- <ruby>[狼](../words/狼.md)<rt>ㄌㄚㄫ</rt></ruby>: wolf.
-- <ruby>[鹿](../words/鹿.md)<rt>ㄌㄛㄎ</rt></ruby>: deer.
 - <ruby>[羚羊](../words/羚羊.md)<rt>ㄌㄝㄫ⼘ㄫ</rt></ruby>: antelope.
-- <ruby>[猿猩](../words/猿猩.md)<rt>ㄛㄋㄙㄝㄫ</rt></ruby>: monkey, ape — the stand-in compound that legitimizes the bound character 猿.
+- <ruby>[麒麟羚羊](../words/麒麟羚羊.md)<rt>ㄍㄧㄌㄧㄋㄌㄝㄫ⼘ㄫ</rt></ruby>: gerenuk.
+- <ruby>[犀牛](../words/犀牛.md)<rt>ㄙㄝㄧㄋ⼜</rt></ruby>: rhinoceros.
 - <ruby>[倭猩](../words/倭猩.md)<rt>⼔ㄧㄙㄝㄫ</rt></ruby>: bonobo.
 - <ruby>[大猩](../words/大猩.md)<rt>ㄉㄚㄧㄙㄝㄫ</rt></ruby>: gorilla — shortened from 大猩猩, "great ape", the largest living primate.
-- <ruby>[大象](../words/大象.md)<rt>ㄉㄚㄧㄙ⼘ㄫ</rt></ruby>: elephant — the stand-in compound that legitimizes the bound character 象.
+- <ruby>[黒猩](../words/黒猩.md)<rt>ㄏㄨㄎㄙㄝㄫ</rt></ruby>: chimpanzee.
+- <ruby>[猩猩](../words/猩猩.md)<rt>ㄙㄝㄫㄙㄝㄫ</rt></ruby>: orangutan.
+- <ruby>[類人猿](../words/類人猿.md)<rt>ㄌㄨㄧㄋㄧㄋ·ㄛㄋ</rt></ruby>: simian.
 - <ruby>[猿人](../words/猿人.md)<rt>ㄛㄋㄋㄧㄋ</rt></ruby>: an apeman, an early hominid (as in 北京猿人, Peking Man) — attested in Mandarin and Japanese; Korean has no independent use of the compound.
+- <ruby>[狐猿](../words/狐猿.md)<rt>ㄏㄛㄛㄋ</rt></ruby>: lemur.
 - <ruby>[河馬](../words/河馬.md)<rt>ㄏㄚ·ㄇㄚ</rt></ruby>: hippopotamus.
 - <ruby>[狐狸](../words/狐狸.md)<rt>ㄏㄛㄌㄜ</rt></ruby>: fox — the stand-in compound that legitimizes the bound character 狐.
 - <ruby>[北極狐](../words/北極狐.md)<rt>ㄅㄨㄎㄍㄧㄎㄏㄛ</rt></ruby> / <ruby>[白狐](../words/白狐.md)<rt>ㄅㄚㄎㄏㄛ</rt></ruby>: arctic fox — two independently attested synonyms, matching the same doubling pattern as the polar bear pair above.
@@ -190,6 +228,11 @@ Folk-classified together here as "small creepy-crawlies," as [昆虫](../words/�
 - <ruby>[野猪](../words/野猪.md)<rt>⼘ㄐㄛ</rt></ruby>: wild boar.
 - <ruby>[貒](../words/貒.md)<rt>ㄊ⺢ㄋ</rt></ruby>: badger.
 - <ruby>[樹懶](../words/樹懶.md)<rt>ㄙㄨㄌㄚㄋ</rt></ruby>: a sloth, lit. "tree-lazy".
+- <ruby>[黒貂](../words/黒貂.md)<rt>ㄏㄨㄎㄑㄛ</rt></ruby>: sable.
+- <ruby>[穿山甲](../words/穿山甲.md)<rt>ㄑㄝㄋㄙㄚㄋㄍㄚㄆ</rt></ruby>: pangolin.
+- <ruby>[羊駝](../words/羊駝.md)<rt>⼘ㄫㄉㄚ</rt></ruby>: alpaca.
+- <ruby>[袋鼠](../words/袋鼠.md)<rt>ㄉㄚㄧㄙ⼄</rt></ruby>: kangaroo.
+- <ruby>[蝙蝠](../words/蝙蝠.md)<rt>ㄅㄝㄋㄈㄨㄎ</rt></ruby>: bat, the standard word; <ruby>[天鼠](../words/天鼠.md)<rt>ㄊㄝㄋㄙ⼄</rt></ruby> is a synonym, and the flying squirrel <ruby>[飛鼠](../words/飛鼠.md)<rt>ㄈㄝㄧㄙ⼄</rt></ruby> is a different animal.
 
 ### Rodents
 
@@ -200,9 +243,12 @@ Folk-classified together here as "small creepy-crawlies," as [昆虫](../words/�
 - <ruby>[田鼠](../words/田鼠.md)<rt>ㄉㄝㄋㄙ⼄</rt></ruby>: vole, field mouse.
 - <ruby>[天竺鼠](../words/天竺鼠.md)<rt>ㄊㄝㄋㄐㄨㄎㄙ⼄</rt></ruby>: guinea pig, cavy.
 - <ruby>[倉鼠](../words/倉鼠.md)<rt>ㄑ⺢ㄫㄙ⼄</rt></ruby>: hamster.
-- <ruby>[栗鼠](../words/栗鼠.md)<rt>ㄌㄧㄊㄙ⼄</rt></ruby>: a squirrel — lit. "chestnut-rat," the rodent that gathers nuts; the chipmunk is the separate 花栗鼠 (not a word here).
+- <ruby>[栗鼠](../words/栗鼠.md)<rt>ㄌㄧㄊㄙ⼄</rt></ruby>: a squirrel — lit. "chestnut-rat," the rodent that gathers nuts; the chipmunk is the separate [花栗鼠](../words/花栗鼠.md).
+- <ruby>[花栗鼠](../words/花栗鼠.md)<rt>ㄏ⺢ㄌㄧㄊㄙ⼄</rt></ruby>: chipmunk.
 - <ruby>[飛鼠](../words/飛鼠.md)<rt>ㄈㄝㄧㄙ⼄</rt></ruby>: a flying squirrel — the gliding squirrel; in some Chinese dialects the same word means a bat, which Dan'a'yo writes 蝙蝠 or 天鼠.
 - <ruby>[尖鼠](../words/尖鼠.md)<rt>ㄐㄝㄇㄙ⼄</rt></ruby>: shrew — not actually a rodent despite the name and mouse-like appearance, grouped here with the other 鼠-named animals by naming convention.
+- <ruby>[鼠類](../words/鼠類.md)<rt>ㄙ⼄ㄌㄨㄧ</rt></ruby>: Muroidea (rodents).
+- <ruby>[旅鼠](../words/旅鼠.md)<rt>ㄌ⼄ㄙ⼄</rt></ruby>: a lemming.
 
 ### Livestock, Working Animals & Animal Products
 
@@ -212,12 +258,11 @@ Folk-classified together here as "small creepy-crawlies," as [昆虫](../words/�
 - <ruby>[乾芻](../words/乾芻.md)<rt>ㄍ⼶ㄋㄑㄨ</rt></ruby>: hay, dried fodder — cut and cured grass for winter livestock feed, a strategic concern in pre-modern military logistics as much as farming.
 - <ruby>[毛](../words/毛.md)<rt>ㄇㄚㄨ</rt></ruby> / <ruby>[毛皮](../words/毛皮.md)<rt>ㄇㄚㄨㄅㄧ</rt></ruby>: fur, pelt.
 - <ruby>[羊毛](../words/羊毛.md)<rt>⼘ㄫㄇㄚㄨ</rt></ruby>: wool, fleece.
-- <ruby>[羽翼](../words/羽翼.md)<rt>ㄨㄧㄎ</rt></ruby>: wing.
 - <ruby>[脂肪](../words/脂肪.md)<rt>ㄐㄧㄜㄈㄚㄫ</rt></ruby>: fat, animal fat.
-- <ruby>[卵子](../words/卵子.md)<rt>ㄌㄚㄋㄐㄜ</rt></ruby>: egg, of any animal.
 - <ruby>[鶏卵](../words/鶏卵.md)<rt>ㄍㄝㄧㄌㄚㄋ</rt></ruby>: chicken eggs.
 - <ruby>[羊頭](../words/羊頭.md)<rt>⼘ㄫㄊㄛㄨ</rt></ruby>: a goat's head.
 - <ruby>[俊馬](../words/俊馬.md)<rt>ㄐㄨㄋㄇㄚ</rt></ruby>: a fine horse, spirited steed.
+- <ruby>[駱駝](../words/駱駝.md)<rt>ㄌㄚㄎㄉㄚ</rt></ruby>: camel.
 - <ruby>[馬蹄](../words/馬蹄.md)<rt>ㄇㄚㄉㄝㄧ</rt></ruby>: horse hoof.
 - <ruby>[馬脚](../words/馬脚.md)<rt>ㄇㄚㄍ⼘ㄎ</rt></ruby>: horse leg, cloven hoof — also used idiomatically for a telltale flaw that gives someone away (露出馬脚, "to reveal one's true colors").
 - <ruby>[乗馬](../words/乗馬.md)<rt>ㄙㄨㄫㄇㄚ</rt></ruby> / <ruby>[騎馬](../words/騎馬.md)<rt>ㄍㄨㄧㄇㄚ</rt></ruby>: to ride a horse, horseback riding — two independently attested synonyms.
@@ -231,62 +276,71 @@ Folk-classified together here as "small creepy-crawlies," as [昆虫](../words/�
 
 ### Animal Behavior
 
+- <ruby>[啄](../words/啄.md)<rt>ㄊㄛㄎ</rt></ruby>: to peck at (啄木鳥, "woodpecker," literally "wood-pecking bird").
 - <ruby>[交尾](../words/交尾.md)<rt>ㄍ⼄ㄨㄇㄨㄧ</rt></ruby>: to mate, copulate (of animals).
 - <ruby>[犬吠](../words/犬吠.md)<rt>ㄎ⼔ㄋㄈㄝ</rt></ruby> / <ruby>[狗吠](../words/狗吠.md)<rt>ㄍㄛㄨㄈㄝ</rt></ruby>: to bark — two independently attested synonyms.
 - <ruby>[狗肉](../words/狗肉.md)<rt>ㄍㄛㄨㄋㄨㄎ</rt></ruby>: dog meat (used as an insult in some contexts).
 - <ruby>[狩獵](../words/狩獵.md)<rt>ㄙ⼜ㄌㄛㄆ</rt></ruby>: to hunt, hunting — a near-synonym of [獵](../words/獵.md) below.
+- <ruby>[獵](../words/獵.md)<rt>ㄌㄛㄆ</rt></ruby>: to hunt.
 - <ruby>[禁獵](../words/禁獵.md)<rt>ㄍㄧㄇㄌㄛㄆ</rt></ruby>: a hunting ban.
 - <ruby>[吼](../words/吼.md)<rt>ㄏㄛㄨ</rt></ruby>: to roar, howl.
 - <ruby>[蟄](../words/蟄.md)<rt>ㄑㄧㄆ</rt></ruby>: to hibernate.
 - <ruby>[群集](../words/群集.md)<rt>ㄍㄨㄋㄐㄧㄆ</rt></ruby>: to swarm, to flock together — animals gathering in a mass, as insects swarm or birds flock.
 - <ruby>[追跡](../words/追跡.md)<rt>ㄊㄨㄧㄐㄝㄎ</rt></ruby>: to track, to stalk — to follow an animal by its traces, the hunter's sense of "stalk."
-- <ruby>[受粉](../words/受粉.md)<rt>ㄙ⼜ㄈㄨㄋ</rt></ruby>: pollination, to pollinate — pollen reaching a flower's stigma.
-
-## Advanced / Specialized (C1+)
-
-### Mythical & Legendary Creatures — a real CJKV cultural inventory, not Western fantasy
-
-- <ruby>[龍](../words/龍.md)<rt>ㄌ⼄ㄫ</rt></ruby>: dragon — the auspicious East Asian dragon, associated with rivers, rain, and imperial authority; a wholly different cultural figure from the Western fire-breathing monster despite the shared English gloss. Appears throughout classical idiom, e.g. 画龍点睛 ("dot the dragon's eye," the finishing touch that brings a work to life) and 臥虎蔵龍 ("crouching tiger, hidden dragon," concealed mastery).
-- <ruby>[恐龍](../words/恐龍.md)<rt>ㄎㄛㄫㄌ⼄ㄫ</rt></ruby>: a dinosaur.
-- <ruby>[龍王](../words/龍王.md)<rt>ㄌ⼄ㄫ⺢ㄫ</rt></ruby>: the Dragon King, ruler of the seas and rain in classical mythology.
-- <ruby>[火鼠](../words/火鼠.md)<rt>ㄏ⺢ㄙ⼄</rt></ruby>: the fire rat, a mythical creature with incombustible fur, famous from *The Tale of the Bamboo Cutter*.
-- <ruby>[鯤魚](../words/鯤魚.md)<rt>ㄍㄛㄋ·⼄</rt></ruby>: kūn, a mythical giant fish from the opening of the *Zhuangzi*, said to transform into the equally vast peng bird.
-- <ruby>[烏龍](../words/烏龍.md)<rt>ㄛㄌ⼄ㄫ</rt></ruby>: a black dragon — not to be confused with the identically-spelled tea name (烏龍茶, "oolong," an unrelated loanword-based compound).
-- <ruby>[玄武](../words/玄武.md)<rt>ㄏ⼔ㄋㄇㄨ</rt></ruby>: the Black Tortoise, one of the Four Symbols of Chinese constellations — a tortoise entwined with a snake, guardian of the north.
-- <ruby>[鵉鳳](../words/鵉鳳.md)<rt>ㄌㄚㄋㄆㄨㄫ</rt></ruby>: the luan-phoenix, a paired mythical bird (luan and feng together).
-- <ruby>[焦明](../words/焦明.md)<rt>ㄐㄛㄨㄇ⼶ㄫ</rt></ruby>: jiaoming, a legendary phoenix-like bird of the south.
-- <ruby>[九尾狐](../words/九尾狐.md)<rt>ㄎ⼜·ㄇㄨㄧㄏㄛ</rt></ruby>: the nine-tailed fox — a shapeshifting spirit-fox found across Chinese, Japanese (kyūbi no kitsune), and Korean (kumiho) folklore, with a notably darker reputation in the Korean tradition than the Chinese or Japanese ones.
-- <ruby>[孫悟空](../words/孫悟空.md)<rt>ㄙㄛㄋ·ㄛ·ㄎㄛㄫ</rt></ruby>: the Monkey King, the trickster protagonist of *Journey to the West*.
-- <ruby>[猪八戒](../words/猪八戒.md)<rt>ㄐㄛㄅㄚㄊㄍ⼶</rt></ruby>: Zhu Bajie, "Pigsy," disciple in Journey to the West.
-- <ruby>[金角](../words/金角.md)<rt>ㄍㄧㄇㄍㄛㄎ</rt></ruby>: Jinjiao, "Golden Horn," the elder of the two demon kings Golden Horn and Silver Horn in *Journey to the West*.
-- <ruby>[沙悟浄](../words/沙悟浄.md)<rt>ㄙㄚㄛㄐㄝㄫ</rt></ruby>: Sha Wujing, the sand-monk river demon of Journey to the West.
-- <ruby>[三猿](../words/三猿.md)<rt>ㄙㄚㄇ·ㄛㄋ</rt></ruby>: the "three wise monkeys" (see-no-evil, hear-no-evil, speak-no-evil) — a proverbial image, not literally a species.
-- <ruby>[妖精](../words/妖精.md)<rt>⼘ㄨㄐㄝㄫ</rt></ruby>: witch, fairy, nature-spirit — closer to a shapeshifting East Asian folklore spirit ([妖怪](../words/妖怪.md)-adjacent) than the Tolkien-derived "elf" the English gloss suggests.
-- <ruby>[妖怪](../words/妖怪.md)<rt>⼘ㄨㄍ⺢ㄧ</rt></ruby>: a yōkai — the broad Japanese folklore category of supernatural creatures, spirits, and monsters that 妖精 above sits within.
-- <ruby>[幽鬼](../words/幽鬼.md)<rt>⼜ㄛㄍㄨㄧ</rt></ruby>: a poltergeist, ghost.
-- <ruby>[天狗](../words/天狗.md)<rt>ㄊㄝㄋㄍㄛㄨ</rt></ruby>: a tengu.
-- <ruby>[魔女](../words/魔女.md)<rt>ㄇㄚ·ㄋㄜ</rt></ruby>: witch, sorceress — a near-synonym of 妖精 above, without the "fairy" sense.
-- <ruby>[怪物](../words/怪物.md)<rt>ㄍ⺢ㄧㄇㄨㄊ</rt></ruby>: monster — an uncanny, mysterious figure; contrast 妖物 below.
-- <ruby>[妖物](../words/妖物.md)<rt>⼘ㄨㄇㄨㄊ</rt></ruby>: monster — specifically a bewitching, shapeshifting figure (see Semantic Range Notes).
-- <ruby>[魔鬼](../words/魔鬼.md)<rt>ㄇㄚㄍㄨㄧ</rt></ruby>: monster, demon.
-- <ruby>[怪獣](../words/怪獣.md)<rt>ㄍ⺢ㄧㄙ⼜</rt></ruby>: a titan or giant monster, in the modern *kaiju*-film sense.
-- <ruby>[罔両](../words/罔両.md)<rt>ㄇㄚㄫㄌ⼘ㄫ</rt></ruby>: demons and monsters, especially those haunting seas or rivers.
-- <ruby>[魑魅](../words/魑魅.md)<rt>ㄑㄧ·ㄇㄧㄜ</rt></ruby>: evil mountain and forest spirits, dryad-like demons — the mountain/forest counterpart to 罔両's water-haunting spirits.
-- <ruby>[吸血鬼](../words/吸血鬼.md)<rt>ㄏㄧㄆㄏ⼔ㄊㄍㄨㄧ</rt></ruby>: vampire — literally "blood-sucking demon," a real, already-attested Sino-Xenic calque used across Chinese, Japanese, and Korean for the *translated* Western figure, not a Dan'a'yo coinage from scratch (see Semantic Range Notes below on how this differs from the "no fantasy coinages" rule).
-- <ruby>[僵死](../words/僵死.md)<rt>ㄍ⼘ㄫㄙㄧㄜ</rt></ruby>: jiangshi, the reanimated "hopping corpse" of Chinese folklore — a genuinely East Asian creature, not the Western zombie, despite the English gloss's shorthand.
-- <ruby>[一角獣](../words/一角獣.md)<rt>ㄧㄊㄍㄛㄎㄙ⼜</rt></ruby>: unicorn — literally "one-horn beast," another transparent calque of a Western figure already in real cross-linguistic use (Japanese いっかくじゅう, Mandarin/Cantonese 獨角獸/独角兽), the same category as 吸血鬼 below rather than a Dan'a'yo-invented fantasy word. Vietnamese notably reuses its own native *kỳ lân* (qilin/kirin) for this concept instead of calquing — a real terminological conflation, not an error.
-
-**Note on the fantasy genre**: Dan'a'yo has no coined words for troll, orc, gnome, or werewolf — these belong to a Western/Northern European mythological inventory with no organic CJKV counterpart, and a learner wanting them would reach for a transliteration rather than a native Dan'a'yo coinage. "Vampire," "zombie," and "unicorn" are the exception, not the rule: [吸血鬼](../words/吸血鬼.md), [僵死](../words/僵死.md), and [一角獣](../words/一角獣.md) all already exist, but none is really a counterexample — 吸血鬼 and 一角獣 are transparent calques already used across the sphere for the *foreign* figure (much like [怪獣](../words/怪獣.md) "kaiju" below), and 僵死/jiangshi is not the Western zombie at all but a distinct, older Chinese folk creature that only gets glossed "zombie" for convenience.
 
 ### Habitats & Group Behavior
 
 - <ruby>[巣窟](../words/巣窟.md)<rt>ㄐㄚㄨㄎㄛㄊ</rt></ruby>: den, lair, hideout.
 - <ruby>[巣穴](../words/巣穴.md)<rt>ㄐㄚㄨㄏ⼔ㄊ</rt></ruby>: burrow, hole, tunnel.
 - <ruby>[蜂巣](../words/蜂巣.md)<rt>ㄈㄛㄫㄐㄚㄨ</rt></ruby>: beehive.
-- <ruby>[鳥巣](../words/鳥巣.md)<rt>ㄑㄛㄨㄐㄚㄨ</rt></ruby>: nest, a bird's above all.
 - <ruby>[棲息](../words/棲息.md)<rt>ㄙㄝㄧㄙㄧㄎ</rt></ruby>: to inhabit, dwell, roost (of animals) — to live in a habitat, beside the nests and dens above.
 - <ruby>[獣群](../words/獣群.md)<rt>ㄙ⼜ㄍㄨㄋ</rt></ruby>: herd, a group of animals.
-- <ruby>[獵](../words/獵.md)<rt>ㄌㄛㄆ</rt></ruby>: to hunt.
+
+## Advanced / Specialized (C1+)
+
+### Mythical & Legendary Creatures — a real CJKV cultural inventory, not Western fantasy
+
+- <ruby>[龍](../words/龍.md)<rt>ㄌ⼄ㄫ</rt></ruby>: dragon — the auspicious East Asian dragon, associated with rivers, rain, and imperial authority; a wholly different cultural figure from the Western fire-breathing monster despite the shared English gloss. Appears throughout classical idiom, e.g. 画龍点睛 ("dot the dragon's eye," the finishing touch that brings a work to life) and 臥虎蔵龍 ("crouching tiger, hidden dragon," concealed mastery).
+- <ruby>[龍王](../words/龍王.md)<rt>ㄌ⼄ㄫ⺢ㄫ</rt></ruby>: the Dragon King, ruler of the seas and rain in classical mythology.
+- <ruby>[火鼠](../words/火鼠.md)<rt>ㄏ⺢ㄙ⼄</rt></ruby>: the fire rat, a mythical creature with incombustible fur, famous from *The Tale of the Bamboo Cutter*.
+- <ruby>[鯤魚](../words/鯤魚.md)<rt>ㄍㄛㄋ·⼄</rt></ruby>: kūn, a mythical giant fish from the opening of the *Zhuangzi*, said to transform into the equally vast peng bird.
+- <ruby>[烏龍](../words/烏龍.md)<rt>ㄛㄌ⼄ㄫ</rt></ruby>: a black dragon — not to be confused with the identically-spelled tea name (烏龍茶, "oolong," an unrelated loanword-based compound).
+- <ruby>[玄武](../words/玄武.md)<rt>ㄏ⼔ㄋㄇㄨ</rt></ruby>: the Black Tortoise, one of the Four Symbols of Chinese constellations — a tortoise entwined with a snake, guardian of the north.
+- <ruby>[鳳凰](../words/鳳凰.md)<rt>ㄆㄨㄫㄏ⺢ㄫ</rt></ruby>: phoenix.
+- <ruby>[麒麟](../words/麒麟.md)<rt>ㄍㄧㄌㄧㄋ</rt></ruby>: qilin.
+- <ruby>[鵉鳳](../words/鵉鳳.md)<rt>ㄌㄚㄋㄆㄨㄫ</rt></ruby>: the luan-phoenix, a paired mythical bird (luan and feng together).
+- <ruby>[焦明](../words/焦明.md)<rt>ㄐㄛㄨㄇ⼶ㄫ</rt></ruby>: jiaoming, a legendary phoenix-like bird of the south.
+- <ruby>[九尾狐](../words/九尾狐.md)<rt>ㄎ⼜·ㄇㄨㄧㄏㄛ</rt></ruby>: the nine-tailed fox — a shapeshifting spirit-fox found across Chinese, Japanese (kyūbi no kitsune), and Korean (kumiho) folklore, with a notably darker reputation in the Korean tradition than the Chinese or Japanese ones.
+- <ruby>[天狗](../words/天狗.md)<rt>ㄊㄝㄋㄍㄛㄨ</rt></ruby>: a tengu.
+- <ruby>[孫悟空](../words/孫悟空.md)<rt>ㄙㄛㄋ·ㄛ·ㄎㄛㄫ</rt></ruby>: the Monkey King, the trickster protagonist of *Journey to the West*.
+- <ruby>[猪八戒](../words/猪八戒.md)<rt>ㄐㄛㄅㄚㄊㄍ⼶</rt></ruby>: Zhu Bajie, "Pigsy," disciple in Journey to the West.
+- <ruby>[金角](../words/金角.md)<rt>ㄍㄧㄇㄍㄛㄎ</rt></ruby>: Jinjiao, "Golden Horn," the elder of the two demon kings Golden Horn and Silver Horn in *Journey to the West*.
+- <ruby>[沙悟浄](../words/沙悟浄.md)<rt>ㄙㄚㄛㄐㄝㄫ</rt></ruby>: Sha Wujing, the sand-monk river demon of Journey to the West.
+- <ruby>[三猿](../words/三猿.md)<rt>ㄙㄚㄇ·ㄛㄋ</rt></ruby>: the "three wise monkeys" (see-no-evil, hear-no-evil, speak-no-evil) — a proverbial image, not literally a species.
+
+### Spirits and Monsters
+
+The words here are built on four ideas: 妖, the uncanny and shapeshifting; 魔, the evil; 鬼, the spirits of the dead; and 怪, the strange.
+
+- <ruby>[妖怪](../words/妖怪.md)<rt>⼘ㄨㄍ⺢ㄧ</rt></ruby>: the broad word for an uncanny creature of folklore, often a shapeshifter (the Japanese yōkai).
+- <ruby>[妖精](../words/妖精.md)<rt>⼘ㄨㄐㄝㄫ</rt></ruby>: a 妖 in alluring form; a fairy.
+- <ruby>[妖物](../words/妖物.md)<rt>⼘ㄨㄇㄨㄊ</rt></ruby>: a bookish synonym of [妖怪](../words/妖怪.md).
+- <ruby>[怪物](../words/怪物.md)<rt>ㄍ⺢ㄧㄇㄨㄊ</rt></ruby>: a strange, frightening creature of any origin.
+- <ruby>[怪獣](../words/怪獣.md)<rt>ㄍ⺢ㄧㄙ⼜</rt></ruby>: a giant monster beast, as in Japanese monster films.
+- <ruby>[魔鬼](../words/魔鬼.md)<rt>ㄇㄚㄍㄨㄧ</rt></ruby>: a demon or devil, defined by being evil.
+- <ruby>[魔女](../words/魔女.md)<rt>ㄇㄚ·ㄋㄜ</rt></ruby>: a witch, a human who uses magic.
+- <ruby>[幽鬼](../words/幽鬼.md)<rt>⼜ㄛㄍㄨㄧ</rt></ruby>: the everyday ghost of a dead person.
+- <ruby>[鬼神](../words/鬼神.md)<rt>ㄍㄨㄧㄙㄧㄋ</rt></ruby>: ghosts and spirits, collectively.
+- <ruby>[魑魅](../words/魑魅.md)<rt>ㄑㄧ·ㄇㄧㄜ</rt></ruby>: evil mountain and forest spirits, dryad-like demons — the mountain/forest counterpart to 罔両's water-haunting spirits.
+- <ruby>[罔両](../words/罔両.md)<rt>ㄇㄚㄫㄌ⼘ㄫ</rt></ruby>: demons and monsters, especially those haunting seas or rivers.
+- <ruby>[僵死](../words/僵死.md)<rt>ㄍ⼘ㄫㄙㄧㄜ</rt></ruby>: jiangshi, the reanimated "hopping corpse" of Chinese folklore — a genuinely East Asian creature, not the Western zombie, despite the English gloss's shorthand.
+
+### Figures from Elsewhere
+
+- <ruby>[吸血鬼](../words/吸血鬼.md)<rt>ㄏㄧㄆㄏ⼔ㄊㄍㄨㄧ</rt></ruby>: vampire — literally "blood-sucking demon," a real, already-attested Sino-Xenic calque used across Chinese, Japanese, and Korean for the *translated* Western figure, not a Dan'a'yo coinage from scratch (see Semantic Range Notes below on how this differs from the "no fantasy coinages" rule).
+- <ruby>[一角獣](../words/一角獣.md)<rt>ㄧㄊㄍㄛㄎㄙ⼜</rt></ruby>: unicorn — literally "one-horn beast," another transparent calque of a Western figure already in real cross-linguistic use (Japanese いっかくじゅう, Mandarin/Cantonese 獨角獸/独角兽), the same category as 吸血鬼 below rather than a Dan'a'yo-invented fantasy word. Vietnamese notably reuses its own native *kỳ lân* (qilin/kirin) for this concept instead of calquing — a real terminological conflation, not an error.
+
+**Note on the fantasy genre**: Dan'a'yo has no coined words for troll, orc, gnome or werewolf, which have no CJKV counterpart; a learner would transliterate them. [吸血鬼](../words/吸血鬼.md) and [一角獣](../words/一角獣.md) are calques already used across the sphere for foreign figures, and do not shape the native words. [僵死](../words/僵死.md), the jiangshi, is an older Chinese creature and not the Western zombie.
 
 ### Taxonomy (分類学) — the eight-rank hierarchy
 
@@ -313,63 +367,13 @@ For the three members of the highest rank, [域階](../words/域階.md) ("Domain
 - <ruby>[古菌](../words/古菌.md)<rt>ㄍㄛㄍ⼜ㄋ</rt></ruby>: archaea (Domain Archaea) — literally "ancient germ."
 - <ruby>[真核](../words/真核.md)<rt>ㄐㄧㄋㄏㄚㄎ</rt></ruby>: eukarya, eukaryotic (Domain Eukarya) — literally "true-nucleus," a bound root rather than a free word in any source language (see Semantic Range Notes).
 
-### Additional Vocabulary
-
-- <ruby>[烏賊](../words/烏賊.md)<rt>ㄛㄐㄨㄎ</rt></ruby>: squid; cuttlefish.
-- <ruby>[烏鳥](../words/烏鳥.md)<rt>ㄛㄑㄛㄨ</rt></ruby>: crow; raven.
-- <ruby>[熊猫](../words/熊猫.md)<rt>ㄨㄫㄇ⼘ㄨ</rt></ruby>: panda.
-- <ruby>[爬虫](../words/爬虫.md)<rt>ㄅㄚㄐㄨㄫ</rt></ruby>: reptile.
-- <ruby>[牛虻](../words/牛虻.md)<rt>ㄋ⼜·ㄇㄚㄫ</rt></ruby>: gadfly; horsefly.
-- <ruby>[犀牛](../words/犀牛.md)<rt>ㄙㄝㄧㄋ⼜</rt></ruby>: rhinoceros.
-- <ruby>[狐猿](../words/狐猿.md)<rt>ㄏㄛㄛㄋ</rt></ruby>: lemur.
-- <ruby>[狙鳩](../words/狙鳩.md)<rt>ㄑㄛ·ㄎ⼜</rt></ruby>: osprey; royal-coot.
-- <ruby>[猩猩](../words/猩猩.md)<rt>ㄙㄝㄫㄙㄝㄫ</rt></ruby>: orangutan.
-- <ruby>[白路](../words/白路.md)<rt>ㄅㄚㄎㄌㄛ</rt></ruby>: egret.
-- <ruby>[盧魚](../words/盧魚.md)<rt>ㄌㄛ⼄</rt></ruby>: perch; bass.
-- <ruby>[瞻余](../words/瞻余.md)<rt>ㄐㄝㄇ·⼄</rt></ruby>: toad.
-- <ruby>[穿山甲](../words/穿山甲.md)<rt>ㄑㄝㄋㄙㄚㄋㄍㄚㄆ</rt></ruby>: pangolin.
-- <ruby>[章魚](../words/章魚.md)<rt>ㄐㄚㄫ⼄</rt></ruby>: octopus.
-- <ruby>[紅鶴](../words/紅鶴.md)<rt>ㄏㄛㄫㄏㄚㄎ</rt></ruby>: flamingo.
-- <ruby>[羊駝](../words/羊駝.md)<rt>⼘ㄫㄉㄚ</rt></ruby>: alpaca.
-- <ruby>[翅鞘](../words/翅鞘.md)<rt>ㄙㄧㄙㄛ</rt></ruby>: elytron; wing case.
-- <ruby>[花栗鼠](../words/花栗鼠.md)<rt>ㄏ⺢ㄌㄧㄊㄙ⼄</rt></ruby>: chipmunk.
-- <ruby>[蒼路](../words/蒼路.md)<rt>ㄑ⺢ㄫㄌㄛ</rt></ruby>: gray heron.
-- <ruby>[虱](../words/虱.md)<rt>ㄙㄛㄊ</rt></ruby>: louse (lice).
-- <ruby>[虹尊](../words/虹尊.md)<rt>ㄏㄛㄫㄐㄛㄋ</rt></ruby>: rainbow trout.
-- <ruby>[蛾](../words/蛾.md)<rt>ㄚ</rt></ruby>: moth.
-- <ruby>[蝙蝠](../words/蝙蝠.md)<rt>ㄅㄝㄋㄈㄨㄎ</rt></ruby>: bat, the standard word; <ruby>[天鼠](../words/天鼠.md)<rt>ㄊㄝㄋㄙ⼄</rt></ruby> is a synonym, and the flying squirrel <ruby>[飛鼠](../words/飛鼠.md)<rt>ㄈㄝㄧㄙ⼄</rt></ruby> is a different animal.
-- <ruby>[蝸牛](../words/蝸牛.md)<rt>ㄍ⺢·ㄋ⼜</rt></ruby>: snail.
-- <ruby>[袋鼠](../words/袋鼠.md)<rt>ㄉㄚㄧㄙ⼄</rt></ruby>: kangaroo.
-- <ruby>[跳蚤](../words/跳蚤.md)<rt>ㄊㄛㄨㄐㄚㄨ</rt></ruby>: flea.
-- <ruby>[錦鯉](../words/錦鯉.md)<rt>ㄎㄛㄇㄌㄧ</rt></ruby>: koi.
-- <ruby>[雛鳥](../words/雛鳥.md)<rt>ㄑㄨㄛㄑㄛㄨ</rt></ruby>: chick.
-- <ruby>[雪魚](../words/雪魚.md)<rt>ㄙ⼔ㄊ⼄</rt></ruby>: whiting; cod.
-- <ruby>[類人猿](../words/類人猿.md)<rt>ㄌㄨㄧㄋㄧㄋ·ㄛㄋ</rt></ruby>: simian.
-- <ruby>[飛鳥](../words/飛鳥.md)<rt>ㄈㄝㄧㄑㄛㄨ</rt></ruby>: Asuka; flying bird.
-- <ruby>[駱駝](../words/駱駝.md)<rt>ㄌㄚㄎㄉㄚ</rt></ruby>: camel.
-- <ruby>[鮫魚](../words/鮫魚.md)<rt>ㄍ⼄ㄨ⼄</rt></ruby>: shark.
-- <ruby>[鯖魚](../words/鯖魚.md)<rt>ㄑㄝㄫ⼄</rt></ruby>: mackerel.
-- <ruby>[鰌魚](../words/鰌魚.md)<rt>ㄑㄨ⼄</rt></ruby>: loach; weatherfish.
-- <ruby>[鰐魚](../words/鰐魚.md)<rt>ㄚㄎ·⼄</rt></ruby>: crocodilian.
-- <ruby>[鳩鳥](../words/鳩鳥.md)<rt>ㄎ⼜ㄑㄛㄨ</rt></ruby>: pigeon.
-- <ruby>[鳳凰](../words/鳳凰.md)<rt>ㄆㄨㄫㄏ⺢ㄫ</rt></ruby>: phoenix.
-- <ruby>[鵖鴔](../words/鵖鴔.md)<rt>ㄅㄨㄆㄅㄧㄆ</rt></ruby>: hoopoe.
-- <ruby>[鸛鶴](../words/鸛鶴.md)<rt>ㄍ⺢ㄋㄏㄚㄎ</rt></ruby>: stork.
-- <ruby>[麒麟](../words/麒麟.md)<rt>ㄍㄧㄌㄧㄋ</rt></ruby>: qilin.
-- <ruby>[麒麟羚羊](../words/麒麟羚羊.md)<rt>ㄍㄧㄌㄧㄋㄌㄝㄫ⼘ㄫ</rt></ruby>: gerenuk.
-- <ruby>[麻雀鳥](../words/麻雀鳥.md)<rt>ㄇㄚㄐㄚㄎㄑㄛㄨ</rt></ruby>: sparrow.
-- <ruby>[黒猩](../words/黒猩.md)<rt>ㄏㄨㄎㄙㄝㄫ</rt></ruby>: chimpanzee.
-- <ruby>[黒貂](../words/黒貂.md)<rt>ㄏㄨㄎㄑㄛ</rt></ruby>: sable.
-- <ruby>[鼠類](../words/鼠類.md)<rt>ㄙ⼄ㄌㄨㄧ</rt></ruby>: Muroidea (rodents).
-- <ruby>[龍蝦](../words/龍蝦.md)<rt>ㄌ⼄ㄫㄏㄚ</rt></ruby>: lobster.
-
 ## Semantic Range Notes
 
 **動物 vs. 生物** split by animacy breadth rather than by kingdom: 動物 ("moving thing") is the ordinary word for "animal" and implicitly excludes plants, while 生物 ("living thing") is the broader biological term covering all life, plants included. A learner reaching for "organism" in the scientific sense wants 生物, not 動物.
 
 **家畜 vs. 畜生 carry the same two characters in opposite order and a real moral gulf between them.** 家畜 ("house-livestock") is the neutral, descriptive term for a domesticated working or food animal. 畜生, despite glossing similarly in English ("domestic animal, livestock"), functions in practice as a genuine insult — "brute," "beast" — directed at a person, inherited from Buddhist cosmology's six realms of rebirth, where being reborn as an animal (畜生道) is a lower, more degraded existence than human rebirth. A learner should not treat these as interchangeable near-synonyms; 畜生 is not a polite word for "livestock."
 
-**怪物 vs. 妖物 split the English catch-all "monster" by the nature of the threat.** 怪物 names something uncanny or mysterious — its strangeness is the point. 妖物 specifically names a bewitching, shapeshifting creature (etymologically linked to 妖精 above) — its danger lies in deception and transformation, not mere strangeness. English "monster" flattens this distinction that Dan'a'yo, following its sources, keeps.
+**Monsters are divided by what they are.** [妖怪](../words/妖怪.md) is the uncanny creature of folklore, often a shapeshifter, and [妖物](../words/妖物.md) its bookish synonym; [妖精](../words/妖精.md) is the alluring kind. [怪物](../words/怪物.md) is any strange, frightening creature. [魔鬼](../words/魔鬼.md) is defined by evil, and [幽鬼](../words/幽鬼.md) is a ghost of the dead. English "monster" covers most of these at once.
 
 **A single pattern recurs across this whole domain: the everyday animal name is almost never the bare character alone.** 羊, 猿, 象, 狐, 蝶, 蛙, and 貝 are all bound morphemes on their own character pages — each requires its own stand-in compound ([綿羊](../words/綿羊.md), [猿猩](../words/猿猩.md), [大象](../words/大象.md), [狐狸](../words/狐狸.md), [胡蝶](../words/胡蝶.md), [青蛙](../words/青蛙.md), [貝類](../words/貝類.md) respectively) to function as an independent Dan'a'yo word, the same legitimizing mechanism this vault's `stand_in` field tracks throughout the character system generally. This isn't a gap so much as the ordinary shape of common-animal vocabulary in this domain — a learner should expect most animal names to be two characters, not one.
 

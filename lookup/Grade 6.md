@@ -94,7 +94,7 @@ Each entry shows at most its first three English meanings; the character page li
 78. <ruby>[[妃]]<rt>ㄈㄧ</rt></ruby> - emperor's wife, queen, ruler's wife
 79. <ruby>[[妄]]<rt>ㄇㄚㄫ</rt></ruby> - delusion, vain
 80. <ruby>[[妊 (char)|妊]]<rt>ㄋㄧㄇ</rt></ruby> - be pregnant, conceive
-81. <ruby>[[妖]]<rt>⼘ㄨ</rt></ruby> - goblin, monster, witch
+81. <ruby>[[妖]]<rt>⼘ㄨ</rt></ruby> - uncanny creature, yōkai
 82. <ruby>[[姦]]<rt>ㄍㄚㄋ</rt></ruby> - fornicate
 83. <ruby>[[娠]]<rt>ㄐㄧㄋ</rt></ruby> - with child, pregnant
 84. <ruby>[[婆]]<rt>ㄅㄚ</rt></ruby> - granny (paternal)

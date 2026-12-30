@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **妖, 魔 and 鬼 given the meanings of their stand-in words** (character pages and grade lists); **`lexipedia/Animals.md` stamped** (武明帥 approved).
+
+- **Animals: monster words redefined and the page reordered** (武明帥 approved): 妖怪, 妖精, 妖物, 怪物, 怪獣, 魔鬼, 魔女, 幽鬼 and 鬼神 given Dan'a'yo senses (鬼神 updated on Religion too); tiers rebuilt, the Additional Vocabulary list distributed, spirits and imported figures grouped; 受粉 moved to Plants.
+
 - **就鳥 is "eagle or vulture"; 老鼠 replaces 熊鼠 as the stand-in for 鼠** (武明帥).
 
 - **Animals domain, first round** (武明帥): 昆虫 defined broadly (insects, worms, snakes, creepy-crawlies); 鮎 covers catfish and sweetfish; 貒 is now badger and 野猪 the wild boar; 天鵝 the swan, 鴻鵠 literary, 白鳥 any white bird; 丘引 the earthworm, 地龍 the dried one; rat words separated; 卵子, 羽翼 and 鳥巣 (as nest) placed; four errors on the page and 斑鳩's part of speech fixed. Page not re-stamped.

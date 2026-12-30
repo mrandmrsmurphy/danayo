@@ -304,7 +304,7 @@ Each entry shows at most its first three English meanings; the character page li
 288. <ruby>[[館]]<rt>ㄍ⺢ㄋ</rt></ruby> - hall, building, wing
 289. <ruby>[[香]]<rt>ㄏ⼘ㄫ</rt></ruby> - incense, fragrant, aroma
 290. <ruby>[[驚]]<rt>ㄍ⼶ㄫ</rt></ruby> - startle, frighten
-291. <ruby>[[魔]]<rt>ㄇㄚ</rt></ruby> - demon
+291. <ruby>[[魔]]<rt>ㄇㄚ</rt></ruby> - demon, devil
 292. <ruby>[[鮮]]<rt>ㄙ⼶ㄇ</rt></ruby> - fresh
 293. <ruby>[[鶏 (char)|鶏]]<rt>ㄍㄝㄧ</rt></ruby> - chicken, rooster
 

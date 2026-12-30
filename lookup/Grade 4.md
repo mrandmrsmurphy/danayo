@@ -336,7 +336,7 @@ Each entry shows at most its first three English meanings; the character page li
 320. <ruby>[[験 (char)|験]]<rt>ㄝㄇ</rt></ruby> - check, examine
 321. <ruby>[[骨 (char)|骨]]<rt>ㄍㄛㄊ</rt></ruby> - bone, skeleton
 322. <ruby>[[髪]]<rt>ㄈㄚㄊ</rt></ruby> - hair
-323. <ruby>[[鬼]]<rt>ㄍㄨㄧ</rt></ruby> - devil, demon
+323. <ruby>[[鬼]]<rt>ㄍㄨㄧ</rt></ruby> - ghost, spirit
 324. <ruby>[[鼓 (char)|鼓]]<rt>ㄍㄛ</rt></ruby> - drum, play (instrumental)
 325. <ruby>[[斉]]<rt>ㄐㄝㄧ</rt></ruby> - simultaneous
 326. <ruby>[[龍 (char)|龍]]<rt>ㄌ⼄ㄫ</rt></ruby> - dragon, reptile

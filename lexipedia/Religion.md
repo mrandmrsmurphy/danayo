@@ -205,7 +205,7 @@ The broader fate/destiny/luck cluster ([[命運]], [[運命]], [[運数]]) is pr
 - <ruby>[餓鬼](../words/餓鬼.md)<rt>ㄚㄍㄨㄧ</rt></ruby>: hungry ghost; preta.
 - <ruby>[鬼婆](../words/鬼婆.md)<rt>ㄍㄨㄧㄅㄚ</rt></ruby>: hag; nasty old woman (especially white).
 - <ruby>[鬼火](../words/鬼火.md)<rt>ㄍㄨㄧㄏ⺢</rt></ruby>: will-o-the-wisp; ignis fatuos.
-- <ruby>[鬼神](../words/鬼神.md)<rt>ㄍㄨㄧㄙㄧㄋ</rt></ruby>: fierce demon.
+- <ruby>[鬼神](../words/鬼神.md)<rt>ㄍㄨㄧㄙㄧㄋ</rt></ruby>: ghosts and spirits.
 - <ruby>[黄泉](../words/黄泉.md)<rt>ㄏ⺢ㄫㄐ⼔ㄋ</rt></ruby>: underground spring; underworld.
 
 ## Semantic Range Notes
