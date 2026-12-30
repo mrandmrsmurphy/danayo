@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-29
 
+- **Re-check, oldest words, batch 1.** `克`, `全`, `六`, `凜`, `処`, `匹`, `及`, `只`: cited sources other than the Hán Việt Dictionary re-opened and quoted strings compared. Corrected quotations on `全` (Wiktionary), `六` (陸, Japanese note), `匹` (early senses; dialectal animal classifier) and `凜` (lẫm liệt wording; 威風凜凜 now cited to its own entry). Stamped.
+
 - **Re-check of older pages: working remarks.** Removed "left unchanged", "user decision" and similar remarks from about 215 word and character pages, keeping the facts they were attached to. One question saved (光州, 得楽).
 
 - **Re-check of older pages: first-person remarks.** About 165 "I opened / I did not" sentences on word pages rewritten as plain statements of fact or removed (quotations containing "I" left alone). Two questions saved (太平; Vietnamese element names).
