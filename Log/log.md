@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **就鳥 is "eagle or vulture"; 老鼠 replaces 熊鼠 as the stand-in for 鼠** (武明帥).
+
+- **Animals domain, first round** (武明帥): 昆虫 defined broadly (insects, worms, snakes, creepy-crawlies); 鮎 covers catfish and sweetfish; 貒 is now badger and 野猪 the wild boar; 天鵝 the swan, 鴻鵠 literary, 白鳥 any white bird; 丘引 the earthworm, 地龍 the dried one; rat words separated; 卵子, 羽翼 and 鳥巣 (as nest) placed; four errors on the page and 斑鳩's part of speech fixed. Page not re-stamped.
+
 - **The three chengyu list pages (Misc., Dan'a'yo, Biblical) re-checked and stamped** (武明帥 approved): six glosses corrected on the lists.
 
 - **The eight `lookup/Grade …` files re-checked and stamped** (武明帥 approved): Grade 1 type counts corrected (114 形声, 71 象形), the 嬴 gloss completed and a species name fixed under 菅 on Grade Name.

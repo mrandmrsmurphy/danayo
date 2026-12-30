@@ -28,15 +28,15 @@ English folk taxonomy sorts the animal kingdom mostly by size and danger — "an
 - <ruby>[鶏](../words/鶏.md)<rt>ㄍㄝㄧ</rt></ruby>: chicken.
 - <ruby>[兎](../words/兎.md)<rt>ㄊㄛ</rt></ruby>: rabbit.
 - <ruby>[蛇](../words/蛇.md)<rt>ㄊㄚ</rt></ruby>: snake.
-- <ruby>[老鼠](../words/老鼠.md)<rt>ㄌㄚㄨㄙ⼄</rt></ruby>: rat, mouse (generic).
+- <ruby>[老鼠](../words/老鼠.md)<rt>ㄌㄚㄨㄙ⼄</rt></ruby>: rat or mouse, either one.
 - <ruby>[鳥類](../words/鳥類.md)<rt>ㄑㄛㄨㄌㄨㄧ</rt></ruby>: bird, as a taxonomic class.
 - <ruby>[鳥](../words/鳥.md)<rt>ㄑㄛㄨ</rt></ruby>: bird (the plain, individual noun — contrast [鳥類](../words/鳥類.md) above, the class).
 - <ruby>[唳](../words/唳.md)<rt>ㄌ⼶</rt></ruby>: a bird's cry — almost always a crane's (鶴唳); survives mainly in the idiom 風聲鶴唳, "a state of extreme, self-generated paranoia."
 - <ruby>[啄](../words/啄.md)<rt>ㄊㄛㄎ</rt></ruby>: to peck at (啄木鳥, "woodpecker," literally "wood-pecking bird").
 - <ruby>[魚類](../words/魚類.md)<rt>⼄ㄌㄨㄧ</rt></ruby>: fish, as a taxonomic class.
 - <ruby>[魚](../words/魚.md)<rt>⼄</rt></ruby>: fish (the plain, individual noun — contrast [魚類](../words/魚類.md) above, the class).
-- <ruby>[鮎](../words/鮎.md)<rt>ㄋㄝㄇ</rt></ruby>: a catfish, sheatfish in its original Chinese sense — Japanese uniquely reinterprets the same character for あゆ (ayu, "sweetfish"), an entirely different fish.
-- <ruby>[昆虫](../words/昆虫.md)<rt>ㄍㄛㄋㄐㄨㄫ</rt></ruby>: insect, bug.
+- <ruby>[鮎](../words/鮎.md)<rt>ㄋㄝㄇ</rt></ruby>: catfish and sweetfish alike; in Japanese the character names only the sweetfish (あゆ).
+- <ruby>[昆虫](../words/昆虫.md)<rt>ㄍㄛㄋㄐㄨㄫ</rt></ruby>: insects and other creepy-crawlies, worms and snakes included; wider than English "insect".
 - <ruby>[蛞蝓](../words/蛞蝓.md)<rt>ㄎ⺢ㄊ⼜ㄇ</rt></ruby>: a slug — the formal/biological term.
 - <ruby>[尺蠖](../words/尺蠖.md)<rt>ㄑㄝㄎ·⺢ㄎ</rt></ruby>: an inchworm, looper.
 - <ruby>[蚕](../words/蚕.md)<rt>ㄐㄚㄇ</rt></ruby>: a silkworm.
@@ -47,7 +47,7 @@ English folk taxonomy sorts the animal kingdom mostly by size and danger — "an
 
 ### Wild vs. Domestic — a moral axis, not just a biological one
 
-- <ruby>[野獣](../words/野獣.md)<rt>⼘ㄙ⼜</rt></ruby>: wild animal, beast, mammal — literally "field beast."
+- <ruby>[野獣](../words/野獣.md)<rt>⼘ㄙ⼜</rt></ruby>: wild animal, beast — literally "field beast."
 - <ruby>[家畜](../words/家畜.md)<rt>ㄍㄚㄑㄨㄎ</rt></ruby>: livestock, domesticated animal — literally "house livestock," a neutral term.
 - <ruby>[飼養](../words/飼養.md)<rt>ㄙㄚ⼘ㄫ</rt></ruby>: to raise, rear (animals) — 飼 is bound.
 - <ruby>[料槽](../words/料槽.md)<rt>ㄌ⼘ㄨㄐㄚㄨ</rt></ruby>: a feed trough, manger.
@@ -73,9 +73,9 @@ Classical Sinitic culture organizes domesticated animals around a fixed traditio
 - <ruby>[鵝鳥](../words/鵝鳥.md)<rt>ㄚㄑㄛㄨ</rt></ruby>: domestic goose.
 - <ruby>[七面鳥](../words/七面鳥.md)<rt>ㄑㄧㄊㄇ⼶ㄋㄑㄛㄨ</rt></ruby>: turkey — named for its wattle's color-changing "seven faces"; a New World domesticate, outside the classical six-animal set above.
 - <ruby>[鴛鴦](../words/鴛鴦.md)<rt>ㄛㄋ·ㄚㄫ</rt></ruby>: mandarin duck — a classical symbol of marital fidelity, since the species is popularly (if inaccurately) believed to mate for life.
-- <ruby>[鴻鵠](../words/鴻鵠.md)<rt>ㄏㄛㄫㄏㄛㄎ</rt></ruby>: swan, wild swan.
-- <ruby>[白鳥](../words/白鳥.md)<rt>ㄅㄚㄎㄑㄛㄨ</rt></ruby>: white bird, white swan.
-- <ruby>[天鵝](../words/天鵝.md)<rt>ㄊㄝㄋ·ㄚ</rt></ruby>: a swan; Cygnus.
+- <ruby>[鴻鵠](../words/鴻鵠.md)<rt>ㄏㄛㄫㄏㄛㄎ</rt></ruby>: the swan of literature, above all a figure for high ambition.
+- <ruby>[白鳥](../words/白鳥.md)<rt>ㄅㄚㄎㄑㄛㄨ</rt></ruby>: any white bird (in Japanese and Korean, the swan).
+- <ruby>[天鵝](../words/天鵝.md)<rt>ㄊㄝㄋ·ㄚ</rt></ruby>: the swan; Cygnus.
 - <ruby>[天鼠](../words/天鼠.md)<rt>ㄊㄝㄋㄙ⼄</rt></ruby>: a bat — a poetic synonym of <ruby>[蝙蝠](../words/蝙蝠.md)<rt>ㄅㄝㄋㄈㄨㄎ</rt></ruby>, not the flying squirrel <ruby>[飛鼠](../words/飛鼠.md)<rt>ㄈㄝㄧㄙ⼄</rt></ruby>.
 - <ruby>[旅鼠](../words/旅鼠.md)<rt>ㄌ⼄ㄙ⼄</rt></ruby>: a lemming.
 - <ruby>[雉](../words/雉.md)<rt>ㄉㄧㄜ</rt></ruby>: green pheasant.
@@ -85,7 +85,7 @@ Classical Sinitic culture organizes domesticated animals around a fixed traditio
 - <ruby>[隼](../words/隼.md)<rt>ㄙ⼜ㄫ</rt></ruby>: a peregrine falcon — and, more broadly, falcons in general.
 - <ruby>[禿就](../words/禿就.md)<rt>ㄊㄛㄎㄑ⺢ㄧ</rt></ruby>: old world vulture.
 - <ruby>[海就](../words/海就.md)<rt>ㄏㄚㄧㄑ⺢ㄧ</rt></ruby>: sea eagle.
-- <ruby>[就鳥](../words/就鳥.md)<rt>ㄑ⺢ㄧㄑㄛㄨ</rt></ruby>: a vulture.
+- <ruby>[就鳥](../words/就鳥.md)<rt>ㄑ⺢ㄧㄑㄛㄨ</rt></ruby>: eagle or vulture.
 - <ruby>[鷹](../words/鷹.md)<rt>ㄧㄫ</rt></ruby>: a hawk.
 - <ruby>[鵰](../words/鵰.md)<rt>ㄑㄨㄛ</rt></ruby>: an eagle — a near-synonym of [海就](../words/海就.md), without that word's specifically maritime sense.
 - <ruby>[鳶](../words/鳶.md)<rt>⼶ㄋ</rt></ruby>: a kite — the bird of prey (黒鳶, "black kite"); secondarily, the flying toy.
@@ -101,7 +101,7 @@ Classical Sinitic culture organizes domesticated animals around a fixed traditio
 
 ### Insects, Arachnids & Small Creatures
 
-Folk-classified together here as "small creepy-crawlies," the way [昆虫](../words/昆虫.md) itself literally means "insect+worm+snake" rather than the strict biological definition of Insecta (which would exclude the spider below).
+Folk-classified together here as "small creepy-crawlies," as [昆虫](../words/昆虫.md) itself is: insects, worms, snakes and spiders alike, far wider than the biological class Insecta.
 
 - <ruby>[蜂](../words/蜂.md)<rt>ㄈㄛㄫ</rt></ruby>: bee, wasp, hornet.
 - <ruby>[蜂蜜](../words/蜂蜜.md)<rt>ㄈㄛㄫㄇㄧㄊ</rt></ruby>: honey.
@@ -114,7 +114,7 @@ Folk-classified together here as "small creepy-crawlies," the way [昆虫](../wo
 - <ruby>[猩蝿](../words/猩蝿.md)<rt>ㄙㄝㄫㄧㄫ</rt></ruby>: fruit fly, *Drosophila* — a Dan'a'yo shortening of the Japanese 猩々蠅, the "red-ape fly" named for its red eyes.
 - <ruby>[蝉](../words/蝉.md)<rt>ㄙㄝㄋ</rt></ruby>: cicada.
 - <ruby>[寒蝉](../words/寒蝉.md)<rt>ㄏㄚㄋㄙㄝㄋ</rt></ruby>: winter cicada — also used figuratively for someone who dares not speak (a winter cicada being unusual/silent out of season).
-- <ruby>[蜘蛛](../words/蜘蛛.md)<rt>ㄐㄧㄐㄨ</rt></ruby>: spider — an arachnid, not an insect, but grouped with this set in ordinary usage rather than with reptiles/fish below.
+- <ruby>[蜘蛛](../words/蜘蛛.md)<rt>ㄐㄧㄐㄨ</rt></ruby>: spider — not an insect in zoology, but one of the 昆虫 in Dan'a'yo's broad sense.
 - <ruby>[蝎](../words/蝎.md)<rt>ㄏ⼶ㄊ</rt></ruby>: a scorpion — another arachnid, grouped alongside [蜘蛛](../words/蜘蛛.md).
 - <ruby>[螳螂](../words/螳螂.md)<rt>ㄉㄚㄫㄌㄚㄫ</rt></ruby>: mantis.
 - <ruby>[胡蝶](../words/胡蝶.md)<rt>ㄏㄛㄨㄉㄝㄆ</rt></ruby>: butterfly — the stand-in compound that legitimizes the bound character 蝶.
@@ -122,9 +122,9 @@ Folk-classified together here as "small creepy-crawlies," the way [昆虫](../wo
 - <ruby>[螟蛉](../words/螟蛉.md)<rt>ㄇㄝㄫㄌㄝㄫ</rt></ruby>: stem borer larva; adopted son (literary) — the caterpillar of the Odes, whose supposed adoption by the sand wasp made the word the classical term for an adopted son.
 - <ruby>[蠕虫](../words/蠕虫.md)<rt>ㄋㄨㄐㄨㄫ</rt></ruby>: worm.
 - <ruby>[回虫](../words/回虫.md)<rt>ㄏㄛㄧㄐㄨㄫ</rt></ruby>: roundworm, intestinal worm.
-- <ruby>[地龍](../words/地龍.md)<rt>ㄉㄧㄜㄌ⼄ㄫ</rt></ruby>: an earthworm, literally "earth dragon".
+- <ruby>[地龍](../words/地龍.md)<rt>ㄉㄧㄜㄌ⼄ㄫ</rt></ruby>: dried earthworm, as used in medicine; literally "earth dragon".
 - <ruby>[蛭](../words/蛭.md)<rt>ㄐㄧㄊ</rt></ruby>: a leech.
-- <ruby>[丘引](../words/丘引.md)<rt>ㄎ⼜ㄧㄋ</rt></ruby>: earthworm.
+- <ruby>[丘引](../words/丘引.md)<rt>ㄎ⼜ㄧㄋ</rt></ruby>: earthworm, the everyday word.
 - <ruby>[壁虱](../words/壁虱.md)<rt>ㄅㄝㄎㄙㄛㄊ</rt></ruby>: tick, mite, bedbug.
 
 ### Reptiles, Amphibians & Aquatic Creatures
@@ -187,14 +187,15 @@ Folk-classified together here as "small creepy-crawlies," the way [昆虫](../wo
 - <ruby>[狸](../words/狸.md)<rt>ㄌㄜ</rt></ruby>: a tanuki, raccoon dog — a real, distinct animal, not to be confused with [狐狸](../words/狐狸.md)'s compound "fox" sense above despite sharing the same character.
 - <ruby>[海狸](../words/海狸.md)<rt>ㄏㄚㄧㄌㄜ</rt></ruby>: a beaver — extending 狸's generic "small furry mammal" sense yet again, a third distinct animal sharing the character.
 - <ruby>[豹猫](../words/豹猫.md)<rt>ㄅ⼘ㄨㄇ⼘ㄨ</rt></ruby>: leopard cat (*Prionailurus bengalensis*).
-- <ruby>[貒](../words/貒.md)<rt>ㄊ⺢ㄋ</rt></ruby> / <ruby>[野猪](../words/野猪.md)<rt>⼘ㄐㄛ</rt></ruby>: wild boar — two independently attested synonyms.
+- <ruby>[野猪](../words/野猪.md)<rt>⼘ㄐㄛ</rt></ruby>: wild boar.
+- <ruby>[貒](../words/貒.md)<rt>ㄊ⺢ㄋ</rt></ruby>: badger.
 - <ruby>[樹懶](../words/樹懶.md)<rt>ㄙㄨㄌㄚㄋ</rt></ruby>: a sloth, lit. "tree-lazy".
 
 ### Rodents
 
-- <ruby>[熊鼠](../words/熊鼠.md)<rt>ㄨㄫㄙ⼄</rt></ruby>: the black rat / roof rat (*Rattus rattus*) specifically — literally "bear-rat," distinct from generic [老鼠](../words/老鼠.md) above.
+- <ruby>[熊鼠](../words/熊鼠.md)<rt>ㄨㄫㄙ⼄</rt></ruby>: the black rat / roof rat (*Rattus rattus*) only, literally "bear-rat"; for a rat or mouse in general say [老鼠](../words/老鼠.md).
 - <ruby>[由鼠](../words/由鼠.md)<rt>⼜ㄛ·ㄙ⼄</rt></ruby>: a weasel — written with 由 standing in for the rare 鼬.
-- <ruby>[家鼠](../words/家鼠.md)<rt>ㄍㄚㄙ⼄</rt></ruby>: house mouse, house rat, commensal rodent.
+- <ruby>[家鼠](../words/家鼠.md)<rt>ㄍㄚㄙ⼄</rt></ruby>: a mouse or rat that lives in houses.
 - <ruby>[小鼠](../words/小鼠.md)<rt>ㄙㄛㄙ⼄</rt></ruby>: mouse.
 - <ruby>[田鼠](../words/田鼠.md)<rt>ㄉㄝㄋㄙ⼄</rt></ruby>: vole, field mouse.
 - <ruby>[天竺鼠](../words/天竺鼠.md)<rt>ㄊㄝㄋㄐㄨㄎㄙ⼄</rt></ruby>: guinea pig, cavy.
@@ -211,7 +212,9 @@ Folk-classified together here as "small creepy-crawlies," the way [昆虫](../wo
 - <ruby>[乾芻](../words/乾芻.md)<rt>ㄍ⼶ㄋㄑㄨ</rt></ruby>: hay, dried fodder — cut and cured grass for winter livestock feed, a strategic concern in pre-modern military logistics as much as farming.
 - <ruby>[毛](../words/毛.md)<rt>ㄇㄚㄨ</rt></ruby> / <ruby>[毛皮](../words/毛皮.md)<rt>ㄇㄚㄨㄅㄧ</rt></ruby>: fur, pelt.
 - <ruby>[羊毛](../words/羊毛.md)<rt>⼘ㄫㄇㄚㄨ</rt></ruby>: wool, fleece.
+- <ruby>[羽翼](../words/羽翼.md)<rt>ㄨㄧㄎ</rt></ruby>: wing.
 - <ruby>[脂肪](../words/脂肪.md)<rt>ㄐㄧㄜㄈㄚㄫ</rt></ruby>: fat, animal fat.
+- <ruby>[卵子](../words/卵子.md)<rt>ㄌㄚㄋㄐㄜ</rt></ruby>: egg, of any animal.
 - <ruby>[鶏卵](../words/鶏卵.md)<rt>ㄍㄝㄧㄌㄚㄋ</rt></ruby>: chicken eggs.
 - <ruby>[羊頭](../words/羊頭.md)<rt>⼘ㄫㄊㄛㄨ</rt></ruby>: a goat's head.
 - <ruby>[俊馬](../words/俊馬.md)<rt>ㄐㄨㄋㄇㄚ</rt></ruby>: a fine horse, spirited steed.
@@ -280,7 +283,7 @@ Folk-classified together here as "small creepy-crawlies," the way [昆虫](../wo
 - <ruby>[巣窟](../words/巣窟.md)<rt>ㄐㄚㄨㄎㄛㄊ</rt></ruby>: den, lair, hideout.
 - <ruby>[巣穴](../words/巣穴.md)<rt>ㄐㄚㄨㄏ⼔ㄊ</rt></ruby>: burrow, hole, tunnel.
 - <ruby>[蜂巣](../words/蜂巣.md)<rt>ㄈㄛㄫㄐㄚㄨ</rt></ruby>: beehive.
-- <ruby>[鳥巣](../words/鳥巣.md)<rt>ㄑㄛㄨㄐㄚㄨ</rt></ruby>: bird's nest.
+- <ruby>[鳥巣](../words/鳥巣.md)<rt>ㄑㄛㄨㄐㄚㄨ</rt></ruby>: nest, a bird's above all.
 - <ruby>[棲息](../words/棲息.md)<rt>ㄙㄝㄧㄙㄧㄎ</rt></ruby>: to inhabit, dwell, roost (of animals) — to live in a habitat, beside the nests and dens above.
 - <ruby>[獣群](../words/獣群.md)<rt>ㄙ⼜ㄍㄨㄋ</rt></ruby>: herd, a group of animals.
 - <ruby>[獵](../words/獵.md)<rt>ㄌㄛㄆ</rt></ruby>: to hunt.
@@ -304,7 +307,7 @@ A concrete worked example of [目階](../words/目階.md) ("order") in use: <rub
 
 ### The Three Domains of Life
 
-One rank below [域階](../words/域階.md) ("Domain") itself, Dan'a'yo already has real words for all three domains — no suffix needed, since each is already an unambiguous, independently attested term:
+For the three members of the highest rank, [域階](../words/域階.md) ("Domain"), Dan'a'yo already has real words — no suffix needed, since each is already an unambiguous, independently attested term:
 
 - <ruby>[細菌](../words/細菌.md)<rt>ㄙㄝㄧㄍ⼜ㄋ</rt></ruby>: bacteria (Domain Bacteria).
 - <ruby>[古菌](../words/古菌.md)<rt>ㄍㄛㄍ⼜ㄋ</rt></ruby>: archaea (Domain Archaea) — literally "ancient germ."
@@ -372,7 +375,7 @@ One rank below [域階](../words/域階.md) ("Domain") itself, Dan'a'yo already 
 
 **山羊 ("goat") hides a genuine false-friend trap worth knowing explicitly.** 羊 alone is ambiguous between "sheep" and "goat" in Dan'a'yo, as in its Sinitic sources, so [綿羊](../words/綿羊.md) and [山羊](../words/山羊.md) disambiguate the two the same way Mandarin, Cantonese, and Japanese do — and in all three of those languages, plus Dan'a'yo itself, 山羊's compositional reading really does mean "domestic goat." Korean and Vietnamese break the pattern: the exact same compositional reading (산양 in Korean, sơn dương in Vietnamese) instead names a wild goat-antelope — the long-tailed goral and the serow, respectively — while the domestic goat is a completely unrelated native word in each (염소, dê). [山羊](../words/山羊.md)'s own `korean`/`vietnamese` fields store the real domestic-goat words for this reason, even though `kwin` is still technically true: Dan'a'yo's own coined reading matches real Sino-Korean 산양 perfectly in *sound*, just not in *referent*.
 
-**The taxonomy rank words ([域階](../words/域階.md) through [種階](../words/種階.md)) are a deliberate, uniform coining decision, not organic vocabulary.** Every rank is built the same way — bare rank character + [階](../characters/階.md) ("level") — specifically to avoid the ambiguity real CJKV taxonomy tolerates via context alone (bare 目 reads as "order" in a taxonomy chart and "eye" everywhere else; Dan'a'yo instead keeps [目](../words/目.md) "eye" and [目階](../words/目階.md) "order" permanently distinct). The four source languages mostly agree on the underlying bare-character terms (界/門/綱/科/属/種 read compositionally in Mandarin, Cantonese, Japanese, and often Korean), with two systematic exceptions worth remembering: Japanese borrows English "domain" outright as ドメイン rather than using 域 at all, and Vietnamese substitutes native words for five of the eight ranks (ngành, lớp, bộ, họ, chi, loài) rather than reading their Sino-Vietnamese equivalents — most strikingly for [目階](../words/目階.md) "order," where real Vietnamese taxonomy uses an entirely different character, [部](../characters/部%20(char).md) ("bộ"), instead of 目.
+**The taxonomy rank words ([域階](../words/域階.md) through [種階](../words/種階.md)) are a deliberate, uniform coining decision, not organic vocabulary.** Every rank is built the same way — bare rank character + [階](../characters/階.md) ("level") — specifically to avoid the ambiguity real CJKV taxonomy tolerates via context alone (bare 目 reads as "order" in a taxonomy chart and "eye" everywhere else; Dan'a'yo instead keeps [目](../words/目.md) "eye" and [目階](../words/目階.md) "order" permanently distinct). The four source languages mostly agree on the underlying bare-character terms (界/門/綱/科/属/種 read compositionally in Mandarin, Cantonese, Japanese, and often Korean), with two systematic exceptions worth remembering: Japanese borrows English "domain" outright as ドメイン rather than using 域 at all, and Vietnamese uses other words for six of the eight ranks (ngành, lớp, bộ, họ, chi, loài) rather than reading the same characters — most strikingly for [目階](../words/目階.md) "order," where real Vietnamese taxonomy uses an entirely different character, [部](../characters/部%20(char).md) ("bộ"), instead of 目.
 
 **The three domains of life ([細菌](../words/細菌.md), [古菌](../words/古菌.md), [真核](../words/真核.md)) needed no 階-suffixing at all**, unlike the eight ranks above — each is already an unambiguous standalone term with no competing sense to collide with. [古菌](../words/古菌.md) is a small cross-linguistic success story: Dan'a'yo's compositional coinage happens to land on 古菌/고균, the *currently preferred* modern term in both Chinese and Korean science (displacing the older 古細菌/고세균) — though Japanese still holds onto 古細菌 rather than bare 古菌. [真核](../words/真核.md) is the opposite case: a bound root with no free-standing form in any of the four languages (the full technical term is always 真核生物/真核細胞-style), and Vietnamese abandons the Sino-Vietnamese reading of 真核 altogether in favor of nhân thực, built from different characters in the reverse order.
 

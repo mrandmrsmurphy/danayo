@@ -62,7 +62,7 @@ The simplified Chinese form of 鷲 (就 + 鸟); not linked to 就 on Wiktionary.
 
 ## Words
 - <ruby>[[就]]<rt>ㄑ⺢ㄧ</rt></ruby> "about; let" (stand-in for 就)
-- <ruby>[[就鳥]]<rt>ㄑ⺢ㄧㄑㄛㄨ</rt></ruby> "vulture"
+- <ruby>[[就鳥]]<rt>ㄑ⺢ㄧㄑㄛㄨ</rt></ruby> "eagle or vulture"
 - <ruby>[[禿就]]<rt>ㄊㄛㄎㄑ⺢ㄧ</rt></ruby> "old world vulture"
 - <ruby>[[海就]]<rt>ㄏㄚㄧㄑ⺢ㄧ</rt></ruby> "sea eagle"
 - <ruby>[[白頭就]]<rt>ㄅㄚㄎㄊㄛㄨㄑ⺢ㄧ</rt></ruby> "bald eagle"

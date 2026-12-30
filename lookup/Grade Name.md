@@ -681,7 +681,7 @@ tags: [lookup]
 667. <ruby>[[豕]]<rt>ㄊㄧㄎ</rt></ruby> - pig, boar
 668. <ruby>[[豹]]<rt>ㄅ⼘ㄨ</rt></ruby> - leopard, panther
 669. <ruby>[[貂]]<rt>ㄑㄛ</rt></ruby> - mink, sable, marten
-670. <ruby>[[貒 (char)|貒]]<rt>ㄊ⺢ㄋ</rt></ruby> - wild boar, badger
+670. <ruby>[[貒 (char)|貒]]<rt>ㄊ⺢ㄋ</rt></ruby> - badger
 671. <ruby>[[䝙]]<rt>ㄊㄨ</rt></ruby> - mythical tiger-beast
 672. <ruby>[[貰]]<rt>ㄙㄝ</rt></ruby> - borrow, lend
 673. <ruby>[[賁]]<rt>ㄅㄨㄋ</rt></ruby> - energetic
@@ -836,7 +836,7 @@ tags: [lookup]
 822. <ruby>[[黎]]<rt>ㄌㄝㄧ</rt></ruby> - black, numerous
 823. <ruby>[[黛]]<rt>ㄉㄚㄧ</rt></ruby> - eyebrow pencil
 824. <ruby>[[鼈 (char)|鼈]]<rt>ㄅㄝㄊ</rt></ruby> - Pelodiscus sinensis (turtle)
-825. <ruby>[[鼠]]<rt>ㄙ⼄</rt></ruby> - rat
+825. <ruby>[[鼠]]<rt>ㄙ⼄</rt></ruby> - rat, mouse
 826. <ruby>[[齦]]<rt>ㄎㄚㄋ</rt></ruby> - gums, gingiva
 827. <ruby>[[龐]]<rt>ㄅㄚㄫ</rt></ruby> - tall, huge
 828. <ruby>[[龔]]<rt>ㄍㄛㄫ</rt></ruby> - give, present

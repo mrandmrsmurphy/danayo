@@ -48,7 +48,7 @@ date-last-perfect: 2026-12-27
 
 ## Words
 - <ruby>[[熊]]<rt>ㄨㄫ</rt></ruby> "bear"
-- <ruby>[[熊鼠]]<rt>ㄨㄫㄙ⼄</rt></ruby> "rat"
+- <ruby>[[熊鼠]]<rt>ㄨㄫㄙ⼄</rt></ruby> "black rat"
 - <ruby>[[熊猫]]<rt>ㄨㄫㄇ⼘ㄨ</rt></ruby> "panda"
 - <ruby>[[白熊]]<rt>ㄅㄚㄎ·ㄨㄫ</rt></ruby> "polar bear"
 - <ruby>[[袋熊]]<rt>ㄉㄚㄧㄨㄫ</rt></ruby> "wombat"
