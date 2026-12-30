@@ -82,6 +82,7 @@ boundedness: 45
 - <ruby>[[本字]]<rt>ㄅㄛㄋㄐㄧ</rt></ruby> "original character"
 - <ruby>[[熊本]]<rt>ㄨㄫㄅㄛㄋ</rt></ruby> "Kumamoto Prefecture"
 - <ruby>[[脚本]]<rt>ㄍ⼘ㄎㄅㄛㄋ</rt></ruby> "script"
+- <ruby>[[本州]]<rt>ㄅㄛㄋㄐㄨㄛ</rt></ruby> "Honshu"
 
 ## Chengyu
 - <ruby>[[舎本逐末]]<rt>ㄙ⼘ㄅㄛㄋㄉㄨㄎㄇㄚㄊ</rt></ruby> "neglecting the fundamentals while chasing the trivial"

@@ -76,6 +76,7 @@ date-last-perfect: 2026-12-27
 - <ruby>[[全州]]<rt>ㄐ⼔ㄋㄐㄨㄛ</rt></ruby> "Jeonju"
 - <ruby>[[慶州]]<rt>ㄎ⼶ㄫㄐㄨㄛ</rt></ruby> "Gyeongju"
 - <ruby>[[原州]]<rt>⼔ㄋㄐㄨㄛ</rt></ruby> "Wonju"
+- <ruby>[[本州]]<rt>ㄅㄛㄋㄐㄨㄛ</rt></ruby> "Honshu"
 
 ## Derived Characters
 - <ruby>[[洲 (char)|洲]]<rt>ㄐㄨㄛ</rt></ruby> "islet"

@@ -98,6 +98,7 @@ All 47 prefectures, grouped by region: one 都 (Tokyo), one 道 (Hokkaido), two 
 - <ruby>[沖縄](../words/沖縄.md)<rt>ㄑㄨㄫㄙㄜㄫ</rt></ruby>: Okinawa, the southernmost prefecture of Japan, made up of the Ryukyu Islands; its capital is Naha.
 
 ### Islands and regions
+- <ruby>[本州](../words/本州.md)<rt>ㄅㄛㄋㄐㄨㄛ</rt></ruby>: Honshu, the largest and most populous island.
 - <ruby>[四国](../words/四国.md)<rt>ㄙㄧㄜㄍㄛㄎ</rt></ruby>: Shikoku, the smallest of the four main islands of Japan, and also "the world; all under heaven."
 - <ruby>[九州](../words/九州.md)<rt>ㄎ⼜ㄐㄨㄛ</rt></ruby>: Kyushu, the southern main island; the same word names the Nine Provinces of ancient China, listed on [China](China.md).
 - <ruby>[瑠球](../words/瑠球.md)<rt>ㄌ⼜ㄍ⼜</rt></ruby>: Ryukyu, the island chain running from Japan towards Taiwan, once a kingdom and now largely Okinawa Prefecture.
@@ -170,7 +171,6 @@ Japanese things that are also listed on their domain pages.
 ## Needed Words
 Wanted for this page and not yet created.
 
-- <ruby>[本州](../words/本州.md)<rt>ㄅㄛㄋㄐㄨㄛ</rt></ruby>: Honshu, the main island.
 - <ruby>[富士山](../words/富士山.md)<rt>ㄈㄨㄛㄙㄚㄧㄙㄚㄋ</rt></ruby>: Mount Fuji.
 - <ruby>[平仮名](../words/平仮名.md)<rt>ㄅ⼶ㄫㄍㄚㄇㄧㄫ</rt></ruby>: hiragana.
 - <ruby>[仮名](../words/仮名.md)<rt>ㄍㄚㄇㄧㄫ</rt></ruby>: kana, the Japanese syllabaries.
