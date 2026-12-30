@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **`lexipedia/Korea.md` re-perfected** (武明帥 approved). Vault forms in running ruby; Kim Ju Ae moved out of 首領; eight presidents added (dates from Wikipedia); 1896 province split corrected; descriptions and stand-in note added; 漢城, 漢江, 沈菜, 跆拳道, 科挙, 書院 listed (each given the Korea `See` bullet and key); "Needed Words" red links for 23 words. Re-stamped.
+
 - **Nine new words** completing the Japan page's Needed Words (武明帥): 富士山, 平仮名, 仮名, 幕府, 相撲, 着物, 忍者, 和紙, 神社. Sources: Wiktionary and Wikipedia. Korean field holds the character reading, the usual transcription in Notes. 侍 was drafted as "samurai" and then withdrawn (武明帥): the character means "attend" (stand-in 侍者), so 武士 is the samurai word. Needed Words section removed.
 
 - **New word `words/本州.md`** (Honshu), from the Japan page's Needed Words (武明帥). Sources: Wiktionary 本州, Wikipedia (en, ko, vi). Backlinked from 本 and 州; moved to Islands on `lexipedia/Japan.md`.
