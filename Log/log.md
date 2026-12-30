@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-29
 
+- **Re-check of older pages: working remarks.** Removed "left unchanged", "user decision" and similar remarks from about 215 word and character pages, keeping the facts they were attached to. One question saved (光州, 得楽).
+
+- **Re-check of older pages: first-person remarks.** About 165 "I opened / I did not" sentences on word pages rewritten as plain statements of fact or removed (quotations containing "I" left alone). Two questions saved (太平; Vietnamese element names).
+
 - **Syllable pages re-perfected (user).** All 909 checked against checklist_syllables: entries against character `注音` both ways, grade sections, size, word links and ruby, romanisation and hangul, intro and `english`, glosses. Fixed: meanings and intros for stand-alone characters (`ㄉㄝㄊ`, `ㄉㄝㄎ`, `ㄉㄧㄜ`, `ㄐㄝㄧ`, `ㄇㄛㄆ`, `ㄏㄨㄋ`, `ㄐㄚㄎ`, `ㄐㄚㄇ`, `ㄋㄧㄆ`); meanings with no stand-alone removed (`ㄋ⼜ㄋ`, `ㄑ⺢ㄇ`, `ㄙ⺢ㄇ`, `ㄐ⼔ㄋ`, `ㄑㄨㄋ`, `ㄧㄊ`); `楢`, `懺`, `捌` moved to their grade sections; stale or misspelt glosses; dash-style entries on `ㄍ⺢ㄋ`; missing compound links on `ㄈㄧ`, `ㄌ⼜`; two ruby dots; HTML removal comments deleted; `羅馬字` final stops on `ㄐㄨㄎ`, `ㄑㄧㄊ`, `ㄙㄨㄎ` and on `熨` / `熨斗` (yut → yud). All stamped.
 
 - **Re-check of older pages, first cleanup (user).** Removed 442 bullets that only said a word had no homophone and 39 sentences saying a `swadesh`/`hsk_level`/`joyo_level` field was unset, across 468 word and character pages (the 2026-10-21 keep/drop rule). Bullets naming a real homophone or carrying sourced facts were left. Stamps unchanged. `lint_words.py` and `lint_characters.py`: PASS; no broken links.

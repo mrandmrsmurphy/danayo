@@ -42,3 +42,6 @@ Answered 2026-12-29 (chengyu Cultural Notes): keep the claims, stamp the pages, 
 ## 2026-12-29
 
 - **109 blank `mc_id` pages:** none of these characters or their aliases is on `lookup/CC/CC 0000-3000` (top 4000). Some pages carry long-tail ranks above 4000 from a fuller source ranking. Where is that list? Or should these stay blank, or be set to 0 ("not present in the ranking")?
+- **太平 (and 下龍):** `english` and the Vietnam lexipedia line call 太平 "a province and city of northern Vietnam", but Wikipedia says the province was merged into Hưng Yên on 12 June 2025 (effective 1 July) and calls the city a former city. Change to "former province and city"?
+- **Vietnamese element names:** `羅倫金` holds Lawrenci, `美洲金` Americi, `西博金` Seaborgi; Wiktionary's translation tables give lorenxi, Amerixi/Ameriđi, sibogi. Keep the international spellings?
+- **光州 and 得楽:** `words/光州` still glosses "Gwangju Metropolitan City" (merged away 1 July 2026), and 得楽's `english`/Vietnam line says "a province of the Central Highlands" (also predating a merger). Mark both as former?
