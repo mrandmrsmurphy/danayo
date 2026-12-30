@@ -4,6 +4,9 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **Dead source links removed.** All Wiktionary links on content pages (16,970) checked against the Wiktionary API; 676 pages do not exist. Their links were removed from 364 pages (source lines and 10 inline citations on 8 character pages). 40 pages are left with no external source and are listed in [[AIOS/projects/project_resource_dead_sources.md]].
+- **Re-check, oldest words, batch 11.** `非`, `項`, `鳴`, `鶴`, `鷹`, `鼎`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared; no discrepancies. Stamped.
+
 - **Re-check, oldest words, batch 10.** `訟`, `話`, `負`, `貪`, `起`, `越`, `趨`, `鐘`, `附`, `隆`, `隔`, `隣`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared; no discrepancies. Stamped.
 
 - **Re-check, oldest words, batch 9.** `窯`, `竹`, `糧`, `細`, `至`, `臼`, `舵`, `苺`, `莫`, `蚕`, `蜂`, `装`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared. Quotations corrected to the sources' wording on `舵` (two) and `装`. Stamped.
