@@ -72,6 +72,8 @@ boundedness: 100
 - <ruby>[[白頭就]]<rt>ㄅㄚㄎㄊㄛㄨㄑ⺢ㄧ</rt></ruby> "bald eagle"
 - <ruby>[[自白]]<rt>ㄐㄧㄜㄅㄚㄎ</rt></ruby> "confession"
 - <ruby>[[蒼白]]<rt>ㄑ⺢ㄫㄅㄚㄎ</rt></ruby> "pale, wan, ashen"
+- <ruby>[[白頭山]]<rt>ㄅㄚㄎㄊㄛㄨㄙㄚㄋ</rt></ruby> "Mount Paektu"
+
 ## Chengyu
 - <ruby>[[白頭偕老]]<rt>ㄅㄚㄎㄊㄛㄨㄍ⼶ㄌㄚㄨ</rt></ruby> "Till death do us part"
 ## Derived Characters

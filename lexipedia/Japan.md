@@ -159,6 +159,7 @@ Japanese things; those with a domain link are also listed on that page.
 ### Martial arts
 - <ruby>[柔道](../words/柔道.md)<rt>ㄋ⼜ㄉㄚㄨ</rt></ruby>: judo ([Art](Art.md)).
 - <ruby>[剣道](../words/剣道.md)<rt>ㄍㄛㄇㄉㄚㄨ</rt></ruby>: kendo ([Art](Art.md)).
+- <ruby>[合気道](../words/合気道.md)<rt>ㄍㄛㄆㄎㄧㄜㄉㄚㄨ</rt></ruby>: aikido.
 - <ruby>[弓道](../words/弓道.md)<rt>ㄍㄨㄫㄉㄚㄨ</rt></ruby>: Japanese archery ([Art](Art.md)).
 - <ruby>[空手](../words/空手.md)<rt>ㄎㄛㄫㄙ⼜</rt></ruby>: karate ([Containers](Containers.md)).
 - <ruby>[相撲](../words/相撲.md)<rt>ㄙㄚㄫㄆㄛㄎ</rt></ruby>: sumo.

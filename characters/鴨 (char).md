@@ -59,3 +59,4 @@ Simplified Chinese form of 鴨. SKIP 1-5-5 (computed: EDRDG does not list it); 1
 
 ## Words
 - <ruby>[[鴨]]<rt>ㄚㄆ</rt></ruby> "duck" (stand-in for 鴨)
+- <ruby>[[鴨緑江]]<rt>ㄚㄆㄌㄛㄎㄍㄚㄫ</rt></ruby> "Yalu River"

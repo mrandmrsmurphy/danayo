@@ -135,6 +135,7 @@ boundedness: 90
 - <ruby>[[大理石]]<rt>ㄉㄚㄧㄌㄧㄙㄝㄎ</rt></ruby> "marble"
 - <ruby>[[大罪]]<rt>ㄉㄚㄧㄐㄛㄧ</rt></ruby> "grave sin, mortal sin"
 - <ruby>[[大帝]]<rt>ㄉㄚㄧㄊㄝㄧ</rt></ruby> "the Great; great emperor"
+- <ruby>[[大同江]]<rt>ㄉㄚㄧㄉㄛㄫㄍㄚㄫ</rt></ruby> "Taedong River"
 
 ## Chengyu
 - <ruby>[[大同小異]]<rt>ㄉㄚㄧㄉㄛㄫㄙㄛㄧ</rt></ruby> "broadly the same with minor differences; essentially alike"

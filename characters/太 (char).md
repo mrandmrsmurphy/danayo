@@ -76,6 +76,7 @@ boundedness: 90
 - <ruby>[[太鼓]]<rt>ㄊㄚㄧㄍㄛ</rt></ruby> "drum"
 - <ruby>[[皇太子]]<rt>ㄏ⺢ㄫㄊㄚㄧㄐㄜ</rt></ruby> "crown prince"
 - <ruby>[[猶太教]]<rt>⼜ㄛㄊㄚㄧㄍ⼄ㄨ</rt></ruby> "Judaism"
+- <ruby>[[太極旗]]<rt>ㄊㄚㄧㄍㄧㄎㄎㄧ</rt></ruby> "Taegeukgi"
 
 ## Derived Characters
 - <ruby>[[駄 (char)|駄]]<rt>ㄉㄚ</rt></ruby> "pack, carry"

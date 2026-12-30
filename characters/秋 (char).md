@@ -79,6 +79,7 @@ Variant form of 秋 (Wiktionary), with 禾 and 火 swapped. SKIP 1-5-4 (computed
 - <ruby>[[季秋]]<rt>ㄍㄨㄧㄑㄨㄛ</rt></ruby> "late autumn (9th month)"
 - <ruby>[[春秋]]<rt>ㄑㄨㄋㄑㄨㄛ</rt></ruby> "spring and autumn"
 - <ruby>[[春秋時代]]<rt>ㄑㄨㄋㄑㄨㄛㄙㄧㄉㄚㄧ</rt></ruby> "the Spring and Autumn period"
+- <ruby>[[秋夕]]<rt>ㄑㄨㄛㄙㄝㄎ</rt></ruby> "Chuseok"
 
 ## Chengyu
 - <ruby>[[春秋鼎盛]]<rt>ㄑㄨㄋㄑㄨㄛㄉㄧㄫㄙㄧㄫ</rt></ruby> "in the prime of life; at the height of one's powers"

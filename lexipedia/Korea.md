@@ -44,9 +44,11 @@ date-last-perfect: 2026-12-30
 - <ruby>金<rt>ㄍㄧㄇ</rt></ruby><ruby>主<rt>ㄐㄨ</rt></ruby><ruby>愛<rt>ㄚㄧ</rt></ruby> — (<ruby>諺文<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: 김주애) <ruby>金<rt>ㄍㄧㄇ</rt></ruby><ruby>正<rt>ㄐㄧㄫ</rt></ruby><ruby>恩<rt>ㄜㄋ</rt></ruby><ruby>之<rt>ㄊㄧ</rt></ruby> <ruby>女児<rt>ㄋㄜㄝㄧ</rt></ruby> (2013<ruby>頃<rt>ㄎㄝㄫ</rt></ruby><ruby>生<rt>ㄙㄚㄫ</rt></ruby>)
 
 ## Kingdoms and Dynasties
+- <ruby>[檀君](../words/檀君.md)<rt>ㄉㄚㄋㄍㄨㄋ</rt></ruby>: Dangun, the legendary founder.
 - <ruby>[高句麗](../words/高句麗.md)<rt>ㄍㄚㄨㄍㄨㄌㄝ</rt></ruby>: Goguryeo, the northernmost of the Korean Three Kingdoms, traditionally founded in 37 BC in the Yalu basin and conquered in 668, a power in Manchuria as much as Korea; its Mandarin reading Gāogōulí has an irregular gōu for 句.
 - <ruby>[百済](../words/百済.md)<rt>ㄅㄚㄎㄐㄝㄧ</rt></ruby>: Baekje, the south-western kingdom of the Korean Three Kingdoms, traditionally founded in 18 BC and conquered by Silla and Tang in 660 (English Wikipedia's [Paekche](https://en.wikipedia.org/w/index.php?title=Paekche&action=raw): 18 BCE to 660 CE, defeated in 660 by Tang China and Silla); the Three Kingdoms are <ruby>高句麗<rt>ㄍㄚㄨㄍㄨㄌㄝ</rt></ruby>, <ruby>百済<rt>ㄅㄚㄎㄐㄝㄧ</rt></ruby> and <ruby>新羅<rt>ㄙㄧㄋㄌㄛ</rt></ruby>, collectively <ruby>[三国](../words/三国.md)<rt>ㄙㄚㄇㄍㄛㄎ</rt></ruby>.
 - <ruby>[新羅](../words/新羅.md)<rt>ㄙㄧㄋㄌㄛ</rt></ruby>: Silla, the southeasternmost of the Three Kingdoms of Korea, traditionally founded in 57 BC at Gyeongju and surviving until 935; the Japanese reading しらぎ is the conventional historical one, not the on'yomi しんら.
+- <ruby>[伽耶](../words/伽耶.md)<rt>ㄍ⼘⼶</rt></ruby>: Gaya, the confederacy.
 - <ruby>[勃海](../words/勃海.md)<rt>ㄅㄛㄊㄏㄚㄧ</rt></ruby>: Balhae, the kingdom (698–926) that succeeded Goguryeo in Manchuria and northern Korea, called Bohai in Chinese sources.
 - <ruby>[高麗](../words/高麗.md)<rt>ㄍㄚㄨㄌㄝ</rt></ruby>: Goryeo, the Korean dynasty that succeeded Unified Silla in 918 under Wang Geon and lasted until 1392, the origin of the exonym "Korea"; named in echo of 高句麗.
 - <ruby>[李朝](../words/李朝.md)<rt>ㄌㄧㄐㄚㄨ</rt></ruby>: the Yi dynasty, an older Chinese and Japanese name for Joseon (<ruby>朝鮮<rt>ㄐㄚㄨㄙ⼶ㄇ</rt></ruby>), the dynasty founded in 1392 by Yi Seong-gye after Goryeo (<ruby>高麗<rt>ㄍㄚㄨㄌㄝ</rt></ruby>); the same spelling is the Lý dynasty of Vietnam, listed on Vietnam.
@@ -146,48 +148,38 @@ Places whose Korean names are written with the same characters as a Chinese prov
 - <ruby>[国語](../words/国語.md)<rt>ㄍㄛㄎ·⼄</rt></ruby>: "national language" — 국어, the Korean language as the nation's own language and school subject, beside the more specific <ruby>韓国語<rt>ㄏㄚㄋㄍㄛㄎ·⼄</rt></ruby>.
 - <ruby>[諺文](../words/諺文.md)<rt>ㄝㄋㄇㄨㄋ</rt></ruby>: Hangul, the Korean alphabet, devised under King Sejong (<ruby>[世宗](../words/世宗.md)<rt>ㄙㄝㄐㄛㄫ</rt></ruby>) and promulgated in 1446.
 - <ruby>[訓民正音](../words/訓民正音.md)<rt>ㄏㄨㄋㄇㄧㄋㄐㄧㄫㄨㄇ</rt></ruby>: "Hunminjeongeum", the 1446 proclamation of King Sejong introducing the Korean script (see <ruby>[諺文](../words/諺文.md)<rt>ㄝㄋㄇㄨㄋ</rt></ruby>)"
+- <ruby>[吏読](../words/吏読.md)<rt>ㄌㄧㄉㄛㄎ</rt></ruby>: idu, an old way of writing Korean with characters.
+- <ruby>[郷札](../words/郷札.md)<rt>ㄏ⼘ㄫㄐㄚㄊ</rt></ruby>: hyangchal, the script of the old songs.
 
 ## Culture
 - <ruby>[韓服](../words/韓服.md)<rt>ㄏㄚㄋㄅㄨㄎ</rt></ruby>: Hanbok, traditional Korean dress (한복), worn today at festivals and weddings.
 - <ruby>[沈菜](../words/沈菜.md)<rt>ㄑㄧㄇㄑㄚㄧ</rt></ruby>: kimchi.
 - <ruby>[跆拳道](../words/跆拳道.md)<rt>ㄊㄛㄧㄍ⼔ㄋㄉㄚㄨ</rt></ruby>: taekwondo.
+- <ruby>[合気道](../words/合気道.md)<rt>ㄍㄛㄆㄎㄧㄜㄉㄚㄨ</rt></ruby>: hapkido.
 - <ruby>[科挙](../words/科挙.md)<rt>ㄎ⺢ㄍ⼄</rt></ruby>: the state examination for officials, also held in China and Vietnam.
 - <ruby>[書院](../words/書院.md)<rt>ㄙ⼄⼔ㄋ</rt></ruby>: a Confucian academy.
+- <ruby>[両班](../words/両班.md)<rt>ㄌ⼘ㄫㄆㄚㄋ</rt></ruby>: yangban, the scholar-official class.
+- <ruby>[花郎](../words/花郎.md)<rt>ㄏ⺢ㄌㄚㄫ</rt></ruby>: the hwarang of Silla.
+- <ruby>[秋夕](../words/秋夕.md)<rt>ㄑㄨㄛㄙㄝㄎ</rt></ruby>: Chuseok, the harvest festival.
+- <ruby>[韓屋](../words/韓屋.md)<rt>ㄏㄚㄋㄛㄎ</rt></ruby>: a traditional Korean house.
+- <ruby>[温突](../words/温突.md)<rt>ㄛㄆㄊㄛㄊ</rt></ruby>: ondol floor heating.
+- <ruby>[韓紙](../words/韓紙.md)<rt>ㄏㄚㄋㄐㄝ</rt></ruby>: Korean paper.
+- <ruby>[太極旗](../words/太極旗.md)<rt>ㄊㄚㄧㄍㄧㄎㄎㄧ</rt></ruby>: the flag of South Korea.
+- <ruby>[財閥](../words/財閥.md)<rt>ㄐㄚㄧㄅㄝㄊ</rt></ruby>: chaebol, a family business conglomerate.
+- <ruby>[三星](../words/三星.md)<rt>ㄙㄚㄇㄙㄝㄫ</rt></ruby>: Samsung.
 
-## Landforms
+## Landforms and Places
 - <ruby>[漢江](../words/漢江.md)<rt>ㄏㄚㄋㄍㄚㄫ</rt></ruby>: the Han River, which flows through Seoul.
-
-## Needed Words
-Wanted for this page and not yet created.
-
-### Places
-- <ruby>[白頭山](../words/白頭山.md)<rt>ㄅㄚㄎㄊㄛㄨㄙㄚㄋ</rt></ruby>: Mount Paektu.
-- <ruby>[漢拿山](../words/漢拿山.md)<rt>ㄏㄚㄋㄋㄚㄙㄚㄋ</rt></ruby>: Mount Halla.
-- <ruby>[金剛山](../words/金剛山.md)<rt>ㄍㄧㄇㄍㄚㄫㄙㄚㄋ</rt></ruby>: Mount Kumgang.
-- <ruby>[独島](../words/独島.md)<rt>ㄉㄛㄎㄊㄚㄨ</rt></ruby>: Dokdo.
-- <ruby>[欝陵島](../words/欝陵島.md)<rt>⼜ㄊㄌㄜㄫㄊㄚㄨ</rt></ruby>: Ulleungdo.
 - <ruby>[大同江](../words/大同江.md)<rt>ㄉㄚㄧㄉㄛㄫㄍㄚㄫ</rt></ruby>: the Taedong River.
 - <ruby>[鴨緑江](../words/鴨緑江.md)<rt>ㄚㄆㄌㄛㄎㄍㄚㄫ</rt></ruby>: the Yalu River.
 - <ruby>[豆満江](../words/豆満江.md)<rt>ㄉㄛㄨㄇㄚㄋㄍㄚㄫ</rt></ruby>: the Tumen River.
 - <ruby>[洛東江](../words/洛東江.md)<rt>ㄌㄚㄎㄉㄛㄫㄍㄚㄫ</rt></ruby>: the Nakdong River.
+- <ruby>[白頭山](../words/白頭山.md)<rt>ㄅㄚㄎㄊㄛㄨㄙㄚㄋ</rt></ruby>: Mount Paektu.
+- <ruby>[金剛山](../words/金剛山.md)<rt>ㄍㄧㄇㄍㄚㄫㄙㄚㄋ</rt></ruby>: Mount Kumgang.
+- <ruby>[漢拿山](../words/漢拿山.md)<rt>ㄏㄚㄋㄋㄚㄙㄚㄋ</rt></ruby>: Mount Halla.
+- <ruby>[欝陵島](../words/欝陵島.md)<rt>⼜ㄊㄌㄜㄫㄊㄚㄨ</rt></ruby>: Ulleungdo.
+- <ruby>[独島](../words/独島.md)<rt>ㄉㄛㄎㄊㄚㄨ</rt></ruby>: Dokdo.
 - <ruby>[板門店](../words/板門店.md)<rt>ㄆㄚㄋㄇㄛㄋㄉㄝㄇ</rt></ruby>: Panmunjom.
-
-### History and culture
-- <ruby>[伽耶](../words/伽耶.md)<rt>ㄍ⼘⼶</rt></ruby>: Gaya, the confederacy.
-- <ruby>[檀君](../words/檀君.md)<rt>ㄉㄚㄋㄍㄨㄋ</rt></ruby>: Dangun, the legendary founder.
-- <ruby>[両班](../words/両班.md)<rt>ㄌ⼘ㄫㄆㄚㄋ</rt></ruby>: yangban, the scholar-official class.
-- <ruby>[花郎](../words/花郎.md)<rt>ㄏ⺢ㄌㄚㄫ</rt></ruby>: the hwarang of Silla.
-- <ruby>[温突](../words/温突.md)<rt>ㄛㄆㄊㄛㄊ</rt></ruby>: ondol floor heating.
-- <ruby>[秋夕](../words/秋夕.md)<rt>ㄑㄨㄛㄙㄝㄎ</rt></ruby>: Chuseok, the harvest festival.
-- <ruby>[韓屋](../words/韓屋.md)<rt>ㄏㄚㄋㄛㄎ</rt></ruby>: a traditional Korean house.
-- <ruby>[韓紙](../words/韓紙.md)<rt>ㄏㄚㄋㄐㄝ</rt></ruby>: Korean paper.
-- <ruby>[吏読](../words/吏読.md)<rt>ㄌㄧㄉㄛㄎ</rt></ruby>: idu, an old way of writing Korean with characters.
-- <ruby>[郷札](../words/郷札.md)<rt>ㄏ⼘ㄫㄐㄚㄊ</rt></ruby>: hyangchal, the script of the old songs.
-
-### Modern
-- <ruby>[太極旗](../words/太極旗.md)<rt>ㄊㄚㄧㄍㄧㄎㄎㄧ</rt></ruby>: the flag of South Korea.
-- <ruby>[財閥](../words/財閥.md)<rt>ㄐㄚㄧㄅㄝㄊ</rt></ruby>: chaebol, a family business conglomerate.
-- <ruby>[三星](../words/三星.md)<rt>ㄙㄚㄇㄙㄝㄫ</rt></ruby>: Samsung.
 
 ## Semantic Range Notes
 
@@ -197,7 +189,7 @@ Wanted for this page and not yet created.
 
 **Shared spellings.** A name that Korea shares with China is one word with several senses. 高陽, 安東, 麗水, 江陵, 海州, 恵山, 海南, 湖南 and 江西 are each also a Chinese place name, and 李朝 is also the Vietnamese Lý dynasty. The word's Notes say which sense is which; the readings are the same everywhere because the spelling is.
 
-**Stand-ins in names.** A few name characters have no place in Dan'a'yo, so a stand-in or the vault form is written: 尹潽善 as 尹普善, 盧武鉉 as 盧武玄, 朴槿惠 as 朴菫恵, and in the list of needed words 漢拏山 as 漢拿山 and 鬱陵島 as 欝陵島.
+**Stand-ins in names.** A few name characters have no place in Dan'a'yo, so a stand-in or the vault form is written: 尹潽善 as 尹普善, 盧武鉉 as 盧武玄, 朴槿惠 as 朴菫恵, and in place names 漢拏山 as 漢拿山 and 鬱陵島 as 欝陵島.
 
 **Transliterated names.** The people at the top of this page are written only in ruby-transliterated characters, with the Hangul given beside them, because this is a lexicon and personal names do not get words of their own. Korean surnames with a Chinese reading, such as 金 (Kim), 李 (Yi) and 朴 (Bak), therefore appear here as readings, not as clan entries.
 

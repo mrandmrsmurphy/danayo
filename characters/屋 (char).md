@@ -53,6 +53,7 @@ boundedness: 30
 - <ruby>[[屋]]<rt>ㄛㄎ</rt></ruby> "roof" (stand-in for 屋)
 - <ruby>[[草屋]]<rt>ㄑㄚㄨㄛㄎ</rt></ruby> "thatched hut"
 - <ruby>[[小屋]]<rt>ㄙㄛㄛㄎ</rt></ruby> "a shed, hut"
+- <ruby>[[韓屋]]<rt>ㄏㄚㄋㄛㄎ</rt></ruby> "hanok"
 
 ## Derived Characters
 - <ruby>[[握]]<rt>ㄚㄎ</rt></ruby> "grasp, hold"

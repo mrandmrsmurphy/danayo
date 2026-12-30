@@ -60,6 +60,7 @@ date-last-perfect: 2026-12-27
 - <ruby>[[西班牙]]<rt>ㄙㄝㄧㄆㄚㄋ·ㄚ</rt></ruby> "Spain"
 - <ruby>[[西班牙語]]<rt>ㄙㄝㄧㄆㄚㄋ·ㄚ⼄</rt></ruby> "Spanish language"
 - <ruby>[[班級]]<rt>ㄆㄚㄋㄍㄧㄆ</rt></ruby> "class (school)"
+- <ruby>[[両班]]<rt>ㄌ⼘ㄫㄆㄚㄋ</rt></ruby> "yangban"
 
 ## Derived Characters
 - <ruby>[[斑]]<rt>ㄅㄚㄋ</rt></ruby> "spot; speck"

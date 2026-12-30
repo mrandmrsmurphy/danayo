@@ -68,3 +68,5 @@ The simplified Chinese form of 島 (鸟 over 山); Wiktionary's 岛 page marks �
 - <ruby>[[広島]]<rt>ㄍ⺢ㄫㄊㄚㄨ</rt></ruby> "Hiroshima Prefecture"
 - <ruby>[[徳島]]<rt>ㄊㄨㄎㄊㄚㄨ</rt></ruby> "Tokushima Prefecture"
 - <ruby>[[鹿児島]]<rt>ㄌㄛㄎ·ㄝㄧㄊㄚㄨ</rt></ruby> "Kagoshima Prefecture"
+- <ruby>[[独島]]<rt>ㄉㄛㄎㄊㄚㄨ</rt></ruby> "Dokdo"
+- <ruby>[[欝陵島]]<rt>⼜ㄊㄌㄜㄫㄊㄚㄨ</rt></ruby> "Ulleungdo"

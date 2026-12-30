@@ -49,6 +49,7 @@ date-last-perfect: 2026-12-27
 
 ## Words
 - <ruby>[[耶]]<rt>⼶</rt></ruby> "questioning particle; yeah" (stand-in for 耶)
+- <ruby>[[伽耶]]<rt>ㄍ⼘⼶</rt></ruby> "Gaya"
 
 ## Derived Characters
 - <ruby>[[爺]]<rt>⼘</rt></ruby> "grandpa"

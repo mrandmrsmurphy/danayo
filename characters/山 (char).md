@@ -86,6 +86,9 @@ boundedness: 75
 - <ruby>[[山羊]]<rt>ㄙㄚㄋ·⼘ㄫ</rt></ruby> "goat"
 - <ruby>[[鉱山]]<rt>ㄍ⺢ㄫㄙㄚㄋ</rt></ruby> "mine"
 - <ruby>[[富士山]]<rt>ㄈㄨㄛㄙㄚㄧㄙㄚㄋ</rt></ruby> "Mount Fuji"
+- <ruby>[[白頭山]]<rt>ㄅㄚㄎㄊㄛㄨㄙㄚㄋ</rt></ruby> "Mount Paektu"
+- <ruby>[[漢拿山]]<rt>ㄏㄚㄋㄋㄚㄙㄚㄋ</rt></ruby> "Mount Halla"
+- <ruby>[[金剛山]]<rt>ㄍㄧㄇㄍㄚㄫㄙㄚㄋ</rt></ruby> "Mount Kumgang"
 
 ## Chengyu
 - <ruby>[[千山萬水]]<rt>ㄑㄝㄋㄙㄚㄋㄇㄛㄋㄙㄨ</rt></ruby> "countless mountains and rivers; a long, arduous journey"

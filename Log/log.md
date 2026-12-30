@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **New word `words/合気道.md`** (aikido / hapkido; 武明帥 spotted the gap). Listed on `lexipedia/Japan.md` and `lexipedia/Korea.md`.
+
+- **23 new words** completing the Korea page's Needed Words (武明帥): 白頭山, 漢拿山, 金剛山, 独島, 欝陵島, 大同江, 鴨緑江, 豆満江, 洛東江, 板門店, 伽耶, 檀君, 両班, 花郎, 温突, 秋夕, 韓屋, 韓紙, 吏読, 郷札, 太極旗, 財閥, 三星. Sources: Wiktionary and Korean Wikipedia (Japanese readings also from Jisho and Japanese Wikipedia; left out for 独島, 韓屋, 三星). Korean field holds the Sino-Korean word in its North form where it differs. Backlinked from their characters and placed in sections on `lexipedia/Korea.md`; Needed Words section removed.
+
 - **`lexipedia/Korea.md` re-perfected** (武明帥 approved). Vault forms in running ruby; Kim Ju Ae moved out of 首領; eight presidents added (dates from Wikipedia); 1896 province split corrected; descriptions and stand-in note added; 漢城, 漢江, 沈菜, 跆拳道, 科挙, 書院 listed (each given the Korea `See` bullet and key); "Needed Words" red links for 23 words. Re-stamped.
 
 - **Nine new words** completing the Japan page's Needed Words (武明帥): 富士山, 平仮名, 仮名, 幕府, 相撲, 着物, 忍者, 和紙, 神社. Sources: Wiktionary and Wikipedia. Korean field holds the character reading, the usual transcription in Notes. 侍 was drafted as "samurai" and then withdrawn (武明帥): the character means "attend" (stand-in 侍者), so 武士 is the samurai word. Needed Words section removed.

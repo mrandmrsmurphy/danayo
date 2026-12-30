@@ -51,6 +51,7 @@ date-last-perfect: 2026-12-27
 
 ## Words
 - <ruby>[[札]]<rt>ㄐㄚㄊ</rt></ruby> "letter, note" (stand-in for 札)
+- <ruby>[[郷札]]<rt>ㄏ⼘ㄫㄐㄚㄊ</rt></ruby> "hyangchal"
 
 ## Derived Characters
 - <ruby>[[紮 (char)|紮]]<rt>ㄐㄚㄊ</rt></ruby> "tie; fasten; bind"

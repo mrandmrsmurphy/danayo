@@ -77,6 +77,7 @@ The Japanese form of 懣, "worry, anger". SKIP 1-3-12 (computed: EDRDG does not 
 - <ruby>[[充満]]<rt>ㄑㄨㄫㄇㄚㄋ</rt></ruby> "be filled with"
 - <ruby>[[憤満]]<rt>ㄅㄨㄋㄇㄚㄋ</rt></ruby> "resentment"
 - <ruby>[[未満]]<rt>ㄇㄨㄧㄇㄚㄋ</rt></ruby> "less than"
+- <ruby>[[豆満江]]<rt>ㄉㄛㄨㄇㄚㄋㄍㄚㄫ</rt></ruby> "Tumen River"
 
 ## Chengyu
 - <ruby>[[欲求不満]]<rt>⼄ㄎㄍ⼜ㄛㄅㄛㄊㄇㄚㄋ</rt></ruby> "frustration, dissatisfaction"

@@ -81,3 +81,4 @@ The simplified Chinese form of 極 (木 + 及), also a historical-dictionary cha
 - <ruby>[[北極熊]]<rt>ㄅㄨㄎㄍㄧㄎ·ㄨㄫ</rt></ruby> "arctic bear"
 - <ruby>[[北極狐]]<rt>ㄅㄨㄎㄍㄧㄎㄏㄛ</rt></ruby> "arctic fox"
 - <ruby>[[北極星]]<rt>ㄅㄨㄎㄍㄧㄎㄙㄝㄫ</rt></ruby> "North Star"
+- <ruby>[[太極旗]]<rt>ㄊㄚㄧㄍㄧㄎㄎㄧ</rt></ruby> "Taegeukgi"

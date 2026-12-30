@@ -80,6 +80,7 @@ Obsolete form of 君 (Wiktionary); a rare glyph with no use of its own. SKIP 1-3
 - <ruby>[[明君]]<rt>ㄇ⼶ㄫㄍㄨㄋ</rt></ruby> "wise ruler, enlightened monarch"
 - <ruby>[[君士坦丁堡]]<rt>ㄍㄨㄋㄙㄚㄧㄊㄚㄋㄉㄝㄫㄅㄚㄨ</rt></ruby> "Constantinople"
 - <ruby>[[暴君]]<rt>ㄅㄛㄎㄍㄨㄋ</rt></ruby> "tyrant"
+- <ruby>[[檀君]]<rt>ㄉㄚㄋㄍㄨㄋ</rt></ruby> "Dangun"
 
 ## Derived Characters
 - <ruby>[[郡 (char)|郡]]<rt>ㄍㄨㄋ</rt></ruby> "county; prefecture"

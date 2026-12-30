@@ -82,6 +82,7 @@ The simplified Chinese form of 頭 (丶丶 over 大, from the cursive form); Wik
 - <ruby>[[猫頭鷹]]<rt>ㄇ⼘ㄨ·ㄊㄛㄨ·ㄧㄫ</rt></ruby> "owl"
 - <ruby>[[喉頭]]<rt>ㄏㄛㄨㄊㄛㄨ</rt></ruby> "larynx"
 - <ruby>[[点頭]]<rt>ㄉㄝㄇㄊㄛㄨ</rt></ruby> "nod"
+- <ruby>[[白頭山]]<rt>ㄅㄚㄎㄊㄛㄨㄙㄚㄋ</rt></ruby> "Mount Paektu"
 
 ## Chengyu
 - <ruby>[[羊頭狗肉]]<rt>⼘ㄫㄊㄛㄨㄍㄛㄨㄋㄨㄎ</rt></ruby> "false advertising; cry up wine and sell vinegar"

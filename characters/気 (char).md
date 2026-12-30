@@ -86,6 +86,7 @@ The Kangxi radical 84 and the original form of 気, "air". SKIP 2-2-2; 4 strokes
 - <ruby>[[大気]]<rt>ㄉㄚㄧㄎㄧㄜ</rt></ruby> "atmosphere"
 - <ruby>[[水蒸気]]<rt>ㄙㄨㄐㄧㄫㄎㄧㄜ</rt></ruby> "steam"
 - <ruby>[[気温]]<rt>ㄎㄧㄜㄛㄆ</rt></ruby> "air temperature"
+- <ruby>[[合気道]]<rt>ㄍㄛㄆㄎㄧㄜㄉㄚㄨ</rt></ruby> "aikido, hapkido"
 
 ## Chengyu
 - <ruby>[[意気揚揚]]<rt>ㄜ·ㄎㄧㄜ⼘ㄫ⼘ㄫ</rt></ruby> "triumphalism; proud; complacent"

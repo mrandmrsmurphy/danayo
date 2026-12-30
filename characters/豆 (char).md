@@ -55,6 +55,7 @@ boundedness: 80
 - <ruby>[[大豆]]<rt>ㄉㄚㄧㄉㄛㄨ</rt></ruby> "soybean"
 - <ruby>[[納豆]]<rt>ㄋㄚㄆㄉㄛㄨ</rt></ruby> "natto"
 - <ruby>[[豆乳]]<rt>ㄉㄛㄨㄋㄨ</rt></ruby> "soy milk"
+- <ruby>[[豆満江]]<rt>ㄉㄛㄨㄇㄚㄋㄍㄚㄫ</rt></ruby> "Tumen River"
 
 ## Derived Characters
 - <ruby>[[頭 (char)|頭]]<rt>ㄊㄛㄨ</rt></ruby> "head"
