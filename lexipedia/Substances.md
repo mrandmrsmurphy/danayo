@@ -42,6 +42,7 @@ Substances vocabulary covers raw physical matter — stone, sand, paper, glass, 
 - <ruby>[塑料](../words/塑料.md)<rt>ㄙㄛㄌ⼘ㄨ</rt></ruby>: plastic.
 - <ruby>[射香](../words/射香.md)<rt>ㄙ⼘ㄏ⼘ㄫ</rt></ruby>: musk.
 - <ruby>[璃](../words/璃.md)<rt>ㄌㄜ</rt></ruby>: glass — the bound/simpler form.
+- <ruby>[瓊玉](../words/瓊玉.md)<rt>ㄍ⼶ㄫ⼄ㄎ</rt></ruby>: fine jade, a literary word.
 
 ### Fabric
 
