@@ -23,7 +23,7 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[嬴書燕説]]: usage in essays and reading discussion; pairing with 牽強附會
 - [ ] [[不共戴天]]: when the four-character form first appears; use across the four languages
 - [ ] [[四面楚歌]]: when the four-character form first appears; use across the four languages
-- [ ] [[一触即発]]: the 原性堂記 quotation (check in 《李中麓閒居集》); later use across the region
+- [ ] [[一触即発]]: later use in Japanese, Korean, and Vietnamese
 - [ ] [[呉牛喘月]]: current register in Mandarin, Cantonese and Korean; extended sense of oppressive heat
 - [ ] [[千山萬水]]: register across the languages
 - [ ] [[一網打尽]]: use across the four languages today
@@ -42,14 +42,12 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[千差万別]]: date of the 《指月錄》 line; earlier Buddhist uses
 - [ ] [[電光石火]]: earliest use of the order 電光石火
 - [ ] [[乳蜜流地]]: history of 魚米之鄉
-- [ ] [[一帆風順]]: the Qing fiction quotations; the Ministry attribution and Meng Jiao lines
 - [ ] [[厚顔無恥]]: earliest use of 厚顔無恥
 - [ ] [[起死回生]]: earliest use of the four characters 起死回生
 - [ ] [[対牛弾琴]]: date of 《牟子理惑論》; first use of 對牛彈琴; later Buddhist adoption
 - [ ] [[万物生長]]: origin of 萬物生長靠太陽
-- [ ] [[呵呵大笑]]: use of 呵呵大笑 before the 景德傳燈錄
 - [ ] [[百聞不如一見]]: whether an earlier use exists
-- [ ] [[言行一致]]: 《元城語録》, 《仕學規範》, 《自警編》; an earlier occurrence
+- [ ] [[言行一致]]: 《元城語録》, 《自警編》; an earlier occurrence
 - [ ] [[種瓜得瓜]]: the 《涅槃經》 fascicle attributed by 《通俗編》; earliest use
 - [ ] [[生机勃勃]]: early 生機 and Ming–Qing uses of the pairing; modern Christian writers' use
 - [ ] [[盛衰栄辱]]: Zdic entry, the 《文會疏》 and Mao uses, first joining of the four characters
@@ -93,12 +91,7 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[誠心誠意]]: frequent in apologies and customer service (誠心誠意対応させていただきます)
 - [ ] [[諸法無我]]: 無我 (muga) influencing ideas of selflessness
 - [ ] [[文質彬彬]]: recognised but not in active use
-- [ ] [[朝三暮四]]: centres on inconsistent plans or policies
-- [ ] [[自由自在]]: shades to complete control or mastery
 - [ ] [[旗幟鮮明]]: same sense of an explicit public position
-- [ ] [[茫然自失]]: used constantly for reactions to shocking news
-- [ ] [[意味深長]]: formal full form; colloquial short form 意味深 (いみしん)
-- [ ] [[波乱万丈]]: very high frequency, 波乱万丈の人生
 - [ ] [[朽木糞牆]]: mainly classical studies; 朽木は彫るべからず as the more natural form
 - [ ] [[枯木生花]]: that 枯木に花 and the 花咲爺 story are related images
 - [ ] [[緑林豪客]]: that 緑林 is read りょくりん with the same meaning
@@ -106,7 +99,6 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[光明正大]]: that Japanese uses it in formal contexts of public conduct
 - [ ] [[画虎類犬]]: that 画虎類犬 is a literary borrowing, with plain 虎を描いて犬に類す
 - [ ] [[嬴書燕説]]: that Japanese (えいしょえんせつ) knows it in the learned register
-- [ ] [[因果報応]]: that 因果応報 is used religiously and secularly, sometimes fatalistically
 - [ ] [[一期一会]]: check 山上宗二記, 南方録 and 茶湯一会集 in print; that 南方録 is an Edo-period compilation; modern usage
 - [ ] [[剣生剣死]]: that Japanese titles the saying 剣を取る者は剣によって滅ぶ
 - [ ] [[呉牛喘月]]: current register in Japanese prose
@@ -124,8 +116,6 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 
 ## Korean
 
-- [ ] [[欣喜雀躍]]: four-character form less common than the image
-- [ ] [[誠心誠意]]: 성심성의껏, devoted effort
 - [ ] [[諸法無我]]: 제법무아 a standard doctrinal expression
 - [ ] [[文質彬彬]]: literary and academic only
 - [ ] [[朝三暮四]]: 조삼모사 also describes gullibility
@@ -133,23 +123,19 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[旗幟鮮明]]: same sense of an explicit public position
 - [ ] [[茫然自失]]: somewhat written or formal
 - [ ] [[意味深長]]: formal and literary; 뜻깊다 as the everyday word
-- [ ] [[波乱万丈]]: 파란만장 standard in biography (파란만장한 삶을 살았다)
 - [ ] [[朽木糞牆]]: 후목분장 literary vocabulary in Analects commentary
-- [ ] [[兎死狐悲]]: that 토사호비 (also 토사호읍) is the usual Korean form
 - [ ] [[枯木生花]]: that 고목생화 is the standard form
 - [ ] [[緑林豪客]]: that 록림 (녹림) means a band of outlaws
 - [ ] [[芒刺在背]]: that Korean knows it through the same story, mainly in writing
 - [ ] [[光明正大]]: that 광명정대 means honest and beyond reproach
 - [ ] [[画虎類犬]]: that 화호류견 is a literary borrowing
 - [ ] [[嬴書燕説]]: that Korean (영서연설) knows it in the learned register
-- [ ] [[因果報応]]: that 인과응보 is common in Buddhist teaching and everyday commentary
 - [ ] [[孤軍奮闘]]: Korean 고군분투 usage
 - [ ] [[鶏鳴狗盗]]: that 계명구도 is well known, sometimes self-deprecating
 - [ ] [[魑魅罔両]]: register of 리매망량
 - [ ] [[不言不語]]: 불언불어 usage
 - [ ] [[安心立命]]: 안심입명 usage
 - [ ] [[荊棘荻蓬]]: Korean 형극 "severe hardship"
-- [ ] [[貪官汚吏]]: 탐관오리 in Korean history writing
 - [ ] [[少即是多]]: 적을수록 많다
 
 ## Vietnamese
@@ -157,19 +143,14 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[茫然自失]]: somewhat written or formal
 - [ ] [[意味深長]]: ý vị thâm trường literary, in poetry commentary and scholarly prose
 - [ ] [[波乱万丈]]: literary; thăng trầm and sóng gió cuộc đời more common
-- [ ] [[兎死狐悲]]: that thố tử hồ bi is the usual Vietnamese form
 - [ ] [[枯木生花]]: that khô mộc sinh hoa is the standard form
 - [ ] [[芒刺在背]]: that Vietnamese knows it through the same story, mainly in writing
-- [ ] [[画虎類犬]]: that hoạ hổ loại khuyển is the Sino-Vietnamese form
 - [ ] [[嬴書燕説]]: that Vietnamese (dĩnh thư yên thuyết) knows it in the learned register
 - [ ] [[呉牛喘月]]: that Ngô ngưu suyễn nguyệt is a literary borrowing
 - [ ] [[孤軍奮闘]]: Vietnamese cô quân phấn đấu usage
-- [ ] [[鶏鳴狗盗]]: that kê minh cẩu đạo means crafty, small-minded people
 - [ ] [[魑魅罔両]]: that si mị vọng lượng appears in translations of 山海經 / 左傳
 - [ ] [[不言不語]]: bất ngôn bất ngữ usage
 - [ ] [[安心立命]]: an tâm lập mệnh usage
-- [ ] [[佳人薄命]]: use of giai nhân bạc mệnh for Kiều
-- [ ] [[対牛弾琴]]: đàn gảy tai trâu
 
 ## Other (history, religion, general)
 
