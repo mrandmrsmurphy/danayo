@@ -4,14 +4,8 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 
 ## Chinese (Mandarin, Cantonese, classical)
 
-- [ ] [[蒼海桑田]]: Daoist, Buddhist, Confucian and literary readings of the image
-- [ ] [[諸法無我]]: technical term tied to 空 and 緣起 in Chinese Buddhism
-- [ ] [[文質彬彬]]: modern Mandarin use as a compliment, especially of a young man or scholar
 - [ ] [[朝三暮四]]: Chinese usage leans to manipulation by rewording
-- [ ] [[自由自在]]: Chinese sense of ease and lack of constraint
-- [ ] [[旗幟鮮明]]: common in modern political and ideological contexts
 - [ ] [[茫然自失]]: colloquially common in Mandarin; more written in Cantonese
-- [ ] [[意味深長]]: literary term of appreciation; 耐人尋味 as the everyday near-synonym
 - [ ] [[波乱万丈]]: more literary than 跌宕起伏 in modern Chinese
 - [ ] [[朽木糞牆]]: sharp classical-register insult; 朽木不可雕 quoted more often
 - [ ] [[一長一短]]: that the figurative "pros and cons" four-character form is a modern idiom built on the 楚辭 idea
@@ -25,7 +19,6 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[枯木生花]]: the Chan reading of the dead tree, and later use for revival and unexpected good fortune
 - [ ] [[緑林豪客]]: the outlaw as stock figure from 水滸傳 on; modern neutral or jocular use
 - [ ] [[一衣帯水]]: that the line is often loosely attributed to the 隋書
-- [ ] [[五臓六府]]: that 素問 uses 五藏六府 throughout
 - [ ] [[千編一律]]: that the phrase crystallized as a critics' set phrase in the Ming and Qing
 - [ ] [[芒刺在背]]: usage for the pressure of being watched; the 漢書 page on Wikisource is only partly proofread, so check the quotation in print
 - [ ] [[一朝一夕]]: that it is naturalised across the four languages, mostly in the negative
@@ -48,7 +41,6 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[魑魅罔両]]: the shamanic, Daoist and Confucian readings and the Chinese figurative use
 - [ ] [[不言不語]]: Chinese register and the 不X不X pattern
 - [ ] [[臥虎蔵龍]]: earliest use of 臥虎藏龍 / 藏龍臥虎; the 《永慶昇平前傳》 and 《清稗類鈔》 occurrences
-- [ ] [[海闊天空]]: Beyond's 1993 song 《海闊天空》
 - [ ] [[鰥寡孤独]]: how the order 鰥寡孤獨 became fixed
 - [ ] [[一日三秋]]: earliest text with the fixed form 一日三秋
 - [ ] [[羊頭狗肉]]: whether an earlier Chan text than 《無門關》 has the saying
@@ -98,7 +90,6 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[少即是多]]: Browning's poem line and how much Mies owed to it
 - [ ] [[涅盤寂静]]: the 寂靜涅槃 wording in 《根本說一切有部毘奈耶》
 - [ ] [[無為而治]]: 文景之治 described as 無為而治
-- [ ] [[呉越同舟]]: the 孫子 passage in the text itself
 - [ ] [[禍延子孫]]: 聖經新譯本 wording and the KJV text
 - [ ] [[天圓地方]]: 《周髀算經》 and 晉書 account; first use; 上圓下方
 - [ ] [[弱不禁風]]: date of 陸游's poem; 紅樓夢 remaining 20 chapters
