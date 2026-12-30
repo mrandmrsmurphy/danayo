@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **`grammar/Bopomofo.md` re-checked and stamped** (武明帥 approved): consonant-naming sentence, ㄑ origin (畎), narrow-IPA note, and the ㄪ/ㄈ allowance for 釩.
+
 - **`lexipedia/Vietnam.md` re-perfected** (武明帥 approved). Place entries updated for the 2025 reorganisation (Wikipedia); Tô Lâm noted as president; emperors, presidents, general secretaries and historical figures added; Tonkin, Culture and Landforms added; stand-ins 薦 for 廌 and 由 for 攸. **Ten new words**: 紅河, 下龍湾, 昇龍, 大越, 南越, 扶南, 林邑, 西山朝, 長衣, 魚露 (長衣 is a Dan'a'yo naming for the áo dài). Re-stamped.
 
 - **New word `words/合気道.md`** (aikido / hapkido; 武明帥 spotted the gap). Listed on `lexipedia/Japan.md` and `lexipedia/Korea.md`.
