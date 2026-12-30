@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **Re-check, oldest words, batch 5.** `曇`, `曰`, `曽`, `朝`, `木`, `杖`, `束`, `条`, `杯`, `松`, `林`, `枚`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared. One dropped word restored in a quotation on `木`. Stamped.
+
 - **Re-check, oldest words, batch 4.** `摂`, `摘`, `撇`, `撤`, `撲`, `整`, `早`, `昆`, `昧`, `是`, `晒`, `暑`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared; no discrepancies. Removed a repeated sentence on `摂`. Stamped.
 
 ## 2026-12-29
