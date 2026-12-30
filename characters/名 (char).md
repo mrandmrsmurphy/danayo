@@ -78,6 +78,8 @@ boundedness: 90
 - <ruby>[[毎名]]<rt>ㄇㄛㄧㄇㄧㄫ</rt></ruby> "each distinguished person; per honoured person"
 - <ruby>[[名専字]]<rt>ㄇㄧㄫㄐ⼔ㄋㄐㄧ</rt></ruby> "name-only character"
 - <ruby>[[御名]]<rt>⼄ㄇㄧㄫ</rt></ruby> "the imperial name; the emperor's signature"
+- <ruby>[[平仮名]]<rt>ㄅ⼶ㄫㄍㄚㄇㄧㄫ</rt></ruby> "hiragana"
+- <ruby>[[仮名]]<rt>ㄍㄚㄇㄧㄫ</rt></ruby> "kana"
 
 ## Chengyu
 - <ruby>[[勿妄称名]]<rt>ㄇㄨㄊㄇㄚㄫㄑㄧㄫㄇㄧㄫ</rt></ruby> "Do not take the name in vain"

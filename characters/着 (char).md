@@ -72,3 +72,4 @@ The phonetic host for the 聯綿詞 躊躇 (Dan'a'yo 寿着), where 足 was adde
 - <ruby>[[執着]]<rt>ㄐㄧㄆㄐ⺢ㄎ</rt></ruby> "attachment"
 - <ruby>[[到着]]<rt>ㄉㄚㄨㄐ⺢ㄎ</rt></ruby> "arrive"
 - <ruby>[[着陸]]<rt>ㄐ⺢ㄎㄌㄨㄎ</rt></ruby> "land"
+- <ruby>[[着物]]<rt>ㄐ⺢ㄎㄇㄨㄊ</rt></ruby> "kimono"

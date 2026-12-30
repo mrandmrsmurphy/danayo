@@ -97,11 +97,12 @@ All 47 prefectures, grouped by region: one 都 (Tokyo), one 道 (Hokkaido), two 
 - <ruby>[鹿児島](../words/鹿児島.md)<rt>ㄌㄛㄎ·ㄝㄧㄊㄚㄨ</rt></ruby>: Kagoshima, a prefecture at the southern tip of Kyushu; its capital is Kagoshima.
 - <ruby>[沖縄](../words/沖縄.md)<rt>ㄑㄨㄫㄙㄜㄫ</rt></ruby>: Okinawa, the southernmost prefecture of Japan, made up of the Ryukyu Islands; its capital is Naha.
 
-### Islands and regions
+### Islands, regions and mountains
 - <ruby>[本州](../words/本州.md)<rt>ㄅㄛㄋㄐㄨㄛ</rt></ruby>: Honshu, the largest and most populous island.
 - <ruby>[四国](../words/四国.md)<rt>ㄙㄧㄜㄍㄛㄎ</rt></ruby>: Shikoku, the smallest of the four main islands of Japan, and also "the world; all under heaven."
 - <ruby>[九州](../words/九州.md)<rt>ㄎ⼜ㄐㄨㄛ</rt></ruby>: Kyushu, the southern main island; the same word names the Nine Provinces of ancient China, listed on [China](China.md).
 - <ruby>[瑠球](../words/瑠球.md)<rt>ㄌ⼜ㄍ⼜</rt></ruby>: Ryukyu, the island chain running from Japan towards Taiwan, once a kingdom and now largely Okinawa Prefecture.
+- <ruby>[富士山](../words/富士山.md)<rt>ㄈㄨㄛㄙㄚㄧㄙㄚㄋ</rt></ruby>: Mount Fuji, the highest mountain.
 
 ### Cities and districts
 - <ruby>[東京](../words/東京.md)<rt>ㄉㄛㄫㄍ⼶ㄫ</rt></ruby>: Tokyo, the capital of Japan — lit. "eastern capital."
@@ -128,6 +129,8 @@ All 47 prefectures, grouped by region: one 都 (Tokyo), one 道 (Hokkaido), two 
 - <ruby>[日本語](../words/日本語.md)<rt>ㄋㄧㄊㄅㄛㄋ·⼄</rt></ruby>: Japanese (language), the full name, country + <ruby>語<rt>⼄</rt></ruby> (beside the short Sinitic <ruby>[日語](../words/日語.md)<rt>ㄋㄧㄊ⼄</rt></ruby>).
 - <ruby>[日語](../words/日語.md)<rt>ㄋㄧㄊ⼄</rt></ruby>: Japanese (language), the short Sinitic name.
 - <ruby>[片仮名](../words/片仮名.md)<rt>ㄆㄝㄋㄍㄚ·ㄇㄧㄫ</rt></ruby>: katakana, one of the two Japanese syllabaries.
+- <ruby>[平仮名](../words/平仮名.md)<rt>ㄅ⼶ㄫㄍㄚㄇㄧㄫ</rt></ruby>: hiragana, the other syllabary.
+- <ruby>[仮名](../words/仮名.md)<rt>ㄍㄚㄇㄧㄫ</rt></ruby>: kana, the two syllabaries together.
 - <ruby>[国語](../words/国語.md)<rt>ㄍㄛㄎ·⼄</rt></ruby>: "national language" — Japanese (kokugo) as the speaker's own modern language and the school subject, in contrast with Classical Chinese.
 
 ## Clans and Surnames
@@ -139,16 +142,18 @@ All 47 prefectures, grouped by region: one 都 (Tokyo), one 道 (Hokkaido), two 
 - <ruby>[東芝](../words/東芝.md)<rt>ㄉㄛㄫㄐㄧ</rt></ruby>: Toshiba, the Japanese electronics corporation — a proper company name (a contraction of 東京芝浦電気), placed here as the one named firm among the general business words.
 
 ## Culture
-Japanese things that are also listed on their domain pages.
+Japanese things; those with a domain link are also listed on that page.
 
 ### Religion and the arts
 - <ruby>[神道](../words/神道.md)<rt>ㄙㄧㄋㄉㄚㄨ</rt></ruby>: Shinto ([Religion](Religion.md)).
+- <ruby>[神社](../words/神社.md)<rt>ㄙㄧㄋㄙ⼘</rt></ruby>: a Shinto shrine.
 - <ruby>[俳句](../words/俳句.md)<rt>ㄅ⼶ㄍㄨ</rt></ruby>: haiku ([Art](Art.md)).
 - <ruby>[短歌](../words/短歌.md)<rt>ㄉ⺢ㄋㄍㄜ</rt></ruby>: the tanka, a 31-syllable poem ([Art](Art.md)).
 - <ruby>[和歌](../words/和歌.md)<rt>ㄏ⺢ㄍㄜ</rt></ruby>: waka, classical Japanese poetry ([Art](Art.md)).
 - <ruby>[歌舞伎](../words/歌舞伎.md)<rt>ㄍㄜ·ㄇㄨㄍㄝ</rt></ruby>: kabuki ([Art](Art.md)).
 - <ruby>[茶道](../words/茶道.md)<rt>ㄑㄚㄉㄚㄨ</rt></ruby>: the way of tea ([Art](Art.md)).
 - <ruby>[書道](../words/書道.md)<rt>ㄙ⼄ㄉㄚㄨ</rt></ruby>: calligraphy, as the Japanese name it ([Art](Art.md)).
+- <ruby>[和紙](../words/和紙.md)<rt>ㄏ⺢ㄐㄝ</rt></ruby>: washi, Japanese paper.
 - <ruby>[漫画](../words/漫画.md)<rt>ㄇㄚㄋㄏ⺢ㄎ</rt></ruby>: comics, manga ([Art](Art.md)).
 
 ### Martial arts
@@ -156,31 +161,21 @@ Japanese things that are also listed on their domain pages.
 - <ruby>[剣道](../words/剣道.md)<rt>ㄍㄛㄇㄉㄚㄨ</rt></ruby>: kendo ([Art](Art.md)).
 - <ruby>[弓道](../words/弓道.md)<rt>ㄍㄨㄫㄉㄚㄨ</rt></ruby>: Japanese archery ([Art](Art.md)).
 - <ruby>[空手](../words/空手.md)<rt>ㄎㄛㄫㄙ⼜</rt></ruby>: karate ([Containers](Containers.md)).
-- <ruby>[武士](../words/武士.md)<rt>ㄇㄨㄙㄚㄧ</rt></ruby>: warrior; the samurai class ([War](War.md)).
+- <ruby>[相撲](../words/相撲.md)<rt>ㄙㄚㄫㄆㄛㄎ</rt></ruby>: sumo.
+- <ruby>[武士](../words/武士.md)<rt>ㄇㄨㄙㄚㄧ</rt></ruby>: warrior; in Japan the samurai ([War](War.md)).
+- <ruby>[忍者](../words/忍者.md)<rt>ㄋㄧㄋㄑㄚ</rt></ruby>: ninja.
 
 ### Food, dress and home
 - <ruby>[寿司](../words/寿司.md)<rt>ㄙ⼜ㄙㄚ</rt></ruby>: sushi ([Food](Food.md)).
 - <ruby>[刺身](../words/刺身.md)<rt>ㄑㄧㄎㄙㄧㄋ</rt></ruby>: sashimi ([Food](Food.md)).
 - <ruby>[味噌](../words/味噌.md)<rt>ㄇㄨㄧㄑㄨㄫ</rt></ruby>: miso ([Food](Food.md)).
 - <ruby>[浴衣](../words/浴衣.md)<rt>⼄ㄎ·ㄧㄜ</rt></ruby>: the yukata, a light kimono ([Clothing](Clothing.md)).
+- <ruby>[着物](../words/着物.md)<rt>ㄐ⺢ㄎㄇㄨㄊ</rt></ruby>: the kimono.
 - <ruby>[畳](../words/畳.md)<rt>ㄉㄝㄆ</rt></ruby>: tatami matting ([Buildings](Buildings.md)).
 
 ### Government
 - <ruby>[将軍](../words/将軍.md)<rt>ㄐ⺢ㄫㄍㄨㄋ</rt></ruby>: shogun; also a general ([Government](Government.md)).
-
-## Needed Words
-Wanted for this page and not yet created.
-
-- <ruby>[富士山](../words/富士山.md)<rt>ㄈㄨㄛㄙㄚㄧㄙㄚㄋ</rt></ruby>: Mount Fuji.
-- <ruby>[平仮名](../words/平仮名.md)<rt>ㄅ⼶ㄫㄍㄚㄇㄧㄫ</rt></ruby>: hiragana.
-- <ruby>[仮名](../words/仮名.md)<rt>ㄍㄚㄇㄧㄫ</rt></ruby>: kana, the Japanese syllabaries.
 - <ruby>[幕府](../words/幕府.md)<rt>ㄇㄚㄎㄈㄨ</rt></ruby>: the shogunate.
-- <ruby>[相撲](../words/相撲.md)<rt>ㄙㄚㄫㄆㄛㄎ</rt></ruby>: sumo.
-- <ruby>[着物](../words/着物.md)<rt>ㄐ⺢ㄎㄇㄨㄊ</rt></ruby>: the kimono.
-- <ruby>[忍者](../words/忍者.md)<rt>ㄋㄧㄋㄑㄚ</rt></ruby>: ninja.
-- <ruby>[侍](../words/侍.md)<rt>ㄙㄧ</rt></ruby>: samurai.
-- <ruby>[和紙](../words/和紙.md)<rt>ㄏ⺢ㄐㄝ</rt></ruby>: Japanese paper.
-- <ruby>[神社](../words/神社.md)<rt>ㄙㄧㄋㄙ⼘</rt></ruby>: a Shinto shrine.
 
 ## Semantic Range Notes
 

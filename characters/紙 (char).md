@@ -63,3 +63,4 @@ Variant form of 紙 (Wiktionary), written 巾 + 氏. SKIP 2-4-3; 7 strokes. Radi
 - <ruby>[[紙鳶]]<rt>ㄐㄝ⼶ㄋ</rt></ruby> "kite (paper)"
 - <ruby>[[剪紙]]<rt>ㄐㄝㄋㄐㄝ</rt></ruby> "paper cutting"
 - <ruby>[[紙幣]]<rt>ㄐㄝ·ㄆㄝ</rt></ruby> "banknote"
+- <ruby>[[和紙]]<rt>ㄏ⺢ㄐㄝ</rt></ruby> "washi"

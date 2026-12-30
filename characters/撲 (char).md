@@ -62,3 +62,4 @@ The Chinese simplified form of 撲, "to hit, to whip". SKIP 1-3-2; 5 strokes. It
 
 ## Words
 - <ruby>[[撲]]<rt>ㄆㄛㄎ</rt></ruby> "rush at" (stand-in for 撲)
+- <ruby>[[相撲]]<rt>ㄙㄚㄫㄆㄛㄎ</rt></ruby> "sumo"

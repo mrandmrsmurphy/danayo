@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **Nine new words** completing the Japan page's Needed Words (武明帥): 富士山, 平仮名, 仮名, 幕府, 相撲, 着物, 忍者, 和紙, 神社. Sources: Wiktionary and Wikipedia. Korean field holds the character reading, the usual transcription in Notes. 侍 was drafted as "samurai" and then withdrawn (武明帥): the character means "attend" (stand-in 侍者), so 武士 is the samurai word. Needed Words section removed.
+
 - **New word `words/本州.md`** (Honshu), from the Japan page's Needed Words (武明帥). Sources: Wiktionary 本州, Wikipedia (en, ko, vi). Backlinked from 本 and 州; moved to Islands on `lexipedia/Japan.md`.
 
 - **`lexipedia/Japan.md` re-perfected** (武明帥 approved). Miyazaki name reading corrected (ㄇㄧ⼘); 駿→俊 noted; thin entries filled; 九州, 瑠球, 片仮名 added; new Culture section (19 existing words, each given the Japan `See` bullet and `lexipedia:` key); new "Needed Words" section with red links for 11 words to be created. Re-stamped.

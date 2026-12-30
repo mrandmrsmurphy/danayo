@@ -73,6 +73,7 @@ Wiktionary's 士 page lists the sense "to be an official" as an obsolete alterna
 - <ruby>[[宇宙飛行士]]<rt>ㄨㄐㄨㄛㄈㄝㄧㄏㄚㄫㄙㄚㄧ</rt></ruby> "astronaut"
 - <ruby>[[護士]]<rt>ㄏㄛㄙㄚㄧ</rt></ruby> "a nurse, the profession"
 - <ruby>[[修士]]<rt>ㄙㄨㄛㄙㄚㄧ</rt></ruby> "a monk, brother"
+- <ruby>[[富士山]]<rt>ㄈㄨㄛㄙㄚㄧㄙㄚㄋ</rt></ruby> "Mount Fuji"
 
 ## Chengyu
 - <ruby>[[国士無双]]<rt>ㄍㄛㄎㄙㄚㄧㄇㄜㄙ⺢ㄫ</rt></ruby> "exceptional gentleman"
