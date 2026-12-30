@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **Re-check, oldest words, batch 7.** `概`, `槌`, `様`, `橋`, `橘`, `段`, `毎`, `比`, `沫`, `洒`, `洲`, `淫`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared; no discrepancies. Stamped.
+
 - **Re-check, oldest words, batch 6.** `枯`, `柳`, `柵`, `栓`, `栗`, `核`, `桜`, `梁`, `棚`, `棺`, `業`, `楷`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared. On `柵` the unsourced glosses "grid electrode" and "diffraction grating" replaced by Wiktionary's 光柵 gloss. Stamped.
 
 - **Re-check, oldest words, batch 5.** `曇`, `曰`, `曽`, `朝`, `木`, `杖`, `束`, `条`, `杯`, `松`, `林`, `枚`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared. One dropped word restored in a quotation on `木`. Stamped.
