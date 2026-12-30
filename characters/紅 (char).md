@@ -66,3 +66,4 @@ Simplified Chinese form of 紅. SKIP 1-3-3 (computed: EDRDG does not list it); 6
 - <ruby>[[火紅素]]<rt>ㄏ⺢ㄏㄛㄫㄙㄛ</rt></ruby> "strontium"
 - <ruby>[[猩紅熱]]<rt>ㄙㄝㄫㄏㄛㄫㄋ⼶ㄊ</rt></ruby> "scarlet fever"
 - <ruby>[[紅色]]<rt>ㄏㄛㄫㄙㄧㄎ</rt></ruby> "red"
+- <ruby>[[紅河]]<rt>ㄏㄛㄫㄏㄚ</rt></ruby> "Red River"

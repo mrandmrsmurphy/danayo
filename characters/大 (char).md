@@ -136,6 +136,7 @@ boundedness: 90
 - <ruby>[[大罪]]<rt>ㄉㄚㄧㄐㄛㄧ</rt></ruby> "grave sin, mortal sin"
 - <ruby>[[大帝]]<rt>ㄉㄚㄧㄊㄝㄧ</rt></ruby> "the Great; great emperor"
 - <ruby>[[大同江]]<rt>ㄉㄚㄧㄉㄛㄫㄍㄚㄫ</rt></ruby> "Taedong River"
+- <ruby>[[大越]]<rt>ㄉㄚㄧ⼔ㄊ</rt></ruby> "Dai Viet"
 
 ## Chengyu
 - <ruby>[[大同小異]]<rt>ㄉㄚㄧㄉㄛㄫㄙㄛㄧ</rt></ruby> "broadly the same with minor differences; essentially alike"

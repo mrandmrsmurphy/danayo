@@ -74,6 +74,7 @@ boundedness: 40
 - <ruby>[[吉林]]<rt>ㄍㄧㄊㄌㄧㄇ</rt></ruby> "Jilin"
 - <ruby>[[熱帯雨林]]<rt>ㄋ⼶ㄊㄊㄚㄧㄨㄌㄧㄇ</rt></ruby> "a rain forest"
 - <ruby>[[針葉林]]<rt>ㄐㄧㄇ⼄ㄆㄌㄧㄇ</rt></ruby> "the taiga, a conifer forest"
+- <ruby>[[林邑]]<rt>ㄌㄧㄇㄧㄆ</rt></ruby> "Linyi"
 
 ## Chengyu
 - <ruby>[[水泥叢林]]<rt>ㄙㄨㄋㄝㄧㄐㄛㄫㄌㄧㄇ</rt></ruby> "concrete jungle"

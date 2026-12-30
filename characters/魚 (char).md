@@ -79,6 +79,7 @@ Simplified Chinese form of 魚. SKIP 2-4-4 (computed: EDRDG does not list it); 8
 - <ruby>[[三文魚]]<rt>ㄙㄚㄇㄇㄨㄋ·⼄</rt></ruby> "salmon"
 - <ruby>[[魚肉]]<rt>⼄·ㄋㄨㄎ</rt></ruby> "fish meat"
 - <ruby>[[圭魚]]<rt>ㄍ⼔ㄧ⼄</rt></ruby> "salmon"
+- <ruby>[[魚露]]<rt>⼄ㄌㄛ</rt></ruby> "fish sauce"
 
 ## Chengyu
 - <ruby>[[沈魚落雁]]<rt>ㄑㄧㄇ·⼄ㄌㄚㄎ·ㄚㄋ</rt></ruby> "so beautiful that fish sink and geese descend"

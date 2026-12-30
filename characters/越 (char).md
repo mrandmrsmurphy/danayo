@@ -76,6 +76,8 @@ A battle axe (𠄌 + 戈), the original form of 鉞, and the ancient name of the
 - <ruby>[[超越]]<rt>ㄊㄚㄨ⼔ㄊ</rt></ruby> "surpass"
 - <ruby>[[中日韓越]]<rt>ㄐㄨㄫㄋㄧㄊㄏㄚㄋ⼔ㄊ</rt></ruby> "CJKV"
 - <ruby>[[越語]]<rt>⼔ㄊ⼄</rt></ruby> "Vietnamese (language)"
+- <ruby>[[大越]]<rt>ㄉㄚㄧ⼔ㄊ</rt></ruby> "Dai Viet"
+- <ruby>[[南越]]<rt>ㄋㄚㄇ⼔ㄊ</rt></ruby> "Nanyue"
 
 ## Chengyu
 - <ruby>[[呉越同舟]]<rt>ㄛ⼔ㄊㄉㄛㄫㄐㄨ</rt></ruby> "bitter enemies meet and have to work together"

@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **`lexipedia/Vietnam.md` re-perfected** (武明帥 approved). Place entries updated for the 2025 reorganisation (Wikipedia); Tô Lâm noted as president; emperors, presidents, general secretaries and historical figures added; Tonkin, Culture and Landforms added; stand-ins 薦 for 廌 and 由 for 攸. **Ten new words**: 紅河, 下龍湾, 昇龍, 大越, 南越, 扶南, 林邑, 西山朝, 長衣, 魚露 (長衣 is a Dan'a'yo naming for the áo dài). Re-stamped.
+
 - **New word `words/合気道.md`** (aikido / hapkido; 武明帥 spotted the gap). Listed on `lexipedia/Japan.md` and `lexipedia/Korea.md`.
 
 - **23 new words** completing the Korea page's Needed Words (武明帥): 白頭山, 漢拿山, 金剛山, 独島, 欝陵島, 大同江, 鴨緑江, 豆満江, 洛東江, 板門店, 伽耶, 檀君, 両班, 花郎, 温突, 秋夕, 韓屋, 韓紙, 吏読, 郷札, 太極旗, 財閥, 三星. Sources: Wiktionary and Korean Wikipedia (Japanese readings also from Jisho and Japanese Wikipedia; left out for 独島, 韓屋, 三星). Korean field holds the Sino-Korean word in its North form where it differs. Backlinked from their characters and placed in sections on `lexipedia/Korea.md`; Needed Words section removed.

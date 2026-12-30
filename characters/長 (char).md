@@ -98,6 +98,7 @@ The radical form of 長 (Radical 168, written 镸 when it stands alone), kept as
 - <ruby>[[長老]]<rt>ㄐㄚㄫㄌㄚㄨ</rt></ruby> "elder"
 - <ruby>[[隊長]]<rt>ㄉㄛㄧㄐㄚㄫ</rt></ruby> "captain"
 - <ruby>[[長族]]<rt>ㄐㄚㄫㄐㄛㄎ</rt></ruby> "the Eldest Tribe, Reuben"
+- <ruby>[[長衣]]<rt>ㄐㄚㄫㄧㄜ</rt></ruby> "ao dai"
 
 ## Chengyu
 - <ruby>[[意味深長]]<rt>ㄜ·ㄇㄨㄧㄙㄧㄇㄐㄚㄫ</rt></ruby> "full of deep significance; profound and thought-provoking"

@@ -75,6 +75,7 @@ A rare variant form of 朝 listed on its Wiktionary page, with no definition of 
 - <ruby>[[黎朝]]<rt>ㄌㄝㄧㄐㄚㄨ</rt></ruby> "the Lê dynasty of Vietnam"
 - <ruby>[[阮朝]]<rt>⼔ㄋㄐㄚㄨ</rt></ruby> "the Nguyễn dynasty of Vietnam"
 - <ruby>[[朝食]]<rt>ㄐㄚㄨㄙㄧㄎ</rt></ruby> "breakfast"
+- <ruby>[[西山朝]]<rt>ㄙㄝㄧㄙㄚㄋㄐㄚㄨ</rt></ruby> "Tay Son dynasty"
 
 ## Chengyu
 - <ruby>[[一朝一夕]]<rt>ㄧㄊㄐㄚㄨ·ㄧㄊㄙㄝㄎ</rt></ruby> "overnight, a short period of time, easy"

@@ -99,6 +99,8 @@ Ancient variant of 龍, "dragon". SKIP 2-16-5 (computed: EDRDG does not list it)
 - <ruby>[[黒龍江]]<rt>ㄏㄨㄎㄌ⼄ㄫㄍㄚㄫ</rt></ruby> "Amur River; Heilongjiang"
 - <ruby>[[龍仁]]<rt>ㄌ⼄ㄫㄋㄧㄋ</rt></ruby> "Yongin"
 - <ruby>[[龍骨]]<rt>ㄌ⼄ㄫㄍㄛㄊ</rt></ruby> "keel"
+- <ruby>[[下龍湾]]<rt>ㄏㄚㄌ⼄ㄫ⺢ㄇ</rt></ruby> "Ha Long Bay"
+- <ruby>[[昇龍]]<rt>ㄙㄨㄫㄌ⼄ㄫ</rt></ruby> "Thang Long"
 
 ## Chengyu
 - <ruby>[[画龍点睛]]<rt>ㄏ⺢ㄎㄌ⼄ㄫㄉㄝㄇㄐㄧㄫ</rt></ruby> "finishing touches, one step away from perfection"

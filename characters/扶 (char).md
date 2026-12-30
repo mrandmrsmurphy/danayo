@@ -52,3 +52,4 @@ boundedness: 80
 
 ## Words
 - <ruby>[[扶]]<rt>ㄅㄨ</rt></ruby> "hold on to for support" (stand-in for 扶)
+- <ruby>[[扶南]]<rt>ㄅㄨㄋㄚㄇ</rt></ruby> "Funan"
