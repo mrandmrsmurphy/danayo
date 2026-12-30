@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-29
 
+- **Chengyu source for 誠心誠意, Chinese usage (user: document Sources Needed).** On `chengyu/誠心誠意`, the Cultural Notes claim that the idiom is common in formal and everyday Chinese is now sourced and narrowed to what the opened pages say: 教育部《國語辭典簡編本》 defines it as 真摯誠懇 and gives the spoken apology 「我是誠心誠意的向你道歉，請你原諒我吧！」; 《重編國語辭典修訂本》 cites 《紅樓夢》第六回; Wiktionary quotes 毛澤東《論十大關係》 (1956); 《人民日報》 2014-05-29 has 「為群眾誠心誠意辦實事」; 人民网 2020-01-17 has 「只要誠心誠意，遠比錢財更暖人心」 of festival gifts. No opened dictionary states frequency, so "common" is no longer claimed. The Chinese line for this idiom is removed from `chengyu/Sources Needed - Chengyu`. Left alone: the Japanese and Korean Cultural Notes on the same page, and the Vietnamese note still listed as missing. Stamp left at 2026-12-29.
+
+- **Chengyu source for 欣喜雀躍, Chinese usage (user: document Sources Needed).** On `chengyu/欣喜雀躍`, the Cultural Notes sentence that the idiom is common in Mandarin for reactions to sudden good news is now sourced and narrowed to what the opened pages say: 教育部《重編國語辭典修訂本》 and 《成語典》 define it as 形容極為快樂、興奮 and cite 《水滸傳》第一〇八回 (宋江聞報 … 欣喜雀躍); 人民网 2019-03-11 has 「兩個令粉絲欣喜雀躍的好消息」; 金門日報 2005-11-19 has 「所有在場的人莫不欣喜雀躍，畢竟，那是期待多時的好消息」. No opened dictionary states frequency, so "common" is no longer claimed. The Chinese line for this idiom is removed from `chengyu/Sources Needed - Chengyu`. Left alone: the Japanese and Korean Cultural Notes on the same page, and the Vietnamese note still listed as missing. Stamp left at 2026-12-29.
+
 - **Decision by the user.** Korean changed on 妠 (납), 皀 (급) and 錆 (청); all three stamped. Every page on the triage list's counted sections is now stamped.
 
 - **Last character pages on the triage list.** 16 sourced and stamped; [[潗]] Cantonese is zap1. 妠, 皀 and 錆 wait on a Korean reading.

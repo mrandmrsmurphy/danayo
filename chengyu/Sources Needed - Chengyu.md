@@ -4,8 +4,6 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 
 ## Chinese (Mandarin, Cantonese, classical)
 
-- [ ] [[欣喜雀躍]]: common in Mandarin for reactions to sudden good news
-- [ ] [[誠心誠意]]: common in formal and everyday registers
 - [ ] [[蒼海桑田]]: Daoist, Buddhist, Confucian and literary readings of the image
 - [ ] [[諸法無我]]: technical term tied to 空 and 緣起 in Chinese Buddhism
 - [ ] [[文質彬彬]]: modern Mandarin use as a compliment, especially of a young man or scholar
