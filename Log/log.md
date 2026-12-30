@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **Re-check, oldest words, batch 10.** `訟`, `話`, `負`, `貪`, `起`, `越`, `趨`, `鐘`, `附`, `隆`, `隔`, `隣`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared; no discrepancies. Stamped.
+
 - **Re-check, oldest words, batch 9.** `窯`, `竹`, `糧`, `細`, `至`, `臼`, `舵`, `苺`, `莫`, `蚕`, `蜂`, `装`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared. Quotations corrected to the sources' wording on `舵` (two) and `装`. Stamped.
 
 - **Re-check, oldest words, batch 8.** `渇`, `湧`, `無`, `焦`, `物`, `猫`, `瓦`, `由`, `痰`, `百`, `省`, `秒`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared. Quotations corrected to the sources' wording on `渇`, `由` and `無` (Korean 무). Stamped.
