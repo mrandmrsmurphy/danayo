@@ -37,7 +37,7 @@ mc_id: 40
 graphemic_classification: 指事
 stand_in: 行
 注音: ㄏㄚㄫ
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-29
 kwin: false
 tags:
   - character
@@ -55,6 +55,7 @@ boundedness: 55
 - [SKIP-1-3-3](../lookup/SKIP/SKIP-1/SKIP-1-3-3.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 40th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 唐開|ɑŋ]] → [ㄏㄚㄫ](../syllables/ㄏㄚㄫ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
+- [Wiktionary 行](https://en.wiktionary.org/wiki/%E8%A1%8C) calls the original form a pictograph of a street intersection.
 
 ## Words
 - <ruby>[[行]]<rt>ㄏㄚㄫ</rt></ruby> "walk; travel; proceed; carry out" (stand-in for 行)

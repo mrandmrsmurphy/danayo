@@ -31,7 +31,7 @@ stand_in: "灯"
 aliases:
   - 燈
 注音: "ㄉㄨㄫ"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-29
 kwin: false
 tags:
   - character

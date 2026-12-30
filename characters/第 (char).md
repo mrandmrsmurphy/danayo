@@ -30,7 +30,7 @@ stand_in: "第"
 aliases:
   - 㐧
 注音: "ㄉㄝㄧ"
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-29
 kwin: false
 tags:
   - character

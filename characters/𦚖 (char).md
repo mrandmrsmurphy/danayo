@@ -39,7 +39,7 @@ tags:
   - character
   - hapax
 boundedness: 90
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 𦚖.
 >For the word, see [𦚖](../words/𦚖.md)
@@ -53,6 +53,7 @@ date-last-perfect: 2026-11-10
 - [SKIP-1-4-4](../lookup/SKIP/SKIP-1/SKIP-1-4-4.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - mc_id confirmed absent from all Classical Chinese frequency lists (rank 0). Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 合|ʌp]] → [ㄇㄛㄆ](../syllables/ㄇㄛㄆ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [Old HSK 6](../lookup/HSK/Old%20HSK%206.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Missing](../lookup/Korean/Korean%20Missing.md)
+- Unihan stroke totals differ from the count used here: 𦚖 9 ([Unihan 𦚖](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=%F0%A6%9A%96)), 眨 10 ([Unihan 眨](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=%E7%9C%A8)).
 
 ## Aliases
 

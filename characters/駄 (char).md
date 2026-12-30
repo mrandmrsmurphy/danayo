@@ -38,7 +38,7 @@ kwin: false
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 駄.
 >For the word, see [駄](../words/駄.md)

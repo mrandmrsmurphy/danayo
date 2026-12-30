@@ -33,7 +33,7 @@ tags:
   - character
 kwin: true
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 諾.
 >For the word, see [諾](../words/諾.md)

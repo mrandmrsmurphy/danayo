@@ -29,7 +29,7 @@ mc_id: 1854
 graphemic_classification: 会意
 stand_in: 品
 注音: ㄆㄨㄇ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-29
 kwin: true
 tags:
   - character

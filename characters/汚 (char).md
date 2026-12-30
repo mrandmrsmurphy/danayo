@@ -37,7 +37,7 @@ aliases:
   - 汙
   - 污
 注音: "ㄛ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-29
 kwin: true
 tags:
   - character

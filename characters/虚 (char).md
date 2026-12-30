@@ -37,7 +37,7 @@ kwin: true
 tags:
   - character
 boundedness: 100
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 虚.
 >For the word, see [虚](../words/虚.md)

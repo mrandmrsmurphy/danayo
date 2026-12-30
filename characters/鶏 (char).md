@@ -35,7 +35,7 @@ aliases:
   - 鷄
   - 鸡
 注音: "ㄍㄝㄧ"
-date-last-perfect: 2026-11-05
+date-last-perfect: 2026-12-29
 kwin: false
 tags:
   - character

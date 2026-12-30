@@ -1,6 +1,6 @@
 ---
 mandarin: zhuō, chán, shàn
-cantonese: cheuk3, jeuk3
+cantonese: coek3, zoek3
 korean: 탁
 korean_native: 탁자
 japanese:
@@ -33,7 +33,7 @@ stand_in: 桌
 aliases:
   - 槕
 注音: ㄊㄚㄎ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-29
 kwin: true
 tags:
   - character

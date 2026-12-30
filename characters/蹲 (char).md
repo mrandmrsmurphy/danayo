@@ -1,6 +1,6 @@
 ---
 mandarin: "dūn"
-cantonese: cyun4
+cantonese: zeon1
 korean: "준"
 korean_native: "쭈그릴"
 japanese:
@@ -39,7 +39,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 蹲.
 >For the word, see [蹲](../words/蹲.md)
@@ -53,6 +53,7 @@ date-last-perfect: 2026-11-09
 - [SKIP-1-7-12](../lookup/SKIP/SKIP-1/SKIP-1-7-12.md) ([Stroke 19](../lookup/Stroke/Stroke%2019.md))
 - Ancient [[Lookup/CC/initials/聲 從|d͡z]] + [[Lookup/CC/finals/韻 魂|uən]] → [ㄐㄛㄋ](../syllables/ㄐㄛㄋ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)
+- Cantonese zeon1 ([Wiktionary 蹲](https://en.wiktionary.org/wiki/%E8%B9%B2)).
 
 ## Aliases
 

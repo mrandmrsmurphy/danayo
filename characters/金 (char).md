@@ -30,7 +30,7 @@ mc_id: 244
 graphemic_classification: 今
 stand_in: 金
 注音: ㄍㄧㄇ
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-29
 tags:
   - character
 kwin: false

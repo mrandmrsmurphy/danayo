@@ -37,7 +37,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 頁.
 >For the word, see [頁](../words/頁.md)

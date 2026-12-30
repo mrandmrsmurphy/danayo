@@ -33,7 +33,7 @@ stand_in: "眉"
 aliases:
   - 媚
 注音: "ㄇㄧㄜ"
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-29
 kwin: false
 tags:
   - character

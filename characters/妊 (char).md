@@ -1,7 +1,7 @@
 ---
 mandarin: "rèn"
 cantonese: jam4
-korean: "님"
+korean: "임"
 korean_native: "임신할"
 japanese:
   - NIN
@@ -29,11 +29,11 @@ mc_id: 3314
 graphemic_classification: "壬"
 stand_in: "妊"
 注音: "ㄋㄧㄇ"
-kwin: true
+kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 妊.
 >For the word, see [妊](../words/妊.md)
@@ -47,6 +47,7 @@ date-last-perfect: 2026-10-20
 - [SKIP-1-3-4](../lookup/SKIP/SKIP-1/SKIP-1-3-4.md) ([Stroke 07](../lookup/Stroke/Stroke%2007.md))
 - 3314th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 日|ȵ]] + [[Lookup/CC/finals/韻 侵A|iɪm]] → [ㄋㄧㄇ](../syllables/ㄋㄧㄇ.md)
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅇ](../lookup/Korean/Korean%20Name%20ㅇ.md)
+- Korean 임 ([Daum hanja 妊](https://dic.daum.net/search.do?dic=hanja&q=%E5%A6%8A)).
 
 ## Words
 - <ruby>[[妊]]<rt>ㄋㄧㄇ</rt></ruby> "be pregnant, conceive" (stand-in for 妊)

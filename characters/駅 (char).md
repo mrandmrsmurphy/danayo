@@ -1,6 +1,6 @@
 ---
 mandarin: "yì"
-cantonese: "yik6"
+cantonese: "jik6"
 korean: "역"
 korean_native: 역참
 japanese:
@@ -34,7 +34,7 @@ kwin: true
 tags:
   - character
 boundedness: 50
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 駅.
 >For the word, see [駅](../words/駅.md)

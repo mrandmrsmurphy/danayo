@@ -1,6 +1,6 @@
 ---
 mandarin: yào
-cantonese: yeuk6
+cantonese: joek6
 korean: "약"
 korean_native: "약"
 japanese:
@@ -34,7 +34,7 @@ aliases:
   - 藥
   - 药
 注音: "⼘ㄎ"
-date-last-perfect: 2026-11-05
+date-last-perfect: 2026-12-29
 tags:
   - character
 kwin: true

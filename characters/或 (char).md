@@ -36,7 +36,7 @@ kwin: true
 tags:
   - character
 boundedness: 90
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 或.
 >For the word, see [或](../words/或.md)
@@ -50,6 +50,7 @@ date-last-perfect: 2026-10-15
 - [SKIP-3-4-4](../lookup/SKIP/SKIP-3/SKIP-3-4-4.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 213th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 匣|ɣ]] + [[Lookup/CC/finals/韻 德合|wək]] → [ㄏㄛㄎ](../syllables/ㄏㄛㄎ.md)
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
+- [Wiktionary 或](https://en.wiktionary.org/wiki/%E6%88%96) analyses the glyph as 戈 plus a circle that also gave the sound.
 
 ## Words
 - <ruby>[[或]]<rt>ㄏㄛㄎ</rt></ruby> "or; perhaps" (stand-in for 或)

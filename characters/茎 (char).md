@@ -1,6 +1,6 @@
 ---
 mandarin: jīng
-cantonese: hang1
+cantonese: ging3
 korean: 경
 korean_native: 줄기
 japanese:
@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 80
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 茎.
 >For the word, see [茎](../words/茎.md)
@@ -49,6 +49,7 @@ date-last-perfect: 2026-11-09
 - [SKIP-2-3-5](../lookup/SKIP/SKIP-2/SKIP-2-3-5.md) ([Stroke 08](../lookup/Stroke/Stroke%2008.md))
 - 2153rd most used character in Classical Chinese (as 莖). A minority ㄎ outcome for [[Lookup/CC/initials/聲 匣|ɣ]] (one of only three, alongside 劦/雇) + [[Lookup/CC/finals/韻 耕開|ɣɛŋ]] → [ㄎㄧㄫ](../syllables/ㄎㄧㄫ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)
+- Cantonese ging3 ([Wiktionary 莖](https://en.wiktionary.org/wiki/%E8%8E%96)).
 
 ## Aliases
 

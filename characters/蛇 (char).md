@@ -1,7 +1,7 @@
 ---
 mandarin: tā
 cantonese: taa1
-korean: 타
+korean: 사
 korean_native: 뱀
 japanese:
   - JA
@@ -33,11 +33,11 @@ aliases:
   - 它
   - 鮀
 注音: ㄊㄚ
-kwin: true
+kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 蛇.
 >For the word, see [蛇](../words/蛇.md)
@@ -50,6 +50,7 @@ date-last-perfect: 2026-11-09
 - [SKIP-1-6-5](../lookup/SKIP/SKIP-1/SKIP-1-6-5.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 1243rd most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 歌|ɑ]] → [ㄊㄚ](../syllables/ㄊㄚ.md)
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 1](../lookup/HSK/Old%20HSK%201.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
+- Korean 사 ([Daum hanja 蛇](https://dic.daum.net/search.do?dic=hanja&q=%E8%9B%87)).
 
 ## Aliases
 

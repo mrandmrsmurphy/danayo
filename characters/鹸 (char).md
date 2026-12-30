@@ -39,7 +39,7 @@ kwin: true
 tags:
   - character
 boundedness: 85
-date-last-perfect: 2026-11-10
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 鹸.
 >For the word, see [鹸](../words/鹸.md)

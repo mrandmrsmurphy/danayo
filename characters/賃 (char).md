@@ -1,7 +1,7 @@
 ---
 mandarin: lìn
 cantonese: jam6
-korean: 님
+korean: 임
 korean_native: 품을 팔다, 품삯
 japanese:
   - CHIN
@@ -30,11 +30,11 @@ stand_in: 賃
 aliases:
   - 赁
 注音: ㄋㄧㄇ
-kwin: true
+kwin: false
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 賃.
 >For the word, see [賃](../words/賃.md)
@@ -48,6 +48,7 @@ date-last-perfect: 2026-11-09
 - [SKIP-2-6-7](../lookup/SKIP/SKIP-2/SKIP-2-6-7.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 4278th most used character in Classical Chinese (beyond the top ~4000 locally mirrored, trusted long-tail rank). Ancient [[Lookup/CC/initials/聲 娘|ɳ]] + [[Lookup/CC/finals/韻 侵B|ɣiɪm]] → [ㄋㄧㄇ](../syllables/ㄋㄧㄇ.md)
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 6](../lookup/HSK/Old%20HSK%206.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
+- Korean 임 ([Daum hanja 賃](https://dic.daum.net/search.do?dic=hanja&q=%E8%B3%83)).
 
 ## Aliases
 

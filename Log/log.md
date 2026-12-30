@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-29
 
+- **Held component and stroke-count pages.** Under the user's standing answers (vault analysis and count win, the other is noted), 36 characters stamped; notes added where Wiktionary or Unihan differ.
+
+- **Decisions by the user: held readings.** Korean changed to Daum's reading on [[特]], 妊, 賃, [[浣]], [[虻]], 蛇 and [[胆]]; 29 Cantonese or Mandarin readings changed to Wiktionary's on their character pages, and 5 Yale spellings rewritten as Jyutping (凄, 桌, 駅, 薬, 穂). Words that use them updated, kwin flags corrected, 58 held pages stamped.
+
 - **Decision by the user: Jeonnam-Gwangju.** [[lexipedia/Korea]] and [[全羅]] updated: South Jeolla and Gwangju merged into 全南光州統合特別市 on 1 July 2026 (Korean Wikipedia).
 
 - **From-memory notes and working remarks (sections 15–16).** Section 15 had no from-memory notes left (the two matches are the sense "recite from memory"). Reworded or removed the remaining working remarks on the section 16 pages and stamped them.

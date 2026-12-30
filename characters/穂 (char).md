@@ -1,6 +1,6 @@
 ---
 mandarin: "suì"
-cantonese: "seui6"
+cantonese: "seoi6"
 korean: "수"
 korean_native: 이삭
 japanese:
@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 40
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 穂.
 >For the word, see [穂](../words/穂.md)

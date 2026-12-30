@@ -1,5 +1,5 @@
 ---
-mandarin: cēng
+mandarin: céng
 cantonese: zang1
 korean: 증
 korean_native: 일찍
@@ -33,7 +33,7 @@ stand_in: 曽
 aliases:
   - 曾
 注音: ㄐㄜㄫ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-29
 tags:
   - character
 kwin: true
@@ -51,6 +51,7 @@ boundedness: 70
 - [SKIP-2-2-9](../lookup/SKIP/SKIP-2/SKIP-2-2-9.md) ([Stroke 11](../lookup/Stroke/Stroke%2011.md))
 - 753rd most used character in Classical Chinese (rank belongs to the traditional form 曾). Ancient [[Lookup/CC/initials/聲 從|d͡z]] + [[Lookup/CC/finals/韻 登開|əŋ]] → [ㄐㄜㄫ](../syllables/ㄐㄜㄫ.md)
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
+- Mandarin céng ([Wiktionary 曾](https://en.wiktionary.org/wiki/%E6%9B%BE)).
 
 ## Aliases
 

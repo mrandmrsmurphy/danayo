@@ -34,7 +34,7 @@ stand_in: 番
 aliases:
   - 鄱
 注音: ㄈㄚㄋ
-date-last-perfect: 2026-11-08
+date-last-perfect: 2026-12-29
 kwin: false
 tags:
   - character
@@ -52,6 +52,8 @@ boundedness: 70
 - [SKIP-2-7-5](../lookup/SKIP/SKIP-2/SKIP-2-7-5.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 2135th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 敷|fʰ]] + [[Lookup/CC/finals/韻 桓|uɑn]] → [ㄈㄚㄋ](../syllables/ㄈㄚㄋ.md)
 - [Grade 2](../lookup/Grade%202.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
+- [Wiktionary 番](https://en.wiktionary.org/wiki/%E7%95%AA) calls the original meaning unclear and reports the animal footprint as the Shuowen's reading.
+- Unihan stroke totals differ from the count used here: 鄱 15 ([Unihan 鄱](https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=%E9%84%B1)).
 
 ## Aliases
 
