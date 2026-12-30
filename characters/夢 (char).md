@@ -40,7 +40,7 @@ aliases:
   - 瞢
 注音: "ㄇㄨㄫ"
 kwin: false
-date-last-perfect: 2026-10-15
+date-last-perfect: 2026-12-29
 tags:
   - character
 boundedness: 50
@@ -54,6 +54,7 @@ boundedness: 50
 
 ## Notes
 - 形声 per Shuowen: semantic [[Radical 036|夕]] ("moon; night") + phonetic 瞢 (this page's alias) — dream. In the oracle-bone script it was a 象形/会意 of a person lying on a bed with the eye emphasized; 夕 was added in the bronze inscriptions.
+- Glyph, senses and readings: [Wiktionary 夢](https://en.wiktionary.org/wiki/%E5%A4%A2).
 - [SKIP-2-2-11](../lookup/SKIP/SKIP-2/SKIP-2-2-11.md) ([Stroke 13](../lookup/Stroke/Stroke%2013.md))
 - 1041st most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 明|m]] + [[Lookup/CC/finals/韻 東三|ɨuŋ]] → [ㄇㄨㄫ](../syllables/ㄇㄨㄫ.md)
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)

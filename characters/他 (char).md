@@ -38,7 +38,7 @@ aliases:
   - 沱
   - 沲
 注音: ㄊㄜ
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-29
 kwin: false
 tags:
   - character
@@ -52,6 +52,7 @@ boundedness: 50
 
 ## Notes
 - 形声 (OC *l̥ʰaːl): semantic [[Radical 009|亻]] ("man") + phonetic [[也]] (OC *laːlʔ).
+- Glyph, senses and readings: [Wiktionary 他](https://en.wiktionary.org/wiki/%E4%BB%96).
 - [SKIP-1-2-3](../lookup/SKIP/SKIP-1/SKIP-1-2-3.md) ([Stroke 05](../lookup/Stroke/Stroke%2005.md))
 - 1055th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 透|tʰ]] + [[Lookup/CC/finals/韻 歌|ɑ]] → [ㄊㄜ](../syllables/ㄊㄜ.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)

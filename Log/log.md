@@ -4,6 +4,12 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-29
 
+- **Decision by the user.** Korean changed on 妠 (납), 皀 (급) and 錆 (청); all three stamped. Every page on the triage list's counted sections is now stamped.
+
+- **Last character pages on the triage list.** 16 sourced and stamped; [[潗]] Cantonese is zap1. 妠, 皀 and 錆 wait on a Korean reading.
+
+- **Remaining words and idioms from the triage list.** [[灯]], [[没]] (Vietnamese một), [[我]], [[柊木]], [[信達雅化]], [[先題後述]], [[声形和決]], [[鼠世桃源]] and [[修飾先行]] sourced and stamped. [[修飾先行]] no longer says Mandarin postposes relative clauses (Wikipedia: they precede the noun). The quotation in [[声形和決]] no longer attributes to the grammar chapter wording it does not contain.
+
 - **Decisions by the user.** Extra readings on [[麗]], 下, [[世]], 両, [[専]], [[亜]] and [[鑽]] are kept. Ruby may be dropped under constraint ([[文音共決]] reworded). [[檸檬]] Vietnamese is chanh vàng; [[荷蘭]] Korean is 네데를란드 (Wiktionary). [[十分]] added to [[lexipedia/Time]] and [[套]] to [[lexipedia/Containers]]. Source links added and pages stamped.
 
 - **Held component and stroke-count pages.** Under the user's standing answers (vault analysis and count win, the other is noted), 36 characters stamped; notes added where Wiktionary or Unihan differ.

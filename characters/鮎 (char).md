@@ -36,7 +36,7 @@ kwin: false
 tags:
   - character
 boundedness: 75
-date-last-perfect: 2026-11-09
+date-last-perfect: 2026-12-29
 ---
 >[!tip] This is a page about the character 鮎.
 >For the word, see [鮎](../words/鮎.md)
@@ -47,6 +47,7 @@ date-last-perfect: 2026-11-09
 
 ## Notes
 - 形声: semantic [[魚 (char)]] ("fish") + phonetic [[占 (char)]] — "catfish; sheatfish" (in Japanese, reinterpreted to mean "sweetfish/ayu" instead, a semantic divergence unique to Japanese usage).
+- Glyph, senses and readings: [Wiktionary 鮎](https://en.wiktionary.org/wiki/%E9%AE%8E).
 - [SKIP-1-11-5](../lookup/SKIP/SKIP-1/SKIP-1-11-5.md) ([Stroke 16](../lookup/Stroke/Stroke%2016.md))
 - mc_id trusted long-tail (8991; absent from all four Classical Chinese frequency lists). Ancient [[Lookup/CC/initials/聲 泥|n]] + [[Lookup/CC/finals/韻 添|em]] → [ㄋㄝㄇ](../syllables/ㄋㄝㄇ.md)
 - [Grade Name](../lookup/Grade%20Name.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㅈ](../lookup/Korean/Korean%20Name%20ㅈ.md)

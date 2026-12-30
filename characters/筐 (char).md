@@ -30,7 +30,7 @@ mc_id: 2774
 graphemic_classification: "匡"
 stand_in: "筐"
 注音: "ㄎ⺢ㄫ"
-date-last-perfect: 2026-11-05
+date-last-perfect: 2026-12-29
 kwin: false
 tags:
   - character
@@ -45,6 +45,7 @@ boundedness: 75
 
 ## Notes
 - 形声 (OC \*kʰʷaŋ): semantic [[Radical 118|竹]] ("bamboo") + phonetic [[匡]] (OC \*kʰʷaŋ) — a square bamboo basket.
+- Glyph, senses and readings: [Wiktionary 筐](https://en.wiktionary.org/wiki/%E7%AD%90).
 - [SKIP-2-6-6](../lookup/SKIP/SKIP-2/SKIP-2-6-6.md) ([Stroke 12](../lookup/Stroke/Stroke%2012.md))
 - 2774th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 溪|kʰ]] + [[Lookup/CC/finals/韻 陽合|ʉɐŋ]] → [ㄎ⺢ㄫ](../syllables/ㄎ⺢ㄫ.md)
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Hyōgai](../lookup/Japanese/Hyōgai.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)

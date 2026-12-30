@@ -127,6 +127,7 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[尊王攘夷]]: earliest occurrence; the 論語 passage link
 - [ ] [[臥薪嘗胆]]: earlier occurrences
 - [ ] [[空中楼閣]]: a Buddhist source for the image
+- [ ] [[信達雅化]]: the account of Yan Fu's triad in later translation theory
 
 ## Japanese
 
@@ -250,6 +251,9 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[血誓盟約]]: the Sinai and Last Supper typology
 - [ ] [[金銀銅鉄]]: the two identifications of the four kingdoms
 - [ ] [[加哀痛産]]: the Hebrew "emphatic doubling" reading
+- [ ] [[鼠世桃源]]: the figures and quotations from Calhoun's 1973 paper "Death Squared"
+- [ ] [[声形和決]]: the accounts of Japanese furigana, Taiwanese Bopomofo teaching and Korean idu and gugyeol
+- [ ] [[先題後述]]: Mandarin, Cantonese, Japanese and Korean as topic-prominent languages; Japanese 後述
 
 ## Pages with no note yet for a language
 

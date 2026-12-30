@@ -32,7 +32,7 @@ stand_in: "会"
 aliases:
   - 會
 注音: "ㄏ⼔"
-date-last-perfect: 2026-11-07
+date-last-perfect: 2026-12-29
 kwin: false
 tags:
   - character
@@ -47,6 +47,7 @@ boundedness: 75
 
 ## Notes
 - 会意: originally 亼 ("to converge, come together") stacked over an abbreviated 曾 (a tiered steamer basket, with 曰 omitted) — a lid fitting together with its vessel, extended to mean "to meet, to join, to assemble." The traditional form is listed among this page's `aliases`.
+- [Wiktionary 会](https://en.wiktionary.org/wiki/%E4%BC%9A) gives 会 as a cursive-script variant of 會, and [Wiktionary 會](https://en.wiktionary.org/wiki/%E6%9C%83) gives 會 as phono-semantic: 合 with the phonetic 𡆧.
 - [SKIP-2-2-4](../lookup/SKIP/SKIP-2/SKIP-2-2-4.md) ([Stroke 06](../lookup/Stroke/Stroke%2006.md))
 - 248th most used character in Classical Chinese. Ancient [[Lookup/CC/initials/聲 曉|x]] + [[Lookup/CC/finals/韻 泰合|uɑi]] → [ㄏ⼔](../syllables/ㄏ⼔.md)
 - [Grade 1](../lookup/Grade%201.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
