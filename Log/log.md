@@ -4,6 +4,9 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **"404" wording.** About 200 notes that said a page "is 404" reworded in plain language; what they report (no entry, composed reading) is unchanged.
+- **Re-check, oldest words, batch 11 (rest).** `一刻`, `一同`, `一生`, `万代`, `三千`, `三重`: stamped.
+
 - **Dead source links removed.** All Wiktionary links on content pages (16,970) checked against the Wiktionary API; 676 pages do not exist. Their links were removed from 364 pages (source lines and 10 inline citations on 8 character pages). 40 pages are left with no external source and are listed in [[AIOS/projects/project_resource_dead_sources.md]].
 - **Re-check, oldest words, batch 11.** `非`, `項`, `鳴`, `鶴`, `鷹`, `鼎`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared; no discrepancies. Stamped.
 
