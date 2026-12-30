@@ -32,4 +32,4 @@ type: feedback
 
 **Not done yet:** (1) the other 関詞 suffixes (公, 被, 只, 且, 就, 等, 然) stay 関詞 and are not `－X` files — correct unless the user decides otherwise; (2) red links for semi-productive coinages on the 音韻論 page (-音, -語, -的) each need an authority-review decision; (3) 法 may need an affix page like 物/事 (callout says undecided); (4) the mood-prefix question above.
 
-Related: [[feedback-word-alias-no-real-word]] — the ASCII alias is not a real word, so it doesn't violate that rule.
+Related: [[feedback_word_alias_no_real_word]] — the ASCII alias is not a real word, so it doesn't violate that rule.

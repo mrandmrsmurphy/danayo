@@ -10,7 +10,7 @@ The unattended loop does not stop to ask. It records each question here (batch, 
 
 ## Open
 
-- **hvdic refused access at about 01:01 on 2026-12-27** ("truy cập của bạn đã bị từ chối"). No more requests are being sent to it; the site gives thivien.contact@gmail.com for questions. Pages stamped after that check Vietnamese against Wiktionary only and do not cite hvdic. The 490 stamped before it had all loaded their hvdic page.
+- (Open until the user reports back) **hvdic refused access at about 01:01 on 2026-12-27** ("truy cập của bạn đã bị từ chối"). No more requests are being sent to it; the site gives thivien.contact@gmail.com for questions. Pages stamped after that check Vietnamese against Wiktionary only and do not cite hvdic. The 490 stamped before it had all loaded their hvdic page.
 
 ## 2026-12-28: tier 7 batches 7.045–7.115 need re-checking
 
@@ -39,9 +39,9 @@ Answered 2026-12-28: mixed Japanese readings (leave them); 海粛 (かいしょ�
 
 Answered 2026-12-29 (chengyu Cultural Notes): keep the claims, stamp the pages, and list what needs a source, by language, in `chengyu/Sources Needed - Chengyu.md` (the user owns several books on chengyu). Apply to every chengyu pass from here.
 
-## 2026-12-29
+## Answered 2026-12-30
 
-- **109 blank `mc_id` pages:** none of these characters or their aliases is on `lookup/CC/CC 0000-3000` (top 4000). Some pages carry long-tail ranks above 4000 from a fuller source ranking. Where is that list? Or should these stay blank, or be set to 0 ("not present in the ranking")?
-- **太平 (and 下龍):** `english` and the Vietnam lexipedia line call 太平 "a province and city of northern Vietnam", but Wikipedia says the province was merged into Hưng Yên on 12 June 2025 (effective 1 July) and calls the city a former city. Change to "former province and city"?
-- **Vietnamese element names:** `羅倫金` holds Lawrenci, `美洲金` Americi, `西博金` Seaborgi; Wiktionary's translation tables give lorenxi, Amerixi/Ameriđi, sibogi. Keep the international spellings?
-- **光州 and 得楽:** `words/光州` still glosses "Gwangju Metropolitan City" (merged away 1 July 2026), and 得楽's `english`/Vietnam line says "a province of the Central Highlands" (also predating a merger). Mark both as former?
+- Merged places (太平, 光州, 得楽): update the glosses. Done.
+- Vietnamese element names (羅倫金, 美洲金, 西博金): use the Vietnamized forms, note the international ones. Done.
+- 109 blank `mc_id`: leave blank; blank means not on `lookup/CC`. Done.
+- hvdic: the user will contact the site. No requests are sent to it until the user says access is allowed.

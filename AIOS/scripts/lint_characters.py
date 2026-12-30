@@ -189,7 +189,7 @@ if not IDS_ONLY:
             add('B1', 'stroke_count is not an integer', stem)
         mc = get('mc_id')
         if mc is not None and mc == '':
-            todo['mc_id blank (not yet checked)'] += 1
+            pass  # blank is allowed: the character is not on lookup/CC (user 2026-12-30)
         elif mc is not None and not str(mc).isdigit():
             add('B1', 'mc_id is not an integer', stem)
         sk = get('skip_number')

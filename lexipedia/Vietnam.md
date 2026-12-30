@@ -60,7 +60,7 @@ date-last-perfect: 2026-10-11
 
 ### Provinces and places
 - <ruby>[金蘭湾](../words/金蘭湾.md)<rt>ㄍㄧㄇㄌㄚㄋ⺢ㄇ</rt></ruby>: Cam Ranh Bay, the deep-water bay of Khánh Hòa province.
-- <ruby>[得楽](../words/得楽.md)<rt>ㄊㄜㄎㄌㄚㄎ</rt></ruby>: Đắk Lắk, a province of the Central Highlands.
+- <ruby>[得楽](../words/得楽.md)<rt>ㄊㄜㄎㄌㄚㄎ</rt></ruby>: Đắk Lắk, a province of the South Central Coast and Central Highlands.
 - <ruby>[鄭辺府](../words/鄭辺府.md)<rt>ㄐㄝㄫㄅㄝㄋㄈㄨ</rt></ruby>: Dien Bien Phu, a town in the northwest, site of the decisive battle of 1954.
 - <ruby>[富国](../words/富国.md)<rt>ㄈㄨㄛㄍㄛㄎ</rt></ruby>: Phu Quoc, Vietnam's largest island, in the Gulf of Thailand.
 - <ruby>[会安](../words/会安.md)<rt>ㄏ⼔ㄚㄋ</rt></ruby>: Hoi An, an old trading port of the central coast.
@@ -70,7 +70,7 @@ date-last-perfect: 2026-10-11
 - <ruby>[西寧](../words/西寧.md)<rt>ㄙㄝㄧㄋㄝㄫ</rt></ruby>: Tay Ninh, a province and city of the south; the same spelling is Xining, listed on China.
 - <ruby>[太原](../words/太原.md)<rt>ㄊㄚㄧ⼔ㄋ</rt></ruby>: Thai Nguyen, a province and city of the north; the same spelling is Taiyuan, listed on China.
 - <ruby>[河南](../words/河南.md)<rt>ㄏㄚ·ㄋㄚㄇ</rt></ruby>: Ha Nam, a province of the north; the same spelling is Henan, listed on China.
-- <ruby>[太平](../words/太平.md)<rt>ㄊㄚㄧㄅ⼶ㄫ</rt></ruby>: Thai Binh, a province and city of the Red River delta; the same spelling means "peaceful" elsewhere (see Conflict).
+- <ruby>[太平](../words/太平.md)<rt>ㄊㄚㄧㄅ⼶ㄫ</rt></ruby>: Thai Binh, a former province and city of the Red River delta (merged into Hưng Yên in 2025); the same spelling means "peaceful" elsewhere (see Conflict).
 
 ## History
 - <ruby>[越盟](../words/越盟.md)<rt>⼔ㄊㄇ⼶ㄫ</rt></ruby>: Viet Minh.

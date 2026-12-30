@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **AIOS housekeeping** (武明帥: keep no memory outside AIOS; delete finished items). 82 outside notes moved into `AIOS/memory/` and `AIOS/projects/` and indexed; finished notes, the China translation tools, `vault-reportage-request.md`, a dated analysis and twelve closed project files deleted; nine loop rules merged into `AIOS/memory/feedback_loop_rules.md`; `AIOS/projects.md` cut to open items; `AIOS/facts.yaml` regenerated.
+
+- **User decisions on the saved questions.** `太平`, `光州`, `得楽` and their Vietnam lexipedia lines updated for the 2025–2026 mergers. `羅倫金`, `美洲金`, `西博金` Vietnamese fields changed to lorenxi, Amerixi, sibogi (Wiktionary translation tables), international spellings noted. Blank `mc_id` accepted as "not on lookup/CC" (lint_characters no longer lists it). hvdic: the user will contact the site.
+
 - **Re-check, oldest words, batch 13.** `以上`, `以内`, `仰光`, `会安`, `借鑑`, `僵死`, `儀仗`, `儒家`, `優先`, `優秀`, `元素`, `充満`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared. One Jisho quotation corrected on `元素`. Stamped.
 
 - **Re-check, oldest words, batch 12.** `下龍`, `不復`, `両江`, `主体`, `主張`, `九千`, `五千`, `交址`, `京都`, `人気`, `人物`, `仁川`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared; no discrepancies. Stamped.

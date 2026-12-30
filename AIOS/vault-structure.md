@@ -112,7 +112,7 @@ Counts drift; recompute with `git ls-files <folder> | grep -c '\.md$'` (use `git
 
 **Grammar** (`grammar/`): 単亜語之文法書 chapters 01–05 have English mirrors (`.en.md`); 06 語用 (pragmatics) is a short skeleton (~3 KB vs ~18 KB for chapters 04/05) and has no English mirror. 91–99 are appendices (source-language booklets, parts of speech, forbidden characters, 韻図).
 
-**Lessons** (`lessons/`): `lesson-outline.md` plans 20 lessons; only Lesson 01–03 are written. Reference use of the vault is well covered; learner-facing material is the open frontier. The planned reader will be part of the lessons: once they're complete, it becomes a roadmap for advanced learners through `translation/` (not started) (see `AIOS/memory/analysis_documentation_sufficiency_2026_09_13.md`: ~85% sufficient for scholars, ~40% for learners).
+**Lessons** (`lessons/`): `lesson-outline.md` plans 20 lessons; Lessons 01–04 are written (04 awaits recertification). Reference use of the vault is well covered; learner-facing material is the open frontier. The planned reader will be part of the lessons: once they're complete, it becomes a roadmap for advanced learners through `translation/` (not started) (see `AIOS/memory/analysis_documentation_sufficiency_2026_09_13.md`: ~85% sufficient for scholars, ~40% for learners).
 
 **Other content:** `lexipedia/` (64 files, incl. the `Swadesh.md` comparative table: Old Chinese, Mandarin, Cantonese, Japanese, Korean, Vietnamese, Dan'a'yo); `translation/` (Analects, Zhuangzi, Dao De Jing, Art of War, Shijing, etc.; many fragmentary); `bible/` (partial); `lookup/` (CC initials/finals, Radicals, SKIP, Stroke, HSK, Japanese, Korean, Grade pages, and `List of …` pages).
 
