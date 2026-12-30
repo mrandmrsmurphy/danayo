@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **`lexipedia/Calendar.md` re-perfected and stamped** (武明帥 approved): 今/昨/来 count from now, 当/前/翌 from the time spoken of; 一日–三十一日 are dates only; 正月, 望月, 満月, 元日 and 元旦 settled; 陰暦年, 下旬 and the quarter moons corrected; lunar months labelled; 大正 is the era only, with 正大 taking its place on Valuation.
+
 - **妖, 魔 and 鬼 given the meanings of their stand-in words** (character pages and grade lists); **`lexipedia/Animals.md` stamped** (武明帥 approved).
 
 - **Animals: monster words redefined and the page reordered** (武明帥 approved): 妖怪, 妖精, 妖物, 怪物, 怪獣, 魔鬼, 魔女, 幽鬼 and 鬼神 given Dan'a'yo senses (鬼神 updated on Religion too); tiers rebuilt, the Additional Vocabulary list distributed, spirits and imported figures grouped; 受粉 moved to Plants.

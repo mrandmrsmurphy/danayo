@@ -12,14 +12,14 @@ tags:
   - calendar
 cssclasses:
   - wide-page
-date-last-perfect: 2026-10-28
+date-last-perfect: 2026-12-30
 ---
 
 Calendar vocabulary isn't one of Rosenfelder's Lexipedia topics, but a functioning auxiliary language needs it regardless — Gregorian day/week/month/year naming inherited in parallel across Mandarin, Cantonese, Japanese, and Korean, plus a systematic relative-time prefix system, plus three older Sinitic calendrical systems still attested in literary, cultural, or ceremonial use: the Earthly-Branches month names, a poetic month-name set, and the 孟/仲/季 seasonal-month system.
 
 ## Relative Time Prefixes
 
-A single prefix set combines with day/week/month/year/century to mean "this," "next," "previous," and so on:
+A single prefix set combines with day/week/month/year/century. 今, 昨 and 来 count from now; 当, 前 and 翌 count from the time being talked about.
 
 | | | <ruby>[日](../words/日.md)<rt>ㄋㄧㄊ</rt></ruby>|<ruby>[週日](../words/週日.md)<rt>ㄐㄨㄛㄋㄧㄊ</rt></ruby>|<ruby>[月](../words/月.md)<rt>⼔ㄊ</rt></ruby>|<ruby>[年](../words/年.md)<rt>ㄋㄝㄋ</rt></ruby>|<ruby>[世紀](../words/世紀.md)<rt>ㄙㄝㄍㄧ</rt></ruby>|
 |:---|:---|:---|:---|:---|:---|:--|
@@ -27,7 +27,7 @@ A single prefix set combines with day/week/month/year/century to mean "this," "n
 |<ruby>[今](../words/今.md)<rt>ㄍㄧㄇ</rt></ruby>|this|<ruby>[今日](../words/今日.md)<rt>ㄍㄧㄇㄋㄧㄊ</rt></ruby>|<ruby>[今週](../words/今週.md)<rt>ㄍㄧㄇㄐㄨㄛ</rt></ruby>|<ruby>[今月](../words/今月.md)<rt>ㄍㄧㄇ⼔ㄊ</rt></ruby>|<ruby>[今年](../words/今年.md)<rt>ㄍㄧㄇㄋㄝㄋ</rt></ruby>|<ruby>[今世紀](../words/今世紀.md)<rt>ㄍㄧㄇㄙㄝㄍㄧ</rt></ruby>|
 |<ruby>[来](../words/来.md)<rt>ㄌㄚㄧ</rt></ruby>|next|<ruby>[来日](../words/来日.md)<rt>ㄌㄚㄧㄋㄧㄊ</rt></ruby>|<ruby>[来週](../words/来週.md)<rt>ㄌㄚㄧㄐㄨㄛ</rt></ruby>|<ruby>[来月](../words/来月.md)<rt>ㄌㄚㄧ⼔ㄊ</rt></ruby>|<ruby>[来年](../words/来年.md)<rt>ㄌㄚㄧㄋㄝㄋ</rt></ruby>|<ruby>[来世紀](../words/来世紀.md)<rt>ㄌㄚㄧㄙㄝㄍㄧ</rt></ruby>|
 |<ruby>[昨](../words/昨.md)<rt>ㄐㄚㄎ</rt></ruby>|previous|<ruby>[昨日](../words/昨日.md)<rt>ㄐㄚㄎㄋㄧㄊ</rt></ruby>|<ruby>[昨週](../words/昨週.md)<rt>ㄐㄚㄎㄐㄨㄛ</rt></ruby>|<ruby>[昨月](../words/昨月.md)<rt>ㄐㄚㄎ·⼔ㄊ</rt></ruby>|<ruby>[昨年](../words/昨年.md)<rt>ㄐㄚㄎㄋㄝㄋ</rt></ruby>|<ruby>[昨世紀](../words/昨世紀.md)<rt>ㄐㄚㄎㄙㄝㄍㄧ</rt></ruby>|
-|<ruby>[当](../words/当.md)<rt>ㄉㄚㄫ</rt></ruby>|current|<ruby>[当日](../words/当日.md)<rt>ㄉㄚㄫㄋㄧㄊ</rt></ruby>|<ruby>[当週](../words/当週.md)<rt>ㄉㄚㄫㄐㄨㄛ</rt></ruby>|<ruby>[当月](../words/当月.md)<rt>ㄉㄚㄫ⼔ㄊ</rt></ruby>|<ruby>[当年](../words/当年.md)<rt>ㄉㄚㄫㄋㄝㄋ</rt></ruby>|<ruby>[当世紀](../words/当世紀.md)<rt>ㄉㄚㄫㄙㄝㄍㄧ</rt></ruby>|
+|<ruby>[当](../words/当.md)<rt>ㄉㄚㄫ</rt></ruby>|that same|<ruby>[当日](../words/当日.md)<rt>ㄉㄚㄫㄋㄧㄊ</rt></ruby>|<ruby>[当週](../words/当週.md)<rt>ㄉㄚㄫㄐㄨㄛ</rt></ruby>|<ruby>[当月](../words/当月.md)<rt>ㄉㄚㄫ⼔ㄊ</rt></ruby>|<ruby>[当年](../words/当年.md)<rt>ㄉㄚㄫㄋㄝㄋ</rt></ruby>|<ruby>[当世紀](../words/当世紀.md)<rt>ㄉㄚㄫㄙㄝㄍㄧ</rt></ruby>|
 |<ruby>[翌](../words/翌.md)<rt>ㄧㄎ</rt></ruby>|following|<ruby>[翌日](../words/翌日.md)<rt>ㄧㄎㄋㄧㄊ</rt></ruby>|<ruby>[翌週](../words/翌週.md)<rt>ㄧㄎㄐㄨㄛ</rt></ruby>|<ruby>[翌月](../words/翌月.md)<rt>ㄧㄎ·⼔ㄊ</rt></ruby>|<ruby>[翌年](../words/翌年.md)<rt>ㄧㄎㄋㄝㄋ</rt></ruby>|<ruby>[翌世紀](../words/翌世紀.md)<rt>ㄧㄎㄙㄝㄍㄧ</rt></ruby>|
 |<ruby>[前](../words/前.md)<rt>ㄐㄝㄋ</rt></ruby>|prior|<ruby>[前日](../words/前日.md)<rt>ㄐㄝㄋㄋㄧㄊ</rt></ruby>|<ruby>[前週](../words/前週.md)<rt>ㄐㄝㄋㄐㄨㄛ</rt></ruby>|<ruby>[前月](../words/前月.md)<rt>ㄐㄝㄋ⼔ㄊ</rt></ruby>|<ruby>[前年](../words/前年.md)<rt>ㄐㄝㄋㄋㄝㄋ</rt></ruby>|<ruby>[前世紀](../words/前世紀.md)<rt>ㄐㄝㄋㄙㄝㄍㄧ</rt></ruby>|
 |<ruby>[毎](../words/毎.md)<rt>ㄇㄛㄧ</rt></ruby>|every|<ruby>[毎日](../words/毎日.md)<rt>ㄇㄛㄧㄋㄧㄊ</rt></ruby>|<ruby>[毎週](../words/毎週.md)<rt>ㄇㄛㄧㄐㄨㄛ</rt></ruby>|<ruby>[毎月](../words/毎月.md)<rt>ㄇㄛㄧ⼔ㄊ</rt></ruby>|<ruby>[毎年](../words/毎年.md)<rt>ㄇㄛㄧㄋㄝㄋ</rt></ruby>|<ruby>[毎世紀](../words/毎世紀.md)<rt>ㄇㄛㄧㄙㄝㄍㄧ</rt></ruby>|
@@ -35,6 +35,8 @@ A single prefix set combines with day/week/month/year/century to mean "this," "n
 |<ruby>[連](../words/連.md)<rt>ㄌ⼶ㄋ</rt></ruby>|x over x|<ruby>[連日](../words/連日.md)<rt>ㄌ⼶ㄋㄋㄧㄊ</rt></ruby>|<ruby>[連週](../words/連週.md)<rt>ㄌ⼶ㄋㄐㄨㄛ</rt></ruby>|<ruby>[連月](../words/連月.md)<rt>ㄌ⼶ㄋ⼔ㄊ</rt></ruby>|<ruby>[連年](../words/連年.md)<rt>ㄌ⼶ㄋㄋㄝㄋ</rt></ruby>|<ruby>[連世紀](../words/連世紀.md)<rt>ㄌ⼶ㄋㄙㄝㄍㄧ</rt></ruby>|
 
 ## Days
+
+These are dates, days of the month, not counts of days: a count takes a measure word, with the number phrase after the noun.
 
 1. <ruby>[一日](../words/一日.md)<rt>ㄧㄊㄋㄧㄊ</rt></ruby>
 2. <ruby>[二日](../words/二日.md)<rt>ㄋㄧㄜㄋㄧㄊ</rt></ruby>
@@ -77,7 +79,7 @@ Poetry
 
 ## Week
 
-Disappointing to the Abrahamic religions, Asian weeks start on Monday.
+The week starts on Monday. <ruby>[週日](../words/週日.md)<rt>ㄐㄨㄛㄋㄧㄊ</rt></ruby> means "week", not Sunday or a weekday as the same characters do elsewhere.
 The beginning of the week - <ruby>[週初](../words/週初.md)<rt>ㄐㄨㄛㄑㄛ</rt></ruby>.
 The middle of the week - <ruby>[週中](../words/週中.md)<rt>ㄐㄨㄛㄐㄨㄫ</rt></ruby>.
 The end of the week - <ruby>[週末](../words/週末.md)<rt>ㄐㄨㄛㄇㄚㄊ</rt></ruby>.
@@ -112,13 +114,13 @@ The end of the month - <ruby>[月末](../words/月末.md)<rt>⼔ㄊㄇㄚㄊ</rt
 There also exist <ruby>[旬日](../words/旬日.md)<rt>ㄙ⼜ㄋㄋㄧㄊ</rt></ruby>, which are ten days long. The term is slightly ambiguous, but typically refers to one of the following:
 - <ruby>[上旬](../words/上旬.md)<rt>ㄙ⼘ㄫㄙ⼜ㄋ</rt></ruby> - 1st through 10th of the month
 - <ruby>[中旬](../words/中旬.md)<rt>ㄐㄨㄫㄙ⼜ㄋ</rt></ruby> - 11th through 20th of the month
-- <ruby>[下旬](../words/下旬.md)<rt>ㄏㄚㄙ⼜ㄋ</rt></ruby> - 21st through 30th of the month
+- <ruby>[下旬](../words/下旬.md)<rt>ㄏㄚㄙ⼜ㄋ</rt></ruby> - 21st through the end of the month
 
 These are much more precise than 月初 / 月中 / 月末, though basically the same thing.
 
 ### Ancient Month Names (Earthly Branches)
 
-An ancient calendar named months after the twelve Earthly Branches:
+An ancient calendar named the lunar months after the twelve Earthly Branches:
 
 |Branch|Month|
 |---|---|
@@ -139,7 +141,7 @@ The Earthly Branches are traditionally paired with the ten <ruby>[十干](../wor
 
 ### Poetic Month Names
 
-Or a poetic one:
+Or a poetic one, also for the lunar months:
 
 |Month|Poetic name|Meaning|
 |---|---|---|
@@ -170,11 +172,11 @@ Several months carry more than one attested poetic name; these aren't errors to 
 Spring as a season: <ruby>[春季](../words/春季.md)<rt>ㄑㄨㄋㄍㄨㄧ</rt></ruby>. A year, literally "spring and autumn": <ruby>[春秋](../words/春秋.md)<rt>ㄑㄨㄋㄑㄨㄛ</rt></ruby>.
 
 - <ruby>[時節](../words/時節.md)<rt>ㄙㄧㄐㄝㄊ</rt></ruby> — seasons, the seasons of the year
-- <ruby>[時候](../words/時候.md)<rt>ㄙㄧㄏㄛㄨ</rt></ruby> — time, moment, season/time-of-year (register varies: 什么时候 "when," 有时候 "sometimes" in Mandarin/Cantonese; 時候の挨拶 "seasonal greetings" in formal Japanese)
+- <ruby>[時候](../words/時候.md)<rt>ㄙㄧㄏㄛㄨ</rt></ruby> — a time or moment; the season or time of year
 
 ### Ancient Seasonal-Month Names (孟仲季)
 
-Using [孟](../characters/孟.md), [仲](../characters/仲.md), [季](../characters/季.md) produced an ancient calendar:
+Using [孟](../characters/孟.md), [仲](../characters/仲.md), [季](../characters/季.md) produced an ancient calendar of lunar months:
 
 |Month|Name|Season|
 |---|---|---|
@@ -204,22 +206,24 @@ An annual publication, annual (adjective) - <ruby>[年刊](../words/年刊.md)<r
 
 ### Lunar Calendar
 
-- <ruby>[新年](../words/新年.md)<rt>ㄙㄧㄋㄋㄝㄋ</rt></ruby> = <ruby>[元日](../words/元日.md)<rt>⼔ㄋㄋㄧㄊ</rt></ruby> - new year's day (but which is ambiguous)
-- <ruby>[元旦](../words/元旦.md)<rt>⼔ㄋㄉㄚㄋ</rt></ruby> - New Year's Morning, January 1st a.m. (Gregorian morning)
-- <ruby>[正月](../words/正月.md)<rt>ㄐㄧㄫ⼔ㄊ</rt></ruby> - first month of the "year" (varies from country to country)
+- <ruby>[新年](../words/新年.md)<rt>ㄙㄧㄋㄋㄝㄋ</rt></ruby> - the new year
+- <ruby>[元日](../words/元日.md)<rt>⼔ㄋㄋㄧㄊ</rt></ruby> - New Year's Day, the first day of the year
+- <ruby>[元旦](../words/元旦.md)<rt>⼔ㄋㄉㄚㄋ</rt></ruby> - the morning of New Year's Day
+- <ruby>[正月](../words/正月.md)<rt>ㄐㄧㄫ⼔ㄊ</rt></ruby> - the first month of whichever calendar is meant, with its New Year season
 - <ruby>[春節](../words/春節.md)<rt>ㄑㄨㄋㄐㄝㄊ</rt></ruby> - Chinese/Korean/Vietnamese New Year, Spring Festival
 - <ruby>[恭喜発財](../words/恭喜発財.md)<rt>ㄍ⼄ㄫㄏㄧㄈㄚㄊㄐㄚㄧ</rt></ruby> - "happy new year" (the Cantonese Lunar New Year greeting, literally "wishing you prosperity")
-- <ruby>[陰暦年](../words/陰暦年.md)<rt>ㄧㄇㄌㄝㄎㄋㄝㄋ</rt></ruby> = <ruby>[旧正月](../words/旧正月.md)<rt>ㄍ⼜ㄛㄐㄧㄫ⼔ㄊ</rt></ruby> - lunar new year = old new year
+- <ruby>[陰暦年](../words/陰暦年.md)<rt>ㄧㄇㄌㄝㄎㄋㄝㄋ</rt></ruby> - a year of the lunar calendar
+- <ruby>[旧正月](../words/旧正月.md)<rt>ㄍ⼜ㄛㄐㄧㄫ⼔ㄊ</rt></ruby> - the Lunar New Year, the old new year
 - <ruby>[太陰年](../words/太陰年.md)<rt>ㄊㄚㄧㄧㄇㄋㄝㄋ</rt></ruby> - lunar year
 
 Lunar months had their own terminology:
 - <ruby>[朔日](../words/朔日.md)<rt>ㄙㄚㄎㄋㄧㄊ</rt></ruby> - first day of the lunar month, when the moon is invisible
-- <ruby>[上弦](../words/上弦.md)<rt>ㄙ⼘ㄫㄏㄝㄋ</rt></ruby> - first quarter of the month
+- <ruby>[上弦](../words/上弦.md)<rt>ㄙ⼘ㄫㄏㄝㄋ</rt></ruby> - first quarter moon
 - <ruby>[望日](../words/望日.md)<rt>ㄇㄚㄫㄋㄧㄊ</rt></ruby> - 15th day the lunar month, the full moon
-- <ruby>[下弦](../words/下弦.md)<rt>ㄏㄚㄏㄝㄋ</rt></ruby> - last quarter of the month
+- <ruby>[下弦](../words/下弦.md)<rt>ㄏㄚㄏㄝㄋ</rt></ruby> - last quarter moon
 - <ruby>[晦日](../words/晦日.md)<rt>ㄏㄛㄧㄋㄧㄊ</rt></ruby> - last day of the lunar month
-- <ruby>[望月](../words/望月.md)<rt>ㄇㄚㄫ⼔ㄊ</rt></ruby> - the full moon itself (cf. 望日 above, the day it falls on)
-- <ruby>[満月](../words/満月.md)<rt>ㄇㄚㄋ⼔ㄊ</rt></ruby> - full moon; also used for a "full month" anniversary (e.g. a baby's one-month birthday)
+- <ruby>[望月](../words/望月.md)<rt>ㄇㄚㄫ⼔ㄊ</rt></ruby> - the full moon (cf. 望日 above, the day it falls on)
+- <ruby>[満月](../words/満月.md)<rt>ㄇㄚㄋ⼔ㄊ</rt></ruby> - a full month, as at a baby's one-month celebration
 
 ### Leap Years
 
