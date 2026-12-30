@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **Re-check, oldest words, batch 13.** `以上`, `以内`, `仰光`, `会安`, `借鑑`, `僵死`, `儀仗`, `儒家`, `優先`, `優秀`, `元素`, `充満`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared. One Jisho quotation corrected on `元素`. Stamped.
+
 - **Re-check, oldest words, batch 12.** `下龍`, `不復`, `両江`, `主体`, `主張`, `九千`, `五千`, `交址`, `京都`, `人気`, `人物`, `仁川`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared; no discrepancies. Stamped.
 
 - **Re-sourcing pages with dead links, batch 4 (last).** `絶後`, `網語体`, `繋辞`, `蓋然`, `迂回語`, `関詞`, `闊葉`, `雑言語`, `面田`, `黙黙`: sources added from Moedict, Jisho and the grammar pages. All 40 pages are done. Stamped.
