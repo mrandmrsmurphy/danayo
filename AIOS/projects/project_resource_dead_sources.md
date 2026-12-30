@@ -7,16 +7,16 @@ metadata:
 
 These pages cited only Wiktionary pages that do not exist (confirmed against the Wiktionary API, 2026-12-30). The dead links are removed. Each page needs its claims checked against a page actually opened; then tick it off.
 
-- [ ] [[words/䔥国]]
-- [ ] [[words/一兆]]
-- [ ] [[words/一処]]
-- [ ] [[words/予州]]
-- [ ] [[words/二万]]
-- [ ] [[words/何多]]
-- [ ] [[words/何類]]
-- [ ] [[words/俸給]]
-- [ ] [[words/共格]]
-- [ ] [[words/冶錬]]
+- [x] [[words/䔥国]]
+- [x] [[words/一兆]]
+- [x] [[words/一処]]
+- [x] [[words/予州]]
+- [x] [[words/二万]] (no dictionary entry; transparent compound, readings noted as composed)
+- [x] [[words/何多]] (no dictionary entry; transparent compound, readings noted as composed)
+- [x] [[words/何類]] (no dictionary entry; transparent compound, readings noted as composed)
+- [x] [[words/俸給]]
+- [x] [[words/共格]]
+- [x] [[words/冶錬]]
 - [ ] [[words/単字]]
 - [ ] [[words/四分之一]]
 - [ ] [[words/太陰年]]

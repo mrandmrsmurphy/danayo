@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **Re-sourcing pages with dead links, batch 1.** `䔥国`, `一兆`, `一処`, `予州`, `俸給`, `共格`, `冶錬` given sources that were opened (Chinese Wikipedia, Moedict, Jisho); `二万`, `何多`, `何類` have no dictionary entry and are noted as composed. Stamped.
+
 - **"404" wording.** About 200 notes that said a page "is 404" reworded in plain language; what they report (no entry, composed reading) is unchanged.
 - **Re-check, oldest words, batch 11 (rest).** `一刻`, `一同`, `一生`, `万代`, `三千`, `三重`: stamped.
 
