@@ -10,7 +10,6 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[舎本逐末]]: that the four-character form crystallized later from the root-and-branch vocabulary
 - [ ] [[空中楼閣]]: that the "baseless" sense developed after the Song and was common in Qing fiction and prose
 - [ ] [[断章取義]]: that 断章取義 is a later condensation of the 左傳 line
-- [ ] [[喜怒哀楽]]: that the 中庸 passage is what made the four terms a fixed formula
 - [ ] [[春秋鼎盛]]: that reading 鼎 as the sovereign's cauldron is a later picture
 - [ ] [[跳梁跋扈]]: that the compound is applied to rebels and warlords in Ming and Qing prose
 - [ ] [[兎死狐悲]]: usage in newspaper commentary with a faint sneer; contrast with 物傷其類 and 唇亡齒寒; the 宋史 page on Wikisource is only 25% proofread, so check the quotation in print
@@ -27,36 +26,36 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[四面楚歌]]: when the four-character form first appears; use across the four languages
 - [ ] [[一触即発]]: the 原性堂記 quotation (check in 《李中麓閒居集》); later use across the region
 - [ ] [[呉牛喘月]]: current register in Mandarin, Cantonese and Korean; extended sense of oppressive heat
-- [ ] [[千山萬水]]: register across the languages; 宋之問's exile circumstances
+- [ ] [[千山萬水]]: register across the languages
 - [ ] [[一網打尽]]: use across the four languages today
 - [ ] [[傍若無人]]: usage and register across the languages today
 - [ ] [[孤軍奮闘]]: when 孤軍奮戰 / 孤軍奮鬥 first appear
 - [ ] [[魑魅罔両]]: the shamanic, Daoist and Confucian readings and the Chinese figurative use
 - [ ] [[不言不語]]: the 不X不X pattern
-- [ ] [[臥虎蔵龍]]: earliest use of 臥虎藏龍 / 藏龍臥虎; the 《永慶昇平前傳》 and 《清稗類鈔》 occurrences
+- [ ] [[臥虎蔵龍]]: earliest use of 臥虎藏龍 / 藏龍臥虎
 - [ ] [[鰥寡孤独]]: how the order 鰥寡孤獨 became fixed
 - [ ] [[一日三秋]]: earliest text with the fixed form 一日三秋
 - [ ] [[羊頭狗肉]]: whether an earlier Chan text than 《無門關》 has the saying
 - [ ] [[李下瓜田]]: date of the 古辭
 - [ ] [[一攫千金]]: earliest text with 一攫千金; whether the 《史記》 has it
-- [ ] [[孤立無援]]: the 《史記》 uses of 孤立 and 無援; earlier occurrences of 孤立無援
+- [ ] [[孤立無援]]: earlier occurrences of 孤立無援
 - [ ] [[乾坤一擲]]: Zhang Liang and Chen Ping as persuaders; first fixed use; circumstances of the poem
 - [ ] [[千差万別]]: date of the 《指月錄》 line; earlier Buddhist uses
 - [ ] [[電光石火]]: earliest use of the order 電光石火
 - [ ] [[乳蜜流地]]: history of 魚米之鄉
 - [ ] [[一帆風順]]: the Qing fiction quotations; the Ministry attribution and Meng Jiao lines
-- [ ] [[厚顔無恥]]: earliest use of 厚顔無恥; links for 巧言 and 北山移文
+- [ ] [[厚顔無恥]]: earliest use of 厚顔無恥
 - [ ] [[起死回生]]: earliest use of the four characters 起死回生
 - [ ] [[対牛弾琴]]: date of 《牟子理惑論》; first use of 對牛彈琴; later Buddhist adoption
-- [ ] [[万物生長]]: an early text with the string 萬物生長; origin of 萬物生長靠太陽
+- [ ] [[万物生長]]: origin of 萬物生長靠太陽
 - [ ] [[呵呵大笑]]: use of 呵呵大笑 before the 景德傳燈錄
 - [ ] [[百聞不如一見]]: whether an earlier use exists
 - [ ] [[言行一致]]: 《元城語録》, 《仕學規範》, 《自警編》; an earlier occurrence
-- [ ] [[種瓜得瓜]]: the source passage and fascicle; earliest use
+- [ ] [[種瓜得瓜]]: the 《涅槃經》 fascicle attributed by 《通俗編》; earliest use
 - [ ] [[玩世不恭]]: the text of 《雪蓑道人傳》
 - [ ] [[生机勃勃]]: early 生機 and Ming–Qing uses of the pairing; modern Christian writers' use
 - [ ] [[盛衰栄辱]]: Zdic entry, the 《文會疏》 and Mao uses, first joining of the four characters
-- [ ] [[人山人海]]: the Hangzhou 瓦子 reading; clauses before the 水滸傳 line; uses in other novels; earlier occurrences
+- [ ] [[人山人海]]: the Hangzhou 瓦子 reading; uses in other novels; earlier occurrences
 - [ ] [[金科玉律]]: earliest occurrence of 金科玉律
 - [ ] [[日月星辰]]: the early cosmology account and the Buddhist reading
 - [ ] [[公明正大]]: earlier occurrences; 陳確《翠薄山房帖》
@@ -69,9 +68,9 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[不打不成器]]: earliest written occurrence
 - [ ] [[少即是多]]: how much Mies owed to Browning's line
 - [ ] [[無為而治]]: 文景之治 described as 無為而治
-- [ ] [[天圓地方]]: 《周髀算經》 and 晉書 account; first use; 上圓下方
+- [ ] [[天圓地方]]: first use
 - [ ] [[弱不禁風]]: date of 陸游's poem; 紅樓夢 remaining 20 chapters
-- [ ] [[結髪夫妻]]: earliest use of 結髮夫妻; the attribution of 〈留別妻〉; the poem's ending
+- [ ] [[結髪夫妻]]: earliest use of 結髮夫妻; whether the 玉臺新詠 attribution to 蘇武 is sound
 - [ ] [[単刀直入]]: uses earlier than 961
 - [ ] [[因小失大]]: earliest occurrence
 - [ ] [[天衣無縫]]: author of 《靈怪集》; earliest use of 天衣無縫
@@ -86,7 +85,6 @@ A to-do list of statements on chengyu pages that have no source yet, grouped by 
 - [ ] [[大器晩成]]: the Han–Tang–Song sense shift
 - [ ] [[臥薪嘗胆]]: earlier occurrences
 - [ ] [[焚書坑儒]]: first appearance of the compound
-- [ ] [[色即是空]]: the 649 CE date of Xuanzang's translation
 - [ ] [[海闊天空]]: earlier uses; Daoist and Confucian Cultural Notes
 - [ ] [[無為而治]]: 文景之治 described as 無為而治
 - [ ] [[尊王攘夷]]: earliest occurrence of the four characters
