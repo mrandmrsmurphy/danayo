@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-29
 
+- **Re-check, oldest words, batch 3.** `姫`, `将`, `已`, `彼`, `惑`, `或`, `抜`, `捌`, `排`, `掲`, `揚`, `換`: cited sources other than the Hán Việt Dictionary re-opened and attributed quotations compared. One correction on `捌` (Jisho senses). Stamped.
+
 - **Re-check, oldest words, batch 2.** `叫`, `可`, `台`, `向`, `君`, `哉`, `唳`, `在`, `塚`, `太`: cited sources other than the Hán Việt Dictionary re-opened and quoted strings compared. Corrected quotations on `叫` (two examples), `台` (đài), `君` (cognate gloss) and `塚` (貝塚). Stamped.
 
 - **Re-check, oldest words, batch 1.** `克`, `全`, `六`, `凜`, `処`, `匹`, `及`, `只`: cited sources other than the Hán Việt Dictionary re-opened and quoted strings compared. Corrected quotations on `全` (Wiktionary), `六` (陸, Japanese note), `匹` (early senses; dialectal animal classifier) and `凜` (lẫm liệt wording; 威風凜凜 now cited to its own entry). Stamped.
