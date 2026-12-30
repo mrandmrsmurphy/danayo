@@ -2,7 +2,7 @@
 size: 98
 tags:
   - lookup
-date-last-perfect: 2026-11-04
+date-last-perfect: 2026-12-30
 ---
 # 連綿詞 — Transitive Compounds
 

@@ -2,7 +2,7 @@
 size: 49
 tags:
   - lookup
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-30
 ---
 # 指事 — Simple Indicatives
 ## Explained

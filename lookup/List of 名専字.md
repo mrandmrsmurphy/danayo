@@ -1,7 +1,7 @@
 ---
 language: 単亜語
 size: 447
-date-last-perfect: 2026-11-04
+date-last-perfect: 2026-12-30
 tags:
   - neologism
 ---

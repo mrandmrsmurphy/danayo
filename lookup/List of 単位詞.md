@@ -1,6 +1,7 @@
 ---
 tags:
   - lookup
+date-last-perfect: 2026-12-30
 ---
 Unit words (単位詞): nouns naming a standard unit of measure. They may take a numeral directly on their left with no classifier (三里, 二升), which is otherwise the job of a 量詞. Rule: [[文法 - 04句法]]. Tag: `unit`. Admission test: [[checklist_words]].
 
@@ -16,3 +17,7 @@ Unit words (単位詞): nouns naming a standard unit of measure. They may take a
 10. <ruby>[尺](/words/尺.md)<rt>ㄑㄝㄎ</rt></ruby> - chi, the traditional East Asian unit of length (the "foot")
 11. <ruby>[公里](/words/公里.md)<rt>ㄍㄛㄫㄌㄧ</rt></ruby> - kilometre
 12. <ruby>[毫升](/words/毫升.md)<rt>ㄏㄚㄨㄙㄨㄫ</rt></ruby> - millilitre
+13. <ruby>[勺](/words/勺.md)<rt>ㄐ⺢ㄎ</rt></ruby> - spoon
+14. <ruby>[噸](/words/噸.md)<rt>ㄊㄛㄋ</rt></ruby> - ton
+15. <ruby>[英両](/words/英両.md)<rt>ㄝㄫㄌ⼘ㄫ</rt></ruby> - ounce
+16. <ruby>[英斤](/words/英斤.md)<rt>ㄝㄫㄍㄧㄋ</rt></ruby> - pound

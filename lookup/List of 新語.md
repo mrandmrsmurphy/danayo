@@ -1,7 +1,7 @@
 ---
 tags:
   - lookup
-date-last-perfect: 2026-10-23
+date-last-perfect: 2026-12-30
 ---
 #neologism 
 
@@ -37,6 +37,28 @@ The full 7×9 grid of Dan'a'yo correlative-pronoun coinages (何/其/彼/某/此
 2. <ruby>[欽婁](/words/欽婁.md)<rt>ㄎㄨㄇㄌㄨ</rt></ruby> - Wales
 3. <ruby>[非志](/words/非志.md)<rt>ㄈㄧㄐㄧ</rt></ruby> - Fiji
 
+## Clans
+1. <ruby>[判族](/words/判族.md)<rt>ㄆㄚㄋㄐㄛㄎ</rt></ruby> - Dan (tribe)
+2. <ruby>[双族](/words/双族.md)<rt>ㄙ⺢ㄫㄐㄛㄎ</rt></ruby> - Joseph (tribe)
+3. <ruby>[右族](/words/右族.md)<rt>⼜ㄐㄛㄎ</rt></ruby> - Benjamin (tribe)
+4. <ruby>[忘族](/words/忘族.md)<rt>ㄇㄚㄫㄐㄛㄎ</rt></ruby> - Manasseh (tribe)
+5. <ruby>[捷族](/words/捷族.md)<rt>ㄐㄝㄆㄐㄛㄎ</rt></ruby> - Naphtali (tribe)
+6. <ruby>[明族](/words/明族.md)<rt>ㄇ⼶ㄫㄐㄛㄎ</rt></ruby> - Issachar (tribe)
+7. <ruby>[武族](/words/武族.md)<rt>ㄇㄨㄐㄛㄎ</rt></ruby> - Gad (tribe)
+8. <ruby>[港族](/words/港族.md)<rt>ㄏㄛㄫㄐㄛㄎ</rt></ruby> - Zebulun (tribe)
+9. <ruby>[獅族](/words/獅族.md)<rt>ㄙㄧㄜㄐㄛㄎ</rt></ruby> - Judah (tribe)
+10. <ruby>[福族](/words/福族.md)<rt>ㄈㄨㄎㄐㄛㄎ</rt></ruby> - Asher (tribe)
+11. <ruby>[聴族](/words/聴族.md)<rt>ㄑㄝㄫㄐㄛㄎ</rt></ruby> - Simeon (tribe)
+12. <ruby>[豊族](/words/豊族.md)<rt>ㄆㄨㄫㄐㄛㄎ</rt></ruby> - Ephraim (tribe)
+13. <ruby>[長族](/words/長族.md)<rt>ㄐㄚㄫㄐㄛㄎ</rt></ruby> - Reuben (tribe)
+14. <ruby>[附族](/words/附族.md)<rt>ㄅㄨㄐㄛㄎ</rt></ruby> - Levi (tribe)
+
+## Kinship
+1. <ruby>[夫兄](/words/夫兄.md)<rt>ㄈㄜㄏ⼄ㄫ</rt></ruby> - husband's elder brother
+2. <ruby>[夫弟](/words/夫弟.md)<rt>ㄈㄜㄉㄝ</rt></ruby> - husband's younger brother
+3. <ruby>[姻兄](/words/姻兄.md)<rt>ㄧㄋㄏ⼄ㄫ</rt></ruby> - affinal older brother
+4. <ruby>[姻弟](/words/姻弟.md)<rt>ㄧㄋㄉㄝ</rt></ruby> - affinal younger brother
+
 ## Miscellaneous
 1. <ruby>[週初](/words/週初.md)<rt>ㄐㄨㄛㄑㄛ</rt></ruby> - beginning of the week
 2. <ruby>[臭膣](/words/臭膣.md)<rt>ㄑㄨㄐㄧㄊ</rt></ruby> - bitch (vulgar)
@@ -55,6 +77,28 @@ The full 7×9 grid of Dan'a'yo correlative-pronoun coinages (何/其/彼/某/此
 15. <ruby>[不浄](/words/不浄.md)<rt>ㄅㄛㄊㄐㄝㄫ</rt></ruby> - unclean (ritual)
 16. <ruby>[清浄](/words/清浄.md)<rt>ㄑㄧㄫㄐㄝㄫ</rt></ruby> - pure, ritually clean
 17. <ruby>[翻飛](/words/翻飛.md)<rt>ㄈㄛㄋㄈㄝㄧ</rt></ruby> - to flutter, hover
+18. <ruby>[不真](/words/不真.md)<rt>ㄅㄛㄊㄐㄧㄋ</rt></ruby> - not genuine
+19. <ruby>[台悦](/words/台悦.md)<rt>ㄉㄚㄧ⼶ㄊ</rt></ruby> - happy
+20. <ruby>[婚費](/words/婚費.md)<rt>ㄏㄛㄋㄈㄚㄧ</rt></ruby> - marriage expenses
+21. <ruby>[徐様](/words/徐様.md)<rt>ㄙ⼄⼘ㄫ</rt></ruby> - slowly
+22. <ruby>[朴木](/words/朴木.md)<rt>ㄆㄚㄎㄇㄛㄎ</rt></ruby> - hackberry
+23. <ruby>[柿木](/words/柿木.md)<rt>ㄙㄜ·ㄇㄛㄎ</rt></ruby> - Japanese persimmon
+24. <ruby>[椎菌](/words/椎菌.md)<rt>ㄑㄨㄧㄍ⼜ㄋ</rt></ruby> - shiitake mushroom
+25. <ruby>[橙果](/words/橙果.md)<rt>ㄉㄨㄫㄍ⺢</rt></ruby> - orange (the fruit)
+26. <ruby>[毛父](/words/毛父.md)<rt>ㄇㄚㄨㄅㄨ</rt></ruby> - Esau
+27. <ruby>[珈啡因](/words/珈啡因.md)<rt>ㄎㄚㄈㄧㄧㄋ</rt></ruby> - caffeine
+28. <ruby>[番次](/words/番次.md)<rt>ㄈㄚㄋㄑㄧㄜ</rt></ruby> - order of duty
+29. <ruby>[神聴](/words/神聴.md)<rt>ㄙㄧㄋㄑㄝㄫ</rt></ruby> - Ishmael
+30. <ruby>[笑生](/words/笑生.md)<rt>ㄙ⼄ㄨㄙㄚㄫ</rt></ruby> - Isaac
+31. <ruby>[舷辺](/words/舷辺.md)<rt>ㄏㄝㄋㄅㄝㄋ</rt></ruby> - gunwale
+32. <ruby>[虹素](/words/虹素.md)<rt>ㄏㄛㄫㄙㄛ</rt></ruby> - neon
+33. <ruby>[賞与金](/words/賞与金.md)<rt>ㄙ⼘ㄫ⼄ㄍㄧㄇ</rt></ruby> - bonus
+34. <ruby>[跆籍](/words/跆籍.md)<rt>ㄊㄛㄧㄐㄝㄎ</rt></ruby> - Taekwondo registration
+35. <ruby>[踵祖](/words/踵祖.md)<rt>ㄐㄛㄫㄐㄜ</rt></ruby> - Jacob
+36. <ruby>[迂回語](/words/迂回語.md)<rt>ㄨㄏㄛㄧ⼄</rt></ruby> - periphrasis
+37. <ruby>[附族記](/words/附族記.md)<rt>ㄅㄨㄐㄛㄎㄍㄧ</rt></ruby> - Leviticus
+38. <ruby>[雑言語](/words/雑言語.md)<rt>ㄐㄚㄆㄝㄋ⼄</rt></ruby> - pidgin
+39. <ruby>[養化](/words/養化.md)<rt>⼘ㄫㄏ⺢</rt></ruby> - oxidation
 
 ## Periodic Table
 See [[Periodic Table]] for the full system and Formula Notation rules.

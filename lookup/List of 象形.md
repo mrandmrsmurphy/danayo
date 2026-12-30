@@ -1,8 +1,8 @@
 ---
-size: 303
+size: 304
 tags:
   - lookup
-date-last-perfect: 2026-10-20
+date-last-perfect: 2026-12-30
 ---
 # 象形 — Pictographs
 ## Explained
@@ -388,6 +388,7 @@ Practically, 象形 remains a **small, core inventory** of basic nouns and natur
 301. <ruby>[四](/characters/四%20(char).md)<rt>ㄙㄧㄜ</rt></ruby> - breath dispersing from a mouth, originally "breathing" (four)
 302. <ruby>[壴](/characters/壴%20(char).md)<rt>ㄊㄨㄛ</rt></ruby> - a drum mounted on a stand, with ornamental tassels — "to drum"
 303. <ruby>[戌](/characters/戌.md)<rt>ㄙㄨㄊ</rt></ruby> - an axe or halberd, almost identical to 戊 — eleventh earthly branch
+304. <ruby>[声](/characters/声.md)<rt>ㄙㄧㄫ</rt></ruby> - a hanging stone chime; simplified from 聲 by dropping 殳 and 耳: "sound, voice."
 
 ## Base check
 ```base
