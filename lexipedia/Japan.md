@@ -7,7 +7,7 @@ related_domains:
   - "[[Government]]"
   - "[[Society]]"
 status: complete
-date-last-perfect: 2026-10-11
+date-last-perfect: 2026-12-30
 ---
 <ruby>[日本](../words/日本.md)<rt>ㄋㄧㄊㄅㄛㄋ</rt></ruby>: Japan. This page gathers vocabulary that is specific to Japan: its emperors and other famous people, places, language and script, clans and surnames, and companies. Words shared across the Sinosphere stay in their own domains, such as [Geography](Geography.md) and [Government](Government.md).
 
@@ -27,7 +27,7 @@ date-last-perfect: 2026-10-11
 - <ruby>山<rt>ㄙㄚㄋ</rt></ruby><ruby>本<rt>ㄅㄛㄋ</rt></ruby><ruby>五<rt>ㄛ</rt></ruby><ruby>十<rt>ㄙㄧㄆ</rt></ruby><ruby>六<rt>ㄌㄨㄎ</rt></ruby>/<ruby>◌<rt>⼘</rt></ruby><ruby>◌<rt>ㄇㄚ</rt></ruby><ruby>◌<rt>ㄇㄛ</rt></ruby><ruby>◌<rt>ㄊㄛ</rt></ruby><ruby>◌<rt>ㄧ</rt></ruby><ruby>◌<rt>ㄙㄛ</rt></ruby><ruby>◌<rt>ㄌㄛ</rt></ruby><ruby>◌<rt>ㄎㄜ</rt></ruby> — (1884–1943)
 - <ruby>葛<rt>ㄍ⼘ㄊ</rt></ruby><ruby>飾<rt>ㄙㄧㄎ</rt></ruby><ruby>北<rt>ㄅㄨㄎ</rt></ruby><ruby>斎<rt>ㄐㄚㄧ</rt></ruby>/<ruby>◌<rt>ㄎㄚ</rt></ruby><ruby>◌<rt>ㄐㄜ</rt></ruby><ruby>◌<rt>ㄙㄧ</rt></ruby><ruby>◌<rt>ㄎㄚ</rt></ruby><ruby>◌<rt>ㄏㄛ</rt></ruby><ruby>◌<rt>ㄎㄜ</rt></ruby><ruby>◌<rt>ㄙㄚㄧ</rt></ruby> — (1760–1849)
 - <ruby>夏<rt>ㄏ⼘</rt></ruby><ruby>目<rt>ㄇㄨㄎ</rt></ruby><ruby>漱<rt>ㄙㄛㄨ</rt></ruby><ruby>石<rt>ㄙㄝㄎ</rt></ruby>/<ruby>◌<rt>ㄋㄚ</rt></ruby><ruby>◌<rt>ㄐㄜ</rt></ruby><ruby>◌<rt>ㄇㄝ</rt></ruby><ruby>◌<rt>ㄙㄛㄨ</rt></ruby><ruby>◌<rt>ㄙㄝ</rt></ruby><ruby>◌<rt>ㄎㄧ</rt></ruby> — (1867–1916)
-- <ruby>宮<rt>ㄍㄨㄫ</rt></ruby><ruby>埼<rt>ㄎㄧㄜ</rt></ruby><ruby>俊<rt>ㄐㄨㄋ</rt></ruby>/<ruby>◌<rt>ㄇ⼘</rt></ruby><ruby>◌<rt>ㄐㄚ</rt></ruby><ruby>◌<rt>ㄎㄧ</rt></ruby><ruby>◌<rt>ㄏㄚ</rt></ruby><ruby>◌<rt>⼘</rt></ruby><ruby>◌<rt>ㄛ</rt></ruby> — (1941<ruby>[生](../characters/生.md)<rt>ㄙㄚㄫ</rt></ruby>)
+- <ruby>宮<rt>ㄍㄨㄫ</rt></ruby><ruby>埼<rt>ㄎㄧㄜ</rt></ruby><ruby>俊<rt>ㄐㄨㄋ</rt></ruby>/<ruby>◌<rt>ㄇㄧ</rt></ruby><ruby>◌<rt>⼘</rt></ruby><ruby>◌<rt>ㄐㄚ</rt></ruby><ruby>◌<rt>ㄎㄧ</rt></ruby><ruby>◌<rt>ㄏㄚ</rt></ruby><ruby>◌<rt>⼘</rt></ruby><ruby>◌<rt>ㄛ</rt></ruby> — (1941<ruby>[生](../characters/生.md)<rt>ㄙㄚㄫ</rt></ruby>)
 - <ruby>黒<rt>ㄏㄨㄎ</rt></ruby><ruby>沢<rt>ㄉㄚㄎ</rt></ruby><ruby>明<rt>ㄇ⼶ㄫ</rt></ruby>/<ruby>◌<rt>ㄎㄜ</rt></ruby><ruby>◌<rt>ㄌㄛ</rt></ruby><ruby>◌<rt>ㄙㄚ</rt></ruby><ruby>◌<rt>⺢</rt></ruby><ruby>◌<rt>ㄚ</rt></ruby><ruby>◌<rt>ㄎㄧ</rt></ruby><ruby>◌<rt>ㄌㄚ</rt></ruby> — (1910–1998)
 
 ## Places
@@ -41,7 +41,7 @@ All 47 prefectures, grouped by region: one 都 (Tokyo), one 道 (Hokkaido), two 
 - <ruby>[青森](../words/青森.md)<rt>ㄑㄝㄫㄙㄨㄇ</rt></ruby>: Aomori, a prefecture at the northern tip of Honshu; its capital is Aomori.
 - <ruby>[岩手](../words/岩手.md)<rt>ㄚㄇㄙ⼜</rt></ruby>: Iwate, the largest prefecture of Honshu, in the Tōhoku region; its capital is Morioka.
 - <ruby>[宮城](../words/宮城.md)<rt>ㄍㄨㄫㄙㄧㄫ</rt></ruby>: Miyagi, a prefecture on the Pacific coast of the Tōhoku region; its capital is Sendai.
-- <ruby>[秋田](../words/秋田.md)<rt>ㄑㄨㄛㄉㄝㄋ</rt></ruby>: Akita, a prefecture of [日本](../words/日本.md) in the Tōhoku region on the Sea of Japan coast of northern Honshu, and its capital; written "autumn field" and known for rice.
+- <ruby>[秋田](../words/秋田.md)<rt>ㄑㄨㄛㄉㄝㄋ</rt></ruby>: Akita, a prefecture of the Tōhoku region on the Sea of Japan coast; its capital is Akita. The name is written "autumn field".
 - <ruby>[山形](../words/山形.md)<rt>ㄙㄚㄋㄏㄝㄫ</rt></ruby>: Yamagata, a prefecture of the Tōhoku region facing the Sea of Japan; its capital is Yamagata.
 - <ruby>[福島](../words/福島.md)<rt>ㄈㄨㄎㄊㄚㄨ</rt></ruby>: Fukushima, the southernmost prefecture of the Tōhoku region; its capital is Fukushima.
 
@@ -84,7 +84,7 @@ All 47 prefectures, grouped by region: one 都 (Tokyo), one 道 (Hokkaido), two 
 #### Shikoku
 - <ruby>[徳島](../words/徳島.md)<rt>ㄊㄨㄎㄊㄚㄨ</rt></ruby>: Tokushima, a prefecture on the eastern side of Shikoku; its capital is Tokushima.
 - <ruby>[香川](../words/香川.md)<rt>ㄏ⼘ㄫㄑ⺢ㄋ</rt></ruby>: Kagawa, the smallest prefecture of Japan by area, on the north side of Shikoku; its capital is Takamatsu.
-- <ruby>[愛媛](../words/愛媛.md)<rt>ㄚㄧㄛㄋ</rt></ruby>: Ehime, a prefecture of [日本](../words/日本.md) on the island of <ruby>[四国](../words/四国.md)<rt>ㄙㄧㄜㄍㄛㄎ</rt></ruby>.
+- <ruby>[愛媛](../words/愛媛.md)<rt>ㄚㄧㄛㄋ</rt></ruby>: Ehime, a prefecture on the northwest side of <ruby>[四国](../words/四国.md)<rt>ㄙㄧㄜㄍㄛㄎ</rt></ruby>; its capital is Matsuyama.
 - <ruby>[高知](../words/高知.md)<rt>ㄍㄚㄨㄐㄨㄧ</rt></ruby>: Kōchi, a prefecture on the southern coast of Shikoku; its capital is Kōchi.
 
 #### Kyūshū and Okinawa
@@ -99,13 +99,15 @@ All 47 prefectures, grouped by region: one 都 (Tokyo), one 道 (Hokkaido), two 
 
 ### Islands and regions
 - <ruby>[四国](../words/四国.md)<rt>ㄙㄧㄜㄍㄛㄎ</rt></ruby>: Shikoku, the smallest of the four main islands of Japan, and also "the world; all under heaven."
+- <ruby>[九州](../words/九州.md)<rt>ㄎ⼜ㄐㄨㄛ</rt></ruby>: Kyushu, the southern main island; the same word names the Nine Provinces of ancient China, listed on [China](China.md).
+- <ruby>[瑠球](../words/瑠球.md)<rt>ㄌ⼜ㄍ⼜</rt></ruby>: Ryukyu, the island chain running from Japan towards Taiwan, once a kingdom and now largely Okinawa Prefecture.
 
 ### Cities and districts
 - <ruby>[東京](../words/東京.md)<rt>ㄉㄛㄫㄍ⼶ㄫ</rt></ruby>: Tokyo, the capital of Japan — lit. "eastern capital."
 - <ruby>[鎌倉](../words/鎌倉.md)<rt>ㄌㄝㄇㄑ⺢ㄫ</rt></ruby>: Kamakura, the coastal city south of Tokyo that was the seat of the first Japanese shogunate (1185–1333).
 - <ruby>[深川](../words/深川.md)<rt>ㄙㄧㄇㄑ⺢ㄋ</rt></ruby>: Fukagawa, a district of Kōtō ward in Tokyo, once a ward of its own, and also a city in Hokkaido and a place in Nagato, Yamaguchi, and a surname; the same spelling is Shenzhen in China, listed on [China](China.md).
-- <ruby>[川口](../words/川口.md)<rt>ㄑ⺢ㄋㄎㄛㄨ</rt></ruby>: Kawaguchi.
-- <ruby>[川埼](../words/川埼.md)<rt>ㄑ⺢ㄋㄎㄧㄜ</rt></ruby>: Kawasaki.
+- <ruby>[川口](../words/川口.md)<rt>ㄑ⺢ㄋㄎㄛㄨ</rt></ruby>: Kawaguchi, a city of Saitama Prefecture and a surname; also a common noun for a river mouth.
+- <ruby>[川埼](../words/川埼.md)<rt>ㄑ⺢ㄋㄎㄧㄜ</rt></ruby>: Kawasaki, a city of Kanagawa Prefecture, between Tokyo and Yokohama.
 - <ruby>[香芝](../words/香芝.md)<rt>ㄏ⼘ㄫㄐㄧ</rt></ruby>: Kashiba (city in Nara Prefecture, Japan).
 - <ruby>[海南](../words/海南.md)<rt>ㄏㄚㄧ·ㄋㄚㄇ</rt></ruby>: Kainan, a city in Wakayama Prefecture, and an alternative name of Shikoku; also a common noun for the southern sea, listed on [Water](Water.md); the same spelling is Hainan in China, listed on [China](China.md), and Haenam in Korea, listed on [Korea](Korea.md).
 - <ruby>[河北](../words/河北.md)<rt>ㄏㄚㄅㄨㄎ</rt></ruby>: Kahoku, a city in Ishikawa Prefecture and a town in Yamagata Prefecture; the same spelling is Hebei in China, listed on [China](China.md).
@@ -118,27 +120,75 @@ All 47 prefectures, grouped by region: one 都 (Tokyo), one 道 (Hokkaido), two 
 - <ruby>[安土](../words/安土.md)<rt>ㄚㄋㄊㄛ</rt></ruby>: Azuchi, a hill on the eastern shore of Lake Biwa in Shiga Prefecture, site of Oda Nobunaga's Azuchi Castle (begun 1576); a native Japanese place name read あづち.
 - <ruby>[室町](../words/室町.md)<rt>ㄙㄧㄊㄊㄝㄫ</rt></ruby>: Muromachi, the Kyoto district of the Ashikaga shoguns' residence, which gave its name to the Muromachi period (1336–1573); a native Japanese place name read むろまち.
 - <ruby>[桃山](../words/桃山.md)<rt>ㄉㄚㄨㄙㄚㄋ</rt></ruby>: Momoyama, a hill in the Fushimi area of southern Kyoto where Toyotomi Hideyoshi built Fushimi Castle in 1594; it lent its name to the Momoyama period, though the name is younger than the period it names.
-- <ruby>[大和](../words/大和.md)<rt>ㄉㄚㄧㄏ⺢</rt></ruby>: Yamato.
+- <ruby>[大和](../words/大和.md)<rt>ㄉㄚㄧㄏ⺢</rt></ruby>: Yamato, the ancient Japanese state and clan and, by extension, Japan and things Japanese.
 - <ruby>[山東](../words/山東.md)<rt>ㄙㄚㄋㄉㄛㄫ</rt></ruby>: Santō, an obsolete Japanese name for the region east of the Rocky Mountains in the United States; the same spelling is Shandong in China, listed on [China](China.md).
 
 ## Language and Script
 - <ruby>[日本語](../words/日本語.md)<rt>ㄋㄧㄊㄅㄛㄋ·⼄</rt></ruby>: Japanese (language), the full name, country + <ruby>語<rt>⼄</rt></ruby> (beside the short Sinitic <ruby>[日語](../words/日語.md)<rt>ㄋㄧㄊ⼄</rt></ruby>).
 - <ruby>[日語](../words/日語.md)<rt>ㄋㄧㄊ⼄</rt></ruby>: Japanese (language), the short Sinitic name.
+- <ruby>[片仮名](../words/片仮名.md)<rt>ㄆㄝㄋㄍㄚ·ㄇㄧㄫ</rt></ruby>: katakana, one of the two Japanese syllabaries.
 - <ruby>[国語](../words/国語.md)<rt>ㄍㄛㄎ·⼄</rt></ruby>: "national language" — Japanese (kokugo) as the speaker's own modern language and the school subject, in contrast with Classical Chinese.
 
 ## Clans and Surnames
 - <ruby>[徳川](../words/徳川.md)<rt>ㄊㄨㄎㄑ⺢ㄋ</rt></ruby>: Tokugawa, the clan that ruled Japan as shoguns from 1603 to 1868, a branch of the Matsudaira; read とくがわ with rendaku in がわ.
-- <ruby>[山本](../words/山本.md)<rt>ㄙㄚㄋㄅㄛㄋ</rt></ruby>: Yamamoto.
+- <ruby>[山本](../words/山本.md)<rt>ㄙㄚㄋㄅㄛㄋ</rt></ruby>: Yamamoto, a common surname and place name.
 
 ## Companies
 - <ruby>[三菱](../words/三菱.md)<rt>ㄙㄚㄇㄌㄜㄫ</rt></ruby>: Mitsubishi, the Japanese industrial group.
 - <ruby>[東芝](../words/東芝.md)<rt>ㄉㄛㄫㄐㄧ</rt></ruby>: Toshiba, the Japanese electronics corporation — a proper company name (a contraction of 東京芝浦電気), placed here as the one named firm among the general business words.
+
+## Culture
+Japanese things that are also listed on their domain pages.
+
+### Religion and the arts
+- <ruby>[神道](../words/神道.md)<rt>ㄙㄧㄋㄉㄚㄨ</rt></ruby>: Shinto ([Religion](Religion.md)).
+- <ruby>[俳句](../words/俳句.md)<rt>ㄅ⼶ㄍㄨ</rt></ruby>: haiku ([Art](Art.md)).
+- <ruby>[短歌](../words/短歌.md)<rt>ㄉ⺢ㄋㄍㄜ</rt></ruby>: the tanka, a 31-syllable poem ([Art](Art.md)).
+- <ruby>[和歌](../words/和歌.md)<rt>ㄏ⺢ㄍㄜ</rt></ruby>: waka, classical Japanese poetry ([Art](Art.md)).
+- <ruby>[歌舞伎](../words/歌舞伎.md)<rt>ㄍㄜ·ㄇㄨㄍㄝ</rt></ruby>: kabuki ([Art](Art.md)).
+- <ruby>[茶道](../words/茶道.md)<rt>ㄑㄚㄉㄚㄨ</rt></ruby>: the way of tea ([Art](Art.md)).
+- <ruby>[書道](../words/書道.md)<rt>ㄙ⼄ㄉㄚㄨ</rt></ruby>: calligraphy, as the Japanese name it ([Art](Art.md)).
+- <ruby>[漫画](../words/漫画.md)<rt>ㄇㄚㄋㄏ⺢ㄎ</rt></ruby>: comics, manga ([Art](Art.md)).
+
+### Martial arts
+- <ruby>[柔道](../words/柔道.md)<rt>ㄋ⼜ㄉㄚㄨ</rt></ruby>: judo ([Art](Art.md)).
+- <ruby>[剣道](../words/剣道.md)<rt>ㄍㄛㄇㄉㄚㄨ</rt></ruby>: kendo ([Art](Art.md)).
+- <ruby>[弓道](../words/弓道.md)<rt>ㄍㄨㄫㄉㄚㄨ</rt></ruby>: Japanese archery ([Art](Art.md)).
+- <ruby>[空手](../words/空手.md)<rt>ㄎㄛㄫㄙ⼜</rt></ruby>: karate ([Containers](Containers.md)).
+- <ruby>[武士](../words/武士.md)<rt>ㄇㄨㄙㄚㄧ</rt></ruby>: warrior; the samurai class ([War](War.md)).
+
+### Food, dress and home
+- <ruby>[寿司](../words/寿司.md)<rt>ㄙ⼜ㄙㄚ</rt></ruby>: sushi ([Food](Food.md)).
+- <ruby>[刺身](../words/刺身.md)<rt>ㄑㄧㄎㄙㄧㄋ</rt></ruby>: sashimi ([Food](Food.md)).
+- <ruby>[味噌](../words/味噌.md)<rt>ㄇㄨㄧㄑㄨㄫ</rt></ruby>: miso ([Food](Food.md)).
+- <ruby>[浴衣](../words/浴衣.md)<rt>⼄ㄎ·ㄧㄜ</rt></ruby>: the yukata, a light kimono ([Clothing](Clothing.md)).
+- <ruby>[畳](../words/畳.md)<rt>ㄉㄝㄆ</rt></ruby>: tatami matting ([Buildings](Buildings.md)).
+
+### Government
+- <ruby>[将軍](../words/将軍.md)<rt>ㄐ⺢ㄫㄍㄨㄋ</rt></ruby>: shogun; also a general ([Government](Government.md)).
+
+## Needed Words
+Wanted for this page and not yet created.
+
+- <ruby>[本州](../words/本州.md)<rt>ㄅㄛㄋㄐㄨㄛ</rt></ruby>: Honshu, the main island.
+- <ruby>[富士山](../words/富士山.md)<rt>ㄈㄨㄛㄙㄚㄧㄙㄚㄋ</rt></ruby>: Mount Fuji.
+- <ruby>[平仮名](../words/平仮名.md)<rt>ㄅ⼶ㄫㄍㄚㄇㄧㄫ</rt></ruby>: hiragana.
+- <ruby>[仮名](../words/仮名.md)<rt>ㄍㄚㄇㄧㄫ</rt></ruby>: kana, the Japanese syllabaries.
+- <ruby>[幕府](../words/幕府.md)<rt>ㄇㄚㄎㄈㄨ</rt></ruby>: the shogunate.
+- <ruby>[相撲](../words/相撲.md)<rt>ㄙㄚㄫㄆㄛㄎ</rt></ruby>: sumo.
+- <ruby>[着物](../words/着物.md)<rt>ㄐ⺢ㄎㄇㄨㄊ</rt></ruby>: the kimono.
+- <ruby>[忍者](../words/忍者.md)<rt>ㄋㄧㄋㄑㄚ</rt></ruby>: ninja.
+- <ruby>[侍](../words/侍.md)<rt>ㄙㄧ</rt></ruby>: samurai.
+- <ruby>[和紙](../words/和紙.md)<rt>ㄏ⺢ㄐㄝ</rt></ruby>: Japanese paper.
+- <ruby>[神社](../words/神社.md)<rt>ㄙㄧㄋㄙ⼘</rt></ruby>: a Shinto shrine.
 
 ## Semantic Range Notes
 
 **Shared spellings.** Dan'a'yo gives one word one spelling and one reading, so a name that Japan shares with China, Korea or the common vocabulary is one word with several senses, not several words. Japan's catalogue is full of these. 河北, 湖南, 雲南, 山東, 海南 and 平城 are each also a Chinese province, city or ancient capital (listed on China), and 湖南, 海南 and 平城 are also Korean names (listed on Korea). 海南 and 湖南 are also plain Japanese common nouns, "the southern sea" and "the south side of a lake" (listed on Water), and 四国 is both the island and "the world; all under heaven." Context chooses the sense; no distinguishing form is coined.
 
 **深川 is a stand-in.** The Chinese city of Shenzhen is written 深川 because the character the Chinese name would need has no page in the vault, so the real Japanese district Fukagawa and the Chinese city share a spelling by the user's decision. Of the pairs above, this is the one where the shared spelling is a deliberate substitution rather than a coincidence of two real names.
+
+**宮埼俊.** The director's given name is usually written 駿; in Dan'a'yo 駿 is an alias of 俊, so the name is written 俊.
 
 **Names of the language.** 日本語 is the full name and 日語 the short Sinitic one, as 漢語 and 韓語 are for Chinese and Korean. 国語 is a third word: on this page it is Japanese as the speaker's own language and the school subject (kokugo), not the broader "national language" of other countries (see Speech).
 

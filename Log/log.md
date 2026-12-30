@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **`lexipedia/Japan.md` re-perfected** (武明帥 approved). Miyazaki name reading corrected (ㄇㄧ⼘); 駿→俊 noted; thin entries filled; 九州, 瑠球, 片仮名 added; new Culture section (19 existing words, each given the Japan `See` bullet and `lexipedia:` key); new "Needed Words" section with red links for 11 words to be created. Re-stamped.
+
 - **`lexipedia/China.md` re-perfected** (武明帥 approved). Traditional forms in running ruby changed to vault forms (広西, 壮族, 西蔵, 区域, 回紇, 国語); four "from memory" notes replaced after checking (Ürümqi, Wuding River, Wei, Fuyang); 九龍 added; Hefei, Taiyuan, Xining and Ürümqi moved into the regional city list and the remainder renamed "Other places"; 希州 noted as a stand-in. `words/偪陽.md` records the Fúyáng reading. Re-stamped.
 
 - **AIOS notes pruned** (武明帥). Overlapping notes merged (alias fiat, alias selection, Notes content, variant checks, change log, scripted-check traps); finished or superseded notes deleted (triage list, reading pass, lexipedia format migration and YAML backfill, session pacing, affix pointer); `AIOS/memory-index.md` rebuilt, grouped by topic.
