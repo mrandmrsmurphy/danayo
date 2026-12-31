@@ -19,7 +19,7 @@ tags: [lookup]
 5. <ruby>[[仇]]<rt>ㄍ⼜</rt></ruby> - enemy, foe
 6. <ruby>[[仍 (char)|仍]]<rt>ㄋㄧㄫ</rt></ruby> - yet, still
 7. <ruby>[[伎]]<rt>ㄍㄝ</rt></ruby> - talent, skill, ability
-8. <ruby>[[伍 (char)|伍]]<rt>ㄛ</rt></ruby> - troops
+8. <ruby>[[伍 (char)|伍]]<rt>ㄛ</rt></ruby> - troops, five (formal numeral)
 9. <ruby>[[佇]]<rt>ㄐㄛ</rt></ruby> - wait, stand still
 10. <ruby>[[侏]]<rt>ㄐㄨ</rt></ruby> - dwarf
 11. <ruby>[[俄]]<rt>ㄚ</rt></ruby> - suddenly

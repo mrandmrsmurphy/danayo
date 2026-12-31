@@ -8,12 +8,12 @@ related_domains:
   - "[[Grammar]]"
   - "[[Measurement]]"
 status: complete
-date-last-perfect: 2026-10-29
+date-last-perfect: 2026-12-31
 ---
 
 # Numbers
 
-Number vocabulary spans the full range from everyday counting to specialized mathematical register. Dan'a'yo inherits the Sinitic decimal-with-myriad-grouping cardinal system (counting by powers of ten up through 萬/万 "ten thousand," rather than English's thousand-grouping), so learners moving from a European L1 need to relearn how large numbers are chunked, not just memorize new words. Because Dan'a'yo is also a functioning auxiliary language rather than only a naturalistic conlang, this domain additionally needed a systematic, transparent vocabulary for higher mathematics — arithmetic operations, number types, trigonometry, and calculus — coined deliberately rather than left to develop ad hoc, and cross-checked line by line against real Mandarin/Cantonese/Japanese/Korean/Vietnamese usage so that the coined layer stays recognizable to speakers of every source language.
+Number vocabulary runs from everyday counting to mathematics. Dan'a'yo takes the Chinese-style decimal system with grouping by myriads: powers of ten run up to 万, ten thousand, so large numbers are chunked differently from English thousands and millions.
 
 ## Core Vocabulary (A1–A2)
 
@@ -35,52 +35,52 @@ Number vocabulary spans the full range from everyday counting to specialized mat
 - <ruby>[第四](../words/第四.md)<rt>ㄉㄝㄧㄙㄧㄜ</rt></ruby>: fourth.
 - <ruby>[第五](../words/第五.md)<rt>ㄉㄝㄧㄛ</rt></ruby>: fifth.
 - <ruby>[第六](../words/第六.md)<rt>ㄉㄝㄧㄌㄨㄎ</rt></ruby>: sixth.
-- <ruby>[[第七]]<rt>ㄉㄝㄧㄑㄧㄊ</rt></ruby>: seventh.
+- <ruby>[第七](../words/第七.md)<rt>ㄉㄝㄧㄑㄧㄊ</rt></ruby>: seventh.
 - <ruby>[第八](../words/第八.md)<rt>ㄉㄝㄧㄅㄚㄊ</rt></ruby>: eighth.
-- <ruby>[[第九]]<rt>ㄉㄝㄧㄎ⼜</rt></ruby>: ninth.
-- <ruby>[[第十]]<rt>ㄉㄝㄧㄙㄧㄆ</rt></ruby>: tenth.
-- <ruby>[第](../words/第.md)<rt>ㄉㄝㄧ</rt></ruby>: "-th" — the bound ordinal-forming prefix itself, behind [[第一]]/[[第二]]/[[第三]] above.
-- <ruby>[[両]]<rt>ㄌ⼘ㄫ</rt></ruby>: both.
+- <ruby>[第九](../words/第九.md)<rt>ㄉㄝㄧㄎ⼜</rt></ruby>: ninth.
+- <ruby>[第十](../words/第十.md)<rt>ㄉㄝㄧㄙㄧㄆ</rt></ruby>: tenth.
+- <ruby>[第](../words/第.md)<rt>ㄉㄝㄧ</rt></ruby>: "-th" — the bound ordinal-forming prefix itself, behind <ruby>[第一](../words/第一.md)<rt>ㄉㄝㄧㄧㄊ</rt></ruby>/<ruby>[第二](../words/第二.md)<rt>ㄉㄝㄧㄋㄧㄜ</rt></ruby>/<ruby>[第三](../words/第三.md)<rt>ㄉㄝㄧㄙㄚㄇ</rt></ruby> above.
+- <ruby>[両](../words/両.md)<rt>ㄌ⼘ㄫ</rt></ruby>: both.
 - <ruby>[双](../words/双.md)<rt>ㄙ⺢ㄫ</rt></ruby>: pair.
 
 ## Intermediate (B1–B2)
 
 ### Eleven Through Ninety-Nine
 
-Dan'a'yo builds the teens and tens transparently — 十 ("ten") combines with a following digit for 11–19, and precedes 十 for the multiples of ten, following the Sinitic pattern rather than English's separate teen/tens vocabulary.
+Dan'a'yo builds the teens and tens transparently — 十 ("ten") combines with a following digit for 11–19, while a digit before 十 makes the multiples of ten, following the Sinitic pattern rather than English's separate teen/tens vocabulary.
 
 - <ruby>[十一](../words/十一.md)<rt>ㄙㄧㄆ·ㄧㄊ</rt></ruby>: eleven.
 - <ruby>[十二](../words/十二.md)<rt>ㄙㄧㄆㄋㄧㄜ</rt></ruby>: twelve.
-- <ruby>[[十三]]<rt>ㄙㄧㄆㄙㄚㄇ</rt></ruby>: thirteen.
-- <ruby>[[十四]]<rt>ㄙㄧㄆㄙㄧㄜ</rt></ruby>: fourteen.
-- <ruby>[[十五]]<rt>ㄙㄧㄆ·ㄛ</rt></ruby>: fifteen.
-- <ruby>[[十六]]<rt>ㄙㄧㄆㄌㄨㄎ</rt></ruby>: sixteen.
-- <ruby>[[十七]]<rt>ㄙㄧㄆㄑㄧㄊ</rt></ruby>: seventeen.
-- <ruby>[[十八]]<rt>ㄙㄧㄆㄅㄚㄊ</rt></ruby>: eighteen.
-- <ruby>[[十九]]<rt>ㄙㄧㄆㄎ⼜</rt></ruby>: nineteen.
+- <ruby>[十三](../words/十三.md)<rt>ㄙㄧㄆㄙㄚㄇ</rt></ruby>: thirteen.
+- <ruby>[十四](../words/十四.md)<rt>ㄙㄧㄆㄙㄧㄜ</rt></ruby>: fourteen.
+- <ruby>[十五](../words/十五.md)<rt>ㄙㄧㄆ·ㄛ</rt></ruby>: fifteen.
+- <ruby>[十六](../words/十六.md)<rt>ㄙㄧㄆㄌㄨㄎ</rt></ruby>: sixteen.
+- <ruby>[十七](../words/十七.md)<rt>ㄙㄧㄆㄑㄧㄊ</rt></ruby>: seventeen.
+- <ruby>[十八](../words/十八.md)<rt>ㄙㄧㄆㄅㄚㄊ</rt></ruby>: eighteen.
+- <ruby>[十九](../words/十九.md)<rt>ㄙㄧㄆㄎ⼜</rt></ruby>: nineteen.
 - <ruby>[二十](../words/二十.md)<rt>ㄋㄧㄜㄙㄧㄆ</rt></ruby>: twenty.
-- <ruby>[[三十]]<rt>ㄙㄚㄇㄙㄧㄆ</rt></ruby>: thirty.
-- <ruby>[[四十]]<rt>ㄙㄧㄜㄙㄧㄆ</rt></ruby>: forty.
-- <ruby>[[五十]]<rt>ㄛㄙㄧㄆ</rt></ruby>: fifty.
-- <ruby>[[六十]]<rt>ㄌㄨㄎㄙㄧㄆ</rt></ruby>: sixty.
-- <ruby>[[七十]]<rt>ㄑㄧㄊㄙㄧㄆ</rt></ruby>: seventy.
-- <ruby>[[八十]]<rt>ㄅㄚㄊㄙㄧㄆ</rt></ruby>: eighty.
-- <ruby>[[九十]]<rt>ㄎ⼜ㄙㄧㄆ</rt></ruby>: ninety.
+- <ruby>[三十](../words/三十.md)<rt>ㄙㄚㄇㄙㄧㄆ</rt></ruby>: thirty.
+- <ruby>[四十](../words/四十.md)<rt>ㄙㄧㄜㄙㄧㄆ</rt></ruby>: forty.
+- <ruby>[五十](../words/五十.md)<rt>ㄛㄙㄧㄆ</rt></ruby>: fifty.
+- <ruby>[六十](../words/六十.md)<rt>ㄌㄨㄎㄙㄧㄆ</rt></ruby>: sixty.
+- <ruby>[七十](../words/七十.md)<rt>ㄑㄧㄊㄙㄧㄆ</rt></ruby>: seventy.
+- <ruby>[八十](../words/八十.md)<rt>ㄅㄚㄊㄙㄧㄆ</rt></ruby>: eighty.
+- <ruby>[九十](../words/九十.md)<rt>ㄎ⼜ㄙㄧㄆ</rt></ruby>: ninety.
 
 ### Hundreds, Thousands & Myriads
 
 Above ten, Dan'a'yo counts by prefixing a digit to 百 (100), 千 (1,000) and 万 (10,000) — a regular digit + unit pattern, as in Mandarin, Japanese and Korean. The system groups by powers of ten up through 萬/万 ("myriad," 10,000) rather than by powers of a thousand, so 100,000 is "ten myriad" and 1,000,000 is "a hundred myriad," unlike the English thousand/million/billion chain. The bare 百 and 十 are words; 千 and 万 only appear in compounds such as 一千 and 一万.
 
-- <ruby>[百](../words/百.md)<rt>ㄅㄚㄎ</rt></ruby>: hundred (bare form, contrast [[一百]]).
+- <ruby>[百](../words/百.md)<rt>ㄅㄚㄎ</rt></ruby>: hundred (bare form, contrast <ruby>[一百](../words/一百.md)<rt>ㄧㄊㄅㄚㄎ</rt></ruby>).
 - <ruby>[一百](../words/一百.md)<rt>ㄧㄊㄅㄚㄎ</rt></ruby>: one hundred.
-- **Hundreds**: <ruby>[二百](../words/二百.md)<rt>ㄋㄧㄜㄅㄚㄎ</rt></ruby> / [[三百]] / [[四百]] / [[五百]] / [[六百]] / <ruby>[七百](../words/七百.md)<rt>ㄑㄧㄊㄅㄚㄎ</rt></ruby> / <ruby>[八百](../words/八百.md)<rt>ㄅㄚㄊㄅㄚㄎ</rt></ruby> / [[九百]]: two through nine hundred.
+- **Hundreds**: <ruby>[二百](../words/二百.md)<rt>ㄋㄧㄜㄅㄚㄎ</rt></ruby> / <ruby>[三百](../words/三百.md)<rt>ㄙㄚㄇㄅㄚㄎ</rt></ruby> / <ruby>[四百](../words/四百.md)<rt>ㄙㄧㄜㄅㄚㄎ</rt></ruby> / <ruby>[五百](../words/五百.md)<rt>ㄛㄅㄚㄎ</rt></ruby> / <ruby>[六百](../words/六百.md)<rt>ㄌㄨㄎㄅㄚㄎ</rt></ruby> / <ruby>[七百](../words/七百.md)<rt>ㄑㄧㄊㄅㄚㄎ</rt></ruby> / <ruby>[八百](../words/八百.md)<rt>ㄅㄚㄊㄅㄚㄎ</rt></ruby> / <ruby>[九百](../words/九百.md)<rt>ㄎ⼜ㄅㄚㄎ</rt></ruby>: two through nine hundred.
 - <ruby>[一千](../words/一千.md)<rt>ㄧㄊㄑㄝㄋ</rt></ruby>: one thousand.
 - **Thousands**: <ruby>[二千](../words/二千.md)<rt>ㄋㄧㄜㄑㄝㄋ</rt></ruby> / <ruby>[三千](../words/三千.md)<rt>ㄙㄚㄇㄑㄝㄋ</rt></ruby> / <ruby>[四千](../words/四千.md)<rt>ㄙㄧㄜㄑㄝㄋ</rt></ruby> / <ruby>[五千](../words/五千.md)<rt>ㄛㄑㄝㄋ</rt></ruby> / <ruby>[六千](../words/六千.md)<rt>ㄌㄨㄎㄑㄝㄋ</rt></ruby> / <ruby>[七千](../words/七千.md)<rt>ㄑㄧㄊㄑㄝㄋ</rt></ruby> / <ruby>[八千](../words/八千.md)<rt>ㄅㄚㄊㄑㄝㄋ</rt></ruby> / <ruby>[九千](../words/九千.md)<rt>ㄎ⼜ㄑㄝㄋ</rt></ruby>: two through nine thousand.
 - <ruby>[一万](../words/一万.md)<rt>ㄧㄊㄇㄛㄋ</rt></ruby>: myriad (ten thousand).
-- **Myriads**: <ruby>[二万](../words/二万.md)<rt>ㄋㄧㄜㄇㄛㄋ</rt></ruby> / [[三万]] / [[四万]] / [[五万]] / [[六万]] / <ruby>[七万](../words/七万.md)<rt>ㄑㄧㄊㄇㄛㄋ</rt></ruby> / [[八万]] / [[九万]]: twenty through ninety thousand — digit + 万 ("myriad"), not a new grouping word; 七万 is literally "seven myriad."
-- [[十万]]: one hundred thousand ("ten myriad").
-- [[百万]]: one million ("a hundred myriad").
-- [[千万]]: ten million ("a thousand myriad").
+- **Myriads**: <ruby>[二万](../words/二万.md)<rt>ㄋㄧㄜㄇㄛㄋ</rt></ruby> / <ruby>[三万](../words/三万.md)<rt>ㄙㄚㄇㄇㄛㄋ</rt></ruby> / <ruby>[四万](../words/四万.md)<rt>ㄙㄧㄜㄇㄛㄋ</rt></ruby> / <ruby>[五万](../words/五万.md)<rt>ㄛ·ㄇㄛㄋ</rt></ruby> / <ruby>[六万](../words/六万.md)<rt>ㄌㄨㄎㄇㄛㄋ</rt></ruby> / <ruby>[七万](../words/七万.md)<rt>ㄑㄧㄊㄇㄛㄋ</rt></ruby> / <ruby>[八万](../words/八万.md)<rt>ㄅㄚㄊㄇㄛㄋ</rt></ruby> / <ruby>[九万](../words/九万.md)<rt>ㄎ⼜ㄇㄛㄋ</rt></ruby>: twenty through ninety thousand — digit + 万 ("myriad"), not a new grouping word; 七万 is literally "seven myriad."
+- <ruby>[十万](../words/十万.md)<rt>ㄙㄧㄆㄇㄛㄋ</rt></ruby>: one hundred thousand ("ten myriad").
+- <ruby>[百万](../words/百万.md)<rt>ㄅㄚㄎㄇㄛㄋ</rt></ruby>: one million ("a hundred myriad").
+- <ruby>[千万](../words/千万.md)<rt>ㄑㄝㄋㄇㄛㄋ</rt></ruby>: ten million ("a thousand myriad").
 - <ruby>[数万](../words/数万.md)<rt>ㄙㄨ·ㄇㄛㄋ</rt></ruby>: tens of thousands (an approximate, uncounted "several myriad").
 
 ### Very Large Numbers
@@ -94,29 +94,40 @@ Beyond the myriad, the classical hierarchy (億, 兆, 京, 垓, …, 溝, …) n
 
 ### Formal (Anti-Forgery) Numerals
 
-The 大寫 forms are the formal register used on checks, contracts, and financial documents to prevent alteration, alongside the everyday forms.
+On cheques, contracts and other money documents, numbers are written with more complex characters swapped in, so that they cannot be altered. It is a way of writing: the number is read the same.
 
-- <ruby>[参拾](../words/参拾.md)<rt>ㄙㄚㄇㄙㄧㄆ</rt></ruby> / <ruby>[肆拾](../words/肆拾.md)<rt>ㄙㄧㄜㄙㄧㄆ</rt></ruby>: thirty, forty (using 参/肆 in place of 三/四), alongside the everyday 三十/四十.
-- <ruby>[伍](../words/伍.md)<rt>ㄛ</rt></ruby>: the anti-forgery financial variant of [[五]] ("five") — originally "a file of five soldiers" (see [War](../lexipedia/War.md) for its own citation there), its extra strokes resist alteration the same way [[壱]]/[[貳]]/[[漆]]/[[玖]] guard [[一]]/[[二]]/[[七]]/[[九]].
-- <ruby>[捌](../words/捌.md)<rt>ㄅㄚㄊ</rt></ruby>: the anti-forgery financial variant of [[八]] ("eight"), completing the same guarded set, and read exactly as 八 is, ㄅㄚㄊ, so that a written amount sounds the same in either form — its own literal sense is "to break apart, disentangle" (and, of goods, "to sell well").
+- <ruby>[壱](../characters/壱%20(char).md)<rt>ㄧㄊ</rt></ruby> for <ruby>[一](../characters/一%20(char).md)<rt>ㄧㄊ</rt></ruby>
+- <ruby>[貳](../characters/貳%20(char).md)<rt>ㄋㄧㄜ</rt></ruby> for <ruby>[二](../characters/二%20(char).md)<rt>ㄋㄧㄜ</rt></ruby>
+- <ruby>[参](../characters/参.md)<rt>ㄙㄚㄇ</rt></ruby> for <ruby>[三](../characters/三%20(char).md)<rt>ㄙㄚㄇ</rt></ruby>
+- <ruby>[肆](../characters/肆.md)<rt>ㄙㄧㄜ</rt></ruby> for <ruby>[四](../characters/四%20(char).md)<rt>ㄙㄧㄜ</rt></ruby>
+- <ruby>[伍](../characters/伍%20(char).md)<rt>ㄛ</rt></ruby> for <ruby>[五](../characters/五%20(char).md)<rt>ㄛ</rt></ruby>
+- <ruby>[陸](../characters/陸.md)<rt>ㄌㄨㄎ</rt></ruby> for <ruby>[六](../characters/六%20(char).md)<rt>ㄌㄨㄎ</rt></ruby>
+- <ruby>[漆](../characters/漆%20(char).md)<rt>ㄑㄧㄊ</rt></ruby> for <ruby>[七](../characters/七%20(char).md)<rt>ㄑㄧㄊ</rt></ruby>
+- <ruby>[捌](../characters/捌%20(char).md)<rt>ㄅㄚㄊ</rt></ruby> for <ruby>[八](../characters/八%20(char).md)<rt>ㄅㄚㄊ</rt></ruby>
+- <ruby>[玖](../characters/玖.md)<rt>ㄎ⼜</rt></ruby> for <ruby>[九](../characters/九%20(char).md)<rt>ㄎ⼜</rt></ruby>
+- <ruby>[拾](../characters/拾.md)<rt>ㄙㄧㄆ</rt></ruby> for <ruby>[十](../characters/十%20(char).md)<rt>ㄙㄧㄆ</rt></ruby>
+
+- <ruby>[参拾](../words/参拾.md)<rt>ㄙㄚㄇㄙㄧㄆ</rt></ruby> / <ruby>[肆拾](../words/肆拾.md)<rt>ㄙㄧㄜㄙㄧㄆ</rt></ruby>: thirty, forty, written this way.
+- <ruby>[伍](../words/伍.md)<rt>ㄛ</rt></ruby>: the formal five; as a word on its own, a file of soldiers (see [War](War.md)).
+- <ruby>[捌](../words/捌.md)<rt>ㄅㄚㄊ</rt></ruby>: the formal eight.
 
 ### Multiples, Fractions & Groups
 
-- <ruby>[[二重]]<rt>ㄋㄧㄜㄑㄛㄫ</rt></ruby>: double.
-- <ruby>[[二度]]<rt>ㄋㄧㄜㄉㄛ</rt></ruby>: twice.
-  - **Note**: distinct from [[再度]] ("again, once more"), which names repetition without specifying a count.
-- <ruby>[[一打]]<rt>ㄧㄊㄉㄚ</rt></ruby>: dozen.
+- <ruby>[二重](../words/二重.md)<rt>ㄋㄧㄜㄑㄛㄫ</rt></ruby>: double.
+- <ruby>[二度](../words/二度.md)<rt>ㄋㄧㄜㄉㄛ</rt></ruby>: twice.
+  - **Note**: distinct from <ruby>[再度](../words/再度.md)<rt>ㄐㄚㄧㄉㄛ</rt></ruby> ("again, once more"), which names repetition without specifying a count.
+- <ruby>[一打](../words/一打.md)<rt>ㄧㄊㄉㄚ</rt></ruby>: dozen.
   - **Etymology**: 打 here is a *phonetic* loan of English "dozen" in Mandarin/Cantonese, unrelated to 打's ordinary "hit" sense — see the word's own Notes for the full etymology.
 - <ruby>[半](../words/半.md)<rt>ㄅㄚㄋ</rt></ruby>: half.
 - <ruby>[四分之一](../words/四分之一.md)<rt>ㄙㄧㄜㄅㄨㄋㄊㄧㄧㄊ</rt></ruby>: quarter.
-- <ruby>[[単独]]<rt>ㄉㄚㄋㄉㄛㄎ</rt></ruby>: single (alone, solitary).
+- <ruby>[単独](../words/単独.md)<rt>ㄉㄚㄋㄉㄛㄎ</rt></ruby>: single (alone, solitary).
 - <ruby>[夫婦](../words/夫婦.md)<rt>ㄈㄜㄅ⼜</rt></ruby>: couple (married pair).
-- <ruby>[[二人]]<rt>ㄋㄧㄜㄋㄧㄋ</rt></ruby>: couple (two people, more general).
-- <ruby>[[双子]]<rt>ㄙ⺢ㄫㄐㄜ</rt></ruby>: twin.
+- <ruby>[二人](../words/二人.md)<rt>ㄋㄧㄜㄋㄧㄋ</rt></ruby>: couple (two people, more general).
+- <ruby>[双子](../words/双子.md)<rt>ㄙ⺢ㄫㄐㄜ</rt></ruby>: twin.
 
 ## Advanced / Specialized (C1+)
 
-Dan'a'yo's mathematical vocabulary is a deliberately coined technical layer, cross-checked term by term against real Mandarin/Cantonese/Japanese/Korean/Vietnamese usage rather than invented wholesale. See the Semantic Range Notes below for the recurring patterns this coining work surfaced.
+Mathematical vocabulary, from arithmetic to calculus.
 
 - <ruby>[数学](../words/数学.md)<rt>ㄙㄨㄏㄚㄎ</rt></ruby>: mathematics, the discipline as a whole.
 - <ruby>[幾何学](../words/幾何学.md)<rt>ㄍㄧㄜㄏㄚㄏㄚㄎ</rt></ruby>: geometry.
@@ -125,26 +136,26 @@ Dan'a'yo's mathematical vocabulary is a deliberately coined technical layer, cro
 - <ruby>[小数点](../words/小数点.md)<rt>ㄙㄛㄙㄨㄉㄝㄇ</rt></ruby>: a decimal point.
 - <ruby>[二次元](../words/二次元.md)<rt>ㄋㄧㄜㄑㄧㄜ⼔ㄋ</rt></ruby>: two-dimensional, 2D — the formal geometric sense (contrast 一次元/三次元/四次元); also, in modern East Asian otaku slang, "the 2D world" of anime/manga/games as opposed to real (三次元) life.
 - <ruby>[算術](../words/算術.md)<rt>ㄙ⺢ㄋㄙㄨㄊ</rt></ruby>: arithmetic — the elementary branch, narrower than 数学.
-- <ruby>[代数](../words/代数.md)<rt>ㄉㄚㄧㄙㄨ</rt></ruby>: algebra — the branch using symbols to substitute for numbers; for the study of algebra as a discipline, see [[代数学]].
-- <ruby>[代数学](../words/代数学.md)<rt>ㄉㄚㄧㄙㄨㄏㄚㄎ</rt></ruby>: algebra, the branch of mathematics itself — as distinct from [[代数]], the subject/concept.
+- <ruby>[代数](../words/代数.md)<rt>ㄉㄚㄧㄙㄨ</rt></ruby>: algebra.
+- <ruby>[代数学](../words/代数学.md)<rt>ㄉㄚㄧㄙㄨㄏㄚㄎ</rt></ruby>: the study of algebra.
 - <ruby>[九数](../words/九数.md)<rt>ㄎ⼜ㄙㄨ</rt></ruby>: the Nine Numbers, the classical Chinese curriculum of nine mathematical arts (a historical/cultural reference, not a modern subfield list).
 
 ### Arithmetic Operations
 
-Dan'a'yo names each of the four basic operations twice: as a *method* (X法, the Mandarin/Cantonese-preferred register) and as a *calculation-verb* (X算, the Japanese/Korean-preferred register) — a deliberate parallel system, not redundancy.
+Each basic operation has two words: the X法 form names the operation (addition) and the X算 form is the act (to add).
 
-- <ruby>[[加算]]<rt>ㄍㄚㄙ⺢ㄋ</rt></ruby> / <ruby>[加法](../words/加法.md)<rt>ㄍㄚㄈㄚㄆ</rt></ruby>: add (verb) / addition (the method).
-- <ruby>[[減算]]<rt>ㄍㄚㄇㄙ⺢ㄋ</rt></ruby> / <ruby>[減法](../words/減法.md)<rt>ㄍㄚㄇㄈㄚㄆ</rt></ruby>: subtract (verb) / subtraction (the method).
-- <ruby>[[乗算]]<rt>ㄙㄨㄫㄙ⺢ㄋ</rt></ruby> / <ruby>[乗法](../words/乗法.md)<rt>ㄙㄨㄫㄈㄚㄆ</rt></ruby>: multiply (verb) / multiplication (the method).
-- <ruby>[[除算]]<rt>ㄐㄝㄧㄙ⺢ㄋ</rt></ruby> / <ruby>[除法](../words/除法.md)<rt>ㄐㄝㄧㄈㄚㄆ</rt></ruby>: divide (verb) / division (the method).
+- <ruby>[加算](../words/加算.md)<rt>ㄍㄚㄙ⺢ㄋ</rt></ruby> / <ruby>[加法](../words/加法.md)<rt>ㄍㄚㄈㄚㄆ</rt></ruby>: add (verb) / addition (the method).
+- <ruby>[減算](../words/減算.md)<rt>ㄍㄚㄇㄙ⺢ㄋ</rt></ruby> / <ruby>[減法](../words/減法.md)<rt>ㄍㄚㄇㄈㄚㄆ</rt></ruby>: subtract (verb) / subtraction (the method).
+- <ruby>[乗算](../words/乗算.md)<rt>ㄙㄨㄫㄙ⺢ㄋ</rt></ruby> / <ruby>[乗法](../words/乗法.md)<rt>ㄙㄨㄫㄈㄚㄆ</rt></ruby>: multiply (verb) / multiplication (the method).
+- <ruby>[除算](../words/除算.md)<rt>ㄐㄝㄧㄙ⺢ㄋ</rt></ruby> / <ruby>[除法](../words/除法.md)<rt>ㄐㄝㄧㄈㄚㄆ</rt></ruby>: divide (verb) / division (the method).
 - <ruby>[九九](../words/九九.md)<rt>ㄎ⼜·ㄎ⼜</rt></ruby>: the times table, multiplication table — named for its traditional opening line, "nine nines are eighty-one."
-- <ruby>[[相等]]<rt>ㄙㄚㄫㄉㄨㄫ</rt></ruby>: equal (mathematically).
+- <ruby>[相等](../words/相等.md)<rt>ㄙㄚㄫㄉㄨㄫ</rt></ruby>: equal (mathematically).
 - <ruby>[方程式](../words/方程式.md)<rt>ㄈㄚㄫㄉㄧㄫㄙㄧㄎ</rt></ruby>: equation — literally "method-process-formula."
 - <ruby>[参数](../words/参数.md)<rt>ㄙㄚㄇㄙㄨ</rt></ruby>: a parameter.
 - <ruby>[定義域](../words/定義域.md)<rt>ㄐㄝㄫㄜㄧㄨㄧㄎ</rt></ruby>: the domain of a function.
-- <ruby>[[奇数]]<rt>ㄍㄨㄧㄙㄨ</rt></ruby>: odd (number).
-- <ruby>[[偶数]]<rt>ㄛㄨㄙㄨ</rt></ruby>: even (number).
-- <ruby>[[数字]]<rt>ㄙㄨㄐㄧ</rt></ruby>: number, numeral, digit.
+- <ruby>[奇数](../words/奇数.md)<rt>ㄍㄨㄧㄙㄨ</rt></ruby>: odd (number).
+- <ruby>[偶数](../words/偶数.md)<rt>ㄛㄨㄙㄨ</rt></ruby>: even (number).
+- <ruby>[数字](../words/数字.md)<rt>ㄙㄨㄐㄧ</rt></ruby>: number, numeral, digit.
 - <ruby>[乗数](../words/乗数.md)<rt>ㄙㄨㄫㄙㄨ</rt></ruby>: multiplier — the *b* in *a* × *b*, as distinct from 被乗数, the multiplicand.
 - <ruby>[自乗](../words/自乗.md)<rt>ㄐㄧㄜㄙㄨㄫ</rt></ruby>: to square (a number) — literally "multiply by itself."
 - <ruby>[平方](../words/平方.md)<rt>ㄅ⼶ㄫㄈㄚㄫ</rt></ruby>: squared, second power; the "square-" prefix for area units.
@@ -155,16 +166,16 @@ Dan'a'yo names each of the four basic operations twice: as a *method* (X法, the
 
 ### Number Types
 
-- <ruby>[[実数]]<rt>ㄙㄧㄊㄙㄨ</rt></ruby>: real number.
-- <ruby>[[複素数]]<rt>ㄅㄨㄎㄙㄛㄙㄨ</rt></ruby>: complex number.
-- <ruby>[[横数]]<rt>ㄏ⺢ㄫㄙㄨ</rt></ruby>: imaginary number.
-- <ruby>[[整数]]<rt>ㄐㄝㄫㄙㄨ</rt></ruby>: whole number, integer.
-- <ruby>[[分数]]<rt>ㄅㄨㄋㄙㄨ</rt></ruby>: fraction.
-- <ruby>[[負数]]<rt>ㄅ⼜ㄙㄨ</rt></ruby>: negative number.
-- <ruby>[[指数]]<rt>ㄐㄧㄜㄙㄨ</rt></ruby>: exponent, index.
-- <ruby>[[無限]]<rt>ㄇㄜㄏㄚㄋ</rt></ruby>: infinity.
+- <ruby>[実数](../words/実数.md)<rt>ㄙㄧㄊㄙㄨ</rt></ruby>: real number.
+- <ruby>[複素数](../words/複素数.md)<rt>ㄅㄨㄎㄙㄛㄙㄨ</rt></ruby>: complex number.
+- <ruby>[横数](../words/横数.md)<rt>ㄏ⺢ㄫㄙㄨ</rt></ruby>: imaginary number.
+- <ruby>[整数](../words/整数.md)<rt>ㄐㄝㄫㄙㄨ</rt></ruby>: whole number, integer.
+- <ruby>[分数](../words/分数.md)<rt>ㄅㄨㄋㄙㄨ</rt></ruby>: fraction.
+- <ruby>[負数](../words/負数.md)<rt>ㄅ⼜ㄙㄨ</rt></ruby>: negative number.
+- <ruby>[指数](../words/指数.md)<rt>ㄐㄧㄜㄙㄨ</rt></ruby>: exponent, index.
+- <ruby>[無限](../words/無限.md)<rt>ㄇㄜㄏㄚㄋ</rt></ruby>: infinity.
 - <ruby>[極限](../words/極限.md)<rt>ㄍㄧㄎㄏㄚㄋ</rt></ruby>: limit (the calculus sense — the value a function approaches, not "無限" above).
-- <ruby>[[対数]]<rt>ㄉㄛㄧㄙㄨ</rt></ruby>: logarithm.
+- <ruby>[対数](../words/対数.md)<rt>ㄉㄛㄧㄙㄨ</rt></ruby>: logarithm.
 - <ruby>[恒等式](../words/恒等式.md)<rt>ㄏㄨㄫㄉㄨㄫㄙㄧㄎ</rt></ruby>: an identity (an equation true for all values of its variables).
 - <ruby>[素数](../words/素数.md)<rt>ㄙㄛㄙㄨ</rt></ruby>: prime number.
 - <ruby>[百分率](../words/百分率.md)<rt>ㄅㄚㄎㄅㄨㄋㄌㄨㄊ</rt></ruby>: percentage.
@@ -175,16 +186,16 @@ Dan'a'yo names each of the four basic operations twice: as a *method* (X法, the
 - <ruby>[三角法](../words/三角法.md)<rt>ㄙㄚㄇㄍㄛㄎㄈㄚㄆ</rt></ruby>: trigonometry, the field itself.
 - <ruby>[正弦](../words/正弦.md)<rt>ㄐㄧㄫㄏㄝㄋ</rt></ruby>: sine.
 - <ruby>[余弦](../words/余弦.md)<rt>⼄ㄏㄝㄋ</rt></ruby>: cosine.
-- <ruby>[余割](../words/余割.md)<rt>⼄ㄍㄚㄊ</rt></ruby>: cosecant (csc) — the reciprocal of sine, following the same 余- "co-" pattern as [[余弦]].
-- <ruby>[正割](../words/正割.md)<rt>ㄐㄧㄫㄍㄚㄊ</rt></ruby>: secant (sec) — the reciprocal of cosine, parallel to [[正弦]]/[[正接]]'s 正- "primary" pattern.
+- <ruby>[余割](../words/余割.md)<rt>⼄ㄍㄚㄊ</rt></ruby>: cosecant (csc) — the reciprocal of sine, following the same 余- "co-" pattern as <ruby>[余弦](../words/余弦.md)<rt>⼄ㄏㄝㄋ</rt></ruby>.
+- <ruby>[正割](../words/正割.md)<rt>ㄐㄧㄫㄍㄚㄊ</rt></ruby>: secant (sec) — the reciprocal of cosine, parallel to <ruby>[正弦](../words/正弦.md)<rt>ㄐㄧㄫㄏㄝㄋ</rt></ruby>/<ruby>[正接](../words/正接.md)<rt>ㄐㄧㄫㄐㄛㄆ</rt></ruby>'s 正- "primary" pattern.
 - <ruby>[弧度](../words/弧度.md)<rt>ㄏㄛㄉㄛ</rt></ruby>: a radian — the SI unit of angular measurement, defined as the angle subtended by an arc equal in length to the circle's radius.
 - <ruby>[余接](../words/余接.md)<rt>⼄ㄐㄛㄆ</rt></ruby>: cotangent — the reciprocal of tangent, same 余- pattern.
-- <ruby>[[正接]]<rt>ㄐㄧㄫㄐㄛㄆ</rt></ruby>: tangent.
-  - <ruby>[[接線]]<rt>ㄐㄛㄆㄙ⼶ㄋ</rt></ruby>: tangent line (the geometric sense).
+- <ruby>[正接](../words/正接.md)<rt>ㄐㄧㄫㄐㄛㄆ</rt></ruby>: tangent.
+  - <ruby>[接線](../words/接線.md)<rt>ㄐㄛㄆㄙ⼶ㄋ</rt></ruby>: tangent line (the geometric sense).
 - <ruby>[正弦波](../words/正弦波.md)<rt>ㄐㄧㄫㄏㄝㄋㄅㄚ</rt></ruby>: sine wave, sinusoid.
-- <ruby>[離心率](../words/離心率.md)<rt>ㄌㄝㄧㄙㄧㄇㄌㄨㄊ</rt></ruby>: eccentricity (of a conic section — see [[圓錐曲線]]).
-- <ruby>[[積分]]<rt>ㄐㄝㄎㄅㄨㄋ</rt></ruby>: integrate, integration.
-- <ruby>[[微分]]<rt>ㄇㄨㄧㄅㄨㄋ</rt></ruby>: differentiate, differentiation.
+- <ruby>[離心率](../words/離心率.md)<rt>ㄌㄝㄧㄙㄧㄇㄌㄨㄊ</rt></ruby>: eccentricity (of a conic section — see <ruby>[圓錐曲線](../words/圓錐曲線.md)<rt>⼔ㄋㄐㄨㄧㄎ⼄ㄎㄙ⼶ㄋ</rt></ruby>).
+- <ruby>[積分](../words/積分.md)<rt>ㄐㄝㄎㄅㄨㄋ</rt></ruby>: integrate, integration.
+- <ruby>[微分](../words/微分.md)<rt>ㄇㄨㄧㄅㄨㄋ</rt></ruby>: differentiate, differentiation.
 
 ### Counting & Numerals in Use
 
@@ -193,19 +204,15 @@ Dan'a'yo names each of the four basic operations twice: as a *method* (X法, the
 - <ruby>[人数](../words/人数.md)<rt>ㄋㄧㄋㄙㄨ</rt></ruby>: a number of people, headcount.
 - <ruby>[番号](../words/番号.md)<rt>ㄈㄚㄋㄏㄚㄨ</rt></ruby>: a number, code (an assigned identifier — a ticket number, ID number).
 - <ruby>[号線](../words/号線.md)<rt>ㄏㄚㄨㄙ⼶ㄋ</rt></ruby>: a line number (e.g. a subway or transit line's number).
-- <ruby>[分](../words/分.md)<rt>ㄅㄨㄋ</rt></ruby>: to divide — the bound root behind [[分数]] ("fraction") and [[四分之一]] ("quarter") above.
+- <ruby>[分](../words/分.md)<rt>ㄅㄨㄋ</rt></ruby>: to divide — the bound root behind <ruby>[分数](../words/分数.md)<rt>ㄅㄨㄋㄙㄨ</rt></ruby> ("fraction") and <ruby>[四分之一](../words/四分之一.md)<rt>ㄙㄧㄜㄅㄨㄋㄊㄧㄧㄊ</rt></ruby> ("quarter") above.
 
 ## Semantic Range Notes
 
-Auditing this domain surfaced several places where Dan'a'yo has to make a deliberate choice among genuinely diverging CJKV conventions, rather than simply concatenating characters.
+**Each operation has two words.** <ruby>[加法](../words/加法.md)<rt>ㄍㄚㄈㄚㄆ</rt></ruby>, <ruby>[減法](../words/減法.md)<rt>ㄍㄚㄇㄈㄚㄆ</rt></ruby>, <ruby>[乗法](../words/乗法.md)<rt>ㄙㄨㄫㄈㄚㄆ</rt></ruby> and <ruby>[除法](../words/除法.md)<rt>ㄐㄝㄧㄈㄚㄆ</rt></ruby> are addition, subtraction, multiplication and division; <ruby>[加算](../words/加算.md)<rt>ㄍㄚㄙ⺢ㄋ</rt></ruby>, <ruby>[減算](../words/減算.md)<rt>ㄍㄚㄇㄙ⺢ㄋ</rt></ruby>, <ruby>[乗算](../words/乗算.md)<rt>ㄙㄨㄫㄙ⺢ㄋ</rt></ruby> and <ruby>[除算](../words/除算.md)<rt>ㄐㄝㄧㄙ⺢ㄋ</rt></ruby> are the acts of adding, subtracting, multiplying and dividing.
 
-Most strikingly, **the four arithmetic operations are named twice**, once as a "method" (X法: 加法/減法/乗法/除法, "addition/subtraction/multiplication/division method") and once as a "calculation" verb (X算: 加算/減算/乗算/除算, "to add/subtract/multiply/divide"). This mirrors a genuine register split across the source languages — Mandarin and Cantonese lean on the 法 forms, Japanese and Korean on the 算 forms — and Dan'a'yo keeps both rather than picking a winner, since both are independently standard somewhere in the sphere.
+**A complex number is not a plural.** Chinese uses 複数 for both, but <ruby>[複数](../words/複数.md)<rt>ㄅㄨㄎㄙㄨ</rt></ruby> is the grammatical plural in Dan'a'yo, so the complex number is <ruby>[複素数](../words/複素数.md)<rt>ㄅㄨㄎㄙㄛㄙㄨ</rt></ruby>, as in Japanese and Korean.
 
-Several number-type words required resolving a **real disagreement among the daughter languages about which root to use**, rather than simple compositional concatenation. [[負数]] ("negative number") composes cleanly in Mandarin/Cantonese/Japanese, but Korean does not follow a direct 負數 calque at all (that would collide with 부수, "Kangxi radical") — Korean instead uses 음수 (陰數, "yin number"), and Vietnamese independently reaches for the same yin/陰-based logic (số âm) rather than a 負-based one. Both are filled with the real attested terms rather than a compositional guess, per this vault's cross-linguistic-field convention.
-
-[[複素数]] ("complex number") is the clearest case of Dan'a'yo needing to pick a side. Mandarin/Cantonese genuinely use 複數/复数 for *both* "plural" (grammar) and "complex number" (math), disambiguated only by context — but Dan'a'yo's own [[複数]] already claims the grammatical sense, so reusing it for math would create a real Dan'a'yo-internal collision the source languages don't actually have to worry about. Japanese and Korean independently solved the identical problem by inserting 素 ("element") — 複素数/복소수 — and Dan'a'yo follows their solution for the same underlying reason they adopted it.
-
-Finally, several items simply have no living Sino-Vietnamese equivalent at all: [[対数]] ("logarithm") is a French loanword in Vietnamese (lôgarit), not a Sino-Vietnamese compound — and the compositional reading that would otherwise look plausible, đối số, is a real Vietnamese math term, but means "argument" (the input to a logarithm), a different concept entirely. [[一打]] ("dozen") is itself a **triple-loan word**: Mandarin/Cantonese phonetically transliterate English "dozen" as 打 (unrelated to 打's ordinary "hit" sense), while Japanese and Korean instead borrow the English word directly (ダース/다스) rather than following the Chinese loan.
+**Imaginary numbers** are <ruby>[横数](../words/横数.md)<rt>ㄏ⺢ㄫㄙㄨ</rt></ruby>, "across numbers", after their axis, which lies across the line of the <ruby>[実数](../words/実数.md)<rt>ㄙㄧㄊㄙㄨ</rt></ruby>.
 
 ## See Also
 

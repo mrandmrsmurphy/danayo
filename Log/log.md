@@ -2,6 +2,10 @@
 
 Changes to the vault, newest first. History lives here and nowhere else — pages hold only the working content. Older entries are in the archive files beside this one (`Log/log YYYY-MM-DD to YYYY-MM-DD.md`); the log rolls over to a new file at about 300 KB.
 
+## 2026-12-31
+
+- **`lexipedia/Numbers.md` re-perfected and stamped** (武明帥 approved): formal numerals set out as anti-forgery character swaps for all ten digits; 代数 algebra, 代数学 its study; excluded senses noted (surnames are never excluded); ordinals, 捌, 余弦 and 余接 retyped; bare wikilinks turned into links with readings.
+
 ## 2026-12-30
 
 - **`lexipedia/Work.md` re-perfected and stamped** (武明帥 approved): near-synonym sets for rest, leaving, promotion, companies, factories and machines settled; 交差 kept as "report back"; excluded senses noted on 辞令, 経理, 交差, 琢磨 and 生産; word types corrected; 陶汰 ("weed out", as is 汰) removed from Work.

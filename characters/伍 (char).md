@@ -17,6 +17,7 @@ grade_level: "先進"
 pos: 名詞
 english:
   - troops
+  - five (formal numeral)
 羅馬字: "'o"
 諺文: 오
 joyo_level: 日本人名用漢字

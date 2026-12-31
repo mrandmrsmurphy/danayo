@@ -9,3 +9,5 @@ Before changing, narrowing or defining a word's sense, read the word's English W
 **Why:** on 2026-12-30 I cut 大正 to the era name from the vault note alone; the user pointed out Wiktionary's literary "just; fair", which needed an explicit exclusion.
 
 **How to apply:** check while building a lexipedia report, so the exclusions are part of the proposal. See [[feedback-lexipedia-report-then-wait]].
+
+A surname is never listed as an excluded sense: if someone has the name, they have it (user, 2026-12-31).
