@@ -37,7 +37,7 @@ tags:
 25. <ruby>[悍](characters/悍.md)<rt>ㄏㄚㄋ</rt></ruby> "violent"
 26. <ruby>[悟](characters/悟.md)<rt>ㄛ</rt></ruby> "realize"
 27. <ruby>[悦](characters/悦.md)<rt>⼶ㄊ</rt></ruby> "ecstatic"
-28. <ruby>[悩](characters/悩%20(char).md)<rt>ㄋㄚㄨ</rt></ruby> "angered"
+28. <ruby>[悩](characters/悩%20(char).md)<rt>ㄋㄚㄨ</rt></ruby> "vexed"
 29. <ruby>[挨](characters/挨.md)<rt>ㄚㄧ</rt></ruby> "dawdle"
 30. <ruby>[挫](characters/挫.md)<rt>ㄐ⺢</rt></ruby> "setback"
 31. <ruby>[挺](characters/挺.md)<rt>ㄉㄝㄫ</rt></ruby> "stand upright"

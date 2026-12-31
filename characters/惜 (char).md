@@ -20,6 +20,7 @@ pos: 事詞
 english:
   - begrudge
   - rue
+  - cherish
 羅馬字: seg
 諺文: "석"
 joyo_level: "高等"

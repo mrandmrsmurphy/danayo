@@ -89,7 +89,7 @@ tags: [lookup]
 40. <ruby>[悖](../../characters/悖.md)<rt>ㄅㄛㄧ</rt></ruby> - go against
 41. <ruby>[悟](../../characters/悟.md)<rt>ㄛ</rt></ruby> - realize
 42. <ruby>[悦](../../characters/悦.md)<rt>⼶ㄊ</rt></ruby> - ecstatic
-43. <ruby>[悩](../../characters/悩%20(char).md)<rt>ㄋㄚㄨ</rt></ruby> - angered
+43. <ruby>[悩](../../characters/悩%20(char).md)<rt>ㄋㄚㄨ</rt></ruby> - vexed
 - 悅 --> 悦
 - 悧 --> 俐
 - 恶 --> 悪

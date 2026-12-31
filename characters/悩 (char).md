@@ -17,8 +17,10 @@ skip_number: 1-3-7
 grade_level: "6"
 pos: 名詞
 english:
+  - vexed
+  - bothered
+  - worried
   - angered
-  - mad
 羅馬字: nau
 諺文: 낫
 joyo_level: 高等

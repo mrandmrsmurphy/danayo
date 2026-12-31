@@ -177,7 +177,7 @@ Dan'a'yo marks 12 grammatical cases with dedicated particles; the nominative, be
 - <ruby>[時制](../words/時制.md)<rt>ㄙㄧㄐㄝㄧ</rt></ruby>: tense (grammatical)
 - <ruby>[時相](../words/時相.md)<rt>ㄙㄧㄙㄚㄫ</rt></ruby>: tense-aspect, grammatical aspect
 - <ruby>[有生](../words/有生.md)<rt>⼜ㄙㄚㄫ</rt></ruby>: animate (grammatical category)
-- <ruby>[情態](../words/情態.md)<rt>ㄑㄧㄫㄊㄚㄧ</rt></ruby>: mood, modality, voice (grammatical category)
+- <ruby>[情態](../words/情態.md)<rt>ㄑㄧㄫㄊㄚㄧ</rt></ruby>: mood, modality (grammatical category); also a person\'s manner.
 - <ruby>[将然](../words/将然.md)<rt>ㄐ⺢ㄫㄋ⼶ㄋ</rt></ruby>: prospective (aspect), about-to-happen
 - <ruby>[被](../words/被.md)<rt>ㄆㄧ</rt></ruby>: passive marker, -ee (marks the patient of an action: 被教, 'be taught')
 - <ruby>[受動](../words/受動.md)<rt>ㄙ⼜ㄉㄛㄫ</rt></ruby>: passive (voice), receptive

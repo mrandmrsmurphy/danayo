@@ -13,8 +13,8 @@ related_domains:
   - "[[Speech]]"
   - "[[Sensation]]"
   - "[[Knowledge]]"
-status: partial
-date-last-perfect: 2026-10-31
+status: complete
+date-last-perfect: 2026-12-31
 ---
 
 # Emotions
@@ -27,7 +27,7 @@ Emotions vocabulary spans the full range of feeling — joy, sadness, anger, fea
 - <ruby>[雰囲気](../words/雰囲気.md)<rt>ㄈㄨㄋ·ㄨㄧ·ㄎㄧㄜ</rt></ruby>: atmosphere, mood, ambiance — the overall feeling a place, gathering or situation gives off; the felt tone of surroundings, where [[気分]] is a person's own mood.
 - <ruby>[雰囲](../words/雰囲.md)<rt>ㄈㄨㄋ·ㄨㄧ</rt></ruby>: mood; atmosphere; ambience.
 - <ruby>[心情](../words/心情.md)<rt>ㄙㄧㄇㄑㄧㄫ</rt></ruby>: mood; frame of mind.
-- <ruby>[気](../words/気.md)<rt>ㄎㄧㄜ</rt></ruby>: feeling, spirit, energy — the broader bound root behind [[気分]]'s specific "mood" (also 元気, "vigor"; 空気, "air"); distinct from its sibling compound [[気息]]'s own separate "vital-breath" sense, housed on [[Religion]] instead.
+- <ruby>[気](../words/気.md)<rt>ㄎㄧㄜ</rt></ruby>: feeling, spirit, energy — the broader word behind [[気分]]'s specific "mood" (also 元気, "vigor"; 空気, "air"); distinct from its sibling compound [[気息]]'s own separate "vital-breath" sense, housed on [[Religion]] instead.
 - <ruby>[感情](../words/感情.md)<rt>ㄍㄚㄇㄑㄧㄫ</rt></ruby>: emotions, feeling.
 - <ruby>[幸福](../words/幸福.md)<rt>ㄏㄚㄫㄈㄨㄎ</rt></ruby>: happy, blessed.
 - <ruby>[悲](../words/悲.md)<rt>ㄅㄧㄜ</rt></ruby>: to be sad.
@@ -54,9 +54,10 @@ Emotions vocabulary spans the full range of feeling — joy, sadness, anger, fea
 - <ruby>[快楽](../words/快楽.md)<rt>ㄎ⺢ㄧㄌㄚㄎ</rt></ruby>: cheerful, pleasurable.
 - <ruby>[痛快](../words/痛快.md)<rt>ㄊㄛㄫㄎ⺢ㄧ</rt></ruby>: joyful, thoroughly satisfying, exhilarating.
 - <ruby>[爽快](../words/爽快.md)<rt>ㄙ⺢ㄫㄎ⺢ㄧ</rt></ruby>: refreshing, invigorating — the clean, light feeling of being refreshed (cool air after a stuffy room, a problem solved); a pleasant sensation more than [[痛快]]'s thorough satisfaction; the stand-in for the bound character 爽.
-- <ruby>[発剌](../words/発剌.md)<rt>ㄈㄚㄊㄌㄚㄊ</rt></ruby>: lively, vivacious — full of energy and spirit, a fish or a person springing with vigour; most familiar as Japanese はつらつ, where the common spelling is 溌剌 (see its aliases).
+- <ruby>[発剌](../words/発剌.md)<rt>ㄈㄚㄊㄌㄚㄊ</rt></ruby>: lively, vivacious — full of energy and spirit, a fish or a person springing with vigour; most familiar as Japanese はつらつ, where the common spelling is 溌剌.
 - <ruby>[快](../words/快.md)<rt>ㄎ⺢ㄧ</rt></ruby>: sharp, quick, happy.
 - <ruby>[高興](../words/高興.md)<rt>ㄍㄚㄨㄏㄜㄫ</rt></ruby>: glad, pleased.
+- <ruby>[喜](../words/喜.md)<rt>ㄏㄧ</rt></ruby>: to like, to love, to enjoy.
 - <ruby>[台悦](../words/台悦.md)<rt>ㄉㄚㄧ⼶ㄊ</rt></ruby>: happy, pleased, joyful.
 - <ruby>[踊躍](../words/踊躍.md)<rt>⼄ㄫ⼘ㄎ</rt></ruby>, <ruby>[雀躍](../words/雀躍.md)<rt>ㄐㄚㄎ·⼘ㄎ</rt></ruby>: to leap, jump for joy.
 - <ruby>[歓呼](../words/歓呼.md)<rt>ㄏ⺢ㄋㄏㄛ</rt></ruby>: to hail, cheer.
@@ -91,13 +92,14 @@ Emotions vocabulary spans the full range of feeling — joy, sadness, anger, fea
 - <ruby>[郷愁](../words/郷愁.md)<rt>ㄏ⼘ㄫㄙㄚㄨ</rt></ruby>: homesickness, nostalgia — longing for one's home or for a time gone by.
 - <ruby>[悲傷](../words/悲傷.md)<rt>ㄅㄧㄜㄙ⼘ㄫ</rt></ruby>, <ruby>[悲痛](../words/悲痛.md)<rt>ㄅㄧㄜㄊㄛㄫ</rt></ruby>: sad, sorrowful, grieving.
 - <ruby>[哀傷](../words/哀傷.md)<rt>ㄚㄧㄙ⼘ㄫ</rt></ruby>, <ruby>[哀戚](../words/哀戚.md)<rt>ㄚㄧㄑㄝㄎ</rt></ruby>: sad, distressed, mournful.
+- <ruby>[寂寞](../words/寂寞.md)<rt>ㄐㄝㄎㄇㄚㄎ</rt></ruby>: lonely, desolate.
 - <ruby>[不幸](../words/不幸.md)<rt>ㄅㄛㄊㄏㄚㄫ</rt></ruby>: unfortunate, sad, unhappy.
 - <ruby>[痛哭](../words/痛哭.md)<rt>ㄊㄛㄫㄎㄛㄎ</rt></ruby>: to wail, cry bitterly, weep aloud.
 - <ruby>[懐愁](../words/懐愁.md)<rt>ㄏ⺢ㄧㄙㄚㄨ</rt></ruby>: wistful longing, nostalgic grief.
 - <ruby>[弔](../words/弔.md)<rt>ㄐㄝㄎ</rt></ruby>, <ruby>[悼](../words/悼.md)<rt>ㄉㄚㄨ</rt></ruby>: to condole, mourn, lament.
 - <ruby>[哀悼](../words/哀悼.md)<rt>ㄚㄧㄉㄚㄨ</rt></ruby>: to offer condolences.
 - <ruby>[唉](../words/唉.md)<rt>ㄚㄧ</rt></ruby>: alas — an archaic interjection of lament.
-- <ruby>[惜](../words/惜.md)<rt>ㄙㄝㄎ</rt></ruby>: to begrudge, rue — regret at losing or parting with something (惜別, "regret at parting").
+- <ruby>[惜](../words/惜.md)<rt>ㄙㄝㄎ</rt></ruby>: to begrudge, to rue, to cherish — regret at losing or parting with something (惜別, "regret at parting").
 - <ruby>[後悔](../words/後悔.md)<rt>ㄏㄨㄛㄏㄛㄧ</rt></ruby>: to regret.
 - <ruby>[遺憾](../words/遺憾.md)<rt>⼶ㄧㄏㄚㄇ</rt></ruby>: regrettable; pitiable.
 - <ruby>[無然](../words/無然.md)<rt>ㄇㄜ·ㄋ⼶ㄋ</rt></ruby>: disappointed; in low spirits.
@@ -112,11 +114,11 @@ Emotions vocabulary spans the full range of feeling — joy, sadness, anger, fea
 - <ruby>[暴怒](../words/暴怒.md)<rt>ㄅㄛㄎㄋㄛ</rt></ruby>: rage.
 - <ruby>[震怒](../words/震怒.md)<rt>ㄐㄧㄋㄋㄛ</rt></ruby>: furious.
 - <ruby>[憤慨](../words/憤慨.md)<rt>ㄅㄨㄋㄎㄚㄧ</rt></ruby>: indignant, resentful, outraged.
-- <ruby>[憤満](../words/憤満.md)<rt>ㄅㄨㄋㄇㄚㄋ</rt></ruby>: pent-up anger, resentment — indignation that fills a person with no release; the real-world spelling is 憤懣 (see its aliases).
+- <ruby>[憤満](../words/憤満.md)<rt>ㄅㄨㄋㄇㄚㄋ</rt></ruby>: pent-up anger, resentment — indignation that fills a person with no release; the real-world spelling is 憤懣.
 - <ruby>[激怒](../words/激怒.md)<rt>ㄍㄝㄎㄋㄛ</rt></ruby>: to anger, enrage.
 - <ruby>[遷怒](../words/遷怒.md)<rt>ㄑㄝㄋㄋㄛ</rt></ruby>: vent anger; take it out on.
 - <ruby>[悲憤](../words/悲憤.md)<rt>ㄅㄧㄜㄅㄨㄋ</rt></ruby>: grief and indignation — anger full of sorrow, at a wrong one cannot undo.
-- <ruby>[悩](../words/悩.md)<rt>ㄋㄚㄨ</rt></ruby>: angered, mad.
+- <ruby>[悩](../words/悩.md)<rt>ㄋㄚㄨ</rt></ruby>: vexed, bothered, worried and angered; troubled in mind.
 - <ruby>[煩](../words/煩.md)<rt>ㄈㄛㄇ</rt></ruby>: troublesome, annoying, vexing — a much milder irritation than [[憤怒]]/[[激怒]]'s real anger (煩悩, "vexation, worldly care"; 麻煩, "a bother, a nuisance").
 
 ### Fear, Surprise & Confusion
@@ -126,8 +128,8 @@ Emotions vocabulary spans the full range of feeling — joy, sadness, anger, fea
 - <ruby>[恐恐](../words/恐恐.md)<rt>ㄎㄛㄫㄎㄛㄫ</rt></ruby>: fearfully, with trepidation.
 - <ruby>[憧憧](../words/憧憧.md)<rt>ㄑㄛㄫㄑㄛㄫ</rt></ruby>: restless, flickering, wavering.
 - <ruby>[畏](../words/畏.md)<rt>ㄛㄧ</rt></ruby>: fear, dread, reverence, awe, phobia.
-- <ruby>[業業](../words/業業.md)<rt>ㄝㄆ·ㄝㄆ</rt></ruby>: fearfully, apprehensively — a reduplicated classical ideophone for anxious vigilance (best known in 兢兢業業); the same word also means lofty and imposing in the Shijing, as its Notes explain.
-- <ruby>[竦](../words/竦.md)<rt>ㄙㄛㄫ</rt></ruby>: awe, reverence — a near-duplicate of [[畏]], but carrying a specific physical image (standing upright or on tiptoe from fear or respect).
+- <ruby>[業業](../words/業業.md)<rt>ㄝㄆ·ㄝㄆ</rt></ruby>: fearfully, apprehensively — a reduplicated classical ideophone for anxious vigilance (best known in 兢兢業業); the same word also means lofty and imposing in the Shijing.
+- <ruby>[竦](../words/竦.md)<rt>ㄙㄛㄫ</rt></ruby>: awe, reverence — like [[畏]], but carrying a specific physical image (standing upright or on tiptoe from fear or respect).
 - <ruby>[怯](../words/怯.md)<rt>ㄎㄚㄆ</rt></ruby>: cowardly, timid, afraid.
 - <ruby>[忌惮](../words/忌惮.md)<rt>ㄍㄧㄉㄚㄋ</rt></ruby>: fear, restraint, hesitation.
 - <ruby>[懍懍](../words/懍懍.md)<rt>ㄌㄜㄇㄌㄜㄇ</rt></ruby>: a fearful appearance; stern and rigorous.
@@ -138,7 +140,7 @@ Emotions vocabulary spans the full range of feeling — joy, sadness, anger, fea
 - <ruby>[戦慄](../words/戦慄.md)<rt>ㄐㄝㄋㄌㄧㄊ</rt></ruby>: a shudder, terror — fear that has reached the body, stronger than [[恐怖]].
 - <ruby>[困惑](../words/困惑.md)<rt>ㄎㄛㄋㄏㄛㄎ</rt></ruby>: perplexity, to be bewildered — at a loss what to think or do.
 - <ruby>[狼狽](../words/狼狽.md)<rt>ㄌㄚㄫㄅㄚㄧ</rt></ruby>: flustered, in disarray — thrown into confusion; the same characters name a legendary wolf-like beast with short forelegs in classical Chinese.
-- <ruby>[寿着](../words/寿着.md)<rt>ㄙ⼜ㄐ⺢ㄎ</rt></ruby>: to hesitate, waver — to pause before acting, unable to decide; the real-world spelling is 躊躇 (see its aliases).
+- <ruby>[寿着](../words/寿着.md)<rt>ㄙ⼜ㄐ⺢ㄎ</rt></ruby>: to hesitate, waver — to pause before acting, unable to decide; the real-world spelling is 躊躇.
 
 ### Worry & Care
 
@@ -148,12 +150,13 @@ Emotions vocabulary spans the full range of feeling — joy, sadness, anger, fea
 ### Hatred, Resentment & Jealousy
 
 - <ruby>[仇恨](../words/仇恨.md)<rt>ㄍ⼜ㄏㄚㄋ</rt></ruby>: hatred, enmity, a grudge.
+- <ruby>[憎悪](../words/憎悪.md)<rt>ㄐㄜㄫㄚㄎ</rt></ruby>: to hate, to loathe.
 - <ruby>[嫌悪](../words/嫌悪.md)<rt>ㄏㄝㄇ·ㄚㄎ</rt></ruby>: hatred, aversion, loathing.
 - <ruby>[隙](../words/隙.md)<rt>ㄎㄝㄎ</rt></ruby>: a fissure; a grudge.
 - <ruby>[私讐](../words/私讐.md)<rt>ㄙㄧㄜㄙㄨ</rt></ruby>: a personal grudge.
 - <ruby>[怨望](../words/怨望.md)<rt>ㄛㄋㄇㄚㄫ</rt></ruby>: to resent, begrudge — the cold, brooding grievance toward someone with power over you, rather than hot anger.
 - <ruby>[不満](../words/不満.md)<rt>ㄅㄛㄊㄇㄚㄋ</rt></ruby>: to be dissatisfied, resentful, lacking.
-- <ruby>[不平](../words/不平.md)<rt>ㄅㄛㄊㄅ⼶ㄫ</rt></ruby>: unjust, unfair; the resentment felt at injustice, complaint, grumbling (esp. Korean 불평하다, "to complain") — an undocumented near-duplicate of [[不満]], distinct from [[不当]]'s purely legal/objective "unjust" judgment on [Law](../lexipedia/Law.md).
+- <ruby>[不平](../words/不平.md)<rt>ㄅㄛㄊㄅ⼶ㄫ</rt></ruby>: unjust, unfair; the resentment felt at injustice, complaint, grumbling (esp. Korean 불평하다, "to complain"), distinct from [[不当]]'s purely legal/objective "unjust" judgment on [Law](../lexipedia/Law.md).
 - <ruby>[嫉妬](../words/嫉妬.md)<rt>ㄐㄧㄊㄉㄛ</rt></ruby>, <ruby>[羨慕](../words/羨慕.md)<rt>ㄧㄜㄇㄛ</rt></ruby>: to be jealous, envious.
 - <ruby>[反感](../words/反感.md)<rt>ㄈㄛㄋㄍㄚㄇ</rt></ruby>: antipathy — an instinctive feeling set against a person, an act or a remark.
 - <ruby>[怨恨](../words/怨恨.md)<rt>ㄛㄋㄏㄚㄋ</rt></ruby>: a grudge, enmity — hatred kept alive over a wrong done to one.
@@ -171,19 +174,21 @@ Emotions vocabulary spans the full range of feeling — joy, sadness, anger, fea
 
 - <ruby>[情欲](../words/情欲.md)<rt>ㄑㄧㄫ⼄ㄎ</rt></ruby>: lust, sexual desire.
 - <ruby>[欲望](../words/欲望.md)<rt>⼄ㄎㄇㄚㄫ</rt></ruby>: desire, lust, appetite, craving.
-- <ruby>[欲求](../words/欲求.md)<rt>⼄ㄎㄍ⼜ㄛ</rt></ruby>: to crave, desire, lust after — an undocumented near-duplicate of [[欲望]].
+- <ruby>[欲求](../words/欲求.md)<rt>⼄ㄎㄍ⼜ㄛ</rt></ruby>: to crave, desire, lust after.
 - <ruby>[意欲](../words/意欲.md)<rt>ㄜ⼄ㄎ</rt></ruby>: motivation, desire, ambition.
 - <ruby>[禁欲](../words/禁欲.md)<rt>ㄍㄧㄇ·⼄ㄎ</rt></ruby>: to be ascetic, suppress desire, be abstinent.
 - <ruby>[思慕](../words/思慕.md)<rt>ㄙㄚ·ㄇㄛ</rt></ruby>: to yearn for, admire, long for — longing toward someone absent or above one, reverent rather than merely missing; the stand-in for the bound character 慕.
+- <ruby>[憧憬](../words/憧憬.md)<rt>ㄑㄛㄫㄍ⼄ㄫ</rt></ruby>: to long for, to desire.
 - <ruby>[耽](../words/耽.md)<rt>ㄉㄛㄇ</rt></ruby>: to indulge in, be absorbed in — a fixation or craving so deep it absorbs its subject (耽耽/眈眈, "to glare covetously," as in 虎視耽耽, "to eye like a prowling tiger").
 - <ruby>[熱情](../words/熱情.md)<rt>ㄋ⼶ㄊㄑㄧㄫ</rt></ruby>: enthusiasm, passion, ardor.
 - <ruby>[渇望](../words/渇望.md)<rt>ㄎㄚㄊㄇㄚㄫ</rt></ruby>: to long for, craving — a thirsty want that is hard to bear.
 - <ruby>[切望](../words/切望.md)<rt>ㄑㄝㄊㄇㄚㄫ</rt></ruby>: to long for earnestly — to wish with urgency.
 - <ruby>[願望](../words/願望.md)<rt>⼔ㄋㄇㄚㄫ</rt></ruby>: a wish — something hoped will come true.
+- <ruby>[希望](../words/希望.md)<rt>ㄏㄧㄜㄇㄚㄫ</rt></ruby>: hope, a wish.
 - <ruby>[熱望](../words/熱望.md)<rt>ㄋ⼶ㄊㄇㄚㄫ</rt></ruby>: fervent hope — a wish held with heat.
 - <ruby>[執着](../words/執着.md)<rt>ㄐㄧㄆㄐ⺢ㄎ</rt></ruby>: to cling, obsession — to hold fast and not let go; in Buddhism the clinging that binds.
 - <ruby>[熱中](../words/熱中.md)<rt>ㄋ⼶ㄊㄐㄨㄫ</rt></ruby>: to be absorbed in — to throw oneself eagerly into a pursuit.
-- <ruby>[耆好](../words/耆好.md)<rt>ㄍㄧㄜㄏㄚㄨ</rt></ruby>: a taste, hobby — a thing one is fond of and indulges in; the real-world spelling is 嗜好 (see its aliases).
+- <ruby>[耆好](../words/耆好.md)<rt>ㄍㄧㄜㄏㄚㄨ</rt></ruby>: a taste, hobby — a thing one is fond of and indulges in; the real-world spelling is 嗜好.
 - <ruby>[夢中](../words/夢中.md)<rt>ㄇㄨㄫㄐㄨㄫ</rt></ruby>: absorbed, off in another world — so taken up with something as to be unaware of the rest.
 - <ruby>[貪欲](../words/貪欲.md)<rt>ㄊㄚㄇ·⼄ㄎ</rt></ruby>: greed — desire that wants more than it needs.
 - <ruby>[野心](../words/野心.md)<rt>⼘ㄙㄧㄇ</rt></ruby>: ambition — a strong wish to rise to power or success.
@@ -194,7 +199,7 @@ Emotions vocabulary spans the full range of feeling — joy, sadness, anger, fea
 - <ruby>[鎮](../words/鎮.md)<rt>ㄑㄧㄋ</rt></ruby>: to tranquilize, calm, pacify — the transitive verb (鎮痛, "to relieve pain"; 鎮静, "sedation"), distinct from the stative adjectives above.
 - <ruby>[安穏](../words/安穏.md)<rt>ㄚㄋ·ㄛㄋ</rt></ruby>, <ruby>[安静](../words/安静.md)<rt>ㄚㄋㄐㄝㄫ</rt></ruby>: peaceful, quiet, steady.
 - <ruby>[平穏](../words/平穏.md)<rt>ㄅ⼶ㄫㄛㄋ</rt></ruby>, <ruby>[平静](../words/平静.md)<rt>ㄅ⼶ㄫㄐㄝㄫ</rt></ruby>: calm, serene, peaceful.
-- <ruby>[和平](../words/和平.md)<rt>ㄏ⺢ㄅ⼶ㄫ</rt></ruby>: peaceful.
+- <ruby>[和平](../words/和平.md)<rt>ㄏ⺢ㄅ⼶ㄫ</rt></ruby>: peace, as opposed to war; peaceful.
 - <ruby>[泰然](../words/泰然.md)<rt>ㄊㄚㄧㄋ⼶ㄋ</rt></ruby>: calm, composed, unruffled.
 - <ruby>[冷静](../words/冷静.md)<rt>ㄌㄚㄫㄐㄝㄫ</rt></ruby>: calm, composed — calm by thought; not carried away by feeling.
 - <ruby>[沈着](../words/沈着.md)<rt>ㄑㄧㄇㄐ⺢ㄎ</rt></ruby>: composed, unruffled — staying steady when things go wrong.
@@ -205,7 +210,6 @@ Emotions vocabulary spans the full range of feeling — joy, sadness, anger, fea
 - <ruby>[自在](../words/自在.md)<rt>ㄐㄧㄜㄐㄚㄧ</rt></ruby>: comfortable; carefree; adjustable.
 - <ruby>[逍遥](../words/逍遥.md)<rt>ㄙ⼄ㄨ⼄ㄨ</rt></ruby>: free and unfettered; carefree; untroubled.
 - <ruby>[雍雍](../words/雍雍.md)<rt>ㄛㄫㄛㄫ</rt></ruby>: harmonious.
-- <ruby>[寂寞](../words/寂寞.md)<rt>ㄐㄝㄎㄇㄚㄎ</rt></ruby>: lonely, desolate.
 
 ### Satisfaction & Contentment
 
@@ -216,14 +220,14 @@ Emotions vocabulary spans the full range of feeling — joy, sadness, anger, fea
 ### Pride, Cruelty & Severity
 
 - <ruby>[傲慢](../words/傲慢.md)<rt>ㄚㄨㄇㄚㄋ</rt></ruby>: proud, overbearing, haughty.
-- <ruby>[自尊](../words/自尊.md)<rt>ㄐㄧㄜㄐㄛㄋ</rt></ruby>: self-esteem, self-respect, dignity — respect for oneself and one's own standing; stands in for the classical 矜, which lies outside the closed character set; set against [[傲慢]]'s inflated pride.
+- <ruby>[自尊](../words/自尊.md)<rt>ㄐㄧㄜㄐㄛㄋ</rt></ruby>: self-esteem, self-respect, dignity — respect for oneself and one's own standing; set against [[傲慢]]'s inflated pride.
 - <ruby>[自負](../words/自負.md)<rt>ㄐㄧㄜㄅ⼜</rt></ruby>: pride in oneself — a high opinion of one's own ability, sounder than [[傲慢]] and past [[自信]].
 - <ruby>[虚栄](../words/虚栄.md)<rt>ㄏ⼄·ㄨㄧㄫ</rt></ruby>: vanity — love of show and others' praise, glory with nothing in it.
 - <ruby>[謙虚](../words/謙虚.md)<rt>ㄎㄝㄇㄏ⼄</rt></ruby>: modest, humble — thinking little of oneself and open to learning.
 - <ruby>[得意](../words/得意.md)<rt>ㄊㄜㄎ·ㄜ</rt></ruby>: proud, triumphant — pleased with oneself at a success; Mandarin often means "smug", Japanese also "skilled" (see [[文法 - 91疑義語]]).
 - <ruby>[気炎](../words/気炎.md)<rt>ㄎㄧㄜㄝㄇ</rt></ruby>: bluster, fighting spirit — a blazing show of spirit that can read as arrogance (the derogatory sense) or as high morale (the neutral sense); compare [[傲慢]].
 - <ruby>[逞](../words/逞.md)<rt>ㄑㄧㄫ</rt></ruby>: to indulge, brag, show off — flaunting one's own ability or strength (逞能, "to show off one's skill"; 逞強, "to flaunt one's strength").
-- <ruby>[蔑](../words/蔑.md)<rt>ㄇㄝㄊ</rt></ruby>: to scorn, despise — the bound root behind 侮蔑/軽蔑.
+- <ruby>[蔑](../words/蔑.md)<rt>ㄇㄝㄊ</rt></ruby>: to scorn, despise — the word at the root of 侮蔑 and 軽蔑.
 - <ruby>[軽蔑](../words/軽蔑.md)<rt>ㄎㄧㄫㄇㄝㄊ</rt></ruby>: contempt — to look on someone as beneath one's notice.
 - <ruby>[蔑視](../words/蔑視.md)<rt>ㄇㄝㄊㄙㄧㄜ</rt></ruby>: to look down on — scorn shown in the gaze.
 - <ruby>[侮蔑](../words/侮蔑.md)<rt>ㄇㄨ·ㄇㄝㄊ</rt></ruby>: scorn, to insult — contempt made public.
@@ -254,6 +258,7 @@ Emotions vocabulary spans the full range of feeling — joy, sadness, anger, fea
 - <ruby>[受難](../words/受難.md)<rt>ㄙ⼜·ㄋㄚㄋ</rt></ruby>: to suffer hardship; the Passion (Christianity).
 - <ruby>[苦](../words/苦.md)<rt>ㄎㄛ</rt></ruby>: suffering, bitter.
 - <ruby>[苦痛](../words/苦痛.md)<rt>ㄎㄛ·ㄊㄛㄫ</rt></ruby>: agony, pain, suffering.
+- <ruby>[苦悶](../words/苦悶.md)<rt>ㄎㄛ·ㄇㄛㄋ</rt></ruby>: agony, anguish.
 - <ruby>[我慢](../words/我慢.md)<rt>ㄚ·ㄇㄚㄋ</rt></ruby>: to endure, patience — to bear pain or an urge without giving way; Japanese sense (Mandarin and Korean mean the Buddhist "arrogance"; see [[文法 - 91疑義語]]).
 - <ruby>[呻吟](../words/呻吟.md)<rt>ㄙㄧㄋ·ㄜㄇ</rt></ruby>: to moan, groan.
 - <ruby>[哭](../words/哭.md)<rt>ㄎㄛㄎ</rt></ruby>, <ruby>[泣](../words/泣.md)<rt>ㄎㄧㄆ</rt></ruby>: to cry, weep, sob.
@@ -285,7 +290,6 @@ Emotions vocabulary spans the full range of feeling — joy, sadness, anger, fea
 ## Advanced / Specialized (C1+)
 
 - <ruby>[瘋顚](../words/瘋顚.md)<rt>ㄈㄜㄫㄉㄝㄋ</rt></ruby>: insane, crazy, mad.
-- <ruby>[情態](../words/情態.md)<rt>ㄑㄧㄫㄊㄚㄧ</rt></ruby>: mood.
 - <ruby>[衷情](../words/衷情.md)<rt>ㄊㄨㄫㄑㄧㄫ</rt></ruby>: heartfelt emotion, inner feelings.
 - <ruby>[七情](../words/七情.md)<rt>ㄑㄧㄊㄑㄧㄫ</rt></ruby>: the Seven Emotions — a foundational East Asian philosophical/medical enumeration of basic emotional states, with the exact seven differing by tradition (Confucian, Buddhist, TCM); central to Korea's Four-Seven Debate.
 - <ruby>[憫](../words/憫.md)<rt>ㄇㄧㄋ</rt></ruby>: pity (formal/literary register).
@@ -306,7 +310,7 @@ Emotions vocabulary spans the full range of feeling — joy, sadness, anger, fea
 
 **渇望, 切望, 願望, 熱望 — degrees of wanting**: [[願望]] is a wish, the quiet hope. [[熱望]] is hope held with heat, [[切望]] is wishing with urgency, and [[渇望]] is a thirst that is hard to bear, the strongest. The greedy extreme is [[貪欲]], and a wish with a goal is the [[野心]], ambition.
 
-**軽蔑, 蔑視, 侮蔑 — contempt in three forms**: [[軽蔑]] is the feeling, cold and settled. [[蔑視]] is that feeling shown in the gaze, looking down on someone, and [[侮蔑]] is contempt made public, an insult that is heard. All three build on the bound root [[蔑]].
+**軽蔑, 蔑視, 侮蔑 — contempt in three forms**: [[軽蔑]] is the feeling, cold and settled. [[蔑視]] is that feeling shown in the gaze, looking down on someone, and [[侮蔑]] is contempt made public, an insult that is heard. All three build on [[蔑]].
 
 **残酷 vs. 冷酷 — harsh and cold**: [[残酷]] is cruelty by harshness, merciless toward the weak, and [[冷酷]] is cruelty by coldness, a heart with no feeling for others' pain. The milder [[苛酷]] is severe, and the cold-but-not-cruel is [[冷淡]], indifferent.
 
