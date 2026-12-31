@@ -16,7 +16,7 @@ skip_number: 1-8-4
 grade_level: 先進
 pos: 名詞
 english:
-  - bronze bell
+  - signalling hand bell
 羅馬字: dag
 諺文: 닥
 joyo_level: 表外字

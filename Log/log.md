@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **`lexipedia/Metals.md` re-perfected and stamped** (武明帥 approved): 金 is metal and gold; 鉱石 and 鉱 are ore; 鐘, 鈬 and 鈴 distinguished; forging words settled; excluded senses noted (money is 金銭, not 金); nine everyday metals typed 名詞 and 固有名詞, recorded in the word checklist.
+
 - **`lexipedia/Color.md` re-perfected and stamped** (武明帥 approved): blue (青, 青色) is broad and 緑 is green alone; 藍色 indigo, 水色 pale blue; bare colors are 性詞 and X色 forms 名詞; excluded senses noted on the word pages, keeping communist red and eco-green; 瓊玉 moved to Substances.
 
 - **`lexipedia/Calendar.md` re-perfected and stamped** (武明帥 approved): 今/昨/来 count from now, 当/前/翌 from the time spoken of; 一日–三十一日 are dates only; 正月, 望月, 満月, 元日 and 元旦 settled; 陰暦年, 下旬 and the quarter moons corrected; lunar months labelled; 大正 is the era only, with 正大 taking its place on Valuation.

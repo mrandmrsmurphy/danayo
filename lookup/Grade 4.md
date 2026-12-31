@@ -311,7 +311,7 @@ Each entry shows at most its first three English meanings; the character page li
 295. <ruby>[[郵]]<rt>ㄨㄛ</rt></ruby> - mail, post
 296. <ruby>[[配 (char)|配]]<rt>ㄆㄛㄧ</rt></ruby> - match, pair
 297. <ruby>[[酸 (char)|酸]]<rt>ㄙ⺢ㄋ</rt></ruby> - acidic, sour
-298. <ruby>[[鉱]]<rt>ㄍ⺢ㄫ</rt></ruby> - mineral, ore
+298. <ruby>[[鉱]]<rt>ㄍ⺢ㄫ</rt></ruby> - ore
 299. <ruby>[[銅 (char)|銅]]<rt>ㄉㄛㄫ</rt></ruby> - copper
 300. <ruby>[[鋼]]<rt>ㄍㄚㄫ</rt></ruby> - steel
 301. <ruby>[[錯]]<rt>ㄑㄚㄎ</rt></ruby> - mistake, error

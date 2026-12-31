@@ -518,7 +518,7 @@ tags: [lookup]
 504. <ruby>[[醤]]<rt>ㄐㄚㄫ</rt></ruby> - jam, paste, sauce
 505. <ruby>[[醸]]<rt>ㄋ⼘ㄫ</rt></ruby> - brew
 506. <ruby>[[釉]]<rt>⼜ㄛ</rt></ruby> - glaze, enamel
-507. <ruby>[[鈬 (char)|鈬]]<rt>ㄉㄚㄎ</rt></ruby> - bronze bell
+507. <ruby>[[鈬 (char)|鈬]]<rt>ㄉㄚㄎ</rt></ruby> - signalling hand bell
 508. <ruby>[[鉗 (char)|鉗]]<rt>ㄍㄝㄇ</rt></ruby> - vice, pliers, forceps
 509. <ruby>[[鉦]]<rt>ㄐㄧㄫ</rt></ruby> - marching gong
 510. <ruby>[[銹 (char)|銹]]<rt>ㄙ⼜</rt></ruby> - rust
