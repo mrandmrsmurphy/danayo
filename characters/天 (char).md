@@ -92,7 +92,7 @@ boundedness: 80
 - <ruby>[[天頂]]<rt>ㄊㄝㄋㄐㄝㄫ</rt></ruby> "zenith"
 - <ruby>[[天底]]<rt>ㄊㄝㄋㄉㄝㄧ</rt></ruby> "nadir"
 - <ruby>[[天気]]<rt>ㄊㄝㄋㄎㄧㄜ</rt></ruby> "weather"
-- <ruby>[[天文]]<rt>ㄊㄝㄋㄇㄨㄋ</rt></ruby> "celestial objects"
+- <ruby>[[天文]]<rt>ㄊㄝㄋㄇㄨㄋ</rt></ruby> "culture of the heavens"
 - <ruby>[[天文学]]<rt>ㄊㄝㄋㄇㄨㄋㄏㄚㄎ</rt></ruby> "astronomy"
 - <ruby>[[天干]]<rt>ㄊㄝㄋㄍㄚㄋ</rt></ruby> "heavenly stems"
 - <ruby>[[天王星]]<rt>ㄊㄝㄋ⺢ㄫㄙㄝㄫ</rt></ruby> "Uranus"

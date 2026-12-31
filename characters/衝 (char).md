@@ -24,6 +24,7 @@ grade_level: "5"
 pos: 事詞
 english:
   - collide
+  - opposition (astronomy)
 羅馬字: cong
 諺文: "총"
 joyo_level: "高等"

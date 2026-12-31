@@ -13,7 +13,7 @@ related_domains:
   - "[[Animals]]"
   - "[[Elements]]"
 status: complete
-date-last-perfect: 2026-10-31
+date-last-perfect: 2026-12-31
 ---
 
 # Astronomy
@@ -31,6 +31,9 @@ Astronomy vocabulary here covers the sky as East Asia has known it, together wit
 - <ruby>[新月](../words/新月.md)<rt>ㄙㄧㄋ⼔ㄊ</rt></ruby>: new moon; the first crescent. See Semantic Range Notes.
 - <ruby>[半月](../words/半月.md)<rt>ㄅㄚㄋ⼔ㄊ</rt></ruby>: half-moon. See Semantic Range Notes.
 - <ruby>[地球](../words/地球.md)<rt>ㄉㄧㄜㄍ⼜</rt></ruby>: Earth.
+- <ruby>[上弦](../words/上弦.md)<rt>ㄙ⼘ㄫㄏㄝㄋ</rt></ruby>: the first quarter of the moon.
+- <ruby>[下弦](../words/下弦.md)<rt>ㄏㄚㄏㄝㄋ</rt></ruby>: the last quarter of the moon.
+- <ruby>[夕陽](../words/夕陽.md)<rt>ㄙㄝㄎ·⼘ㄫ</rt></ruby>: the setting sun, sunset.
 
 ### Stars & Sky
 
@@ -38,13 +41,13 @@ Astronomy vocabulary here covers the sky as East Asia has known it, together wit
 - <ruby>[天空](../words/天空.md)<rt>ㄊㄝㄋㄎㄛㄫ</rt></ruby>: the sky.
 - <ruby>[星空](../words/星空.md)<rt>ㄙㄝㄫㄎㄛㄫ</rt></ruby>: the starry sky, the night sky.
 - <ruby>[行星](../words/行星.md)<rt>ㄏㄚㄫㄙㄝㄫ</rt></ruby>: a planet.
-- <ruby>[星座](../words/星坐.md)<rt>ㄙㄝㄫㄐ⺢</rt></ruby>: a constellation — written 星坐, of which 星座 is an alias. See Semantic Range Notes.
+- <ruby>[星坐](../words/星坐.md)<rt>ㄙㄝㄫㄐ⺢</rt></ruby>: a constellation; also a star sign. See Semantic Range Notes.
 - <ruby>[銀河](../words/銀河.md)<rt>ㄧㄋㄏㄚ</rt></ruby>: the Milky Way as seen in the sky — literally "the silver river." See Semantic Range Notes.
-- <ruby>[天文](../words/天文.md)<rt>ㄊㄝㄋㄇㄨㄋ</rt></ruby>: the whole culture and practice of looking up at the stars.
+- <ruby>[天文](../words/天文.md)<rt>ㄊㄝㄋㄇㄨㄋ</rt></ruby>: the culture of the heavens: the patterns of the sky and the whole practice of reading them. See Semantic Range Notes.
 - <ruby>[天文学](../words/天文学.md)<rt>ㄊㄝㄋㄇㄨㄋㄏㄚㄎ</rt></ruby>: astronomy, the formal modern science. See Semantic Range Notes.
 - <ruby>[宇宙](../words/宇宙.md)<rt>ㄨㄐㄨㄛ</rt></ruby>: universe, cosmos, space-time — the underlying metaphor is a house, with "eaves" (宇) and "roof beams" (宙): we are looking up at the underside of a roof.
 - <ruby>[空間](../words/空間.md)<rt>ㄎㄛㄫㄍㄚㄋ</rt></ruby>: space, an empty extent or room.
-- <ruby>[宙](../words/宙.md)<rt>ㄐㄨㄛ</rt></ruby>: eternity, infinite time — the classical "time" half of [[宇宙]] above (宇 being infinite space); survives almost exclusively bound inside that compound in Mandarin, Cantonese, Korean, and Vietnamese.
+- <ruby>[宙](../words/宙.md)<rt>ㄐㄨㄛ</rt></ruby>: all of time — the "time" half of [[宇宙]], as 宇 is all of space.
 
 ## Intermediate (B1–B2)
 
@@ -54,7 +57,7 @@ Astronomy vocabulary here covers the sky as East Asia has known it, together wit
 - <ruby>[水星](../words/水星.md)<rt>ㄙㄨㄙㄝㄫ</rt></ruby>: Mercury.
 - <ruby>[金星](../words/金星.md)<rt>ㄍㄧㄇㄙㄝㄫ</rt></ruby>: Venus.
 - <ruby>[啓明](../words/啓明.md)<rt>ㄎㄝㄧㄇ⼶ㄫ</rt></ruby>: the Morning Star.
-- <ruby>[太白星](../words/太白星.md)<rt>ㄊㄚㄧㄅㄚㄎㄙㄝㄫ</rt></ruby>: the Evening Star — ancient people did not know both names referred to Venus.
+- <ruby>[太白星](../words/太白星.md)<rt>ㄊㄚㄧㄅㄚㄎㄙㄝㄫ</rt></ruby>: the Evening Star, Venus in the west after sunset, as [[啓明]] is the morning star.
 - <ruby>[火星](../words/火星.md)<rt>ㄏ⺢ㄙㄝㄫ</rt></ruby>: Mars.
 - <ruby>[木星](../words/木星.md)<rt>ㄇㄛㄎㄙㄝㄫ</rt></ruby>: Jupiter.
 - <ruby>[土星](../words/土星.md)<rt>ㄊㄛㄙㄝㄫ</rt></ruby>: Saturn.
@@ -63,14 +66,14 @@ Astronomy vocabulary here covers the sky as East Asia has known it, together wit
 - <ruby>[冥王星](../words/冥王星.md)<rt>ㄇㄝㄫ⺢ㄫㄙㄝㄫ</rt></ruby>: Pluto — named for <ruby>[冥王](../words/冥王.md)<rt>ㄇㄝㄫ⺢ㄫ</rt></ruby>, the king of the underworld; now a dwarf planet.
 - <ruby>[矮行星](../words/矮行星.md)<rt>⺢ㄧㄏㄚㄫㄙㄝㄫ</rt></ruby>: a dwarf planet — the category Pluto was demoted to after the discovery of <ruby>[䦧神星](../words/䦧神星.md)<rt>ㄏㄝㄎㄙㄧㄋㄙㄝㄫ</rt></ruby> (Eris).
 - <ruby>[小行星帯](../words/小行星帯.md)<rt>ㄙㄛㄏㄚㄫㄙㄝㄫㄊㄚㄧ</rt></ruby>: the Asteroid Belt, between Mars and Jupiter, made of <ruby>[小行星](../words/小行星.md)<rt>ㄙㄛㄏㄚㄫㄙㄝㄫ</rt></ruby> (asteroids).
-- <ruby>[汚璃他雲](../words/汚璃他雲.md)<rt>ㄛㄌㄜ·ㄊㄜㄨㄋ</rt></ruby>: the Oort Cloud, the region past Neptune most comets are believed to come from.
+- <ruby>[汚璃他雲](../words/汚璃他雲.md)<rt>ㄛㄌㄜ·ㄊㄜㄨㄋ</rt></ruby>: the Oort Cloud, a vast swarm of icy bodies far beyond Neptune, thought to be the source of the long-period comets.
 - <ruby>[彗星](../words/彗星.md)<rt>ㄏㄝㄙㄝㄫ</rt></ruby>: a comet.
-- <ruby>[流星](../words/流星.md)<rt>ㄌ⼜ㄙㄝㄫ</rt></ruby>: a shooting star, meteor — what a comet or other object becomes when it burns up entering the atmosphere.
+- <ruby>[流星](../words/流星.md)<rt>ㄌ⼜ㄙㄝㄫ</rt></ruby>: a shooting star, meteor — the streak made by a small piece of debris, often shed by a comet, as it burns up in the atmosphere.
 - <ruby>[流星群](../words/流星群.md)<rt>ㄌ⼜ㄙㄝㄫㄍㄨㄋ</rt></ruby>: a meteor shower.
 - <ruby>[員石](../words/員石.md)<rt>ㄨㄋㄙㄝㄎ</rt></ruby>: a meteorite — written 員石 for the real 隕石, which stands in the vault as an alias.
 - <ruby>[衛星](../words/衛星.md)<rt>ㄝㄙㄝㄫ</rt></ruby>: a satellite — a natural moon or a made one. See Semantic Range Notes.
 - <ruby>[月面](../words/月面.md)<rt>⼔ㄊㄇ⼶ㄋ</rt></ruby>: the surface of the moon.
-- <ruby>[軌道](../words/軌道.md)<rt>ㄎㄨㄧㄉㄚㄨ</rt></ruby>: an orbit.
+- <ruby>[軌道](../words/軌道.md)<rt>ㄎㄨㄧㄉㄚㄨ</rt></ruby>: an orbit; also a railway track.
 - <ruby>[公転](../words/公転.md)<rt>ㄍㄛㄫㄐ⼔ㄋ</rt></ruby>: orbital revolution. See Semantic Range Notes.
 - <ruby>[自転](../words/自転.md)<rt>ㄐㄧㄜㄐ⼔ㄋ</rt></ruby>: rotation on an axis. See Semantic Range Notes.
 - <ruby>[地軸](../words/地軸.md)<rt>ㄉㄧㄜㄉㄨㄎ</rt></ruby>: the Earth's axis.
@@ -90,7 +93,7 @@ Astronomy vocabulary here covers the sky as East Asia has known it, together wit
 - <ruby>[星団](../words/星団.md)<rt>ㄙㄝㄫㄉ⺢ㄋ</rt></ruby>: a star cluster. See Semantic Range Notes.
 - <ruby>[天体](../words/天体.md)<rt>ㄊㄝㄋㄊㄝㄧ</rt></ruby>: a celestial body — any star, planet, moon or comet.
 - <ruby>[光年](../words/光年.md)<rt>ㄎ⺢ㄫㄋㄝㄋ</rt></ruby>: a light-year.
-- <ruby>[穹蒼](../words/穹蒼.md)<rt>ㄎㄨㄫㄑ⺢ㄫ</rt></ruby>: the night sky, poetically — "the blue dome of heaven."
+- <ruby>[穹蒼](../words/穹蒼.md)<rt>ㄎㄨㄫㄑ⺢ㄫ</rt></ruby>: the vault of heaven, the firmament — a literary word for the sky.
 
 ### Observation & Spaceflight
 
@@ -122,9 +125,8 @@ Astronomy vocabulary here covers the sky as East Asia has known it, together wit
 - <ruby>[夏至](../words/夏至.md)<rt>ㄏ⼘ㄐㄧㄜ</rt></ruby>: the summer solstice.
 - <ruby>[春分](../words/春分.md)<rt>ㄑㄨㄋㄅㄨㄋ</rt></ruby>: the spring equinox.
 - <ruby>[秋分](../words/秋分.md)<rt>ㄑㄨㄛㄅㄨㄋ</rt></ruby>: the autumn equinox.
-- <ruby>[夕陽](../words/夕陽.md)<rt>ㄙㄝㄎ·⼘ㄫ</rt></ruby>: the setting sun, sunset.
-- <ruby>[合](../words/合.md)<rt>ㄍㄛㄆ</rt></ruby>: a conjunction (planets aligning) — extending 合's general "join, fit together" sense.
-- <ruby>[衝](../words/衝.md)<rt>ㄑㄛㄫ</rt></ruby>: an opposition — extending 衝's general "collide" sense.
+- <ruby>[合](../words/合.md)<rt>ㄍㄛㄆ</rt></ruby>: a conjunction, when two bodies meet in the sky.
+- <ruby>[衝](../words/衝.md)<rt>ㄑㄛㄫ</rt></ruby>: an opposition, when a planet stands opposite the sun.
 
 ### Notable Stars & Legends
 
@@ -139,6 +141,7 @@ Astronomy vocabulary here covers the sky as East Asia has known it, together wit
 - <ruby>[織女](../words/織女.md)<rt>ㄐㄧㄎㄋㄜ</rt></ruby>: the Weaver Girl of the legend with [[牛郎]], whose name is carried by the star Vega (織女星); the weaving goddess of Qixi, Tanabata (Orihime) and Chilseok (직녀).
 - <ruby>[牛郎星](../words/牛郎星.md)<rt>ㄋ⼜ㄌㄚㄫㄙㄝㄫ</rt></ruby>: Altair, the cowherd star (of the [[七夕]] legend).
 - <ruby>[織女星](../words/織女星.md)<rt>ㄐㄧㄎㄋㄜㄙㄝㄫ</rt></ruby>: Vega, the Weaver Girl star (of the [[七夕]] legend).
+- <ruby>[常娥](../words/常娥.md)<rt>ㄙ⼘ㄫㄚ</rt></ruby>: Chang'e, the goddess of the moon.
 - <ruby>[銀漢](../words/銀漢.md)<rt>ㄧㄋㄏㄚㄋ</rt></ruby>: the Milky Way, literary — the "silver Han" river.
 
 ### Star Mansions & Old Records
@@ -158,12 +161,12 @@ The Chinese and Daoist account of the heavens and their origin: the cosmic stage
 - <ruby>[天地人](../words/天地人.md)<rt>ㄊㄝㄋㄉㄧㄜㄋㄧㄋ</rt></ruby>: heaven, earth, and humankind.
 - <ruby>[九天](../words/九天.md)<rt>ㄎ⼜·ㄊㄝㄋ</rt></ruby>: the Ninth Heaven — the highest of the traditional nine layers of the sky.
 - <ruby>[乾坤](../words/乾坤.md)<rt>ㄍ⼶ㄋㄎㄛㄋ</rt></ruby>: heaven and earth — the two primal trigrams of the Yijing.
-- <ruby>[乾](../words/乾.md)<rt>ㄍ⼶ㄋ</rt></ruby>: the Heaven trigram (乾卦) itself, pure yang — also "dry," a unified Dan'a'yo sense distinct from the unrelated [[干]]/[[幹]].
+- <ruby>[乾](../words/乾.md)<rt>ㄍ⼶ㄋ</rt></ruby>: the Heaven trigram (乾卦), pure yang.
 - <ruby>[八卦](../words/八卦.md)<rt>ㄅㄚㄊㄍ⺢ㄧ</rt></ruby>: the bagua, the eight trigrams — the full set of eight symbols used in Daoist cosmology and the I Ching, of which [[乾]] is one.
 - <ruby>[卦](../words/卦.md)<rt>ㄍ⺢ㄧ</rt></ruby>: a trigram — the bound root behind [[八卦]] above, naming a single trigram or hexagram of the system.
 - <ruby>[太易](../words/太易.md)<rt>ㄊㄚㄧ⼶ㄎ</rt></ruby>: the Great Change — the first of four primordial cosmogonic stages in the *Liezi*, the state before even qi has appeared.
 - <ruby>[太初](../words/太初.md)<rt>ㄊㄚㄧㄑㄛ</rt></ruby>: the Great Beginning — the second of four primordial cosmogonic stages in the *Liezi* (列子), when qi first emerges but form has not yet appeared.
-- <ruby>[太始](../words/太始.md)<rt>ㄊㄚㄧㄙㄧ</rt></ruby>: the beginning of all.
+- <ruby>[太始](../words/太始.md)<rt>ㄊㄚㄧㄙㄧ</rt></ruby>: the Great Origin — the third of the four primordial stages in the *Liezi*, the beginning of form.
 - <ruby>[太素](../words/太素.md)<rt>ㄊㄚㄧㄙㄛ</rt></ruby>: the Great Plainness — the fourth and final primordial stage in the *Liezi* cosmogony, the beginning of substance/matter (質).
 - <ruby>[無極](../words/無極.md)<rt>ㄇㄜㄍㄧㄎ</rt></ruby>: limitless, without ultimate — in Daoist cosmology, the primordial undifferentiated state that precedes even 太極, pure potentiality before any polarity arises.
 - <ruby>[太極](../words/太極.md)<rt>ㄊㄚㄧㄍㄧㄎ</rt></ruby>: the Supreme Ultimate — in Daoist and Neo-Confucian cosmology, the primordial unity from which yin and yang first differentiate.
@@ -181,31 +184,31 @@ The <ruby>[天干](../words/天干.md)<rt>ㄊㄝㄋㄍㄚㄋ</rt></ruby> (Ten He
 
 **The Ten Heavenly Stems**, each paired with one of the Five Elements (木火土金水) in a yang or yin aspect:
 
-1. <ruby>[甲](../words/甲.md)<rt>ㄍㄚㄆ</rt></ruby>
-2. <ruby>[乙](../words/乙.md)<rt>ㄜㄊ</rt></ruby>
-3. <ruby>[丙](../words/丙.md)<rt>ㄅ⼶ㄫ</rt></ruby>
-4. <ruby>[丁](../words/丁.md)<rt>ㄉㄝㄫ</rt></ruby>
-5. <ruby>[戊](../characters/戊.md)<rt>ㄇㄛㄨ</rt></ruby>
-6. <ruby>[己](../characters/己.md)<rt>ㄍㄧ</rt></ruby>
-7. <ruby>[庚](../characters/庚.md)<rt>ㄍㄚㄫ</rt></ruby>
-8. <ruby>[辛](../characters/辛.md)<rt>ㄙㄧㄋ</rt></ruby>
-9. <ruby>[壬](../characters/壬.md)<rt>ㄋㄧㄇ</rt></ruby>
-10. <ruby>[癸](../characters/癸.md)<rt>ㄍㄨㄧ</rt></ruby>
+1. <ruby>[甲](../words/甲.md)<rt>ㄍㄚㄆ</rt></ruby> — yang wood
+2. <ruby>[乙](../words/乙.md)<rt>ㄜㄊ</rt></ruby> — yin wood
+3. <ruby>[丙](../words/丙.md)<rt>ㄅ⼶ㄫ</rt></ruby> — yang fire
+4. <ruby>[丁](../words/丁.md)<rt>ㄉㄝㄫ</rt></ruby> — yin fire
+5. <ruby>[戊](../characters/戊.md)<rt>ㄇㄛㄨ</rt></ruby> — yang earth
+6. <ruby>[己](../characters/己.md)<rt>ㄍㄧ</rt></ruby> — yin earth
+7. <ruby>[庚](../characters/庚.md)<rt>ㄍㄚㄫ</rt></ruby> — yang metal
+8. <ruby>[辛](../characters/辛.md)<rt>ㄙㄧㄋ</rt></ruby> — yin metal
+9. <ruby>[壬](../characters/壬.md)<rt>ㄋㄧㄇ</rt></ruby> — yang water
+10. <ruby>[癸](../characters/癸.md)<rt>ㄍㄨㄧ</rt></ruby> — yin water
 
 **The Twelve Earthly Branches**, each paired with a zodiac animal, a two-hour block of the traditional day, and a compass direction:
 
-1. <ruby>[子](../characters/子.md)<rt>ㄐㄜ</rt></ruby> — rat; 11pm–1am
-2. <ruby>[丑](../characters/丑.md)<rt>ㄑㄨ</rt></ruby> — ox; 1–3am
-3. <ruby>[寅](../characters/寅.md)<rt>·ㄧㄋ</rt></ruby> — tiger; 3–5am
-4. <ruby>[卯](../characters/卯.md)<rt>ㄇ⼘ㄨ</rt></ruby> — rabbit; 5–7am
-5. <ruby>[辰](../characters/辰.md)<rt>ㄙㄧㄋ</rt></ruby> — dragon; 7–9am
-6. <ruby>[巳](../characters/巳.md)<rt>ㄙㄜ</rt></ruby> — snake; 9–11am
-7. <ruby>[午](../characters/午.md)<rt>·ㄛ</rt></ruby> — horse; 11am–1pm
-8. <ruby>[未](../words/未.md)<rt>ㄇㄨㄧ</rt></ruby> — goat; 1–3pm
-9. <ruby>[申](../characters/申.md)<rt>ㄙㄝㄋ</rt></ruby> — monkey; 3–5pm
-10. <ruby>[酉](../characters/酉.md)<rt>·⼜</rt></ruby> — rooster; 5–7pm
-11. <ruby>[戌](../characters/戌.md)<rt>ㄙㄨㄊ</rt></ruby> — dog; 7–9pm
-12. <ruby>[亥](../characters/亥.md)<rt>ㄏㄚㄧ</rt></ruby> — pig; 9–11pm
+1. <ruby>[子](../characters/子.md)<rt>ㄐㄜ</rt></ruby> — rat; 11pm–1am; north
+2. <ruby>[丑](../characters/丑.md)<rt>ㄑㄨ</rt></ruby> — ox; 1–3am; north-northeast
+3. <ruby>[寅](../characters/寅.md)<rt>·ㄧㄋ</rt></ruby> — tiger; 3–5am; east-northeast
+4. <ruby>[卯](../characters/卯.md)<rt>ㄇ⼘ㄨ</rt></ruby> — rabbit; 5–7am; east
+5. <ruby>[辰](../characters/辰.md)<rt>ㄙㄧㄋ</rt></ruby> — dragon; 7–9am; east-southeast
+6. <ruby>[巳](../characters/巳.md)<rt>ㄙㄜ</rt></ruby> — snake; 9–11am; south-southeast
+7. <ruby>[午](../characters/午.md)<rt>·ㄛ</rt></ruby> — horse; 11am–1pm; south
+8. <ruby>[未](../characters/未%20(char).md)<rt>ㄇㄨㄧ</rt></ruby> — goat; 1–3pm; south-southwest
+9. <ruby>[申](../characters/申.md)<rt>ㄙㄝㄋ</rt></ruby> — monkey; 3–5pm; west-southwest
+10. <ruby>[酉](../characters/酉.md)<rt>·⼜</rt></ruby> — rooster; 5–7pm; west
+11. <ruby>[戌](../characters/戌.md)<rt>ㄙㄨㄊ</rt></ruby> — dog; 7–9pm; west-northwest
+12. <ruby>[亥](../characters/亥.md)<rt>ㄏㄚㄧ</rt></ruby> — pig; 9–11pm; north-northwest
 
 **The full cycle of sixty combinations**, each numbered, crossed against the Five Elements, and headed by its zodiac animal:
 
@@ -213,14 +216,14 @@ The <ruby>[天干](../words/天干.md)<rt>ㄊㄝㄋㄍㄚㄋ</rt></ruby> (Ten He
 |---|---|---|---|---|---|
 |**<ruby>[鼠](../characters/鼠.md)<rt>ㄙ⼄</rt></ruby>**|1（<ruby>[甲](../words/甲.md)<rt>ㄍㄚㄆ</rt></ruby><ruby>[子](../characters/子.md)<rt>ㄐㄜ</rt></ruby>）|13（<ruby>[丙](../words/丙.md)<rt>ㄅ⼶ㄫ</rt></ruby><ruby>[子](../characters/子.md)<rt>ㄐㄜ</rt></ruby>）|25（<ruby>[戊](../characters/戊.md)<rt>ㄇㄛㄨ</rt></ruby><ruby>[子](../characters/子.md)<rt>ㄐㄜ</rt></ruby>）|37（<ruby>[庚](../characters/庚.md)<rt>ㄍㄚㄫ</rt></ruby><ruby>[子](../characters/子.md)<rt>ㄐㄜ</rt></ruby>）|49（<ruby>[壬](../characters/壬.md)<rt>ㄋㄧㄇ</rt></ruby><ruby>[子](../characters/子.md)<rt>ㄐㄜ</rt></ruby>）|
 |**<ruby>[牛](../words/牛.md)<rt>ㄋ⼜</rt></ruby>**|2（<ruby>[乙](../words/乙.md)<rt>ㄜㄊ</rt></ruby><ruby>[丑](../characters/丑.md)<rt>ㄑㄨ</rt></ruby>）|14（<ruby>[丁](../words/丁.md)<rt>ㄉㄝㄫ</rt></ruby><ruby>[丑](../characters/丑.md)<rt>ㄑㄨ</rt></ruby>）|26（<ruby>[己](../characters/己.md)<rt>ㄍㄧ</rt></ruby><ruby>[丑](../characters/丑.md)<rt>ㄑㄨ</rt></ruby>）|38（<ruby>[辛](../characters/辛.md)<rt>ㄙㄧㄋ</rt></ruby><ruby>[丑](../characters/丑.md)<rt>ㄑㄨ</rt></ruby>）|50（<ruby>[癸](../characters/癸.md)<rt>ㄍㄨㄧ</rt></ruby><ruby>[丑](../characters/丑.md)<rt>ㄑㄨ</rt></ruby>）|
-|**<ruby>[虎](../words/虎.md)<rt>ㄏㄛ</rt></ruby>**|3（<ruby>[丙](../words/丙.md)<rt>ㄅ⼶ㄫ</rt></ruby><ruby>[寅](../characters/寅.md)<rt>·ㄧㄋ</rt></ruby>）|15（<ruby>[戊](../characters/戊.md)<rt>ㄇㄛㄨ</rt></ruby><ruby>[寅](../characters/寅.md)<rt>·ㄧㄋ</rt></ruby>）|27（<ruby>[庚](../characters/庚.md)<rt>ㄍㄚㄫ</rt></ruby><ruby>[寅](../characters/寅.md)<rt>·ㄧㄋ</rt></ruby>）|39（<ruby>[壬](../characters/壬.md)<rt>ㄋㄧㄇ</rt></ruby><ruby>[寅](../characters/寅.md)<rt>·ㄧㄋ</rt></ruby>）|51（<ruby>[甲](../words/甲.md)<rt>ㄍㄚㄆ</rt></ruby><ruby>[寅](../characters/寅.md)<rt>·ㄧㄋ</rt></ruby>）|
-|**<ruby>[兎](../words/兎.md)<rt>ㄊㄛ</rt></ruby>**|4（<ruby>[丁](../words/丁.md)<rt>ㄉㄝㄫ</rt></ruby><ruby>[卯](../characters/卯.md)<rt>ㄇ⼘ㄨ</rt></ruby>）|16（<ruby>[己](../characters/己.md)<rt>ㄍㄧ</rt></ruby><ruby>[卯](../characters/卯.md)<rt>ㄇ⼘ㄨ</rt></ruby>）|28（<ruby>[辛](../characters/辛.md)<rt>ㄙㄧㄋ</rt></ruby><ruby>[卯](../characters/卯.md)<rt>ㄇ⼘ㄨ</rt></ruby>）|40（<ruby>[癸](../characters/癸.md)<rt>ㄍㄨㄧ</rt></ruby><ruby>[卯](../characters/卯.md)<rt>ㄇ⼘ㄨ</rt></ruby>）|52（<ruby>[乙](../words/乙.md)<rt>ㄜㄊ</rt></ruby><ruby>[卯](../characters/卯.md)<rt>ㄇ⼘ㄨ</rt></ruby>）|
-|**<ruby>[龍](../words/龍.md)<rt>ㄌ⼄ㄫ</rt></ruby>**|5（<ruby>[戊](../characters/戊.md)<rt>ㄇㄛㄨ</rt></ruby><ruby>[辰](../characters/辰.md)<rt>ㄙㄧㄋ</rt></ruby>）|17（<ruby>[庚](../characters/庚.md)<rt>ㄍㄚㄫ</rt></ruby><ruby>[辰](../characters/辰.md)<rt>ㄙㄧㄋ</rt></ruby>）|29（<ruby>[壬](../characters/壬.md)<rt>ㄋㄧㄇ</rt></ruby><ruby>[辰](../characters/辰.md)<rt>ㄙㄧㄋ</rt></ruby>）|41（<ruby>[甲](../words/甲.md)<rt>ㄍㄚㄆ</rt></ruby><ruby>[辰](../characters/辰.md)<rt>ㄙㄧㄋ</rt></ruby>）|53（<ruby>[丙](../words/丙.md)<rt>ㄅ⼶ㄫ</rt></ruby><ruby>[辰](../characters/辰.md)<rt>ㄙㄧㄋ</rt></ruby>）|
-|**<ruby>[蛇](../words/蛇.md)<rt>ㄊㄚ</rt></ruby>**|6（<ruby>[己](../characters/己.md)<rt>ㄍㄧ</rt></ruby><ruby>[巳](../characters/巳.md)<rt>ㄙㄜ</rt></ruby>）|18（<ruby>[辛](../characters/辛.md)<rt>ㄙㄧㄋ</rt></ruby><ruby>[巳](../characters/巳.md)<rt>ㄙㄜ</rt></ruby>）|30（<ruby>[癸](../characters/癸.md)<rt>ㄍㄨㄧ</rt></ruby><ruby>[巳](../characters/巳.md)<rt>ㄙㄜ</rt></ruby>）|42（<ruby>[乙](../words/乙.md)<rt>ㄜㄊ</rt></ruby><ruby>[巳](../characters/巳.md)<rt>ㄙㄜ</rt></ruby>）|54（<ruby>[丁](../words/丁.md)<rt>ㄉㄝㄫ</rt></ruby><ruby>[巳](../characters/巳.md)<rt>ㄙㄜ</rt></ruby>）|
-|**<ruby>[馬](../words/馬.md)<rt>ㄇㄚ</rt></ruby>**|7（<ruby>[庚](../characters/庚.md)<rt>ㄍㄚㄫ</rt></ruby><ruby>[午](../characters/午.md)<rt>·ㄛ</rt></ruby>）|19（<ruby>[壬](../characters/壬.md)<rt>ㄋㄧㄇ</rt></ruby><ruby>[午](../characters/午.md)<rt>·ㄛ</rt></ruby>）|31（<ruby>[甲](../words/甲.md)<rt>ㄍㄚㄆ</rt></ruby><ruby>[午](../characters/午.md)<rt>·ㄛ</rt></ruby>）|43（<ruby>[丙](../words/丙.md)<rt>ㄅ⼶ㄫ</rt></ruby><ruby>[午](../characters/午.md)<rt>·ㄛ</rt></ruby>）|55（<ruby>[戊](../characters/戊.md)<rt>ㄇㄛㄨ</rt></ruby><ruby>[午](../characters/午.md)<rt>·ㄛ</rt></ruby>）|
-|**<ruby>[羊](../characters/羊.md)<rt>⼘ㄫ</rt></ruby>**|8（<ruby>[辛](../characters/辛.md)<rt>ㄙㄧㄋ</rt></ruby><ruby>[未](../words/未.md)<rt>ㄇㄨㄧ</rt></ruby>）|20（<ruby>[癸](../characters/癸.md)<rt>ㄍㄨㄧ</rt></ruby><ruby>[未](../words/未.md)<rt>ㄇㄨㄧ</rt></ruby>）|32（<ruby>[乙](../words/乙.md)<rt>ㄜㄊ</rt></ruby><ruby>[未](../words/未.md)<rt>ㄇㄨㄧ</rt></ruby>）|44（<ruby>[丁](../words/丁.md)<rt>ㄉㄝㄫ</rt></ruby><ruby>[未](../words/未.md)<rt>ㄇㄨㄧ</rt></ruby>）|56（<ruby>[己](../characters/己.md)<rt>ㄍㄧ</rt></ruby><ruby>[未](../words/未.md)<rt>ㄇㄨㄧ</rt></ruby>）|
-|**<ruby>[猿](../characters/猿.md)<rt>ㄛㄋ</rt></ruby>**|9（<ruby>[壬](../characters/壬.md)<rt>ㄋㄧㄇ</rt></ruby><ruby>[申](../characters/申.md)<rt>ㄙㄝㄋ</rt></ruby>）|21（<ruby>[甲](../words/甲.md)<rt>ㄍㄚㄆ</rt></ruby><ruby>[申](../characters/申.md)<rt>ㄙㄝㄋ</rt></ruby>）|33（<ruby>[丙](../words/丙.md)<rt>ㄅ⼶ㄫ</rt></ruby><ruby>[申](../characters/申.md)<rt>ㄙㄝㄋ</rt></ruby>）|45（<ruby>[戊](../characters/戊.md)<rt>ㄇㄛㄨ</rt></ruby><ruby>[申](../characters/申.md)<rt>ㄙㄝㄋ</rt></ruby>）|57（<ruby>[庚](../characters/庚.md)<rt>ㄍㄚㄫ</rt></ruby><ruby>[申](../characters/申.md)<rt>ㄙㄝㄋ</rt></ruby>）|
-|**<ruby>[鶏](../words/鶏.md)<rt>ㄍㄝㄧ</rt></ruby>**|10（<ruby>[癸](../characters/癸.md)<rt>ㄍㄨㄧ</rt></ruby><ruby>[酉](../characters/酉.md)<rt>·⼜</rt></ruby>）|22（<ruby>[乙](../words/乙.md)<rt>ㄜㄊ</rt></ruby><ruby>[酉](../characters/酉.md)<rt>·⼜</rt></ruby>）|34（<ruby>[丁](../words/丁.md)<rt>ㄉㄝㄫ</rt></ruby><ruby>[酉](../characters/酉.md)<rt>·⼜</rt></ruby>）|46（<ruby>[己](../characters/己.md)<rt>ㄍㄧ</rt></ruby><ruby>[酉](../characters/酉.md)<rt>·⼜</rt></ruby>）|58（<ruby>[辛](../characters/辛.md)<rt>ㄙㄧㄋ</rt></ruby><ruby>[酉](../characters/酉.md)<rt>·⼜</rt></ruby>）|
+|**<ruby>[虎](../words/虎.md)<rt>ㄏㄛ</rt></ruby>**|51（<ruby>[甲](../words/甲.md)<rt>ㄍㄚㄆ</rt></ruby><ruby>[寅](../characters/寅.md)<rt>·ㄧㄋ</rt></ruby>）|3（<ruby>[丙](../words/丙.md)<rt>ㄅ⼶ㄫ</rt></ruby><ruby>[寅](../characters/寅.md)<rt>·ㄧㄋ</rt></ruby>）|15（<ruby>[戊](../characters/戊.md)<rt>ㄇㄛㄨ</rt></ruby><ruby>[寅](../characters/寅.md)<rt>·ㄧㄋ</rt></ruby>）|27（<ruby>[庚](../characters/庚.md)<rt>ㄍㄚㄫ</rt></ruby><ruby>[寅](../characters/寅.md)<rt>·ㄧㄋ</rt></ruby>）|39（<ruby>[壬](../characters/壬.md)<rt>ㄋㄧㄇ</rt></ruby><ruby>[寅](../characters/寅.md)<rt>·ㄧㄋ</rt></ruby>）|
+|**<ruby>[兎](../words/兎.md)<rt>ㄊㄛ</rt></ruby>**|52（<ruby>[乙](../words/乙.md)<rt>ㄜㄊ</rt></ruby><ruby>[卯](../characters/卯.md)<rt>ㄇ⼘ㄨ</rt></ruby>）|4（<ruby>[丁](../words/丁.md)<rt>ㄉㄝㄫ</rt></ruby><ruby>[卯](../characters/卯.md)<rt>ㄇ⼘ㄨ</rt></ruby>）|16（<ruby>[己](../characters/己.md)<rt>ㄍㄧ</rt></ruby><ruby>[卯](../characters/卯.md)<rt>ㄇ⼘ㄨ</rt></ruby>）|28（<ruby>[辛](../characters/辛.md)<rt>ㄙㄧㄋ</rt></ruby><ruby>[卯](../characters/卯.md)<rt>ㄇ⼘ㄨ</rt></ruby>）|40（<ruby>[癸](../characters/癸.md)<rt>ㄍㄨㄧ</rt></ruby><ruby>[卯](../characters/卯.md)<rt>ㄇ⼘ㄨ</rt></ruby>）|
+|**<ruby>[龍](../words/龍.md)<rt>ㄌ⼄ㄫ</rt></ruby>**|41（<ruby>[甲](../words/甲.md)<rt>ㄍㄚㄆ</rt></ruby><ruby>[辰](../characters/辰.md)<rt>ㄙㄧㄋ</rt></ruby>）|53（<ruby>[丙](../words/丙.md)<rt>ㄅ⼶ㄫ</rt></ruby><ruby>[辰](../characters/辰.md)<rt>ㄙㄧㄋ</rt></ruby>）|5（<ruby>[戊](../characters/戊.md)<rt>ㄇㄛㄨ</rt></ruby><ruby>[辰](../characters/辰.md)<rt>ㄙㄧㄋ</rt></ruby>）|17（<ruby>[庚](../characters/庚.md)<rt>ㄍㄚㄫ</rt></ruby><ruby>[辰](../characters/辰.md)<rt>ㄙㄧㄋ</rt></ruby>）|29（<ruby>[壬](../characters/壬.md)<rt>ㄋㄧㄇ</rt></ruby><ruby>[辰](../characters/辰.md)<rt>ㄙㄧㄋ</rt></ruby>）|
+|**<ruby>[蛇](../words/蛇.md)<rt>ㄊㄚ</rt></ruby>**|42（<ruby>[乙](../words/乙.md)<rt>ㄜㄊ</rt></ruby><ruby>[巳](../characters/巳.md)<rt>ㄙㄜ</rt></ruby>）|54（<ruby>[丁](../words/丁.md)<rt>ㄉㄝㄫ</rt></ruby><ruby>[巳](../characters/巳.md)<rt>ㄙㄜ</rt></ruby>）|6（<ruby>[己](../characters/己.md)<rt>ㄍㄧ</rt></ruby><ruby>[巳](../characters/巳.md)<rt>ㄙㄜ</rt></ruby>）|18（<ruby>[辛](../characters/辛.md)<rt>ㄙㄧㄋ</rt></ruby><ruby>[巳](../characters/巳.md)<rt>ㄙㄜ</rt></ruby>）|30（<ruby>[癸](../characters/癸.md)<rt>ㄍㄨㄧ</rt></ruby><ruby>[巳](../characters/巳.md)<rt>ㄙㄜ</rt></ruby>）|
+|**<ruby>[馬](../words/馬.md)<rt>ㄇㄚ</rt></ruby>**|31（<ruby>[甲](../words/甲.md)<rt>ㄍㄚㄆ</rt></ruby><ruby>[午](../characters/午.md)<rt>·ㄛ</rt></ruby>）|43（<ruby>[丙](../words/丙.md)<rt>ㄅ⼶ㄫ</rt></ruby><ruby>[午](../characters/午.md)<rt>·ㄛ</rt></ruby>）|55（<ruby>[戊](../characters/戊.md)<rt>ㄇㄛㄨ</rt></ruby><ruby>[午](../characters/午.md)<rt>·ㄛ</rt></ruby>）|7（<ruby>[庚](../characters/庚.md)<rt>ㄍㄚㄫ</rt></ruby><ruby>[午](../characters/午.md)<rt>·ㄛ</rt></ruby>）|19（<ruby>[壬](../characters/壬.md)<rt>ㄋㄧㄇ</rt></ruby><ruby>[午](../characters/午.md)<rt>·ㄛ</rt></ruby>）|
+|**<ruby>[羊](../characters/羊.md)<rt>⼘ㄫ</rt></ruby>**|32（<ruby>[乙](../words/乙.md)<rt>ㄜㄊ</rt></ruby><ruby>[未](../characters/未%20(char).md)<rt>ㄇㄨㄧ</rt></ruby>）|44（<ruby>[丁](../words/丁.md)<rt>ㄉㄝㄫ</rt></ruby><ruby>[未](../characters/未%20(char).md)<rt>ㄇㄨㄧ</rt></ruby>）|56（<ruby>[己](../characters/己.md)<rt>ㄍㄧ</rt></ruby><ruby>[未](../characters/未%20(char).md)<rt>ㄇㄨㄧ</rt></ruby>）|8（<ruby>[辛](../characters/辛.md)<rt>ㄙㄧㄋ</rt></ruby><ruby>[未](../characters/未%20(char).md)<rt>ㄇㄨㄧ</rt></ruby>）|20（<ruby>[癸](../characters/癸.md)<rt>ㄍㄨㄧ</rt></ruby><ruby>[未](../characters/未%20(char).md)<rt>ㄇㄨㄧ</rt></ruby>）|
+|**<ruby>[猿](../characters/猿.md)<rt>ㄛㄋ</rt></ruby>**|21（<ruby>[甲](../words/甲.md)<rt>ㄍㄚㄆ</rt></ruby><ruby>[申](../characters/申.md)<rt>ㄙㄝㄋ</rt></ruby>）|33（<ruby>[丙](../words/丙.md)<rt>ㄅ⼶ㄫ</rt></ruby><ruby>[申](../characters/申.md)<rt>ㄙㄝㄋ</rt></ruby>）|45（<ruby>[戊](../characters/戊.md)<rt>ㄇㄛㄨ</rt></ruby><ruby>[申](../characters/申.md)<rt>ㄙㄝㄋ</rt></ruby>）|57（<ruby>[庚](../characters/庚.md)<rt>ㄍㄚㄫ</rt></ruby><ruby>[申](../characters/申.md)<rt>ㄙㄝㄋ</rt></ruby>）|9（<ruby>[壬](../characters/壬.md)<rt>ㄋㄧㄇ</rt></ruby><ruby>[申](../characters/申.md)<rt>ㄙㄝㄋ</rt></ruby>）|
+|**<ruby>[鶏](../words/鶏.md)<rt>ㄍㄝㄧ</rt></ruby>**|22（<ruby>[乙](../words/乙.md)<rt>ㄜㄊ</rt></ruby><ruby>[酉](../characters/酉.md)<rt>·⼜</rt></ruby>）|34（<ruby>[丁](../words/丁.md)<rt>ㄉㄝㄫ</rt></ruby><ruby>[酉](../characters/酉.md)<rt>·⼜</rt></ruby>）|46（<ruby>[己](../characters/己.md)<rt>ㄍㄧ</rt></ruby><ruby>[酉](../characters/酉.md)<rt>·⼜</rt></ruby>）|58（<ruby>[辛](../characters/辛.md)<rt>ㄙㄧㄋ</rt></ruby><ruby>[酉](../characters/酉.md)<rt>·⼜</rt></ruby>）|10（<ruby>[癸](../characters/癸.md)<rt>ㄍㄨㄧ</rt></ruby><ruby>[酉](../characters/酉.md)<rt>·⼜</rt></ruby>）|
 |**<ruby>[狗](../characters/狗.md)<rt>ㄍㄛㄨ</rt></ruby>**|11（<ruby>[甲](../words/甲.md)<rt>ㄍㄚㄆ</rt></ruby><ruby>[戌](../characters/戌.md)<rt>ㄙㄨㄊ</rt></ruby>）|23（<ruby>[丙](../words/丙.md)<rt>ㄅ⼶ㄫ</rt></ruby><ruby>[戌](../characters/戌.md)<rt>ㄙㄨㄊ</rt></ruby>）|35（<ruby>[戊](../characters/戊.md)<rt>ㄇㄛㄨ</rt></ruby><ruby>[戌](../characters/戌.md)<rt>ㄙㄨㄊ</rt></ruby>）|47（<ruby>[庚](../characters/庚.md)<rt>ㄍㄚㄫ</rt></ruby><ruby>[戌](../characters/戌.md)<rt>ㄙㄨㄊ</rt></ruby>）|59（<ruby>[壬](../characters/壬.md)<rt>ㄋㄧㄇ</rt></ruby><ruby>[戌](../characters/戌.md)<rt>ㄙㄨㄊ</rt></ruby>）|
 |**<ruby>[猪](../characters/猪.md)<rt>ㄐㄛ</rt></ruby>**|12（<ruby>[乙](../words/乙.md)<rt>ㄜㄊ</rt></ruby><ruby>[亥](../characters/亥.md)<rt>ㄏㄚㄧ</rt></ruby>）|24（<ruby>[丁](../words/丁.md)<rt>ㄉㄝㄫ</rt></ruby><ruby>[亥](../characters/亥.md)<rt>ㄏㄚㄧ</rt></ruby>）|36（<ruby>[己](../characters/己.md)<rt>ㄍㄧ</rt></ruby><ruby>[亥](../characters/亥.md)<rt>ㄏㄚㄧ</rt></ruby>）|48（<ruby>[辛](../characters/辛.md)<rt>ㄙㄧㄋ</rt></ruby><ruby>[亥](../characters/亥.md)<rt>ㄏㄚㄧ</rt></ruby>）|60（<ruby>[癸](../characters/癸.md)<rt>ㄍㄨㄧ</rt></ruby><ruby>[亥](../characters/亥.md)<rt>ㄏㄚㄧ</rt></ruby>）|
 
@@ -244,11 +247,11 @@ The <ruby>[天干](../words/天干.md)<rt>ㄊㄝㄋㄍㄚㄋ</rt></ruby> (Ten He
 - <ruby>[占星](../words/占星.md)<rt>ㄐㄝㄇㄙㄝㄫ</rt></ruby>: to divine by looking at star signs.
 - <ruby>[占星術](../words/占星術.md)<rt>ㄐㄝㄇㄙㄝㄫㄙㄨㄊ</rt></ruby>: astrology, star-sign divination. See Semantic Range Notes.
 - <ruby>[十二宮](../words/十二宮.md)<rt>ㄙㄧㄆㄋㄧㄜㄍㄨㄫ</rt></ruby>: the twelve signs of the zodiac. See Semantic Range Notes.
-- <ruby>[薄命](../words/薄命.md)<rt>ㄅㄚㄎㄇ⼶ㄫ</rt></ruby>: born under an unlucky star, ill-fated — the one idiom directly linking the sky to the 占星術 sense.
+- <ruby>[薄命](../words/薄命.md)<rt>ㄅㄚㄎㄇ⼶ㄫ</rt></ruby>: born under an unlucky star, ill-fated — literally "thin fate".
 
 ## Semantic Range Notes
 
-**天文学 vs. 占星術 — a deliberate split between science and divination**: both grow from the same act of looking up at the sky, but Dan'a'yo keeps them firmly apart. [[天文学]] is the true modern science of celestial objects; [[占星術]] ("star-sign divination") is the ancient practice of reading fortunes from the stars, built on the older verb [[占星]] ("to divine by looking at star signs"). Conflating the two would erase a distinction the domain is organized around.
+**天文 vs. 天文学 vs. 占星術 — culture, science and divination**: [[天文]] is the old word for the culture of the heavens as a whole. Science and divination both grow from the same act of looking up at the sky, but Dan'a'yo keeps them firmly apart. [[天文学]] is the true modern science of celestial objects; [[占星術]] ("star-sign divination") is the ancient practice of reading fortunes from the stars, built on the older verb [[占星]] ("to divine by looking at star signs"). Conflating the two would erase a distinction the domain is organized around.
 
 **星 vs. 恒星 — a broad everyday word and its precise counterpart**: [[星]] is the ordinary word for "star," but in everyday use it also covers planets and moons — anything bright in the night sky. To say "star" in the narrow, precise English sense (a self-luminous, gravitationally-bound ball of plasma, as opposed to a planet or moon), Dan'a'yo needs the more specific [[恒星]], literally "fixed star" — the term that actually excludes planets and moons.
 
@@ -260,7 +263,7 @@ The <ruby>[天干](../words/天干.md)<rt>ㄊㄝㄋㄍㄚㄋ</rt></ruby> (Ten He
 
 **陰陽 is the abstract principle behind 太陽/太陰's own naming**: this domain's Core Vocabulary already notes that [[太陽]] ("sun") and [[太陰]] ("moon") literally mean "great yang" and "great yin" — [[陰陽]] itself names that underlying cosmological duality directly, rather than being a separate, unrelated borrowing.
 
-**新月 vs. 半月 vs. 満月 — the phases of the moon**: [[新月]] is the new moon, the start of the lunar month, with no face or only a thin crescent. [[半月]] is the half moon. The full moon [[満月]] is housed on [[Calendar]], where the lunar month is counted. The moon itself is [[太陰]].
+**新月 vs. 上弦 vs. 望月 vs. 下弦 — the phases of the moon**: [[新月]] is the new moon, the start of the lunar month, with no face or only a thin crescent. [[上弦]] and [[下弦]] are the first and last quarters, and [[半月]] is the half moon they show. The full moon is [[望月]], housed with the lunar month on [[Calendar]]. The moon itself is [[太陰]].
 
 **日光 vs. 月光 vs. 陽光 — three lights of the sky**: [[日光]] is the light of the sun, and [[月光]] the light of the moon. [[陽光]] (see [[Light]]) is sunshine as a warm, bright presence. The general word is [[光]].
 
@@ -270,7 +273,7 @@ The <ruby>[天干](../words/天干.md)<rt>ㄊㄝㄋㄍㄚㄋ</rt></ruby> (Ten He
 
 **北極星 vs. 北辰 vs. 北斗 — the pole star and the dipper**: [[北極星]] is the ordinary name of the pole star, and [[北辰]] is its classical, literary name. [[北斗]] is the Northern Dipper, whose pointer stars lead the eye to it.
 
-**星座 vs. 星宿 vs. 二十八宿 vs. 星群 vs. 星団 — the groupings of stars**: [[星坐|星座]] is a constellation of the Western sky. [[星宿]] is a Chinese star mansion, and the [[二十八宿]] are all twenty-eight of them along the moon's path. [[星群]] is an informal asterism, and [[星団]] is a real cluster of stars bound together.
+**星坐 vs. 星宿 vs. 二十八宿 vs. 星群 vs. 星団 — the groupings of stars**: [[星坐]] is a constellation of the Western sky. [[星宿]] is a Chinese star mansion, and the [[二十八宿]] are all twenty-eight of them along the moon's path. [[星群]] is an informal asterism, and [[星団]] is a real cluster of stars bound together.
 
 **新星 vs. 超新星 vs. 客星 — the stars that flare**: [[新星]] is a nova, a star that brightens suddenly. [[超新星]] is a supernova, the far greater explosion at the end of a massive star. [[客星]] is the old Chinese record of either, a "guest star" that appeared where none was seen before and then faded.
 
@@ -278,7 +281,7 @@ The <ruby>[天干](../words/天干.md)<rt>ㄊㄝㄋㄍㄚㄋ</rt></ruby> (Ten He
 
 ## See Also
 
-**Idiomatic uses**:
+**Festivals**:
 - [[七夕]] — the Qixi festival, built directly on this domain's own [[牛郎星]] (Altair) and its Weaver Girl counterpart.
 
 **Related domains**:

@@ -4,6 +4,7 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-31
 
+- **Astronomy lexipedia re-checked and stamped** (武明帥's decisions). 天文 is now "the culture of the heavens" (astronomy is 天文学); 星坐 also "star sign"; 宇宙人 "alien" only; 太始 "Great Origin"; 合 and 衝 gain "conjunction" and "opposition"; 軌道 keeps "track". Planets and named stars typed 固有名詞. Sixty-year cycle table corrected (eight rows sat under the wrong element); Oort Cloud, meteor, 満月, 薄命, 穹蒼 and 未 errors fixed; stem elements and branch directions added; 上弦, 下弦 and 常娥 added; excluded senses noted on word pages.
 - **`lexipedia/Water.md` re-perfected and stamped** (武明帥 approved): shore, clean/clear and sink/drown words settled; 亘 keeps its ancient sense "whirlpool" (to stretch across is 亙); excluded senses noted ("lurking online" kept for 潜水); 氷 added; working talk removed.
 - **`lexipedia/Kinship.md` re-perfected and stamped** (武明帥 approved): history and audit text removed; 老爺 (maternal grandpa), 爺爺, 婆婆, aunts, eldest sons and the girl/young-woman set settled; excluded senses noted, including 妻子 as "wife"; 妹妹 now "dear sister"; 王朝 moved off Kinship.
 - **`lexipedia/Numbers.md` re-perfected and stamped** (武明帥 approved): formal numerals set out as anti-forgery character swaps for all ten digits; 代数 algebra, 代数学 its study; excluded senses noted (surnames are never excluded); ordinals, 捌, 余弦 and 余接 retyped; bare wikilinks turned into links with readings.

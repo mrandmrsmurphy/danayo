@@ -31,6 +31,7 @@ english:
   - join
   - fit together
   - combine
+  - conjunction (astronomy)
 羅馬字: gob
 諺文: 곱
 joyo_level: "2"
