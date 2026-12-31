@@ -18,7 +18,7 @@ grade_level: "5"
 pos: 性詞
 english:
   - remaining
-  - not broken off
+  - left over
 羅馬字: jan
 諺文: 잔
 joyo_level: "4"

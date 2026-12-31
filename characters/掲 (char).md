@@ -17,9 +17,9 @@ skip_number: 1-3-8
 grade_level: "6"
 pos: 事詞
 english:
-  - set up
-  - install
   - put up
+  - post
+  - hoist
 羅馬字: ked
 諺文: 컫
 joyo_level: 高等

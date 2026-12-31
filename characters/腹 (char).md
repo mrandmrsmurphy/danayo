@@ -18,7 +18,6 @@ skip_number: 1-4-9
 grade_level: "5"
 pos: 名詞
 english:
-  - stomach
   - belly
   - abdomen
 羅馬字: fug

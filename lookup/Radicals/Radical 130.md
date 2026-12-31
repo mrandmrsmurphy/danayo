@@ -104,7 +104,7 @@ tags: [lookup]
 50. <ruby>[腫](../../characters/腫.md)<rt>ㄐㄛㄫ</rt></ruby> - tumor
 51. <ruby>[腰](../../characters/腰.md)<rt>⼄ㄨ</rt></ruby> - waist
 52. <ruby>[腸](../../characters/腸.md)<rt>ㄑㄚㄫ</rt></ruby> - intestine
-53. <ruby>[腹](../../characters/腹%20(char).md)<rt>ㄈㄨㄎ</rt></ruby> - stomach
+53. <ruby>[腹](../../characters/腹%20(char).md)<rt>ㄈㄨㄎ</rt></ruby> - belly
 54. <ruby>[腺](../../characters/腺.md)<rt>ㄙ⼶ㄋ</rt></ruby> - gland
 55. <ruby>[腿](../../characters/腿.md)<rt>ㄊㄧㄜ</rt></ruby> - thigh
 - 腦 --> 脳

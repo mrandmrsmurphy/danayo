@@ -19,6 +19,8 @@ grade_level: "4"
 pos: 性詞
 english:
   - yawn
+  - lack
+  - owe
 羅馬字: kyam
 諺文: 캼
 joyo_level: "4"

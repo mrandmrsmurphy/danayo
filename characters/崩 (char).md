@@ -20,9 +20,9 @@ grade_level: "6"
 pos: 事詞
 english:
   - crumble
-  - disintegrate
-  - die
+  - collapse
   - fall apart
+  - die (of a monarch)
 羅馬字: bung
 諺文: "붕"
 joyo_level: "高等"

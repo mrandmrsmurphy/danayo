@@ -177,7 +177,7 @@ Each entry shows at most its first three English meanings; the character page li
 161. <ruby>[[標]]<rt>ㄅ⼄</rt></ruby> - sign, signpost, mark
 162. <ruby>[[欺]]<rt>ㄎㄧ</rt></ruby> - deceive, trick
 163. <ruby>[[殊]]<rt>ㄙㄨ</rt></ruby> - special, unique
-164. <ruby>[[残 (char)|残]]<rt>ㄐㄚㄋ</rt></ruby> - remaining, not broken off
+164. <ruby>[[残 (char)|残]]<rt>ㄐㄚㄋ</rt></ruby> - remaining, left over
 165. <ruby>[[殿]]<rt>ㄉㄧㄋ</rt></ruby> - palace
 166. <ruby>[[毀 (char)|毀]]<rt>ㄏ⼔ㄧ</rt></ruby> - destroy, slander
 167. <ruby>[[汗 (char)|汗]]<rt>ㄏㄚㄋ</rt></ruby> - sweat
@@ -358,7 +358,7 @@ Each entry shows at most its first three English meanings; the character page li
 342. <ruby>[[閲]]<rt>⼶ㄊ</rt></ruby> - inspect, review
 343. <ruby>[[闘]]<rt>ㄉㄛㄨ</rt></ruby> - struggle, fight, compete
 344. <ruby>[[阿 (char)|阿]]<rt>ㄚ</rt></ruby> - ah
-345. <ruby>[[陥 (char)|陥]]<rt>ㄏㄚㄇ</rt></ruby> - submerge
+345. <ruby>[[陥 (char)|陥]]<rt>ㄏㄚㄇ</rt></ruby> - sink into, cave in
 346. <ruby>[[陣]]<rt>ㄑㄧㄋ</rt></ruby> - camp (army)
 347. <ruby>[[陳]]<rt>ㄐㄧㄋ</rt></ruby> - exhibit, display
 348. <ruby>[[陵]]<rt>ㄌㄜㄫ</rt></ruby> - mausoleum, hill

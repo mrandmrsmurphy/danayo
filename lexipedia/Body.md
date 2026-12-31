@@ -16,7 +16,7 @@ related_domains:
   - "[[Efforts]]"
   - "[[Elements]]"
 status: complete
-date-last-perfect: 2026-10-31
+date-last-perfect: 2026-12-31
 ---
 
 # Body
@@ -99,8 +99,9 @@ Body vocabulary covers the parts of the human body inside and out — limbs, tor
 - <ruby>[眉](../words/眉.md)<rt>ㄇㄧㄜ</rt></ruby>: eyebrows.
 - <ruby>[眼瞼](../words/眼瞼.md)<rt>ㄚㄋㄍㄝㄇ</rt></ruby>: the eyelid — the fold of skin covering the eye; the formal and medical word (the everyday words differ by language), the stand-in for the bound character 瞼.
 - <ruby>[眼球](../words/眼球.md)<rt>ㄚㄋㄍ·⼜</rt></ruby>: eyeball.
-- <ruby>[眼睛](../words/眼睛.md)<rt>ㄚㄋㄐㄧㄫ</rt></ruby>: eye — the ordinary word for the eye as a whole (originally the pupil); the pupil proper is [[瞳孔]]. See Semantic Range Notes.
-- <ruby>[瞳孔](../words/瞳孔.md)<rt>ㄉㄛㄫㄎㄛㄫ</rt></ruby>: pupil (of the eye).
+- <ruby>[眼睛](../words/眼睛.md)<rt>ㄚㄋㄐㄧㄫ</rt></ruby>: eye — the ordinary word for the eye as a whole. See Semantic Range Notes.
+- <ruby>[瞳子](../words/瞳子.md)<rt>ㄉㄛㄫㄐㄜ</rt></ruby>: pupil (of the eye), the everyday word.
+- <ruby>[瞳孔](../words/瞳孔.md)<rt>ㄉㄛㄫㄎㄛㄫ</rt></ruby>: pupil (of the eye), the anatomical term.
 - <ruby>[虹彩](../words/虹彩.md)<rt>ㄏㄛㄫㄑㄚㄧ</rt></ruby>: iris (of the eye).
 - <ruby>[中耳](../words/中耳.md)<rt>ㄐㄨㄫㄋㄧ</rt></ruby>: middle ear.
 - <ruby>[耳朶](../words/耳朶.md)<rt>ㄋㄧㄉㄚ</rt></ruby>: earlobe.
@@ -112,7 +113,7 @@ Body vocabulary covers the parts of the human body inside and out — limbs, tor
 - <ruby>[歯痛](../words/歯痛.md)<rt>ㄑㄧ·ㄊㄛㄫ</rt></ruby>: toothache.
 - <ruby>[含漱](../words/含漱.md)<rt>ㄏㄚㄇㄙㄛㄨ</rt></ruby>: to gargle.
 - <ruby>[舌根](../words/舌根.md)<rt>ㄙㄝㄊㄍㄜㄋ</rt></ruby>: the root of the tongue.
-- <ruby>[味雷](../words/味雷.md)<rt>ㄇㄨㄧㄌㄛㄧ</rt></ruby>: a taste bud — written with 雷 standing in for the rare 蕾 "bud"; see [[Sensation]] for its second citation there.
+- <ruby>[味雷](../words/味雷.md)<rt>ㄇㄨㄧㄌㄛㄧ</rt></ruby>: a taste bud — written with 雷 standing in for the rare 蕾 "bud".
 - <ruby>[下顎](../words/下顎.md)<rt>ㄏㄚㄚㄎ</rt></ruby>: jaw/chin.
 
 ### Hair & Beard
@@ -126,7 +127,7 @@ Body vocabulary covers the parts of the human body inside and out — limbs, tor
 ### Neck, Throat & Airway
 
 - <ruby>[頚](../words/頚.md)<rt>ㄍㄧㄫ</rt></ruby>: neck.
-- <ruby>[項](../words/項.md)<rt>ㄏㄚㄫ</rt></ruby>: the nape of the neck; also "an item" (homophones listed on its page).
+- <ruby>[項](../words/項.md)<rt>ㄏㄚㄫ</rt></ruby>: the nape of the neck; also "an item".
 - <ruby>[咽喉](../words/咽喉.md)<rt>ㄝㄋㄏㄛㄨ</rt></ruby>: throat.
 - <ruby>[懸壅垂](../words/懸壅垂.md)<rt>ㄏ⼔ㄋ·ㄛㄫㄐㄨㄧ</rt></ruby>: uvula.
 - <ruby>[喉頭](../words/喉頭.md)<rt>ㄏㄛㄨㄊㄛㄨ</rt></ruby>: larynx, voice box.
@@ -146,7 +147,7 @@ Body vocabulary covers the parts of the human body inside and out — limbs, tor
 - <ruby>[肥大](../words/肥大.md)<rt>ㄅㄨㄧㄉㄚㄧ</rt></ruby>: enlarged, hypertrophied; corpulent.
 - <ruby>[肥脊](../words/肥脊.md)<rt>ㄅㄨㄧㄐㄝㄎ</rt></ruby>: fatness and leanness — plumpness and thinness as a contrast.
 - <ruby>[脂肪](../words/脂肪.md)<rt>ㄐㄧㄜㄈㄚㄫ</rt></ruby>: fat.
-- <ruby>[肪](../words/肪.md)<rt>ㄈㄚㄫ</rt></ruby>: fat — the bound root behind [[脂肪]]; also "obese."
+- <ruby>[肪](../words/肪.md)<rt>ㄈㄚㄫ</rt></ruby>: fat — the root of [[脂肪]]; also "obese."
 
 ### Skeleton & Joints
 
@@ -180,7 +181,7 @@ Body vocabulary covers the parts of the human body inside and out — limbs, tor
 ### Nerves, Muscle & Blood Vessels
 
 - <ruby>[神経](../words/神経.md)<rt>ㄙㄧㄋㄍㄝㄫ</rt></ruby>: nerve.
-- <ruby>[三叉](../words/三叉.md)<rt>ㄙㄚㄇㄑㄚㄧ</rt></ruby>: three-forked, tripartite — a bound descriptive root whose single most common real-world use across the Sinosphere is medical, in 三叉神経 (trigeminal nerve, the three-branched fifth cranial nerve), rather than its literal "trident" sense.
+- <ruby>[三叉](../words/三叉.md)<rt>ㄙㄚㄇㄑㄚㄧ</rt></ruby>: three-forked, tripartite — a descriptive word whose single most common real-world use across the Sinosphere is medical, in 三叉神経 (trigeminal nerve, the three-branched fifth cranial nerve), rather than its literal "trident" sense.
 - <ruby>[脊髄](../words/脊髄.md)<rt>ㄐㄝㄎㄙㄨㄧ</rt></ruby>: spinal cord.
 - <ruby>[筋肉](../words/筋肉.md)<rt>ㄍㄧㄋㄋㄨㄎ</rt></ruby>: muscle.
 - <ruby>[肌建](../words/肌建.md)<rt>ㄍㄧㄜㄍㄝㄋ</rt></ruby>: tendon (properly 肌腱).
@@ -202,18 +203,18 @@ Body vocabulary covers the parts of the human body inside and out — limbs, tor
 - <ruby>[唾液](../words/唾液.md)<rt>ㄊㄚ⼶ㄎ</rt></ruby>: saliva.
 - <ruby>[鼻水](../words/鼻水.md)<rt>ㄅㄧㄙㄨ</rt></ruby>: snot.
 - <ruby>[細胞](../words/細胞.md)<rt>ㄙㄝㄧㄅ⼘ㄨ</rt></ruby>: a biological cell — a Meiji coinage translating German Zelle.
-- <ruby>[核](../words/核.md)<rt>ㄏㄚㄎ</rt></ruby>: a nucleus — the core of a [[細胞]] (cell), and by extension of an atom (原子核); the bound root behind [[真核]] on [Animals](../lexipedia/Animals.md).
+- <ruby>[核](../words/核.md)<rt>ㄏㄚㄎ</rt></ruby>: a nucleus — the core of a [[細胞]] (cell), and by extension of an atom (原子核); also in [[真核]] on [Animals](../lexipedia/Animals.md).
 
 ### Digestion & Excretion
 
-- <ruby>[腹](../words/腹.md)<rt>ㄈㄨㄎ</rt></ruby>: stomach (belly, abdomen).
+- <ruby>[腹](../words/腹.md)<rt>ㄈㄨㄎ</rt></ruby>: belly, abdomen.
 - <ruby>[胃](../words/胃.md)<rt>ㄨㄧ</rt></ruby>: stomach (organ).
 - <ruby>[食道](../words/食道.md)<rt>ㄙㄧㄎㄉㄚㄨ</rt></ruby>: esophagus, gullet.
 - <ruby>[小腸](../words/小腸.md)<rt>ㄙㄛㄑㄚㄫ</rt></ruby>: the small intestine.
 - <ruby>[大腸](../words/大腸.md)<rt>ㄉㄚㄧㄑㄚㄫ</rt></ruby>: the large intestine, bowel, colon.
 - <ruby>[腸管](../words/腸管.md)<rt>ㄑㄚㄫㄍ⺢ㄋ</rt></ruby>: intestines.
 - <ruby>[胃酸](../words/胃酸.md)<rt>ㄨㄧㄙ⺢ㄋ</rt></ruby>: stomach acid.
-- <ruby>[大便](../words/大便.md)<rt>ㄉㄚㄧㄅ⼶ㄋ</rt></ruby>: stool, feces (the neutral term).
+- <ruby>[大便](../words/大便.md)<rt>ㄉㄚㄧㄅ⼶ㄋ</rt></ruby>: feces, stool (the neutral term); to defecate.
 - <ruby>[尿](../words/尿.md)<rt>ㄋ⼘ㄨ</rt></ruby>: urine.
 - <ruby>[旁胱](../words/旁胱.md)<rt>ㄅㄚㄫㄍ⺢ㄫ</rt></ruby>: the urinary bladder.
 - <ruby>[失禁](../words/失禁.md)<rt>ㄙㄧㄊㄍㄧㄇ</rt></ruby>: incontinence — loss of bladder or bowel control.
@@ -225,7 +226,7 @@ Body vocabulary covers the parts of the human body inside and out — limbs, tor
 - <ruby>[乳頭](../words/乳頭.md)<rt>ㄋㄨ·ㄊㄛㄨ</rt></ruby>: nipple.
 - <ruby>[哺乳](../words/哺乳.md)<rt>ㄅㄛ·ㄋㄨ</rt></ruby>: to breastfeed, suckle.
 - <ruby>[妊娠](../words/妊娠.md)<rt>ㄋㄧㄇㄐㄧㄋ</rt></ruby>: pregnancy (clinical/formal register).
-- <ruby>[妊](../words/妊.md)<rt>ㄋㄧㄇ</rt></ruby>: to be pregnant, conceive — the bound root behind [[妊娠]] above.
+- <ruby>[妊](../words/妊.md)<rt>ㄋㄧㄇ</rt></ruby>: to be pregnant, conceive — the root of [[妊娠]] above.
 - <ruby>[懐孕](../words/懐孕.md)<rt>ㄏ⺢ㄧ·ㄧㄫ</rt></ruby>: pregnant, be pregnant (the everyday Mandarin verb, 懷孕/怀孕).
 - <ruby>[堕胎](../words/堕胎.md)<rt>ㄉ⺢·ㄊㄚㄧ</rt></ruby>: to abort; abortion.
 - <ruby>[子宮](../words/子宮.md)<rt>ㄐㄜㄍㄨㄫ</rt></ruby>: womb.
@@ -283,7 +284,7 @@ The egg as an animal product, housed here with the other animal body parts.
 - <ruby>[姿勢](../words/姿勢.md)<rt>ㄐㄧㄜㄙㄝ</rt></ruby>: posture.
 - <ruby>[跪](../words/跪.md)<rt>ㄎ⼔ㄧ</rt></ruby>: to kneel.
 - <ruby>[蹲](../words/蹲.md)<rt>ㄐㄛㄋ</rt></ruby>: to squat, crouch.
-- <ruby>[佇立](../words/佇立.md)<rt>ㄐㄛㄌㄧㄆ</rt></ruby>: to stand still, motionless, often lost in thought or waiting — a specific literary posture-verb, not the same as the still-uncoined plain "to stand" below.
+- <ruby>[佇立](../words/佇立.md)<rt>ㄐㄛㄌㄧㄆ</rt></ruby>: to stand still, motionless, often lost in thought or waiting — a specific literary posture-verb, more than plain <ruby>[立](../words/立.md)<rt>ㄌㄧㄆ</rt></ruby>.
 - <ruby>[倚](../words/倚.md)<rt>ㄜㄧ</rt></ruby>: to lean on, lean against — the physical posture-verb (倚靠); also figuratively "to rely on, depend upon" (倚賴).
 - <ruby>[懸](../words/懸.md)<rt>ㄏ⼔ㄋ</rt></ruby>, <ruby>[掛](../words/掛.md)<rt>ㄍ⺢ㄧ</rt></ruby>: to hang.
 - <ruby>[垂掛](../words/垂掛.md)<rt>ㄐㄨㄧㄍ⺢ㄧ</rt></ruby>: to dangle.
@@ -313,7 +314,7 @@ The egg as an animal product, housed here with the other animal body parts.
 - <ruby>[拂](../words/拂.md)<rt>ㄈㄨㄊ</rt></ruby>: to shake off, brush off.
 - <ruby>[捨](../words/捨.md)<rt>ㄙ⼘</rt></ruby>: to throw away, discard.
 - <ruby>[摘](../words/摘.md)<rt>ㄉㄚㄎ</rt></ruby>: to pinch, pluck.
-- <ruby>[掲](../words/掲.md)<rt>ㄎㄝㄊ</rt></ruby>: to set up, put up, install.
+- <ruby>[掲](../words/掲.md)<rt>ㄎㄝㄊ</rt></ruby>: to put up, post; to hoist.
 - <ruby>[負](../words/負.md)<rt>ㄅ⼜</rt></ruby>: to carry, bear.
 - <ruby>[貼](../words/貼.md)<rt>ㄊㄝㄆ</rt></ruby>: to paste on, stick to, attach.
 - <ruby>[蹴](../words/蹴.md)<rt>ㄑㄨㄎ</rt></ruby>: to kick.
@@ -324,7 +325,7 @@ The egg as an animal product, housed here with the other animal body parts.
 - <ruby>[笑話](../words/笑話.md)<rt>ㄙ⼄ㄨㄏ⺢ㄧ</rt></ruby>: a joke.
 - <ruby>[哄笑](../words/哄笑.md)<rt>ㄏㄛㄫㄙ⼄ㄨ</rt></ruby>: to burst out laughing, roar with laughter.
 - <ruby>[嘆](../words/嘆.md)<rt>ㄊㄚㄋ</rt></ruby>, <ruby>[感嘆](../words/感嘆.md)<rt>ㄍㄚㄇㄊㄚㄋ</rt></ruby> (sigh, exclaim), <ruby>[慨](../words/慨.md)<rt>ㄎㄚㄧ</rt></ruby>: to sigh.
-- <ruby>[欠](../words/欠.md)<rt>ㄎ⼘ㄇ</rt></ruby>, <ruby>[欠伸](../words/欠伸.md)<rt>ㄎ⼘ㄇㄙㄧㄋ</rt></ruby> (yawn and stretch): to yawn.
+- <ruby>[欠](../words/欠.md)<rt>ㄎ⼘ㄇ</rt></ruby>, <ruby>[欠伸](../words/欠伸.md)<rt>ㄎ⼘ㄇㄙㄧㄋ</rt></ruby> (yawn and stretch): to yawn (欠 also means to lack, to owe).
 - <ruby>[咬](../words/咬.md)<rt>⼘ㄨ</rt></ruby>: to bite, chew.
 - <ruby>[且爵](../words/且爵.md)<rt>ㄑㄛㄐㄚㄎ</rt></ruby>: to chew, masticate — a more formal/literary register than [[咬]]. See Semantic Range Notes.
 - <ruby>[流唾](../words/流唾.md)<rt>ㄌ⼜·ㄊㄚ</rt></ruby>: to drool — to let saliva run from the mouth.
@@ -335,7 +336,7 @@ The egg as an animal product, housed here with the other animal body parts.
 - <ruby>[吸](../words/吸.md)<rt>ㄏㄧㄆ</rt></ruby>: to suck.
 - <ruby>[吹](../words/吹.md)<rt>ㄑㄨㄧ</rt></ruby>: to blow.
 - <ruby>[接吻](../words/接吻.md)<rt>ㄐㄛㄆㄇㄨㄋ</rt></ruby>: to kiss.
-- <ruby>[口笛](../words/口笛.md)<rt>ㄎㄛㄨㄉㄝㄎ</rt></ruby>: to whistle.
+- <ruby>[口笛](../words/口笛.md)<rt>ㄎㄛㄨㄉㄝㄎ</rt></ruby>: whistling.
 - <ruby>[呼吸](../words/呼吸.md)<rt>ㄏㄛㄏㄧㄆ</rt></ruby>: to breathe, respiration — 呼 "exhale" + 吸 "inhale."
 - <ruby>[呼吸器](../words/呼吸器.md)<rt>ㄏㄛㄏㄧㄆㄎㄧㄜ</rt></ruby>: a respirator, ventilator.
 
@@ -380,7 +381,7 @@ The egg as an animal product, housed here with the other animal body parts.
 - <ruby>[病毒](../words/病毒.md)<rt>ㄅ⼶ㄫㄉㄛㄎ</rt></ruby>: virus.
 - <ruby>[病菌](../words/病菌.md)<rt>ㄅ⼶ㄫㄍ⼜ㄋ</rt></ruby>: pathogenic bacteria.
 - <ruby>[防疫](../words/防疫.md)<rt>ㄅㄚㄫ⼶ㄎ</rt></ruby>: to prevent epidemic; epidemic control.
-- <ruby>[癒合](../words/癒合.md)<rt>⼜ㄍㄛㄆ</rt></ruby>: healing, union — the closing and knitting together of a wound or a broken bone.
+- <ruby>[癒合](../words/癒合.md)<rt>⼜ㄍㄛㄆ</rt></ruby>: healing — the closing and knitting together of a wound or a broken bone.
 - <ruby>[艾灸](../words/艾灸.md)<rt>ㄚㄧㄍ⼜</rt></ruby>: moxibustion — burning mugwort on the skin as a treatment.
 - <ruby>[解剖](../words/解剖.md)<rt>ㄍ⼘ㄧㄈㄛㄨ</rt></ruby>: to dissect; dissection.
 - <ruby>[繃帯](../words/繃帯.md)<rt>ㄅㄚㄫㄊㄚㄧ</rt></ruby>: a bandage.
@@ -403,9 +404,9 @@ The egg as an animal product, housed here with the other animal body parts.
 
 **血管 vs. 動脈 vs. 静脈 — the vessel and its two kinds**: [[血管]] is the general word for a blood vessel. [[動脈]] is the artery, which carries blood away from the heart and is where the pulse is felt, and [[静脈]] is the vein, which carries it back.
 
-**眼睛 vs. 眼球 vs. 瞳孔 — three words for the eye**: [[眼睛]] is the everyday word for the eye as a whole, though its older sense was the pupil. [[眼球]] is the anatomical eyeball, the organ as a physical object. [[瞳孔]] is the pupil proper, the opening in the iris.
+**眼睛, 眼球, 瞳子 and 瞳孔 — the eye and its pupil**: [[眼睛]] is the everyday word for the eye as a whole. [[眼球]] is the eyeball, the organ as a physical object. <ruby>[瞳子](../words/瞳子.md)<rt>ㄉㄛㄫㄐㄜ</rt></ruby> is the everyday word for the pupil, the opening in the iris, and [[瞳孔]] is its anatomical name.
 
-**肥胖 vs. 肥満 vs. 肥大 vs. 脂肪 — fat as a state and as a substance**: [[肥胖]] and [[肥満]] both describe a fat body (obese, obesity), 肥満 being the usual clinical word. [[肥大]] is enlargement, of a body or of an organ. [[脂肪]] is fat as a substance, and its root [[肪]] is the bound character behind it.
+**肥胖 vs. 肥満 vs. 肥大 vs. 脂肪 — fat as a state and as a substance**: [[肥胖]] and [[肥満]] both describe a fat body (obese, obesity), 肥満 being the usual clinical word. [[肥大]] is enlargement, of a body or of an organ. [[脂肪]] is fat as a substance, and [[肪]] is its root.
 
 **腹 vs. 胃 vs. 腹部 — belly, stomach and abdomen**: [[腹]] is the belly, the part of the body. [[胃]] is the stomach, the organ inside it. [[腹部]] is the abdomen, the clinical word for the region.
 

@@ -16,7 +16,8 @@ skip_number: 1-3-7
 grade_level: "5"
 pos: 性詞
 english:
-  - submerge
+  - sink into
+  - cave in
 羅馬字: ham
 諺文: 함
 joyo_level: 高等

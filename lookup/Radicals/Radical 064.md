@@ -170,7 +170,7 @@ tags: [lookup]
 84. <ruby>[推](../../characters/推%20(char).md)<rt>ㄑㄨㄧ</rt></ruby> - push
 85. <ruby>[措](../../characters/措.md)<rt>ㄑㄛ</rt></ruby> - arrange
 86. <ruby>[掬](../../characters/掬.md)<rt>ㄍㄨㄎ</rt></ruby> - handful
-87. <ruby>[掲](../../characters/掲%20(char).md)<rt>ㄎㄝㄊ</rt></ruby> - set up
+87. <ruby>[掲](../../characters/掲%20(char).md)<rt>ㄎㄝㄊ</rt></ruby> - put up
 88. <ruby>[掻](../../characters/掻%20(char).md)<rt>ㄙㄚㄨ</rt></ruby> - scratch
 89. <ruby>[描](../../characters/描.md)<rt>ㄇ⼘ㄨ</rt></ruby> - sketch
 90. <ruby>[掩](../../characters/掩.md)<rt>ㄝㄇ</rt></ruby> - cover

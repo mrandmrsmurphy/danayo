@@ -18,7 +18,6 @@ grade_level: "6"
 pos: 名詞
 english:
   - arm
-  - wrist
 羅馬字: "'wan"
 諺文: "완"
 joyo_level: "高等"

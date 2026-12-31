@@ -37,7 +37,7 @@ tags:
 25. <ruby>[禅](characters/禅%20(char).md)<rt>ㄙㄝㄋ</rt></ruby> "oneness"
 26. <ruby>[福](characters/福%20(char).md)<rt>ㄈㄨㄎ</rt></ruby> "blessing"
 27. <ruby>[禎](characters/禎.md)<rt>ㄐㄧㄫ</rt></ruby> "lucky"
-28. <ruby>[腹](characters/腹%20(char).md)<rt>ㄈㄨㄎ</rt></ruby> "stomach"
+28. <ruby>[腹](characters/腹%20(char).md)<rt>ㄈㄨㄎ</rt></ruby> "belly"
 29. <ruby>[腫](characters/腫.md)<rt>ㄐㄛㄫ</rt></ruby> "tumor"
 30. <ruby>[腰](characters/腰.md)<rt>⼄ㄨ</rt></ruby> "waist"
 31. <ruby>[腸](characters/腸.md)<rt>ㄑㄚㄫ</rt></ruby> "intestine"

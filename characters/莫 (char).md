@@ -21,6 +21,7 @@ skip_number: 2-3-7
 grade_level: "2"
 pos: 系詞
 english:
+  - not be at
   - not exist
 羅馬字: mag
 諺文: 막

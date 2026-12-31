@@ -19,7 +19,7 @@ related_domains:
   - "[[Events]]"
   - "[[Possession]]"
 status: complete
-date-last-perfect: 2026-10-31
+date-last-perfect: 2026-12-31
 ---
 
 # Existence
@@ -31,7 +31,7 @@ Existence vocabulary covers the abstract verbs and nouns of being, becoming and 
 ### Being
 
 - <ruby>[是](../words/是.md)<rt>ㄙㄝ</rt></ruby>: to be, to equal — the identity copula ("X is Y").
-- <ruby>[非](../words/非.md)<rt>ㄈㄧ</rt></ruby>: to not be — 是's direct negative counterpart ("X is not Y").
+- <ruby>[非](../words/非.md)<rt>ㄈㄧ</rt></ruby>: is not — 是's direct negative counterpart ("X is not Y").
 - <ruby>[在](../words/在.md)<rt>ㄐㄚㄧ</rt></ruby>: to exist, to be present — the locative/existential copula ("X is at Y").
 - <ruby>[存在](../words/存在.md)<rt>ㄐㄛㄋㄐㄚㄧ</rt></ruby>: to exist, existence — the general abstract verb/noun for "to exist" (survives, persists), distinct from 在's locative "to be at."
 - <ruby>[有](../words/有.md)<rt>⼜</rt></ruby>: to have, to possess — also functions as "there is/are."
@@ -44,7 +44,7 @@ Existence vocabulary covers the abstract verbs and nouns of being, becoming and 
 - <ruby>[現在](../words/現在.md)<rt>ㄏ⼶ㄋㄐㄚㄧ</rt></ruby>: the present, now.
 - <ruby>[現実](../words/現実.md)<rt>ㄏ⼶ㄋㄙㄧㄊ</rt></ruby>: reality — what is actually the case, the ground that [[幻想]] and [[虚構]] are measured against.
 - <ruby>[現象](../words/現象.md)<rt>ㄏ⼶ㄋㄙ⼘ㄫ</rt></ruby>: a phenomenon.
-- <ruby>[成立](../words/成立.md)<rt>ㄙㄧㄫㄌㄧㄆ</rt></ruby>: to come into existence, be established, gain approval.
+- <ruby>[成立](../words/成立.md)<rt>ㄙㄧㄫㄌㄧㄆ</rt></ruby>: to come into existence, be established, gain approval, or hold as an argument.
 
 ### All & Every
 
@@ -66,7 +66,7 @@ Existence vocabulary covers the abstract verbs and nouns of being, becoming and 
 
 ### Nothingness & the Unreal
 
-- <ruby>[莫](../words/莫.md)<rt>ㄇㄚㄎ</rt></ruby>: there is none who, nothing that — a negative existential quantifier over an action or agent ("莫 + V" = "no one Vs"), distinct from 無's static "there is not."
+- <ruby>[莫](../words/莫.md)<rt>ㄇㄚㄎ</rt></ruby>: to not be at, to not exist — [[在]]'s negative counterpart ("X is not at Y"); literary before a verb, "none can, no one" (莫能).
 - <ruby>[虚](../words/虚.md)<rt>ㄏ⼄</rt></ruby>: void, emptiness — the philosophical/substantive noun for nothingness, distinct from [[無]]'s grammatical "to lack"; also, by extension, "false, hollow" (虚偽, "falsehood"; 虚弱, "weak, frail").
 - <ruby>[虚構](../words/虚構.md)<rt>ㄏ⼄ㄍㄛㄨ</rt></ruby>: fiction, fabrication — something made up without a basis in fact; stresses that it was constructed.
 - <ruby>[架空](../words/架空.md)<rt>ㄍㄚ·ㄎㄛㄫ</rt></ruby>: imaginary, fictitious — literally "built on empty air," having no existence outside a story or an idea.
@@ -75,8 +75,8 @@ Existence vocabulary covers the abstract verbs and nouns of being, becoming and 
 
 ### All Things
 
-- <ruby>[萬物](../words/萬物.md)<rt>ㄇㄛㄋㄇㄨㄊ</rt></ruby>: the myriad things — everything that exists, collectively.
-- <ruby>[万物](../words/万物.md)<rt>ㄇㄛㄋㄇㄨㄊ</rt></ruby>: the myriad things — the 大字 (anti-falsification) orthographic counterpart of [[萬物]], not a simple alias (matching the established 萬/万 distinct-word convention elsewhere in this vault).
+- <ruby>[萬物](../words/萬物.md)<rt>ㄇㄛㄋㄇㄨㄊ</rt></ruby>: the myriad things — everything that exists, collectively, written with the anti-falsification numeral.
+- <ruby>[万物](../words/万物.md)<rt>ㄇㄛㄋㄇㄨㄊ</rt></ruby>: the myriad things — the ordinary spelling; [[萬物]] is its 大字 (anti-falsification) counterpart, a distinct word.
 - <ruby>[万象](../words/万象.md)<rt>ㄇㄛㄋㄙ⼘ㄫ</rt></ruby>: all things, every manifestation of nature — leans toward natural phenomena specifically (part of the [[森羅万象]] family), distinct from [[萬物]]/[[万物]]'s plainer "all existing things."
 - <ruby>[事物](../words/事物.md)<rt>ㄐㄧ·ㄇㄨㄊ</rt></ruby>: things, the totality of objects and matters — an academic/philosophical register (事物の本質, "the essential nature of things"), pairing concrete 物 with abstract 事 rather than [[萬物]]'s plainer "myriad things."
 
@@ -85,11 +85,11 @@ Existence vocabulary covers the abstract verbs and nouns of being, becoming and 
 - <ruby>[出現](../words/出現.md)<rt>ㄑㄨㄊㄏ⼶ㄋ</rt></ruby>: to appear, to emerge.
 - <ruby>[顕現](../words/顕現.md)<rt>ㄏㄝㄋㄏ⼶ㄋ</rt></ruby>: to manifest, to appear — more formal register than 出現.
 - <ruby>[興起](../words/興起.md)<rt>ㄏㄜㄫㄎㄧ</rt></ruby>: to rise up, emerge, flourish.
-- <ruby>[興](../words/興.md)<rt>ㄏㄜㄫ</rt></ruby>: to entertain, to rise up, to prosper — the bound root behind [[興起]] above; also, in a separate sense, "glad, pleased" (高興).
-- <ruby>[発](../words/発.md)<rt>ㄈㄚㄊ</rt></ruby>: to issue forth, discharge, release — one of the Sinosphere's most productive bound roots, behind [[発生]] ("to arise") above and [[出発]] ("to depart," on [[Movement]]), [[発見]] ("to discover," on [[Knowledge]]), and many more.
+- <ruby>[興](../words/興.md)<rt>ㄏㄜㄫ</rt></ruby>: to rise, to prosper — also, in a separate sense, "glad, pleased" (高興).
+- <ruby>[発](../words/発.md)<rt>ㄈㄚㄊ</rt></ruby>: to issue forth, discharge, release — also one of the most productive elements in compounds, behind [[発生]] ("to arise") below and [[出発]] ("to depart," on [[Movement]]), [[発見]] ("to discover," on [[Knowledge]]), and many more.
 - <ruby>[昌盛](../words/昌盛.md)<rt>ㄑ⺢ㄫㄙㄧㄫ</rt></ruby>: prosperous, flourishing.
 - <ruby>[興旺](../words/興旺.md)<rt>ㄏㄜㄫ⺢ㄫ</rt></ruby>: thriving, prosperous — actively surging, as of a business or household, near [[昌盛]]'s settled prosperity.
-- <ruby>[消](../words/消.md)<rt>ㄙ⼄ㄨ</rt></ruby>: to vanish, to disappear — covers both Rosenfelder line items; Dan'a'yo doesn't split "vanish" from "disappear" as separate words.
+- <ruby>[消](../words/消.md)<rt>ㄙ⼄ㄨ</rt></ruby>: to vanish, to disappear — Dan'a'yo doesn't split "vanish" from "disappear".
 - <ruby>[消失](../words/消失.md)<rt>ㄙ⼄ㄨㄙㄧㄊ</rt></ruby>: to vanish, a disappearance — the compound of [[消]] that stresses the loss.
 - <ruby>[消滅](../words/消滅.md)<rt>ㄙ⼄ㄨ·ㄇㄝㄊ</rt></ruby>: to vanish, die out, become extinct; (transitive) to annihilate.
 
@@ -112,7 +112,7 @@ Existence vocabulary covers the abstract verbs and nouns of being, becoming and 
 - <ruby>[転化](../words/転化.md)<rt>ㄐ⼔ㄋㄏ⺢</rt></ruby>: to change, convert — implies turning into something categorically different.
 - <ruby>[変成](../words/変成.md)<rt>ㄅ⼶ㄋㄙㄧㄫ</rt></ruby>: to change into, metamorphosize into.
 - <ruby>[化](../words/－化.md)<rt>ㄏ⺢</rt></ruby>: "-ification" — a bound suffix attaching to a noun to mean "to become/turn into X" (as in 転化, 変化 themselves).
-- <ruby>[変](../words/変.md)<rt>ㄅ⼶ㄋ</rt></ruby>: to change, transform, alter — the bound root behind [[変化]]/[[変動]]/[[変成]] above.
+- <ruby>[変](../words/変.md)<rt>ㄅ⼶ㄋ</rt></ruby>: to change, transform, alter — the root of [[変化]]/[[変動]]/[[変成]] above.
 - <ruby>[交替](../words/交替.md)<rt>ㄍ⼄ㄨㄑㄝㄧ</rt></ruby>: alternation, to take turns, to swap.
 - <ruby>[代替](../words/代替.md)<rt>ㄉㄚㄧㄑㄝㄧ</rt></ruby> / <ruby>[代用](../words/代用.md)<rt>ㄉㄚㄧ⼄ㄫ</rt></ruby>: to replace, substitute — 代替 the general act, 代用 leaning toward "to use X as a substitute for Y."
 - <ruby>[置換](../words/置換.md)<rt>ㄑㄧㄏ⺢ㄇ</rt></ruby>: to permute, substitute, displace — a more technical/mathematical register than 代替 above.
@@ -132,7 +132,7 @@ Existence vocabulary covers the abstract verbs and nouns of being, becoming and 
 ### Persistence & Traces
 
 - <ruby>[存続](../words/存続.md)<rt>ㄐㄛㄋㄙ⼄ㄎ</rt></ruby>: to continue to exist, persist — whether a thing, such as an institution or a custom, is still there at all.
-- <ruby>[残](../words/残.md)<rt>ㄐㄚㄋ</rt></ruby>: remaining, left over; not broken off.
+- <ruby>[残](../words/残.md)<rt>ㄐㄚㄋ</rt></ruby>: remaining, left over.
 - <ruby>[痕跡](../words/痕跡.md)<rt>ㄏㄜㄋㄐㄝㄎ</rt></ruby>: vestige, trace.
 - <ruby>[無常](../words/無常.md)<rt>ㄇㄜㄙ⼘ㄫ</rt></ruby>: transient, impermanent, mutable.
 
@@ -147,7 +147,7 @@ Existence vocabulary covers the abstract verbs and nouns of being, becoming and 
 ### Origin, Cause & Foundation
 
 - <ruby>[出身](../words/出身.md)<rt>ㄑㄨㄊㄙㄧㄋ</rt></ruby>: origin, background — where a person is from.
-- <ruby>[本来](../words/本来.md)<rt>ㄅㄛㄋㄌㄚㄧ</rt></ruby>: originally, by nature — an adverbial sense of origin (also <ruby>[原来](../words/原来.md)<rt>⼔ㄋㄌㄚㄧ</rt></ruby>, an independently attested near-synonym built on a different first character).
+- <ruby>[本来](../words/本来.md)<rt>ㄅㄛㄋㄌㄚㄧ</rt></ruby>: originally, by nature (also <ruby>[原来](../words/原来.md)<rt>⼔ㄋㄌㄚㄧ</rt></ruby>, an independently attested near-synonym built on a different first character).
 - <ruby>[原始](../words/原始.md)<rt>⼔ㄋㄙㄧ</rt></ruby>: primitive, original.
 - <ruby>[起源](../words/起源.md)<rt>ㄎㄧ⼔ㄋ</rt></ruby>: origin, source — where and how something began.
 - <ruby>[由来](../words/由来.md)<rt>⼜ㄛㄌㄚㄧ</rt></ruby>: origin, derivation — where a thing comes from and how it got its present form.
@@ -158,7 +158,7 @@ Existence vocabulary covers the abstract verbs and nouns of being, becoming and 
 - <ruby>[基盤](../words/基盤.md)<rt>ㄍㄧㄅㄚㄋ</rt></ruby> / <ruby>[根本](../words/根本.md)<rt>ㄍㄜㄋㄅㄛㄋ</rt></ruby> / <ruby>[本](../words/本.md)<rt>ㄅㄛㄋ</rt></ruby>: foundation, basis, base — a near-synonym cluster from the concrete (基盤) to the bare abstract root (本).
 - <ruby>[基本](../words/基本.md)<rt>ㄍㄧㄅㄛㄋ</rt></ruby>: foundation, base, fundamental standard — what is fundamental, rather than a prescribed criterion ([[基準]]) or norm ([[標準]]).
 - <ruby>[以前](../words/以前.md)<rt>ㄧㄐㄝㄋ</rt></ruby> / <ruby>[従前](../words/従前.md)<rt>ㄐㄛㄫㄐㄝㄋ</rt></ruby>: before, formerly, previously (also <ruby>[従来](../words/従来.md)<rt>ㄐㄛㄫㄌㄚㄧ</rt></ruby>, "hitherto, conventional, existing" — the same temporal root extended to "the way things have always been").
-- <ruby>[縁故](../words/縁故.md)<rt>⼶ㄋㄍㄛ</rt></ruby>: reason, cause, the why of something — the stand-in for 故, which cannot appear independently (alias 緣故).
+- <ruby>[縁故](../words/縁故.md)<rt>⼶ㄋㄍㄛ</rt></ruby>: reason, cause, the why of something — also written 緣故.
 - <ruby>[要因](../words/要因.md)<rt>⼄ㄨ·ㄧㄋ</rt></ruby>: a factor, key cause — one of the causes that together produce a result.
 - <ruby>[動机](../words/動机.md)<rt>ㄉㄛㄫㄍㄧㄜ</rt></ruby>: a motive, motivation — the reason in a person's mind that sets them to act; written 動機 in the alias form.
 
@@ -180,7 +180,7 @@ A real cluster in classical and religious usage, not force-differentiated where 
 - <ruby>[運数](../words/運数.md)<rt>ㄨㄋㄙㄨ</rt></ruby>: luck, fortune, fate.
 - <ruby>[随性](../words/随性.md)<rt>ㄙㄨㄧㄙㄧㄫ</rt></ruby>: to follow one's own nature — spontaneous, easygoing, going with one's own inclinations; not a fate word, despite its place beside the fate cluster in its source languages' dictionaries.
 - <ruby>[因縁](../words/因縁.md)<rt>ㄧㄋ·⼶ㄋ</rt></ruby>: a predestined bond, karma — the Buddhist-inflected member of the cluster.
-- <ruby>[因果](../words/因果.md)<rt>ㄧㄋㄍ⺢</rt></ruby>: causal, karmic, fateful.
+- <ruby>[因果](../words/因果.md)<rt>ㄧㄋㄍ⺢</rt></ruby>: cause and effect; karma.
 - <ruby>[幸運](../words/幸運.md)<rt>ㄏㄚㄫㄨㄋ</rt></ruby>: lucky, fortunate.
 - <ruby>[契机](../words/契机.md)<rt>ㄎㄝㄧㄍㄧㄜ</rt></ruby>: an opportunity, turning point.
 - <ruby>[吉](../words/吉.md)<rt>ㄍㄧㄊ</rt></ruby>: lucky, auspicious, favorable (吉祥, traditionally displayed in calligraphy at the New Year).
@@ -206,9 +206,9 @@ A real cluster in classical and religious usage, not force-differentiated where 
 
 - <ruby>[一般](../words/一般.md)<rt>ㄧㄊㄅㄚㄋ</rt></ruby> / <ruby>[普遍](../words/普遍.md)<rt>ㄆㄛㄅㄝㄋ</rt></ruby>: general, average, ordinary / universal, widespread — 一般 the everyday register, 普遍 the more abstract/philosophical one.
 - <ruby>[汎](../words/汎.md)<rt>ㄈㄚㄇ</rt></ruby>: "pan-, all-encompassing" — a bound derivational prefix (汎亜, "Pan-Asian"; 汎濫, "flood, overflow"), not a free-standing adjective like [[一般]]/[[普遍]].
-- <ruby>[遍](../words/遍.md)<rt>ㄅㄝㄋ</rt></ruby>: ubiquitous, everywhere — the bound root behind [[普遍]] above (遍布, "to spread all over"); also, as a classifier, "times, occurrences" (一遍, "once").
+- <ruby>[遍](../words/遍.md)<rt>ㄅㄝㄋ</rt></ruby>: ubiquitous, everywhere — the root of [[普遍]] above (遍布, "to spread all over"); also, as a classifier, "times, occurrences" (一遍, "once").
 - <ruby>[普及](../words/普及.md)<rt>ㄆㄛㄍㄨㄆ</rt></ruby>: to spread widely, popularize, become universal — deliberate/aspirational diffusion, contrasted with [[波及]]'s involuntary ripple-effect spread.
-- <ruby>[及](../words/及.md)<rt>ㄍㄨㄆ</rt></ruby>: to reach out to, extend to — the bound root behind [[普及]] above.
+- <ruby>[及](../words/及.md)<rt>ㄍㄨㄆ</rt></ruby>: to reach out to, extend to — the root of [[普及]] above.
 - <ruby>[同一](../words/同一.md)<rt>ㄉㄛㄫㄧㄊ</rt></ruby>: same, identical — ties directly to Core [[是]]'s identity sense.
 - <ruby>[差異](../words/差異.md)<rt>ㄑㄚㄧ</rt></ruby>: a difference, distinction — the noun-register word for "discrepancy."
 - <ruby>[差別](../words/差別.md)<rt>ㄑㄚㄅㄝㄊ</rt></ruby>: to discriminate.
@@ -232,14 +232,14 @@ A real cluster in classical and religious usage, not force-differentiated where 
 
 - <ruby>[創造](../words/創造.md)<rt>ㄑ⺢ㄫㄑㄚㄨ</rt></ruby>: to create.
 - <ruby>[創立](../words/創立.md)<rt>ㄑ⺢ㄫㄌㄧㄆ</rt></ruby>: to establish, found — bring an institution into being.
-- <ruby>[生成](../words/生成.md)<rt>ㄙㄚㄫㄙㄧㄫ</rt></ruby>: to generate, come into being, form — the ontological verb the page used to lack; see Semantic Range Notes.
+- <ruby>[生成](../words/生成.md)<rt>ㄙㄚㄫㄙㄧㄫ</rt></ruby>: to generate, come into being, form — the ontological verb; see Semantic Range Notes.
 - <ruby>[開啓](../words/開啓.md)<rt>ㄎㄚㄧㄎㄝㄧ</rt></ruby>: to open, launch, initiate — to open something up (a door, a program) or to start a new phase or era; an opening-up that begins something, more about starting than [[創造]]'s making.
 - <ruby>[破壊](../words/破壊.md)<rt>ㄆㄜㄏ⺢ㄧ</rt></ruby>: to destroy, demolish — the everyday general-purpose word.
 - <ruby>[毀](../words/毀.md)<rt>ㄏ⼔ㄧ</rt></ruby>: to destroy — more literary/formal register than 破壊.
-- <ruby>[滅](../words/滅.md)<rt>ㄇㄝㄊ</rt></ruby>: to wipe out, annihilate, extinguish — total eradication (of a people, a fire, a trace), stronger than [[破壊]]'s physical demolition; the bound root behind [[隠滅]]'s own "destroy evidence" sense above.
+- <ruby>[滅](../words/滅.md)<rt>ㄇㄝㄊ</rt></ruby>: to wipe out, annihilate, extinguish — total eradication (of a people, a fire, a trace), stronger than [[破壊]]'s physical demolition; the root of [[隠滅]]'s own "destroy evidence" sense above.
 - <ruby>[潰](../words/潰.md)<rt>ㄏㄛㄧ</rt></ruby>: to crush, collapse, burst, break down — structural failure from within or from pressure (崩潰, "collapse"; 潰瘍, "an ulcer"), distinct from [[破壊]]'s externally-applied demolition.
-- <ruby>[崩](../words/崩.md)<rt>ㄅㄨㄫ</rt></ruby>: to crumble, collapse, fall apart — the other half of [[潰]]'s own 崩潰 ("collapse"); physical (山崩, "landslide") or figurative (a system, market, or plan collapsing); classically also the elevated, specific sense "the death of an emperor" (崩御).
-- <ruby>[陥](../words/陥.md)<rt>ㄏㄚㄇ</rt></ruby>: to fall into, sink into, submerge — extended to "to cave in, collapse" (陥没) and, figuratively, "to be caught/trapped" (as in a pitfall); also the root of 缺陥, "a defect, flaw."
+- <ruby>[崩](../words/崩.md)<rt>ㄅㄨㄫ</rt></ruby>: to crumble, collapse, fall apart — the other half of [[潰]]'s own 崩潰 ("collapse"); physical (山崩, "landslide") or figurative (a system, market, or plan collapsing); classically also the elevated, specific sense "the death of a monarch" (崩御).
+- <ruby>[陥](../words/陥.md)<rt>ㄏㄚㄇ</rt></ruby>: to fall or sink into — extended to "to cave in, collapse" (陥没) and, figuratively, "to be caught/trapped" (as in a pitfall); also the root of 缺陥, "a defect, flaw."
 
 ### Ending & Extinction
 
@@ -249,13 +249,13 @@ A real cluster in classical and religious usage, not force-differentiated where 
 
 ### Presenting, Showing & Offering
 
-Rosenfelder names one concept ("present"); the vault holds a dozen real near-synonyms for the show/display/reveal end of it. They are grouped here by register rather than force-differentiated word by word — see Semantic Range Notes for the two that carry a distinct nuance.
+English "present" covers many words at its show/display/reveal end. They are grouped here by register rather than force-differentiated word by word — see Semantic Range Notes for the two that carry a distinct nuance.
 
 - <ruby>[提示](../words/提示.md)<rt>ㄙㄝㄍㄝ</rt></ruby>: to present, display, show (the everyday general verb).
 - <ruby>[呈](../words/呈.md)<rt>ㄉㄧㄫ</rt></ruby> / <ruby>[表現](../words/表現.md)<rt>ㄅ⼘ㄨㄏ⼶ㄋ</rt></ruby> / <ruby>[表示](../words/表示.md)<rt>ㄅ⼘ㄨㄍㄝ</rt></ruby>: to display, show, express, indicate — 表現 leans toward expressing an inner state outwardly, 表示 toward indicating a fact or signal, 呈 a terser literary register of both.
 - <ruby>[展示](../words/展示.md)<rt>ㄐㄝㄋㄍㄝ</rt></ruby> / <ruby>[展覧](../words/展覧.md)<rt>ㄐㄝㄋㄌㄚㄇ</rt></ruby> / <ruby>[陳列](../words/陳列.md)<rt>ㄐㄧㄋㄌㄝㄊ</rt></ruby>: to display, exhibit — the exhibition/museum register (陳列 leaning toward "to lay out on display").
 - <ruby>[披露](../words/披露.md)<rt>ㄆㄨㄧㄌㄛ</rt></ruby> / <ruby>[開示](../words/開示.md)<rt>ㄎㄚㄧㄍㄝ</rt></ruby> / <ruby>[顕示](../words/顕示.md)<rt>ㄏㄝㄋㄍㄝ</rt></ruby>: to announce, reveal, disclose — the "make known what was hidden" register, distinct from simply exhibiting something already visible.
-- <ruby>[披](../words/披.md)<rt>ㄆㄨㄧ</rt></ruby>: to expose, uncover, reveal — the bound root behind [[披露]] above.
+- <ruby>[披](../words/披.md)<rt>ㄆㄨㄧ</rt></ruby>: to expose, uncover, reveal — the root of [[披露]] above.
 - <ruby>[誇示](../words/誇示.md)<rt>ㄎ⺢ㄍㄝ</rt></ruby>: to show off, flaunt — the one word in this cluster with a real, distinct pejorative register.
 - <ruby>[陳述](../words/陳述.md)<rt>ㄐㄧㄋㄙㄨㄊ</rt></ruby>: to state, declare — leans toward a formal statement or deposition, bordering [[Law]]'s own testimony vocabulary.
 - <ruby>[礼物](../words/礼物.md)<rt>ㄌㄝㄧㄇㄨㄊ</rt></ruby>: a present, gift (noun, formal register).
@@ -265,7 +265,7 @@ Rosenfelder names one concept ("present"); the vault holds a dozen real near-syn
 ### Occurrence
 
 - <ruby>[進化](../words/進化.md)<rt>ㄐㄧㄋㄏ⺢</rt></ruby>: to evolve.
-- <ruby>[発生](../words/発生.md)<rt>ㄈㄚㄊㄙㄚㄫ</rt></ruby>: to happen, occur, arise — the closest existing match for Rosenfelder's "generate," though it's intransitive (things arise/come about) rather than transitive (X generates Y).
+- <ruby>[発生](../words/発生.md)<rt>ㄈㄚㄊㄙㄚㄫ</rt></ruby>: to happen, occur, arise — intransitive (things arise/come about) rather than transitive (X generates Y).
 - <ruby>[起](../words/起.md)<rt>ㄎㄧ</rt></ruby>: to rise up, arise.
 - <ruby>[生産](../words/生産.md)<rt>ㄙㄚㄫㄙㄚㄋ</rt></ruby>: to produce, manufacture — the transitive counterpart 発生 lacks, though its everyday register leans industrial/economic (to manufacture goods) rather than purely ontological; see Semantic Range Notes.
 - <ruby>[実現](../words/実現.md)<rt>ㄙㄧㄊㄏ⼶ㄋ</rt></ruby>: to realize, implement — actualization of something already conceived (a plan, a dream), distinct from 発生's sense of something simply arising.
@@ -278,7 +278,7 @@ Rosenfelder names one concept ("present"); the vault holds a dozen real near-syn
 
 ### Matters & Manner
 
-- <ruby>[事](../words/事.md)<rt>ㄐㄧ</rt></ruby>: a thing, a matter, an action — the bound noun-class root also seen throughout [[Grammar]]'s own correlative-pronoun paradigm (此事, 何事, etc.).
+- <ruby>[事](../words/事.md)<rt>ㄐㄧ</rt></ruby>: a thing, a matter, an action — the noun-class word also seen throughout [[Grammar]]'s own correlative-pronoun paradigm (此事, 何事, etc.).
 - <ruby>[事宜](../words/事宜.md)<rt>ㄐㄧ·ㄜㄧ</rt></ruby>: an arrangement, matters to be attended to.
 - <ruby>[様子](../words/様子.md)<rt>⼘ㄫㄐㄜ</rt></ruby>: appearances, manner, the state of things.
 - <ruby>[有様](../words/有様.md)<rt>⼜⼘ㄫ</rt></ruby>: calmly, forbearingly (dated) — 有 is a 代用字 for 宥 "lenient," so the word is not related to 有 "to have."
@@ -298,11 +298,11 @@ Rosenfelder names one concept ("present"); the vault holds a dozen real near-syn
 - <ruby>[嬉遊](../words/嬉遊.md)<rt>ㄏㄧ⼜ㄛ</rt></ruby> / <ruby>[遊戯](../words/遊戯.md)<rt>⼜ㄛㄏㄨㄧ</rt></ruby>: to play, frolic, enjoy oneself — a state-of-being verb (to be at play/leisure) rather than a game noun.
 ## Semantic Range Notes
 
-The most consequential feature of this domain is that Dan'a'yo, following Chinese, **splits "to be" into six genuinely distinct, non-interchangeable words** rather than merging them the way English does — confirmed by the vault's own grammar, where all six independently share `pos: 系詞` (copula), not a coincidence of similar meaning but a real shared grammatical class. [[是]] is the identity copula ("this is that"), with [[非]] as its direct negation ("this is not that"). [[在]] is the locative/existential copula ("X is located at Y" / "X exists"), with [[存在]] as the general abstract verb/noun for existence itself — distinct from 在's specifically locative flavor. [[有]] is possessive-existential ("X has Y" / "there is a Y"), with [[無]] as its negation ("there is no Y"). [[莫]] is a sixth, subtler case: a negative existential *quantifier* over an action or agent rather than a static negation of possession — "莫 + verb" means "no one/nothing does [verb]," distinct from 無's flat "there is not [a thing]." A learner cannot substitute any of these for another — "the book is on the table" needs 在, not 是; "there is a book" needs 有, not 在; "no one came" needs 莫, not 無.
+The most consequential feature of this domain is that Dan'a'yo, following Chinese, **splits "to be" into six genuinely distinct, non-interchangeable words** rather than merging them the way English does, the six copulas (系詞) of the grammar, in three pairs. [[是]] is the identity copula ("this is that"), with [[非]] as its direct negation ("this is not that"). [[在]] is the locative/existential copula ("X is located at Y" / "X exists"), with [[存在]] as the general abstract verb/noun for existence itself — distinct from 在's specifically locative flavor. [[有]] is possessive-existential ("X has Y" / "there is a Y"), with [[無]] as its negation ("there is no Y"). [[莫]] is the negative of 在 ("X is not at Y"); in literary use before a verb it also means "none can, no one" (莫能). A learner cannot substitute any of these for another — "the book is on the table" needs 在, not 是; "there is a book" needs 有, not 在; "the book is not on the table" needs 莫, not 無.
 
 **Being, reality and the unreal are four different questions.** [[存在]] says only that a thing is; [[実在]] says that it is really so, in fact and not only in thought; [[現存]] says that it has survived and is still there now; [[実体]] names the substance that underlies how a thing appears ([[現象]]). [[現実]] is reality as the actual state of affairs, and [[不在]] is not being here, where [[無]] is not being anywhere. The unreal has its own pair: [[虚構]] stresses that a thing was constructed (a fiction, a fabrication), [[架空]] says that it exists only in an idea or a story, and both are the opposite of 実在. [[虚]] is the philosophical noun for emptiness itself; the pure fantasy word [[幻想]] lives on [[Mind]].
 
-**Totality is a ladder of words, not one word.** [[萬物]] and [[万物]] are the plain "myriad things" — two distinct words in the vault's 萬/万 convention, not one word with an alias. [[万象]] leans toward natural phenomena, and [[事物]] is the academic register that pairs concrete 物 with abstract 事. [[一切]] is the abstract "all, without exception"; [[全体]] presents a concrete group or collective as one body, while [[全部]] aggregates every constituent part or item. [[各種]] means "every kind" rather than "every one."
+**Totality is a ladder of words, not one word.** [[萬物]] and [[万物]] are the plain "myriad things" — two distinct words, 萬 being the anti-falsification numeral, not one word with an alias. [[万象]] leans toward natural phenomena, and [[事物]] is the academic register that pairs concrete 物 with abstract 事. [[一切]] is the abstract "all, without exception"; [[全体]] presents a concrete group or collective as one body, while [[全部]] aggregates every constituent part or item. [[各種]] means "every kind" rather than "every one."
 
 English "present" is a genuine polysemy trap that Dan'a'yo does **not** collapse into one word: the temporal sense ([[現在]], "now"; [[現]] as the adjective; [[目前]]/[[眼前]], "before one's eyes"), the attendance sense ([[出席]], "present at"), the display/verb sense ([[提示]], "to present, show"), and the gift-noun sense ([[礼物]], "a present") are all separate, unrelated words. [[現状]] is the present state of affairs, and [[現実]] the present reality. A learner reaching for "present" in English needs to first decide which of these senses is meant before choosing a Dan'a'yo word.
 
@@ -316,9 +316,9 @@ The **change cluster is similarly split by manner rather than left as one generi
 
 **Unique has three shades.** [[唯一]] counts: the only one of its class. [[独特]] describes: a character unlike any other. [[特殊]] (on [[Valuation]]) marks the exception to the usual. [[抽象]] is the abstract, with [[具体]] (on [[Mind]]) its concrete counterpart. For comparison, [[差異]] is the neutral noun for a difference and [[差別]] the verb that adds the social sense of discriminating.
 
-**生成 fills the transitive-generate gap.** Rosenfelder's abstract "to generate" had no good match: [[発生]] ("to happen, arise") covers the intransitive neighbor, and [[生産]] is a genuine transitive verb whose everyday register leans industrial/economic ("to manufacture goods"). [[生成]] is the ontological verb, to come into being or to bring into being, and 発生 and 生産 remain the right words for the other two.
+**生成, 発生 and 生産 divide "to generate".** [[発生]] ("to happen, arise") covers the intransitive neighbor, and [[生産]] is a genuine transitive verb whose everyday register leans industrial/economic ("to manufacture goods"). [[生成]] is the ontological verb, to come into being or to bring into being.
 
-**The "Presenting, Showing & Offering" cluster is large because the vault holds a dozen genuine near-synonyms for one Rosenfelder concept.** Most are grouped by register rather than individually differentiated — [[提示]] is the plain default, [[展示]]/[[展覧]]/[[陳列]] are the exhibition register, [[披露]]/[[開示]]/[[顕示]] specifically mean "reveal what was hidden" rather than "show what's already visible." Only two carry a genuinely distinct, worth-flagging nuance: [[誇示]] is pejorative ("show off, flaunt"), and [[陳述]] borders [[Law]]'s own vocabulary (a formal statement, a deposition) rather than staying in this domain's ordinary register.
+**The "Presenting, Showing & Offering" cluster is large: it holds many near-synonyms.** Most are grouped by register rather than individually differentiated — [[提示]] is the plain default, [[展示]]/[[展覧]]/[[陳列]] are the exhibition register, [[披露]]/[[開示]]/[[顕示]] specifically mean "reveal what was hidden" rather than "show what's already visible." Only two carry a genuinely distinct, worth-flagging nuance: [[誇示]] is pejorative ("show off, flaunt"), and [[陳述]] borders [[Law]]'s own vocabulary (a formal statement, a deposition) rather than staying in this domain's ordinary register.
 
 The **fate/destiny cluster** ([[運命]]/[[命運]]/[[宿命]]/[[運数]]/[[因縁]]) has five real, independently attested words for the same underlying concept, none of which the source languages themselves reduce to a single term, so Dan'a'yo doesn't force one either. [[随性]] sits in the cluster's list but is a different idea: to follow one's own nature, easygoing.
 
@@ -327,7 +327,7 @@ The **fate/destiny cluster** ([[運命]]/[[命運]]/[[宿命]]/[[運数]]/[[因�
 **Related domains**:
 - [[Possession]] — [[有]], [[無]] and [[欠乏]] here are the existential side of having and lacking; ownership, lending, giving and taking are housed there.
 - [[Grammar]] — the six-way 是/非/在/有/無/莫 copula split (`pos: 系詞`) is a core grammatical topic in its own right, not just vocabulary; see [[grammar/文法 - 97品詞|文法 - 97品詞]] and this domain's own [[系詞]]/[[繋辞]] entries above.
-- [[Life]] — birth, death, and the life cycle are deliberately excluded from this domain even though they're conceptually adjacent to "existence"; Rosenfelder keeps them as a separate topic, and this vault follows that split. 生/死 and their compounds (生活, 死亡, 誕生, 出生率, 死亡率, 死亡人数, 分娩, 生育, 生死) belong there, not here.
+- [[Life]] — birth, death and the life cycle (生, 死 and their compounds such as 生活, 死亡, 誕生) are housed there.
 - [[Law]] — [[陳述]] above and [[隠滅]]'s "destroy evidence" sense border this domain's own testimony/evidence vocabulary.
 - [[Mind]] — [[幻想]] (fantasy), [[具体]] (concrete) and [[原因]] (cause) are housed there.
 - [[Knowledge]] — [[必然]] (necessity), [[偶然]] (chance), [[実際]] (actual), [[事実]] (fact) and [[真実]] (truth) are housed there.

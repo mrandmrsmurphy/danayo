@@ -23,7 +23,8 @@ skip_number: 2-14-2
 grade_level: "2"
 pos: 事詞
 english:
-  - entertain
+  - rise
+  - prosper
 羅馬字: hǝng
 諺文: 흥
 joyo_level: "5"

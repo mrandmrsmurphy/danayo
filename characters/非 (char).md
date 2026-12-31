@@ -18,7 +18,8 @@ skip_number: 1-4-4
 grade_level: "2"
 pos: 系詞
 english:
-  - ain't
+  - is not
+  - not
 羅馬字: fi
 諺文: 삐
 joyo_level: "5"
