@@ -63,6 +63,7 @@ boundedness: 90
 - <ruby>[[大罪]]<rt>ㄉㄚㄧㄐㄛㄧ</rt></ruby> "grave sin, mortal sin"
 - <ruby>[[罪悪]]<rt>ㄐㄛㄧㄚㄎ</rt></ruby> "iniquity, wrongdoing"
 - <ruby>[[罪業]]<rt>ㄐㄛㄧㄝㄆ</rt></ruby> "sin as a deed; a sinful act"
+- <ruby>[[重罪]]<rt>ㄑㄛㄫㄐㄛㄧ</rt></ruby> "felony"
 
 ## Chengyu
 - <ruby>[[世間罪盛]]<rt>ㄙㄝㄍㄚㄋㄐㄛㄧㄙㄧㄫ</rt></ruby> "the world is sinful"

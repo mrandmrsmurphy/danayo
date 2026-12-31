@@ -1,6 +1,6 @@
 ---
 language: English
-date-last-perfect: 2026-10-21
+date-last-perfect: 2026-12-31
 ---
 
 |  #  |     English     | 上古漢語 |  Man.  | Cant.  |        Japan.        |         Kor.         |                 V.                 |                Dan'a'yo                |     |
@@ -28,7 +28,7 @@ date-last-perfect: 2026-10-21
 | 19  |      some       |      |   一些   |   啲    |          少し          |          堇           |             𠬠数 một số             |    <ruby>[[某]]<rt>ㄇㄛㄨ</rt></ruby>    |     |
 | 20  |       few       |  少   |   少    |   少    |         少ない          |          少           |            𠬠𠃣 một ít             |    <ruby>[[少]]<rt>ㄙㄛㄨ</rt></ruby>    |     |
 | 21  |      other      | 他,它  |   其他   |   其他   |          他           |          他           |               恪 khác               |    <ruby>[[他]]<rt>ㄊㄜ</rt></ruby>    |     |
-|     |      zero       |      |        |        |                      |                      |               零 leng               |                                        |     |
+|     |      zero       |      |        |        |                      |                      |               零 leng               |     <ruby>[[零]]<rt>ㄌㄝㄫ</rt></ruby>     |     |
 | 22  |       one       |  一   |   一    |   一    |          一つ          |          一           |               𠬠 một               |    <ruby>[[一]]<rt>ㄧㄊ</rt></ruby>    |     |
 | 23  |       two       |  二   |   二    |   二    |          二つ          |          二           |               𠄩 hai               |    <ruby>[[二]]<rt>ㄋㄧㄜ</rt></ruby>    |     |
 | 24  |      three      |  三   |   三    |   三    |          三つ          |          三           |               𠀧 ba                |    <ruby>[[三]]<rt>ㄙㄚㄇ</rt></ruby>    |     |
@@ -99,10 +99,10 @@ date-last-perfect: 2026-10-21
 | 76  |      mouth      |  口   |   嘴    |  嘴, 口  |          口           |       口 (입 구)        |              𠰘 miệng              | <ruby>[[口]]<rt>ㄎㄛㄨ</rt></ruby>  |     |
 | 77  |      tooth      |  牙   |   牙齒   |   牙    |          歯           |      牙 (어금니 아)       |              𪘵 răng               |           <ruby>[[歯]]<rt>ㄑㄧ</rt></ruby>, <ruby>[[長牙]]<rt>ㄐㄚㄫㄚ</rt></ruby>            |     |
 | 78  |     tongue      |  舌   |   舌    |   脷    |          舌           |       舌 (혀 설)        |              𥚇 lưỡi               | <ruby>[[舌]]<rt>ㄙㄝㄊ</rt></ruby>  |     |
-| 79  |   fingernail    |  指   |   指甲   |   指甲   |                      |     𤔽拪 móng tay     |             指甲 jiǝgap              | <ruby>[[指甲]]<rt>ㄐㄧㄜㄍㄚㄆ</rt></ruby>  |     |
+| 79  |   fingernail    |  指   |   指甲   |   指甲   |          爪          |       爪 (손톱 조)      |            𤔽拪 móng tay             | <ruby>[[指甲]]<rt>ㄐㄧㄜㄍㄚㄆ</rt></ruby>  |     |
 | 80  |      foot       |  足   |   腳    |   腳    |          足           |          足           |               眞 chân               | <ruby>[[足]]<rt>ㄐㄛㄎ</rt></ruby>  |     |
 | 81  |       leg       |  腿   |   腿    |   腳    |          足           |                      |                                    | <ruby>[[脚]]<rt>ㄍ⼘ㄎ</rt></ruby>  |     |
-| 82  |      knee       |  膝   |   膝    |   膝頭   |                      |      頭𨆝đầu gối      |               膝 sit                | <ruby>[[膝蓋]]<rt>ㄙㄜㄊㄍㄚㄧ</rt></ruby>  |     |
+| 82  |      knee       |  膝   |   膝    |   膝頭   |          膝          |       膝 (무릎 슬)      |             頭𨆝đầu gối              | <ruby>[[膝蓋]]<rt>ㄙㄜㄊㄍㄚㄧ</rt></ruby>  |     |
 | 83  |      hand       |  手   |   手    |   手    |          手           |       手 (손 수)        |                拪tay                | <ruby>[[手]]<rt>ㄙ⼜</rt></ruby>  |     |
 | 84  |      wing       |  翼   |   翅膀   |   翼    |          翼           |       翼 (날개 익)       |               𫅩cánh               | <ruby>[[羽翼]]<rt>ㄨㄧㄎ</rt></ruby>  |     |
 | 85  |      belly      |  肚   |   肚子   |   肚    |          腹           |                      |               䏾bụng                | <ruby>[[腹]]<rt>ㄈㄨㄎ</rt></ruby>  |     |
@@ -114,7 +114,7 @@ date-last-perfect: 2026-10-21
 | 91  |      liver      |  肝   |   肝    |   肝    |          肝           |       肝 (간 간)        |                肝gan                | <ruby>[[肝臓]]<rt>ㄍㄚㄋㄐㄚㄫ</rt></ruby>  |     |
 | 92  |      drink      |  飲   |   喝    |   飲    |          飲む          |                      |               㕵uống                | <ruby>[[飲]]<rt>ㄨㄇ</rt></ruby>  |     |
 | 93  |       eat       |  食   |   吃    |   食    |         食べる          |       食 (먹을 식)       |                𩛖ăn                | <ruby>[[食]]<rt>ㄙㄧㄎ</rt></ruby>  |     |
-| 94  |      bite       |  噬   |   咬    |   咬    |          噛む          |        齕????         |                哏cắn                | <ruby>[[咬]]<rt>⼘ㄨ</rt></ruby>  |     |
+| 94  |      bite       |  噬   |   咬    |   咬    |          噛む          |       齕 (깨물 흘)       |                哏cắn                | <ruby>[[咬]]<rt>⼘ㄨ</rt></ruby>  |     |
 | 95  |      suck       |  噆   |   吸    |  吸, 啜  |          吸う          |     吸 (숨 들이쉴 흡)      |                                    | <ruby>[[吸]]<rt>ㄏㄧㄆ</rt></ruby>  |     |
 | 96  |      spit       |  吐   |   吐    | 𦧲, 吐  |          吐く          |       吐 (토할 토)       |                喂ói                 |     <ruby>[[吐]]<rt>ㄊㄛ</rt></ruby>      |     |
 | 97  |      vomit      |  嘔   |   嘔    |   嘔    |          吐く          |                      |                                    | <ruby>[[吐]]<rt>ㄊㄛ</rt></ruby>  |     |
@@ -126,7 +126,7 @@ date-last-perfect: 2026-10-21
 | 103 |      know       |  知   |   知道   |   知    |          知る          |       知 (알 지)        |               別 biết               | <ruby>[[知]]<rt>ㄐㄨㄧ</rt></ruby>  |     |
 | 104 |      think      |  恁   |   想    |   諗    |          思う          |          思           |               𢣂nghĩ               | <ruby>[[思考]]<rt>ㄙㄚ·ㄎㄚㄨ</rt></ruby>  |     |
 | 105 |      smell      |  嗅   |   嗅    |   聞    |          嗅ぐ          |       臭 (냄새 취)       |             𪖭,哎 ngửi              | <ruby>[[嗅覚]]<rt>ㄏ⼜ㄍㄚㄎ</rt></ruby>  |     |
-| 106 |      fear       |  畏   |   怕    |  驚, 怕  |         恐れる          |          恐           |               𢜝 sợ                | <ruby>[[恐慌]]<rt>ㄎㄛㄫㄏ⺢ㄫ</rt></ruby>  |     |
+| 106 |      fear       |  畏   |   怕    |  驚, 怕  |         恐れる          |          恐           |               𢜝 sợ                |    <ruby>[[畏]]<rt>ㄛㄧ</rt></ruby>    |     |
 | 107 |      sleep      |  寢   |   睡    |   瞓    |          寝る          |                      |               𥄭 ngủ               | <ruby>[[睡眠]]<rt>ㄙㄨㄧㄇㄝㄇ</rt></ruby>  |     |
 | 108 |      live       |  生   |   活    |   生    |         生きる          |          活           |           生𤯨 sinh sống            | <ruby>[[生活]]<rt>ㄙㄚㄫㄏ⺢ㄊ</rt></ruby>  |     |
 | 109 |       die       |  死   |   死    |   死    |          死ぬ          |       死 (죽을 사)       |              𣩂 chết               | <ruby>[[死亡]]<rt>ㄙㄧㄜㄇㄚㄫ</rt></ruby>  |     |
@@ -135,7 +135,7 @@ date-last-perfect: 2026-10-21
 | 112 |      hunt       |  獵   |   打獵   |   打猎   |          狩る          |       獵 (사냥 렵)       |            𤜬𢏑 săn bắn            | <ruby>[[獵]]<rt>ㄌㄛㄆ</rt></ruby>  |     |
 | 113 |       hit       |  擊   |   打    |   打    |          叩く          |       打 (칠 타)        |               打 đánh               | <ruby>[[打撃]]<rt>ㄉㄚㄍㄝㄎ</rt></ruby>  |     |
 | 114 |       cut       |  斷   |   割    |  切, 剪  |          切る          |       切 (끊을 절)       |                                    | <ruby>[[切]]<rt>ㄑㄝㄊ</rt></ruby>  |     |
-| 115 |      split      |  裂   |   劈開   |   劈開   |          割る          |          坼           |               𪮞chặt               | <ruby>[[破裂]]<rt>ㄆㄜㄌㄝㄊ</rt></ruby>  |     |
+| 115 |      split      |  裂   |   劈開   |   劈開   |          割る          |          坼           |               𪮞chặt               |   <ruby>[[割]]<rt>ㄍㄚㄊ</rt></ruby>   |     |
 | 116 |      stab       |  刺   |   刺    |   插    |          刺す          |       刺 (찌를 자)       |                荄gai                | <ruby>[[刺]]<rt>ㄑㄧㄎ</rt></ruby>  |     |
 | 117 |     scratch     |  刮   |   搔    |   刮    |          掻く          |                      |                                    | <ruby>[[掻]]<rt>ㄙㄚㄨ</rt></ruby>  |     |
 | 118 |       dig       |  掘   |   挖    |   掘    |          掘る          |                      |                掏đào                | <ruby>[[掘]]<rt>ㄍㄨㄊ</rt></ruby>  |     |
@@ -146,7 +146,7 @@ date-last-perfect: 2026-10-21
 | 123 |       lie       |  臥   |   躺    |   瞓    |          寝る          |                      |               𦣰nằm                | <ruby>[[臥]]<rt>⺢</rt></ruby>  |     |
 | 124 |       sit       |  坐   |   坐    |   坐    |          座る          |       坐 (앉을 좌)       |               𡎥ngồi               | <ruby>[[坐]]<rt>ㄐ⺢</rt></ruby>  |     |
 | 125 |      stand      |  立   |   站    |   企    |         起きる          |                      |               𨅸đứng               | <ruby>[[立]]<rt>ㄌㄧㄆ</rt></ruby>  |     |
-| 126 |      turn       |  轉   |   轉    |   轉    |          回る          |                      |               搓xoay                | <ruby>[[転化]]<rt>ㄐ⼔ㄋㄏ⺢</rt></ruby>  |     |
+| 126 |      turn       |  轉   |   轉    |   轉    |          回る          |                      |               搓xoay                | <ruby>[[回転]]<rt>ㄏㄛㄧㄐ⼔ㄋ</rt></ruby> |     |
 | 127 |      fall       |  墮   |   落下   |   跌    |         落ちる          |                      |           𣑎𨑜rơi xuống            | <ruby>[[落下]]<rt>ㄌㄚㄎㄏㄚ</rt></ruby>  |     |
 | 128 |      give       |  賦   |   給    |   畀    |          贈る          |       付, 賜, 授        |                朱cho                | <ruby>[[贈与]]<rt>ㄐㄜㄫ⼄</rt></ruby>  |     |
 | 129 |      hold       |  執   |   握    |   揸    |          持つ          |                      |                扱cặp                | <ruby>[[持]]<rt>ㄉㄧ</rt></ruby>  |     |
@@ -157,7 +157,7 @@ date-last-perfect: 2026-10-21
 | 134 |      pull       |  引   |   拉    |  拉, 掹  |          引く          |       引 (끌 인)        |                捁kéo                | <ruby>[[引]]<rt>ㄧㄋ</rt></ruby>  |     |
 | 135 |      push       |  推   |   推    |  推, 噰  |          押す          |                      |                掋đẩy                | <ruby>[[推]]<rt>ㄑㄨㄧ</rt></ruby>  |     |
 | 136 |      throw      |  投   |   扔    |  抌, 掉  |         投げる          |                      |                捻ném                | <ruby>[[投]]<rt>ㄉㄛㄨ</rt></ruby>  |     |
-| 137 |       tie       |  繫   |   綁    |   綁    |          結ぶ          |       繫 (맬 계)        |                                    | <ruby>[[繋辞]]<rt>ㄏㄝㄧㄑㄧ</rt></ruby>  |     |
+| 137 |       tie       |  繫   |   綁    |   綁    |          結ぶ          |       繫 (맬 계)        |                                    |   <ruby>[[結]]<rt>ㄍㄝㄊ</rt></ruby>   |     |
 | 138 |       sew       |  縫   |   縫    |   聯    |          縫う          |       縫 (꿰맬 봉)       |                                    | <ruby>[[縫製]]<rt>ㄅㄛㄫㄐㄝ</rt></ruby>  |     |
 | 139 |      count      |  數   |   數    |   數    |         数える          |       數 (셀 수)        |                                    |                <ruby>[[計数]]<rt>ㄍㄝㄧㄙㄨ</rt></ruby>                |     |
 | 140 |       say       |  曰   |   說    |   講    |          言う          |       言 (말씀 언)       |                                    |                <ruby>[[言]]<rt>ㄝㄋ</rt></ruby>                |     |
@@ -186,7 +186,7 @@ date-last-perfect: 2026-10-21
 | 162 |       sky       |  天   |   天    |   天    |          空           | 天 (하늘 천) --空 is air  |               𡗶trời               |                <ruby>[[天]]<rt>ㄊㄝㄋ</rt></ruby>                |     |
 | 163 |      wind       |  風   |   風    |   風    |          風           |       風 (바람 풍)       |               𫗄gió                |                <ruby>[[風]]<rt>ㄈㄨㄫ</rt></ruby>                |     |
 | 164 |      snow       |      |   雪    |   雪    |          雪           |       雪 (눈 설)        |               雪tuyết               |                <ruby>[[雪]]<rt>ㄙ⼔ㄊ</rt></ruby>                |     |
-| 165 |       ice       |      |   冰    |   冰    |          氷           |       氷 (얼음 빙)       |               冰băng                |            <ruby>[[氷水]]<rt>ㄅㄧㄫㄙㄨ</rt></ruby>            |     |
+| 165 |       ice       |      |   冰    |   冰    |          氷           |       氷 (얼음 빙)       |               冰băng                |              <ruby>[[氷]]<rt>ㄅㄧㄫ</rt></ruby>             |     |
 | 166 |      smoke      |  煙   |   煙    |   煙    |          煙           |       煙 (연기 연)       |               𤐡khói               |            <ruby>[[煙気]]<rt>ㄝㄋㄎㄧㄜ</rt></ruby>            |     |
 | 167 |      fire       |  火   |   火    |   火    |          火           |       火 (불 화)        |                焒lửa                |                <ruby>[[火]]<rt>ㄏ⺢</rt></ruby>                |     |
 | 168 |      ashes      |  灰   |   灰    |   灰    |          灰           |       灰 (재 회)        |                                    |                <ruby>[[灰]]<rt>ㄏㄛㄧ</rt></ruby>                |     |
@@ -216,8 +216,8 @@ date-last-perfect: 2026-10-21
 | 192 |      dull       |  敦   |   鈍    |   掘    |          鈍い          |       鈍 (무딜 둔)       |                                    |                 <ruby>[[鈍]]<rt>ㄉㄛㄋ</rt></ruby>                  |     |
 | 193 |     smooth      |      |   光滑   |   滑    |         滑らか          |                      |           凭𪪇bằng phẳng            |                 <ruby>[[滑]]<rt>ㄏ⺢ㄊ</rt></ruby>                  |     |
 | 194 |       wet       |  濕   |   濕    |   濕    |         濡れる          |      濕 (축축할 습)       |                㲸ướt                |                 <ruby>[[湿]]<rt>ㄙㄧㄆ</rt></ruby>                  |     |
-| 195 |       dry       |  乾   |   乾    |   乾    |          乾く          |       乾 (하늘 건)       |                乾cạn                |              <ruby>[[乾燥]]<rt>ㄍ⼶ㄋㄙㄚㄨ</rt></ruby>              |     |
-| 196 |     correct     |  正   |   對    |   啱    |         正しい          |                      |               𦤾đến                |                 <ruby>[[正]]<rt>ㄐㄧㄫ</rt></ruby>                  |     |
+| 195 |       dry       |  乾   |   乾    |   乾    |          乾く          |       乾 (마를 건)       |                乾cạn                |              <ruby>[[乾燥]]<rt>ㄍ⼶ㄋㄙㄚㄨ</rt></ruby>              |     |
+| 196 |     correct     |  正   |   對    |   啱    |         正しい          |                      |               中 đúng              |                 <ruby>[[正]]<rt>ㄐㄧㄫ</rt></ruby>                  |     |
 | 197 |      near       |  近   |   近    |   近    |          近い          |      近 (가까울 근)       |               𧵆gần                |                 <ruby>[[近]]<rt>ㄍㄧㄋ</rt></ruby>                  |     |
 | 198 |       far       |  遠   |   遠    |   遠    |          遠い          |       遠 (멀 원)        |                賒xa                 |                  <ruby>[[遠]]<rt>ㄛㄋ</rt></ruby>                   |     |
 | 199 |      right      |  右   |   右    |   右    |          右           |      右 (오른쪽 우)       |               沛phải                |                <ruby>[[右側]]<rt>⼜ㄐㄧㄎ</rt></ruby>                 |     |
@@ -227,5 +227,5 @@ date-last-perfect: 2026-10-21
 | 203 |      with       |      |   和    |   同    |          と           |      留 (머무를 류)       |               貝 với                |                  <ruby>[[共]]<rt>ㄍ⼄ㄫ</rt></ruby>                  |     |
 | 204 |       and       |  眔   |   和    |  同, 與  |          と           |       果 (과실 과)       |                吧 và                |        <ruby>[[与]]<rt>⼄</rt></ruby> / <ruby>[[而]]<rt>ㄋㄧ</rt></ruby>         |     |
 | 205 |       if        |      |   如果   |   如果   |          若し          |       萬若 (만약)        |               𠮩 nếu               |                  <ruby>[[若]]<rt>ㄋ⼘</rt></ruby>                   |     |
-| 206 |     because     |      |   因為   |   因爲   |         何故なら         |       以 (써 이)        |                爲 vì                |                <ruby>[[因由]]<rt>ㄧㄋ·⼜ㄛ</rt></ruby>                 |     |
+| 206 |     because     |      |   因為   |   因爲   |         何故なら         |       以 (써 이)        |                爲 vì                |                 <ruby>[[因為]]<rt>ㄧㄋ⼔ㄋ</rt></ruby>                 |     |
 | 207 |      name       |  名   |   名    |   名    |          名           |       名 (이름 명)       |               𠸛 tên               |                  <ruby>[[名]]<rt>ㄇㄧㄫ</rt></ruby>                   |     |
