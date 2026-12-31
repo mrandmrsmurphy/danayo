@@ -17,8 +17,8 @@ skip_number: 1-3-7
 grade_level: "6"
 pos: 名詞
 english:
-  - riverbank
-  - shore
+  - inlet
+  - river mouth
 羅馬字: po
 諺文: 포
 joyo_level: 高等

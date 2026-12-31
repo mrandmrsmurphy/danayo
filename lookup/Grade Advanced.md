@@ -277,7 +277,7 @@ tags: [lookup]
 263. <ruby>[[殆]]<rt>ㄉㄛㄧ</rt></ruby> - danger, jeopardy
 264. <ruby>[[毅]]<rt>ㄧㄜ</rt></ruby> - strongly, resolutely
 265. <ruby>[[毫 (char)|毫]]<rt>ㄏㄚㄨ</rt></ruby> - fine hair, milli-
-266. <ruby>[[汀 (char)|汀]]<rt>ㄊㄝㄫ</rt></ruby> - sand bar
+266. <ruby>[[汀 (char)|汀]]<rt>ㄊㄝㄫ</rt></ruby> - water's edge
 267. <ruby>[[汎 (char)|汎]]<rt>ㄈㄚㄇ</rt></ruby> - pan-
 268. <ruby>[[沌]]<rt>ㄉㄛㄋ</rt></ruby> - chaotic, confused, turbid
 269. <ruby>[[沐]]<rt>ㄇㄛㄎ</rt></ruby> - bathe, cleanse, wash
@@ -288,7 +288,7 @@ tags: [lookup]
 274. <ruby>[[洒 (char)|洒]]<rt>ㄙ⺢ㄧ</rt></ruby> - sprinkle, spray
 275. <ruby>[[津]]<rt>ㄐㄧㄋ</rt></ruby> - ferry crossing, ford, haven
 276. <ruby>[[洲 (char)|洲]]<rt>ㄐㄨㄛ</rt></ruby> - islet
-277. <ruby>[[浜 (char)|浜]]<rt>ㄅㄧㄋ</rt></ruby> - coast, edge, bank
+277. <ruby>[[浜 (char)|浜]]<rt>ㄅㄧㄋ</rt></ruby> - sandy beach
 278. <ruby>[[浬 (char)|浬]]<rt>ㄌㄧ</rt></ruby> - nautical mile, knot
 279. <ruby>[[浩]]<rt>ㄏㄚㄨ</rt></ruby> - great, numerous, vast
 280. <ruby>[[浣]]<rt>ㄏ⺢ㄎ</rt></ruby> - wash
@@ -296,7 +296,7 @@ tags: [lookup]
 282. <ruby>[[涜]]<rt>ㄉㄛㄎ</rt></ruby> - ditch, gutter
 283. <ruby>[[淀]]<rt>ㄉㄝㄋ</rt></ruby> - sediment, precipitate, shallow lake
 284. <ruby>[[淑]]<rt>ㄙㄨㄎ</rt></ruby> - pure, virtuous
-285. <ruby>[[淋 (char)|淋]]<rt>ㄌㄧㄇ</rt></ruby> - drain, drip
+285. <ruby>[[淋 (char)|淋]]<rt>ㄌㄧㄇ</rt></ruby> - drench, pour over
 286. <ruby>[[湾]]<rt>⺢ㄇ</rt></ruby> - gulf, bay
 287. <ruby>[[渣 (char)|渣]]<rt>ㄐ⺢</rt></ruby> - dregs, lees, sediment
 288. <ruby>[[滲]]<rt>ㄙㄛㄇ</rt></ruby> - soak through
@@ -305,7 +305,7 @@ tags: [lookup]
 291. <ruby>[[潰 (char)|潰]]<rt>ㄏㄛㄧ</rt></ruby> - crush, breakdown
 292. <ruby>[[瀑]]<rt>ㄅㄛㄎ</rt></ruby> - waterfall, cascade
 293. <ruby>[[灌]]<rt>ㄍ⺢ㄋ</rt></ruby> - pour, irrigate
-294. <ruby>[[灘 (char)|灘]]<rt>ㄊㄚㄋ</rt></ruby> - bank, shoal
+294. <ruby>[[灘 (char)|灘]]<rt>ㄊㄚㄋ</rt></ruby> - shoal, shallows
 295. <ruby>[[灼]]<rt>ㄐㄚㄎ</rt></ruby> - cauterize
 296. <ruby>[[炒 (char)|炒]]<rt>ㄑㄚㄨ</rt></ruby> - fry, sauté
 297. <ruby>[[烝]]<rt>ㄙㄧㄫ</rt></ruby> - masses, crowd
@@ -331,7 +331,7 @@ tags: [lookup]
 317. <ruby>[[璽]]<rt>ㄙㄝ</rt></ruby> - emperor's seal
 318. <ruby>[[瓷]]<rt>ㄑㄧ</rt></ruby> - porcelain, chinaware
 319. <ruby>[[甥 (char)|甥]]<rt>ㄙㄚㄫ</rt></ruby> - nephew
-320. <ruby>[[畔 (char)|畔]]<rt>ㄅㄚㄋ</rt></ruby> - ridge, boundary
+320. <ruby>[[畔 (char)|畔]]<rt>ㄅㄚㄋ</rt></ruby> - waterside, field edge
 321. <ruby>[[畢]]<rt>ㄆㄧㄊ</rt></ruby> - all in all, after all
 322. <ruby>[[畿]]<rt>ㄍㄧㄜ</rt></ruby> - capital district
 323. <ruby>[[疆]]<rt>ㄍ⼘ㄋ</rt></ruby> - boundary, frontier, territory

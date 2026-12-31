@@ -18,9 +18,7 @@ skip_number: 1-3-7
 grade_level: "先進"
 pos: 名詞
 english:
-  - coast
-  - edge
-  - bank
+  - sandy beach
 羅馬字: bin
 諺文: "빈"
 joyo_level: "高等"

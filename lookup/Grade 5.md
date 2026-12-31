@@ -202,7 +202,7 @@ Each entry shows at most its first three English meanings; the character page li
 186. <ruby>[[漏 (char)|漏]]<rt>ㄌㄛㄨ</rt></ruby> - leak
 187. <ruby>[[漸]]<rt>ㄐㄝㄇ</rt></ruby> - gradually
 188. <ruby>[[潤 (char)|潤]]<rt>ㄋㄨㄋ</rt></ruby> - soft, smooth, wet
-189. <ruby>[[澈]]<rt>ㄐㄝㄊ</rt></ruby> - penetrate
+189. <ruby>[[澈]]<rt>ㄐㄝㄊ</rt></ruby> - crystal-clear
 190. <ruby>[[濃]]<rt>ㄋㄛㄫ</rt></ruby> - concentrated
 191. <ruby>[[濫]]<rt>ㄌㄚㄇ</rt></ruby> - flooding, excessive, overflowing
 192. <ruby>[[炉]]<rt>ㄌㄛ</rt></ruby> - stove, hearth

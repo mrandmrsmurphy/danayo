@@ -228,7 +228,7 @@ Each entry shows at most its first three English meanings; the character page li
 212. <ruby>[[泡]]<rt>ㄆㄚㄨ</rt></ruby> - bubbles
 213. <ruby>[[沸]]<rt>ㄈㄨㄊ</rt></ruby> - seethe, boil
 214. <ruby>[[泊]]<rt>ㄅㄚㄎ</rt></ruby> - lie at anchor
-215. <ruby>[[浦 (char)|浦]]<rt>ㄆㄛ</rt></ruby> - riverbank, shore
+215. <ruby>[[浦 (char)|浦]]<rt>ㄆㄛ</rt></ruby> - inlet, river mouth
 216. <ruby>[[渋]]<rt>ㄙㄧㄆ</rt></ruby> - astringent, harsh, rough
 217. <ruby>[[涯 (char)|涯]]<rt>⼘ㄧ</rt></ruby> - horizon, shore, border
 218. <ruby>[[液]]<rt>⼶ㄎ</rt></ruby> - fluid, sap

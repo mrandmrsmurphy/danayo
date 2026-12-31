@@ -175,7 +175,7 @@ Each entry shows at most its first three English meanings; the character page li
 159. <ruby>[[段 (char)|段]]<rt>ㄉ⺢ㄋ</rt></ruby> - step
 160. <ruby>[[毒 (char)|毒]]<rt>ㄉㄛㄎ</rt></ruby> - poisonous
 161. <ruby>[[池 (char)|池]]<rt>ㄐㄨㄧ</rt></ruby> - pond, reservoir
-162. <ruby>[[没 (char)|没]]<rt>ㄇㄛㄊ</rt></ruby> - drown, sink
+162. <ruby>[[没 (char)|没]]<rt>ㄇㄛㄊ</rt></ruby> - sink
 163. <ruby>[[沿 (char)|沿]]<rt>⼔ㄇ</rt></ruby> - edge, side
 164. <ruby>[[況]]<rt>ㄏ⺢ㄫ</rt></ruby> - condition
 165. <ruby>[[法 (char)|法]]<rt>ㄈㄚㄆ</rt></ruby> - rule, law

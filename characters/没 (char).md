@@ -20,7 +20,6 @@ skip_number: 1-3-4
 grade_level: "4"
 pos: 性詞
 english:
-  - drown
   - sink
 羅馬字: mod
 諺文: 몯

@@ -17,8 +17,8 @@ skip_number: 1-3-18
 grade_level: "先進"
 pos: 名詞
 english:
-  - bank
   - shoal
+  - shallows
 羅馬字: tan
 諺文: "탄"
 joyo_level: "日本人名用漢字"

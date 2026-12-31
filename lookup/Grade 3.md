@@ -200,7 +200,7 @@ Each entry shows at most its first three English meanings; the character page li
 184. <ruby>[[泳 (char)|泳]]<rt>ㄨㄧㄫ</rt></ruby> - swim
 185. <ruby>[[洋]]<rt>⼘ㄫ</rt></ruby> - ocean, sea
 186. <ruby>[[洞]]<rt>ㄉㄛㄫ</rt></ruby> - cave, ravine, vale
-187. <ruby>[[浄]]<rt>ㄐㄝㄫ</rt></ruby> - clean, neat, tidy
+187. <ruby>[[浄]]<rt>ㄐㄝㄫ</rt></ruby> - clean, tidy
 188. <ruby>[[浪]]<rt>ㄌㄚㄫ</rt></ruby> - wave
 189. <ruby>[[浮 (char)|浮]]<rt>ㄅㄨㄛ</rt></ruby> - float, waft
 190. <ruby>[[浴]]<rt>⼄ㄎ</rt></ruby> - bathe

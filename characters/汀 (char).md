@@ -16,7 +16,7 @@ skip_number: 1-3-2
 grade_level: "先進"
 pos: 名詞
 english:
-  - sand bar
+  - water's edge
 羅馬字: teng
 諺文: "텅"
 joyo_level: "日本人名用漢字"

@@ -22,8 +22,8 @@ skip_number: 1-3-8
 grade_level: "先進"
 pos: "事詞"
 english:
-  - drain
-  - drip
+  - drench
+  - pour over
 羅馬字: lim
 諺文: 림
 joyo_level: 日本人名用漢字

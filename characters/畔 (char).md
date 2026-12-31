@@ -17,8 +17,8 @@ skip_number: 1-5-5
 grade_level: "先進"
 pos: "名詞"
 english:
-  - ridge
-  - boundary
+  - waterside
+  - field edge
 羅馬字: ban
 諺文: "반"
 joyo_level: "高等"
