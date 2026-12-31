@@ -220,7 +220,7 @@ Each entry shows at most its first three English meanings; the character page li
 204. <ruby>[[汁 (char)|汁]]<rt>ㄐㄜㄆ</rt></ruby> - soup, juice
 205. <ruby>[[氾]]<rt>ㄈㄚㄇ</rt></ruby> - overflow
 206. <ruby>[[汝 (char)|汝]]<rt>ㄋㄛㄧ</rt></ruby> - you dear
-207. <ruby>[[汰]]<rt>ㄊㄚㄧ</rt></ruby> - scour
+207. <ruby>[[汰]]<rt>ㄊㄚㄧ</rt></ruby> - weed out
 208. <ruby>[[沃]]<rt>ㄛㄎ</rt></ruby> - fertile, watered, irrigated
 209. <ruby>[[沙 (char)|沙]]<rt>ㄙㄚ</rt></ruby> - sand, gravel, pebbles
 210. <ruby>[[沼]]<rt>ㄐㄛㄨ</rt></ruby> - marsh, swamp

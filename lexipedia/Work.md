@@ -8,7 +8,7 @@ related_domains:
   - "[[Society]]"
   - "[[Government]]"
 status: complete
-date-last-perfect: 2026-10-29
+date-last-perfect: 2026-12-30
 ---
 
 # Work
@@ -22,8 +22,8 @@ Work vocabulary in Dan'a'yo spans the whole life cycle of labor: making and buil
 - <ruby>[工作](../words/工作.md)<rt>ㄍㄛㄫㄐㄚㄎ</rt></ruby>: work; a job, to be employed.
 - <ruby>[作](../words/作.md)<rt>ㄐㄚㄎ</rt></ruby>: to make, to do.
 - <ruby>[作業](../words/作業.md)<rt>ㄐㄚㄎ·ㄝㄆ</rt></ruby>: a task; to operate, to work on something.
-- <ruby>[休息](../words/休息.md)<rt>ㄏ⼜ㄙㄧㄎ</rt></ruby>: to rest, take a break — the natural complement to labor in this domain's own life-cycle-of-work scope.
-- <ruby>[休憩](../words/休憩.md)<rt>ㄏ⼜·ㄎㄝ</rt></ruby>: to rest, take a break — a more formal/literary near-synonym of [[休息]].
+- <ruby>[休息](../words/休息.md)<rt>ㄏ⼜ㄙㄧㄎ</rt></ruby>: rest; take a break.
+- <ruby>[休憩](../words/休憩.md)<rt>ㄏ⼜·ㄎㄝ</rt></ruby>: a short break.
 - <ruby>[兼](../words/兼.md)<rt>ㄍㄝㄇ</rt></ruby>: to hold concurrently, double as (兼職, "to hold a second job, moonlight"; 兼任, "to serve concurrently in a post").
 - <ruby>[技能](../words/技能.md)<rt>ㄍㄨㄧㄋㄜㄫ</rt></ruby>: skill, ability.
 
@@ -62,13 +62,13 @@ Work vocabulary in Dan'a'yo spans the whole life cycle of labor: making and buil
 
 ### Workplaces
 
-- <ruby>[工場](../words/工場.md)<rt>ㄍㄛㄫㄐㄚㄫ</rt></ruby>: factory, workplace.
-- <ruby>[工廠](../words/工廠.md)<rt>ㄍㄛㄫㄑㄚㄫ</rt></ruby>: factory, manufacturing plant — see Semantic Range Notes for how this differs from [[工場]].
-- <ruby>[作坊](../words/作坊.md)<rt>ㄐㄚㄎㄈㄚㄫ</rt></ruby>: a workshop, atelier — specifically a small-scale handicraft workshop, distinct from the more modern artist's-studio sense of 工房/工作室.
+- <ruby>[工場](../words/工場.md)<rt>ㄍㄛㄫㄐㄚㄫ</rt></ruby>: a factory, works.
+- <ruby>[工廠](../words/工廠.md)<rt>ㄍㄛㄫㄑㄚㄫ</rt></ruby>: a large manufacturing plant.
+- <ruby>[作坊](../words/作坊.md)<rt>ㄐㄚㄎㄈㄚㄫ</rt></ruby>: a small craft workshop.
 - <ruby>[窯](../words/窯.md)<rt>⼄ㄨ</rt></ruby>: a kiln.
-- <ruby>[会社](../words/会社.md)<rt>ㄏ⼔ㄙ⼘</rt></ruby>: business, company.
-- <ruby>[公司](../words/公司.md)<rt>ㄍㄛㄫㄙㄚ</rt></ruby>: company, firm.
-- <ruby>[企業](../words/企業.md)<rt>ㄎㄝㄝㄆ</rt></ruby>: enterprise, firm.
+- <ruby>[会社](../words/会社.md)<rt>ㄏ⼔ㄙ⼘</rt></ruby>: a company, the everyday word.
+- <ruby>[公司](../words/公司.md)<rt>ㄍㄛㄫㄙㄚ</rt></ruby>: company; a synonym of 会社.
+- <ruby>[企業](../words/企業.md)<rt>ㄎㄝㄝㄆ</rt></ruby>: an enterprise, as an economic unit.
 - <ruby>[事務所](../words/事務所.md)<rt>ㄐㄧ·ㄇㄨㄙㄜ</rt></ruby>: office building, firm, agency.
 - <ruby>[辦公室](../words/辦公室.md)<rt>ㄅㄚㄋㄍㄛㄫㄙㄧㄊ</rt></ruby>: office.
 
@@ -81,15 +81,15 @@ Work vocabulary in Dan'a'yo spans the whole life cycle of labor: making and buil
 - <ruby>[缺勤](../words/缺勤.md)<rt>ㄎ⼔ㄊㄍㄧㄋ</rt></ruby>: absence from work, to be absent from duty — failing to report for one's work (欠勤 in Japanese, rendered here with 缺); beside [[退職]] and [[卸]] among the words for leaving or missing a post.
 - <ruby>[失業](../words/失業.md)<rt>ㄙㄧㄊ·ㄝㄆ</rt></ruby>: to become unemployed, lose one's job.
 - <ruby>[副業](../words/副業.md)<rt>ㄈㄨㄎ·ㄝㄆ</rt></ruby>: a side job, second job.
-- <ruby>[退職](../words/退職.md)<rt>ㄊㄧㄜㄐㄧㄎ</rt></ruby>: to retire, to resign.
-- <ruby>[辞職](../words/辞職.md)<rt>ㄑㄧㄐㄧㄎ</rt></ruby>: to resign, resignation — to take formal leave of an official post.
-- <ruby>[辞任](../words/辞任.md)<rt>ㄑㄧ·ㄋㄧㄇ</rt></ruby>: to resign from an office or post.
-- <ruby>[辞令](../words/辞令.md)<rt>ㄑㄧㄌㄝㄫ</rt></ruby>: letter of dismissal or resignation.
-- <ruby>[卸](../words/卸.md)<rt>ㄙ⼘</rt></ruby>: to unload, lay down; figuratively, to step down from a post (卸任, "to leave office"; 卸責, "to shed responsibility") — a near-synonym of [[退職]] in this figurative sense.
+- <ruby>[退職](../words/退職.md)<rt>ㄊㄧㄜㄐㄧㄎ</rt></ruby>: to leave a job, to retire.
+- <ruby>[辞職](../words/辞職.md)<rt>ㄑㄧㄐㄧㄎ</rt></ruby>: to resign by choice.
+- <ruby>[辞任](../words/辞任.md)<rt>ㄑㄧ·ㄋㄧㄇ</rt></ruby>: to give up a particular office or role.
+- <ruby>[辞令](../words/辞令.md)<rt>ㄑㄧㄌㄝㄫ</rt></ruby>: a written notice of appointment or dismissal.
+- <ruby>[卸](../words/卸.md)<rt>ㄙ⼘</rt></ruby>: to unload; to hand off a duty (卸任, "to leave office").
 - <ruby>[担任](../words/担任.md)<rt>ㄉㄚㄇㄋㄧㄇ</rt></ruby>: to assume a post, take charge of a role — in Japanese and Korean schools also the homeroom teacher; opposite of stepping down ([[卸]]).
-- <ruby>[昇叙](../words/昇叙.md)<rt>ㄙㄨㄫㄙ⼄</rt></ruby>: to be promoted, advanced in rank.
-- <ruby>[晋升](../words/晋升.md)<rt>ㄐㄧㄋㄙㄨㄫ</rt></ruby>: to promote, advance in rank.
-- <ruby>[抜擢](../words/抜擢.md)<rt>ㄆㄚㄊㄐㄛㄎ</rt></ruby>: to select for promotion, single out for advancement.
+- <ruby>[昇叙](../words/昇叙.md)<rt>ㄙㄨㄫㄙ⼄</rt></ruby>: to rise in official grade.
+- <ruby>[晋升](../words/晋升.md)<rt>ㄐㄧㄋㄙㄨㄫ</rt></ruby>: to advance in rank; a bookish synonym of 昇進.
+- <ruby>[抜擢](../words/抜擢.md)<rt>ㄆㄚㄊㄐㄛㄎ</rt></ruby>: to be singled out for advancement.
 - <ruby>[罷免](../words/罷免.md)<rt>ㄅㄚㄧㄇ⼶ㄋ</rt></ruby>: to dismiss from office.
 - <ruby>[廃黜](../words/廃黜.md)<rt>ㄈㄝ·ㄊㄨㄊ</rt></ruby>: to depose, dismiss from office.
 - <ruby>[交差](../words/交差.md)<rt>ㄍ⼄ㄨㄑㄚ</rt></ruby>: to report in, get debriefed — a colloquial Mandarin idiom, "to complete an assigned errand and report back" (回去交差); not the unrelated look-alike [[交叉]] "intersect."
@@ -103,7 +103,7 @@ Work vocabulary in Dan'a'yo spans the whole life cycle of labor: making and buil
 - <ruby>[超過](../words/超過.md)<rt>ㄊㄚㄨㄍ⺢</rt></ruby>: excess, to exceed.
 - <ruby>[超過勤務](../words/超過勤務.md)<rt>ㄊㄚㄨㄍ⺢ㄍㄧㄋㄇㄨ</rt></ruby>: overtime work; short form 超勤.
 - <ruby>[解雇](../words/解雇.md)<rt>ㄍ⼘ㄧㄎㄛ</rt></ruby>: to dismiss (an employee), to fire.
-- <ruby>[昇進](../words/昇進.md)<rt>ㄙㄨㄫㄐㄧㄋ</rt></ruby>: promotion, to be promoted.
+- <ruby>[昇進](../words/昇進.md)<rt>ㄙㄨㄫㄐㄧㄋ</rt></ruby>: promotion, the everyday word.
 - <ruby>[面接](../words/面接.md)<rt>ㄇ⼶ㄋㄐㄛㄆ</rt></ruby>: interview.
 - <ruby>[履歴書](../words/履歴書.md)<rt>ㄌㄧㄜㄌㄝㄎㄙ⼄</rt></ruby>: résumé, CV.
 - <ruby>[罷工](../words/罷工.md)<rt>ㄅㄚㄧㄍㄛㄫ</rt></ruby>: a strike.
@@ -150,7 +150,7 @@ The 番 family is a systematic schema for shift work: 番 is the root, and each 
 - <ruby>[建設](../words/建設.md)<rt>ㄍㄝㄋㄙㄝㄊ</rt></ruby>: to establish, to build (formal, large-scale).
 - <ruby>[構造](../words/構造.md)<rt>ㄍㄛㄨㄑㄚㄨ</rt></ruby>: structure, composition.
 - <ruby>[製作](../words/製作.md)<rt>ㄐㄝㄐㄚㄎ</rt></ruby>: to manufacture, to make.
-- <ruby>[生産](../words/生産.md)<rt>ㄙㄚㄫㄙㄚㄋ</rt></ruby>: to produce (economic/mass sense).
+- <ruby>[生産](../words/生産.md)<rt>ㄙㄚㄫㄙㄚㄋ</rt></ruby>: to produce, manufacture.
 - <ruby>[製品](../words/製品.md)<rt>ㄐㄝ·ㄆㄨㄇ</rt></ruby>: a product.
 - <ruby>[設備](../words/設備.md)<rt>ㄙㄝㄊㄅㄧㄜ</rt></ruby>: equipment, facilities.
 - <ruby>[供給](../words/供給.md)<rt>ㄍ⼄ㄫㄍㄧㄆ</rt></ruby>: to supply.
@@ -202,7 +202,7 @@ The 番 family is a systematic schema for shift work: 番 is the root, and each 
 - <ruby>[会議](../words/会議.md)<rt>ㄏ⼔ㄜㄧ</rt></ruby>: meeting, conference.
 - <ruby>[共同](../words/共同.md)<rt>ㄍ⼄ㄫㄉㄛㄫ</rt></ruby>: joint, common, mutual — also, verbally, "to cooperate, collaborate" (共同作業, "joint work"; 共同体, "a community").
 - <ruby>[協力](../words/協力.md)<rt>ㄏㄝㄆㄌㄧㄎ</rt></ruby>: to join forces, work together.
-- <ruby>[組合](../words/組合.md)<rt>ㄐㄜㄍㄛㄆ</rt></ruby>: union, cooperative — the closest Dan'a'yo word to a trade guild.
+- <ruby>[組合](../words/組合.md)<rt>ㄐㄜㄍㄛㄆ</rt></ruby>: a union or cooperative; also to combine.
 
 ### Labor & Hardship
 
@@ -215,15 +215,14 @@ The 番 family is a systematic schema for shift work: 番 is the root, and each 
 ### Tools & Equipment
 
 - <ruby>[工具](../words/工具.md)<rt>ㄍㄛㄫㄍㄨ</rt></ruby>: tool, instrument, implement.
-- <ruby>[机械](../words/机械.md)<rt>ㄍㄧㄜㄏ⼶</rt></ruby>: machine, machinery.
-- <ruby>[机器](../words/机器.md)<rt>ㄍㄧㄜㄎㄧㄜ</rt></ruby>: machine, machinery.
+- <ruby>[机械](../words/机械.md)<rt>ㄍㄧㄜㄏ⼶</rt></ruby>: machinery; mechanical.
+- <ruby>[机器](../words/机器.md)<rt>ㄍㄧㄜㄎㄧㄜ</rt></ruby>: a machine or device.
 
 ### Specific Tasks
 
 - <ruby>[洗車](../words/洗車.md)<rt>ㄙㄝㄋㄑ⺢</rt></ruby>: to wash a car.
 - <ruby>[照顧](../words/照顧.md)<rt>ㄐㄛㄨㄍㄛ</rt></ruby>: to care for, look after.
-- <ruby>[琢磨](../words/琢磨.md)<rt>ㄊㄚㄎㄇㄚ</rt></ruby>: to polish jewels.
-- <ruby>[陶汰](../words/陶汰.md)<rt>ㄉㄚㄨㄊㄚㄧ</rt></ruby>: to scour.
+- <ruby>[琢磨](../words/琢磨.md)<rt>ㄊㄚㄎㄇㄚ</rt></ruby>: to polish jade; to hone a skill.
 - <ruby>[脱稿](../words/脱稿.md)<rt>ㄉ⺢ㄊㄍㄚㄨ</rt></ruby>: to complete a manuscript.
 - <ruby>[謄録](../words/謄録.md)<rt>ㄉㄜㄫㄌㄛㄎ</rt></ruby>: to transcribe by hand, copy out.
 
@@ -231,11 +230,11 @@ The 番 family is a systematic schema for shift work: 番 is the root, and each 
 
 Dan'a'yo keeps three separate "build" verbs rather than merging them into one, and the split tracks register and object rather than being redundant. [[建築]] is the base architectural word — building in the literal, physical sense that feeds a whole family (建築物, "a building"; 建築家, "an architect"). [[建設]] is more formal and large-scale, built from two characters that are each fully bound morphemes here (neither 建 nor 設 appears independently outside this compound) — it names the deliberate establishment of infrastructure, institutions, or large projects rather than a single structure. [[構築]] is the most abstract of the three: it covers building a physical structure just as readily as building a system, a strategic position, or (figuratively, as in Japanese 信頼関係を構築する) a relationship — the "construct" sense rather than the "erect a building" sense.
 
-The repair and maintenance vocabulary shows the same pattern. [[修理]], [[修繕]], and [[修補]] all gloss as "repair," but each legitimizes a different bound character (修理 legitimizes 理, 修繕 legitimizes 繕, 修補 legitimizes 補) and specializes by object and register: 修理 is the everyday word for fixing machinery or electronics, 修繕 leans toward renovating structures in a more classical/formal register (city walls, buildings), and 修補 covers restoration work on buildings or antiques, nuanced between "maintenance" and "repair" rather than fixing something broken outright. Separately, [[維持]] and [[保持]] both mean "maintain," but 保持 is specifically retentive — keeping a state or condition unchanged (現状保持, "maintaining the status quo") — in deliberate contrast to the defensive "protect from harm" sense carried by [[保護]] instead. 維持 is the unmarked, general-purpose "maintain" that every source language reaches for by default.
+The repair and maintenance vocabulary shows the same pattern. [[修理]], [[修繕]], and [[修補]] all gloss as "repair," but each specializes by object and register: 修理 is the everyday word for fixing machinery or electronics, 修繕 leans toward renovating structures in a more classical/formal register (city walls, buildings), and 修補 covers restoration work on buildings or antiques, nuanced between "maintenance" and "repair" rather than fixing something broken outright. Separately, [[維持]] and [[保持]] both mean "maintain," but 保持 is specifically retentive — keeping a state or condition unchanged (現状保持, "maintaining the status quo") — in deliberate contrast to the defensive "protect from harm" sense carried by [[保護]] instead. 維持 is the unmarked, general-purpose "maintain" that every source language reaches for by default.
 
-The two factory words turned out to hide a real, now-corrected data bug rather than a genuine synonym pair: [[工場]] and [[工廠]] both mean "factory," but they follow different historical channels within the Sinosphere — 工場 (工 "work" + 場 "place, venue") is the Japanese/Korean-channel term, while 工廠 (工 + 廠 "workshop, factory shed") is the Mandarin/Cantonese-channel term, and Dan'a'yo has independently perfected both with their own distinct pronunciations (ㄍㄛㄫㄐㄚㄫ vs. ㄍㄛㄫㄑㄚㄫ). 工場's page had incorrectly listed 工廠 as an `aliases` entry — but 工廠 cannot be a mere alias of 工場, since it is itself the `stand_in` that independently legitimizes the character [[廠]] as a Dan'a'yo entry; an alias, by vault convention, is never used independently. Fixed by removing the erroneous alias entry while auditing this page. Two further near-synonym pairs are worth flagging the same way: [[提供]] and [[供給]] both translate "supply/provide," but 提供 is the general verb for offering or furnishing something, while 供給 is anchored to the narrower economic sense of supply meeting demand (供給と需要); and [[労動]] and [[辛苦]] both touch "toil," but 労動 is the neutral economic category (labor as a factor of production) while 辛苦 carries the connotation of bitter hardship rather than labor as such.
+The three workplace words differ by scale: 工場 is a factory or works, 工廠 a large manufacturing plant and 作坊 a small craft workshop. Two further near-synonym pairs are worth flagging the same way: [[提供]] and [[供給]] both translate "supply/provide," but 提供 is the general verb for offering or furnishing something, while 供給 is anchored to the narrower economic sense of supply meeting demand (供給と需要); and [[労動]] and [[辛苦]] both touch "toil," but 労動 is the neutral economic category (labor as a factor of production) while 辛苦 carries the connotation of bitter hardship rather than labor as such.
 
-Pay vocabulary now separates five kinds of money by who pays and why. [[賃金]] is the wage paid for labor; [[俸給]] and [[俸祿]] are the official pay of a government post; [[収入]] is income of any kind; [[賞金]] is prize or reward money (leaning toward "prize"); [[賞与金]] is a bonus added to regular pay; and [[年金]] is a pension, paid after retirement ([[退職]]). A project has two layers: [[事業]] is the undertaking itself (an old word, from the I Ching), [[計画]] is the plan for it and [[作業]] a single task within it. On the employment side, [[雇用]] (hire) and [[解雇]] (dismiss) are an employer-side pair, [[退職]] and [[辞職]] are the worker's own leaving, [[罷免]] and [[廃黜]] remove an official from office, and [[罷工]] is workers collectively refusing to work. [[昇進]] (promotion, Japanese/Korean/Vietnamese) sits beside the Chinese-channel [[晋升]], and [[超過勤務]] (overtime, with the short form 超勤) is a formal compound chosen because the regional words differ: Mandarin 加班, Japanese 残業, Korean 야근.
+Pay vocabulary separates money by who pays and why. [[賃金]] is the wage paid for labor; [[俸給]] and [[俸祿]] are the official pay of a government post; [[収入]] is income of any kind; [[賞金]] is prize or reward money (leaning toward "prize"); [[賞与金]] is a bonus added to regular pay; and [[年金]] is a pension, paid after retirement ([[退職]]). A project has two layers: [[事業]] is the undertaking itself (an old word, from the I Ching), [[計画]] is the plan for it and [[作業]] a single task within it. On the employment side, [[雇用]] (hire) and [[解雇]] (dismiss) are an employer-side pair, [[退職]] (leaving or retiring), [[辞職]] (resigning by choice) and [[辞任]] (giving up an office) are the worker's own leaving, [[罷免]] and [[廃黜]] remove an official from office, and [[罷工]] is workers collectively refusing to work. [[昇進]] (promotion, Japanese/Korean/Vietnamese) sits beside the Chinese-channel [[晋升]], and [[超過勤務]] (overtime, with the short form 超勤) is a formal compound chosen because the regional words differ: Mandarin 加班, Japanese 残業, Korean 야근.
 
 Dan'a'yo has no dedicated word for "craft" distinct from skill/technique — the closest fit, [[芸術]] ("skill, art, craft"), belongs primarily to [[Art]] and is cross-referenced there rather than duplicated here; within Work, [[技術]] and [[技巧]] cover the practical-technique end of the same conceptual space.
 

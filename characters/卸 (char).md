@@ -16,8 +16,8 @@ skip_number: 1-7-2
 grade_level: "先進"
 pos: "事詞"
 english:
-  - retire
-  - lay down
+  - unload
+  - hand off
 羅馬字: sya
 諺文: "샤"
 joyo_level: "高等"

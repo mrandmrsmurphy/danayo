@@ -59,7 +59,7 @@ tags: [lookup]
 45. <ruby>[[匿]]<rt>ㄋㄧㄎ</rt></ruby> - hide
 46. <ruby>[[卜]]<rt>ㄅㄛㄎ</rt></ruby> - tell the future, prophesy, divine
 47. <ruby>[[卦 (char)|卦]]<rt>ㄍ⺢ㄧ</rt></ruby> - trigram
-48. <ruby>[[卸 (char)|卸]]<rt>ㄙ⼘</rt></ruby> - retire, lay down
+48. <ruby>[[卸 (char)|卸]]<rt>ㄙ⼘</rt></ruby> - unload, hand off
 49. <ruby>[[卿 (char)|卿]]<rt>ㄎ⼶ㄫ</rt></ruby> - noble, high officer, sir
 50. <ruby>[[厄]]<rt>ㄜㄎ</rt></ruby> - burden, trouble
 51. <ruby>[[厉 (char)|厉]]<rt>ㄌㄝ</rt></ruby> - whetstone
