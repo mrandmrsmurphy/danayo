@@ -82,7 +82,7 @@ Each entry shows at most its first three English meanings; the character page li
 66. <ruby>[[妙 (char)|妙]]<rt>ㄇ⼄ㄨ</rt></ruby> - mysterious, subtle, exquisite
 67. <ruby>[[姿]]<rt>ㄐㄧㄜ</rt></ruby> - manner, bearing, figure
 68. <ruby>[[姻]]<rt>ㄧㄋ</rt></ruby> - matrimony, marriage
-69. <ruby>[[娘 (char)|娘]]<rt>ㄋㄚㄫ</rt></ruby> - young woman
+69. <ruby>[[娘 (char)|娘]]<rt>ㄋㄚㄫ</rt></ruby> - young woman (literary)
 70. <ruby>[[娯]]<rt>ㄛ</rt></ruby> - entertainment
 71. <ruby>[[孔 (char)|孔]]<rt>ㄎㄛㄫ</rt></ruby> - cavity
 72. <ruby>[[孤]]<rt>ㄍㄛ</rt></ruby> - lone, lonely

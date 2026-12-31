@@ -97,7 +97,7 @@ Each entry shows at most its first three English meanings; the character page li
 81. <ruby>[[妖]]<rt>⼘ㄨ</rt></ruby> - uncanny creature, yōkai
 82. <ruby>[[姦]]<rt>ㄍㄚㄋ</rt></ruby> - fornicate
 83. <ruby>[[娠]]<rt>ㄐㄧㄋ</rt></ruby> - with child, pregnant
-84. <ruby>[[婆]]<rt>ㄅㄚ</rt></ruby> - granny (paternal)
+84. <ruby>[[婆]]<rt>ㄅㄚ</rt></ruby> - husband's mother, paternal grandma
 85. <ruby>[[媒]]<rt>ㄇㄛㄧ</rt></ruby> - mediator, go-between, matchmaker
 86. <ruby>[[嫉]]<rt>ㄐㄧㄊ</rt></ruby> - envy, jealous of
 87. <ruby>[[嫌]]<rt>ㄏㄝㄇ</rt></ruby> - detest, hate

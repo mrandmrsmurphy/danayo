@@ -4,6 +4,7 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-31
 
+- **`lexipedia/Kinship.md` re-perfected and stamped** (武明帥 approved): history and audit text removed; 老爺 (maternal grandpa), 爺爺, 婆婆, aunts, eldest sons and the girl/young-woman set settled; excluded senses noted, including 妻子 as "wife"; 妹妹 now "dear sister"; 王朝 moved off Kinship.
 - **`lexipedia/Numbers.md` re-perfected and stamped** (武明帥 approved): formal numerals set out as anti-forgery character swaps for all ten digits; 代数 algebra, 代数学 its study; excluded senses noted (surnames are never excluded); ordinals, 捌, 余弦 and 余接 retyped; bare wikilinks turned into links with readings.
 
 ## 2026-12-30

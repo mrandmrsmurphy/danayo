@@ -19,7 +19,7 @@ skip_number: 1-3-7
 grade_level: "5"
 pos: 名詞
 english:
-  - young woman
+  - young woman (literary)
 羅馬字: nang
 諺文: 낭
 joyo_level: 高等
