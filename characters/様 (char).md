@@ -80,7 +80,7 @@ Traditional form (kyūjitai) of 様, "appearance, form". SKIP 1-4-11; 15 strokes
 - <ruby>[[太様]]<rt>ㄊㄚㄧ⼘ㄫ</rt></ruby> "greatly, exceedingly"
 - <ruby>[[甚様]]<rt>ㄙㄧㄇ·⼘ㄫ</rt></ruby> "what manner, of what sort, how"
 - <ruby>[[予様]]<rt>⼄·⼘ㄫ</rt></ruby> "beforehand"
-- <ruby>[[有様]]<rt>⼜⼘ㄫ</rt></ruby> "forebearingly, calmly (dated)"
+- <ruby>[[有様]]<rt>⼜⼘ㄫ</rt></ruby> "forbearingly, calmly (dated)"
 
 ### Other
 - <ruby>[[様子]]<rt>⼘ㄫㄐㄜ</rt></ruby> "appearances, manner, circumstances, state of things"

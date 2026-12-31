@@ -281,7 +281,6 @@ English "present" covers many words at its show/display/reveal end. They are gro
 - <ruby>[事](../words/事.md)<rt>ㄐㄧ</rt></ruby>: a thing, a matter, an action — the noun-class word also seen throughout [[Grammar]]'s own correlative-pronoun paradigm (此事, 何事, etc.).
 - <ruby>[事宜](../words/事宜.md)<rt>ㄐㄧ·ㄜㄧ</rt></ruby>: an arrangement, matters to be attended to.
 - <ruby>[様子](../words/様子.md)<rt>⼘ㄫㄐㄜ</rt></ruby>: appearances, manner, the state of things.
-- <ruby>[有様](../words/有様.md)<rt>⼜⼘ㄫ</rt></ruby>: calmly, forbearingly (dated) — 有 is a 代用字 for 宥 "lenient," so the word is not related to 有 "to have."
 - <ruby>[有机](../words/有机.md)<rt>⼜ㄍㄧㄜ</rt></ruby>: organic.
 - <ruby>[意義](../words/意義.md)<rt>ㄜㄜㄧ</rt></ruby>: sense, meaning, significance.
 - <ruby>[彰明](../words/彰明.md)<rt>ㄑㄚㄫㄇ⼶ㄫ</rt></ruby>: clear, manifest, obvious — ties to [[顕現]] above.
@@ -295,6 +294,7 @@ English "present" covers many words at its show/display/reveal end. They are gro
 
 - <ruby>[力](../words/力.md)<rt>ㄌㄧㄎ</rt></ruby> / <ruby>[勢力](../words/勢力.md)<rt>ㄙㄝㄌㄧㄎ</rt></ruby> / <ruby>[威力](../words/威力.md)<rt>ㄛㄧㄌㄧㄎ</rt></ruby> / <ruby>[魔力](../words/魔力.md)<rt>ㄇㄚㄌㄧㄎ</rt></ruby>: power, strength, influence, might — a cluster from the bare physical (力) through political influence (勢力) to sheer might (威力) to the fantastical (魔力, "magical power").
 - <ruby>[和諧](../words/和諧.md)<rt>ㄏ⺢ㄏ⼶</rt></ruby>: harmonious, harmony.
+- <ruby>[有様](../words/有様.md)<rt>⼜⼘ㄫ</rt></ruby>: forbearingly, calmly (dated) — an adverb; 有 stands in for 宥 "lenient", so it is not related to 有 "to have".
 - <ruby>[嬉遊](../words/嬉遊.md)<rt>ㄏㄧ⼜ㄛ</rt></ruby> / <ruby>[遊戯](../words/遊戯.md)<rt>⼜ㄛㄏㄨㄧ</rt></ruby>: to play, frolic, enjoy oneself — a state-of-being verb (to be at play/leisure) rather than a game noun.
 ## Semantic Range Notes
 

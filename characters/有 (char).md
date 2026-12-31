@@ -61,7 +61,7 @@ No connection to 有 found on Wiktionary beyond its shape: 宥 (宀 over 有) is
 - <ruby>[[固有]]<rt>ㄍㄛ⼜</rt></ruby> "proper"
 - <ruby>[[所有]]<rt>ㄙㄜ⼜</rt></ruby> "all, every (Mandarin/Cantonese determiner); possession, ownership (formal, all languages)"
 - <ruby>[[有名]]<rt>⼜·ㄇㄧㄫ</rt></ruby> "famous"
-- <ruby>[[有様]]<rt>⼜⼘ㄫ</rt></ruby> "forebearingly; calmly (dated)"
+- <ruby>[[有様]]<rt>⼜⼘ㄫ</rt></ruby> "forbearingly; calmly (dated)"
 - <ruby>[[有机]]<rt>⼜ㄍㄧㄜ</rt></ruby> "organic"
 - <ruby>[[有生]]<rt>⼜ㄙㄚㄫ</rt></ruby> "animate (grammatical category)"
 - <ruby>[[有趣]]<rt>⼜ㄑㄨ</rt></ruby> "interesting, amusing, fascinating"
