@@ -56,7 +56,7 @@ Simplified Chinese form of 聞. SKIP 3-3-6 (computed: EDRDG does not list it); 9
 
 ## Words
 - <ruby>[[聞]]<rt>ㄇㄨㄋ</rt></ruby> "hear" (stand-in for 聞)
-- <ruby>[[新聞]]<rt>ㄙㄧㄋㄇㄨㄋ</rt></ruby> "news (Mandarin/Cantonese); newspaper (Japanese/Korean)"
+- <ruby>[[新聞]]<rt>ㄙㄧㄋㄇㄨㄋ</rt></ruby> "news"
 - <ruby>[[令聞]]<rt>ㄌㄝㄫㄇㄨㄋ</rt></ruby> "good name, reputation"
 
 ## Chengyu

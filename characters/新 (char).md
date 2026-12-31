@@ -50,7 +50,7 @@ boundedness: 90
 
 ## Words
 - <ruby>[[新]]<rt>ㄙㄧㄋ</rt></ruby> "new" (stand-in for 新)
-- <ruby>[[新聞]]<rt>ㄙㄧㄋㄇㄨㄋ</rt></ruby> "news (Mandarin/Cantonese); newspaper (Japanese/Korean)"
+- <ruby>[[新聞]]<rt>ㄙㄧㄋㄇㄨㄋ</rt></ruby> "news"
 - <ruby>[[新羅]]<rt>ㄙㄧㄋㄌㄛ</rt></ruby> "Silla"
 - <ruby>[[新品]]<rt>ㄙㄧㄋㄆㄨㄇ</rt></ruby> "new products"
 - <ruby>[[新手]]<rt>ㄙㄧㄋㄙ⼜</rt></ruby> "beginner, novice"

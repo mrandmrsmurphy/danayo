@@ -14,7 +14,7 @@ related_domains:
   - "[[Emotions]]"
   - "[[Clothing]]"
 status: complete
-date-last-perfect: 2026-10-31
+date-last-perfect: 2026-12-31
 ---
 
 # Art
@@ -37,7 +37,8 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 - <ruby>[唱歌](../words/唱歌.md)<rt>ㄑ⺢ㄫㄍㄜ</rt></ruby>: to sing.
 - <ruby>[歌曲](../words/歌曲.md)<rt>ㄍㄜ·ㄎ⼄ㄎ</rt></ruby>: song.
 - <ruby>[歌手](../words/歌手.md)<rt>ㄍㄜㄙ⼜</rt></ruby>: singer.
-- <ruby>[図画](../words/図画.md)<rt>ㄉㄛㄏ⺢ㄎ</rt></ruby>, <ruby>[絵画](../words/絵画.md)<rt>ㄏ⺢ㄧㄏ⺢ㄎ</rt></ruby>: to draw, to paint; a drawing/painting. See Semantic Range Notes.
+- <ruby>[図画](../words/図画.md)<rt>ㄉㄛㄏ⺢ㄎ</rt></ruby>: a drawing, a picture.
+- <ruby>[絵画](../words/絵画.md)<rt>ㄏ⺢ㄧㄏ⺢ㄎ</rt></ruby>: to paint; a painting. See Semantic Range Notes.
 - <ruby>[筆](../words/筆.md)<rt>ㄆㄨㄊ</rt></ruby>: a pen, writing brush.
 - <ruby>[作品](../words/作品.md)<rt>ㄐㄚㄎㄆㄨㄇ</rt></ruby>: work, artwork, production.
 - <ruby>[小説](../words/小説.md)<rt>ㄙㄛㄙ⼔ㄊ</rt></ruby>: novel, fiction.
@@ -52,7 +53,7 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 - <ruby>[彫刻家](../words/彫刻家.md)<rt>ㄑㄛㄨㄎㄨㄎㄍㄚ</rt></ruby>: sculptor.
 - <ruby>[音楽家](../words/音楽家.md)<rt>ㄨㄇㄌㄚㄎㄍㄚ</rt></ruby>: musician.
 - <ruby>[作曲家](../words/作曲家.md)<rt>ㄐㄚㄎㄎ⼄ㄎㄍㄚ</rt></ruby>: composer.
-- <ruby>[作家](../words/作家.md)<rt>ㄐㄚㄎㄍㄚ</rt></ruby>: writer, author, artist.
+- <ruby>[作家](../words/作家.md)<rt>ㄐㄚㄎㄍㄚ</rt></ruby>: writer, author.
 - <ruby>[作者](../words/作者.md)<rt>ㄐㄚㄎㄑㄚ</rt></ruby>: author, creator.
 - <ruby>[着者](../words/着者.md)<rt>ㄐ⺢ㄎㄑㄚ</rt></ruby>: author.
 - <ruby>[劇作家](../words/劇作家.md)<rt>ㄍㄝㄎㄐㄚㄎㄍㄚ</rt></ruby>: playwright, dramatist.
@@ -73,17 +74,17 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 
 ### Performance & Theatre
 
-- <ruby>[女優](../words/女優.md)<rt>ㄋㄜㄨㄛ</rt></ruby>: actress, female artist.
-- <ruby>[男優](../words/男優.md)<rt>ㄋㄚㄇ·ㄨㄛ</rt></ruby>: male artist, male actor.
+- <ruby>[女優](../words/女優.md)<rt>ㄋㄜㄨㄛ</rt></ruby>: actress.
+- <ruby>[男優](../words/男優.md)<rt>ㄋㄚㄇ·ㄨㄛ</rt></ruby>: actor.
 - <ruby>[芸人](../words/芸人.md)<rt>ㄝ·ㄋㄧㄋ</rt></ruby>: a performer.
 - <ruby>[舞妓](../words/舞妓.md)<rt>ㄇㄨㄍㄧ</rt></ruby>: a maiko, apprentice geisha, dancing entertainer — the apprentice of Kyoto's hanamachi who specializes in traditional dance, training to become a senior 芸妓 (geiko); a performer defined by dance (舞) rather than by the sex-worker sense of [[妓女]].
 - <ruby>[猿楽](../words/猿楽.md)<rt>ㄛㄋㄌㄚㄎ</rt></ruby>: sarugaku — a form of Japanese theatre popular from the eleventh to fourteenth centuries, the ancestor of Noh and Kyōgen; the characters are read with their own native readings in Mandarin and Cantonese.
 - <ruby>[歌舞伎](../words/歌舞伎.md)<rt>ㄍㄜ·ㄇㄨㄍㄝ</rt></ruby>: kabuki.
 - <ruby>[京劇](../words/京劇.md)<rt>ㄍ⼶ㄫㄍㄝㄎ</rt></ruby>: Peking opera, Beijing opera.
-- <ruby>[劇場](../words/劇場.md)<rt>ㄍㄝㄎㄐㄚㄫ</rt></ruby>: cinema, theater (the venue).
+- <ruby>[劇場](../words/劇場.md)<rt>ㄍㄝㄎㄐㄚㄫ</rt></ruby>: theatre (the venue).
 - <ruby>[舞台](../words/舞台.md)<rt>ㄇㄨㄉㄚㄧ</rt></ruby>: stage.
 - <ruby>[場面](../words/場面.md)<rt>ㄐㄚㄫㄇ⼶ㄋ</rt></ruby>: scene.
-- <ruby>[演出](../words/演出.md)<rt>⼶ㄋㄑㄨㄊ</rt></ruby>: to perform, put on a show; to direct, stage-direct.
+- <ruby>[演出](../words/演出.md)<rt>⼶ㄋㄑㄨㄊ</rt></ruby>: to stage, put on a show; to direct.
 - <ruby>[公演](../words/公演.md)<rt>ㄍㄛㄫ⼶ㄋ</rt></ruby>: to give a public performance.
 - <ruby>[出演](../words/出演.md)<rt>ㄑㄨㄊ⼶ㄋ</rt></ruby>: to appear on stage, perform.
 - <ruby>[演技](../words/演技.md)<rt>⼶ㄋㄍㄨㄧ</rt></ruby>: acting, performance.
@@ -103,20 +104,20 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 ### Film & Broadcast
 
 - <ruby>[映画](../words/映画.md)<rt>⼶ㄫㄏ⺢ㄎ</rt></ruby>: film, movie.
-- <ruby>[動画](../words/動画.md)<rt>ㄉㄛㄫㄏ⺢ㄎ</rt></ruby>: animation, moving pictures.
+- <ruby>[動画](../words/動画.md)<rt>ㄉㄛㄫㄏ⺢ㄎ</rt></ruby>: video; animation, moving pictures.
 - <ruby>[映画館](../words/映画館.md)<rt>⼶ㄫㄏ⺢ㄎㄍ⺢ㄋ</rt></ruby>: cinema, movie theatre.
 - <ruby>[撮影](../words/撮影.md)<rt>ㄐ⺢ㄊ⼶ㄫ</rt></ruby>: filming, photography, to shoot.
-- <ruby>[電影](../words/電影.md)<rt>ㄉㄝㄋ·⼶ㄫ</rt></ruby>: video.
+- <ruby>[電影](../words/電影.md)<rt>ㄉㄝㄋ·⼶ㄫ</rt></ruby>: film, movie.
 - <ruby>[電視](../words/電視.md)<rt>ㄉㄝㄋㄙㄧㄜ</rt></ruby>: television.
 - <ruby>[録音](../words/録音.md)<rt>ㄌㄛㄎ·ㄨㄇ</rt></ruby>: record sound.
 
 ### Letters & Documents
 
-- <ruby>[文書](../words/文書.md)<rt>ㄇㄨㄋㄙ⼄</rt></ruby>: letter, document.
+- <ruby>[文書](../words/文書.md)<rt>ㄇㄨㄋㄙ⼄</rt></ruby>: a document.
 - <ruby>[書簡](../words/書簡.md)<rt>ㄙ⼄ㄍㄚㄋ</rt></ruby>: letter.
 - <ruby>[柬](../words/柬.md)<rt>ㄍ⼘ㄋ</rt></ruby>: letter, invitation.
 - <ruby>[札](../words/札.md)<rt>ㄐㄚㄊ</rt></ruby>: letter, note.
-- <ruby>[手帖](../words/手帖.md)<rt>ㄙ⼜·ㄊㄛㄆ</rt></ruby>: notebook, handwritten letter.
+- <ruby>[手帖](../words/手帖.md)<rt>ㄙ⼜·ㄊㄛㄆ</rt></ruby>: a notebook; (archaic) a handwritten letter.
 - <ruby>[名刺](../words/名刺.md)<rt>ㄇㄧㄫㄑㄧㄎ</rt></ruby>: a business card, name card.
 - <ruby>[書面](../words/書面.md)<rt>ㄙ⼄·ㄇ⼶ㄋ</rt></ruby>: written — as against spoken.
 - <ruby>[宣言](../words/宣言.md)<rt>ㄙㄝㄋ·ㄝㄋ</rt></ruby>: a manifesto; to proclaim.
@@ -144,7 +145,7 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 
 - <ruby>[詩歌](../words/詩歌.md)<rt>ㄙㄧㄍㄜ</rt></ruby>: poem, poetry (the general term). See Semantic Range Notes.
 - <ruby>[詩作](../words/詩作.md)<rt>ㄙㄧㄐㄚㄎ</rt></ruby>: a composed poem; to compose poetry. See Semantic Range Notes.
-- <ruby>[詩篇](../words/詩篇.md)<rt>ㄙㄧ·ㄆ⼶ㄋ</rt></ruby>: poem; also, capitalized, the Book of Psalms. See Semantic Range Notes.
+- <ruby>[詩篇](../words/詩篇.md)<rt>ㄙㄧ·ㄆ⼶ㄋ</rt></ruby>: poem; also the Book of Psalms. See Semantic Range Notes.
 - <ruby>[詩句](../words/詩句.md)<rt>ㄙㄧㄍㄨ</rt></ruby>: line of verse, verse.
 - <ruby>[韻文](../words/韻文.md)<rt>ㄨㄋㄇㄨㄋ</rt></ruby>: verse.
 - <ruby>[叙事詩](../words/叙事詩.md)<rt>ㄙ⼄ㄐㄧㄙㄧ</rt></ruby>: epic, narrative poem.
@@ -184,12 +185,12 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 - <ruby>[初版](../words/初版.md)<rt>ㄑㄛ·ㄆㄚㄋ</rt></ruby>: a first edition.
 - <ruby>[編纂](../words/編纂.md)<rt>ㄅ⼶ㄋㄐ⺢ㄋ</rt></ruby>, <ruby>[編集](../words/編集.md)<rt>ㄅ⼶ㄋㄐㄧㄆ</rt></ruby>: to edit, compile.
 - <ruby>[翻訳](../words/翻訳.md)<rt>ㄈㄛㄋ·⼶ㄎ</rt></ruby>: to translate.
-- <ruby>[訓](../words/訓.md)<rt>ㄏㄨㄋ</rt></ruby>: to interpret, translate, explicate.
+- <ruby>[訓](../words/訓.md)<rt>ㄏㄨㄋ</rt></ruby>: to instruct; to explain a text.
 - <ruby>[記録](../words/記録.md)<rt>ㄍㄧㄌㄛㄎ</rt></ruby>: to write; record, note, document.
 - <ruby>[日記](../words/日記.md)<rt>ㄋㄧㄊㄍㄧ</rt></ruby>: a diary, journal, annal.
 - <ruby>[書籍](../words/書籍.md)<rt>ㄙ⼄ㄐㄝㄎ</rt></ruby>: books, publications.
 - <ruby>[記載](../words/記載.md)<rt>ㄍㄧㄐㄚㄧ</rt></ruby>: to record, write down.
-- <ruby>[載](../words/載.md)<rt>ㄐㄚㄧ</rt></ruby>: to record — the bound root behind [[記載]] above (also 転載, "to reprint"); in a separate, unrelated sense, also "to carry, transport" (physical cargo, 搭載).
+- <ruby>[載](../words/載.md)<rt>ㄐㄚㄧ</rt></ruby>: to record, as in <ruby>[記載](../words/記載.md)<rt>ㄍㄧㄐㄚㄧ</rt></ruby> (also 転載, "to reprint"); also "to carry, transport" (physical cargo, 搭載).
 - <ruby>[擱筆](../words/擱筆.md)<rt>ㄍㄚㄎㄆㄨㄊ</rt></ruby>: to lay down the pen, stop writing.
 
 ### Publishing & Periodicals
@@ -199,8 +200,8 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 - <ruby>[刊](../words/刊.md)<rt>ㄎㄚㄋ</rt></ruby>: a publication, periodical (週刊, "a weekly publication"; [[季刊]], "a quarterly").
 - <ruby>[日刊](../words/日刊.md)<rt>ㄋㄧㄊㄎㄚㄋ</rt></ruby>: a daily publication, daily periodical.
 - <ruby>[月刊](../words/月刊.md)<rt>⼔ㄊㄎㄚㄋ</rt></ruby>: a monthly periodical.
-- <ruby>[新聞](../words/新聞.md)<rt>ㄙㄧㄋㄇㄨㄋ</rt></ruby>: news (Mandarin, Cantonese); newspaper (Japanese, Korean).
-- <ruby>[日報](../words/日報.md)<rt>ㄋㄧㄊㄅㄚㄨ</rt></ruby>: newspaper.
+- <ruby>[新聞](../words/新聞.md)<rt>ㄙㄧㄋㄇㄨㄋ</rt></ruby>: news.
+- <ruby>[日報](../words/日報.md)<rt>ㄋㄧㄊㄅㄚㄨ</rt></ruby>: a daily report; a daily newspaper.
 - <ruby>[雑誌](../words/雑誌.md)<rt>ㄐㄚㄆㄐㄧ</rt></ruby>: magazine.
 - <ruby>[画報](../words/画報.md)<rt>ㄏ⺢ㄎㄅㄚㄨ</rt></ruby>: pictorial, picture magazine.
 - <ruby>[小冊子](../words/小冊子.md)<rt>ㄙㄛㄑㄚㄎㄐㄜ</rt></ruby>: a booklet.
@@ -302,7 +303,7 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 
 ### Instruments
 
-- <ruby>[琴](../words/琴.md)<rt>ㄍㄨㄇ</rt></ruby>: the guqin, a plucked seven-string zither — by modern extension also the general root behind "piano" (鋼琴) and other keyboard/stringed instruments.
+- <ruby>[琴](../words/琴.md)<rt>ㄍㄨㄇ</rt></ruby>: zither; a stringed instrument.
 - <ruby>[古琴](../words/古琴.md)<rt>ㄍㄛㄍㄨㄇ</rt></ruby>: the guqin, a seven-string zither.
 - <ruby>[瑟](../words/瑟.md)<rt>ㄙㄜㄊ</rt></ruby>: the se, a larger plucked zither (25 strings), [[琴]]'s classical companion instrument — 琴瑟 together is a classical idiom for marital harmony.
 - <ruby>[古箏](../words/古箏.md)<rt>ㄍㄛㄐㄝㄫ</rt></ruby>: the guzheng, the long multi-stringed plucked Chinese zither — the "old 箏", ancestor of a family of East Asian zithers; the stand-in for the bound character 箏, distinct from the [[琴]] and [[瑟]] above.
@@ -318,7 +319,7 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 - <ruby>[喇叭](../words/喇叭.md)<rt>ㄌㄚㄅㄚㄊ</rt></ruby>: horn, trumpet.
 - <ruby>[風笛](../words/風笛.md)<rt>ㄈㄨㄫㄉㄝㄎ</rt></ruby>: bagpipes.
 - <ruby>[鼓](../words/鼓.md)<rt>ㄍㄛ</rt></ruby>: drum; to play (an instrument).
-- <ruby>[壴](../words/壴.md)<rt>ㄊㄨㄛ</rt></ruby>: to drum — a revived archaic root (the shared ancestor behind 鼓/喜/嘉/彭/告/豈), reclaiming the verb sense its descendant 鼓 later specialized away from into a noun.
+- <ruby>[壴](../words/壴.md)<rt>ㄊㄨㄛ</rt></ruby>: to drum — an old form for a drum, seen in 鼓, 喜, 嘉 and 彭.
 - <ruby>[太鼓](../words/太鼓.md)<rt>ㄊㄚㄧㄍㄛ</rt></ruby>: drum, taiko.
 - <ruby>[鞀鼓](../words/鞀鼓.md)<rt>ㄉㄚㄨㄍㄛ</rt></ruby>: pellet drum.
 - <ruby>[銅鑼](../words/銅鑼.md)<rt>ㄉㄛㄫㄌㄚ</rt></ruby>: gong.
@@ -337,7 +338,7 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 - <ruby>[和音](../words/和音.md)<rt>ㄏ⺢·ㄨㄇ</rt></ruby>: chord, harmony.
 - <ruby>[音階](../words/音階.md)<rt>ㄨㄇㄍ⼶ㄧ</rt></ruby>: musical scale.
 - <ruby>[音程](../words/音程.md)<rt>ㄨㄇㄉㄧㄫ</rt></ruby>: interval.
-- <ruby>[音律](../words/音律.md)<rt>ㄨㄇㄌㄨㄊ</rt></ruby>: metre; rhythm.
+- <ruby>[音律](../words/音律.md)<rt>ㄨㄇㄌㄨㄊ</rt></ruby>: musical tuning, temperament.
 - <ruby>[音色](../words/音色.md)<rt>ㄨㄇㄙㄧㄎ</rt></ruby>: timbre, tone colour.
 - <ruby>[楽譜](../words/楽譜.md)<rt>ㄌㄚㄎㄅㄛ</rt></ruby>: music score, manuscript.
 - <ruby>[交響](../words/交響.md)<rt>ㄍ⼄ㄨㄏ⼘ㄫ</rt></ruby>: symphonic.
@@ -414,7 +415,7 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 - <ruby>[頁](../words/頁.md)<rt>ㄏㄝㄊ</rt></ruby>: page, sheet (of a book) — a literary/technical register; modern spoken Japanese overwhelmingly prefers the loanword ページ instead. See Semantic Range Notes.
 - <ruby>[閲読](../words/閲読.md)<rt>⼶ㄊㄉㄛㄎ</rt></ruby>: to read closely, to peruse, to examine a text — a more formal register than casual reading. See Semantic Range Notes.
 - <ruby>[刻印](../words/刻印.md)<rt>ㄎㄨㄎ·ㄧㄋ</rt></ruby>: to engrave; a seal impression (two-dimensional). See Semantic Range Notes.
-- <ruby>[封印](../words/封印.md)<rt>ㄈㄛㄫㄧㄋ</rt></ruby>: a seal, stamp.
+- <ruby>[封印](../words/封印.md)<rt>ㄈㄛㄫㄧㄋ</rt></ruby>: to seal up; a closing seal.
 - <ruby>[印章](../words/印章.md)<rt>ㄧㄋㄐㄚㄫ</rt></ruby>: a seal, chop, stamp.
 - <ruby>[銘文](../words/銘文.md)<rt>ㄇㄝㄫㄇㄨㄋ</rt></ruby>: inscription; epigraph.
 
@@ -436,23 +437,23 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 
 ## Semantic Range Notes
 
-**図画 vs. 絵画 — a general/technical term vs. fine art specifically**: [[図画]] ("diagram" + "picture") is the general, slightly technical word for a drawing or picture — the kind of word one meets on a school-subject list (図画工作, "arts and crafts" as a subject). [[絵画]] ("draw, sketch" + "draw") is fine-art painting specifically, both the verb "to paint" and the noun "a painting," and is itself a `#cranberry` case: both constituent characters are legitimized as independent Dan'a'yo entries by this exact compound.
+**図画 vs. 絵画 — a general/technical term vs. fine art specifically**: [[図画]] ("diagram" + "picture") is the general, slightly technical word for a drawing or picture — the kind of word one meets on a school-subject list (図画工作, "arts and crafts" as a subject). [[絵画]] ("draw, sketch" + "draw") is fine-art painting specifically, both the verb "to paint" and the noun "a painting."
 
-**文学 vs. 文献 — English "literature" is genuinely two concepts here**: [[文学]] is literature as a body of creative written work and an academic discipline (novels, poetry, literary criticism) — a clean, directly parallel compound across the whole CJKV sphere with no sense-divergence. [[文献]] is "literature" in the unrelated sense of scholarly/historical documents and references (a bibliography's "literature review"). English collapses both senses onto one word; Dan'a'yo, like its source languages, correctly keeps them separate.
+**文学 vs. 文献 — English "literature" is genuinely two concepts here**: [[文学]] is literature as a body of creative written work and an academic discipline (novels, poetry, literary criticism) — a clean, directly parallel compound across the whole CJKV sphere with no sense-divergence. [[文献]] is "literature" in the unrelated sense of scholarly/historical documents and references (a bibliography's "literature review"). English collapses both senses onto one word; Dan'a'yo keeps them apart.
 
-**詩歌, 詩作, 詩篇 — three genuinely different "poem" words, not synonyms**: [[詩歌]] is the general, unmarked term for poem/poetry. [[詩作]] specifically foregrounds the poem as a *made thing* — the compositional act and craft dimension (詩作を残す, "to leave behind poems"; 詩作活動, "the ongoing practice of composing poems") — and in Korean is a genuine homophone of 始作 ("beginning"), a resonance poets and critics occasionally exploit: every poem is a beginning as much as a making. [[詩篇]] names poems collectively and, capitalized, is the standard CJK Bible name for the Book of Psalms specifically.
+**詩歌, 詩作, 詩篇 — three genuinely different "poem" words, not synonyms**: [[詩歌]] is the general, unmarked term for poem/poetry. [[詩作]] specifically foregrounds the poem as a *made thing* — the compositional act and craft dimension (詩作を残す, "to leave behind poems"; 詩作活動, "the ongoing practice of composing poems") — and in Korean is a genuine homophone of 始作 ("beginning"), a resonance poets and critics occasionally exploit: every poem is a beginning as much as a making. [[詩篇]] names poems collectively and is the standard CJK Bible name for the Book of Psalms specifically.
 
-**戯曲 vs. 劇 vs. 劇詩 — opera/script, the art form, and a specific poetic mode**: [[戯曲]] names Chinese opera broadly (a sung dramatic tradition combining music, dance, and stylized performance) and, by extension, a play or dramatic script. [[劇]] is drama/theatre as an art form in general. [[劇詩]] narrows further to dramatic poetry specifically — verse written for or about the stage. The three overlap in English translation but stay distinct in Dan'a'yo, matching the source languages.
+**戯曲 vs. 劇 vs. 劇詩 — opera/script, the art form, and a specific poetic mode**: [[戯曲]] names Chinese opera broadly (a sung dramatic tradition combining music, dance, and stylized performance) and, by extension, a play or dramatic script. [[劇]] is drama/theatre as an art form in general. [[劇詩]] narrows further to dramatic poetry specifically — verse written for or about the stage. The three overlap in English translation but stay distinct in Dan'a'yo.
 
 **刻印 vs. 彫刻 — flat engraving vs. sculptural carving**: [[刻印]] names precise, two-dimensional, knife-based incising of marks, text, or seals, used both literally (engraving a seal or inscription) and figuratively (an impression left indelibly on memory or character). [[彫刻]] is the broader three-dimensional, sculptural sense of carving. The two are not interchangeable despite both glossing to English "carve/engrave."
 
-**頁 preserves a fossil of its own etymology**: 頁 originally depicted a head — still visible as the semantic radical in 頭, 顔, 額 — and only acquired "page, leaf" via an unrelated phonetic loan from [[葉 (char)|葉]] ("leaf"). Korean actually splits the two senses onto two distinct hanja readings (혈 for the old "head" sense, 엽 for "page," the one used here) rather than reusing one reading across both meanings — a real split this vault's own `korean` field follows. Modern spoken Japanese has also largely abandoned 頁's on'yomi in favor of the English loanword ページ (pēji), leaving 頁 confined to literary and technical/compound contexts (頁岩, "shale").
+**頁 preserves a fossil of its own etymology**: 頁 originally depicted a head — still visible as the semantic radical in 頭, 顔, 額 — and only acquired "page, leaf" via an unrelated phonetic loan from [[葉 (char)|葉]] ("leaf"). Korean actually splits the two senses onto two distinct hanja readings (혈 for the old "head" sense, 엽 for "page," the one used here) rather than reusing one reading across both meanings. Modern spoken Japanese has also largely abandoned 頁's on'yomi in favor of the English loanword ページ (pēji), leaving 頁 confined to literary and technical/compound contexts (頁岩, "shale").
 
 **閲読 is narrower than plain "to read"**: especially in Japanese, 閲読 specifically implies reading while examining or investigating a text's content for a purpose (古文書を閲読する, "to read and examine old documents"), distinct from casual reading (読む) and from the related 閲覧 ("to view/browse while inspecting") and 校閲 ("proofreading/editing").
 
 **鳳笙 names two different things depending on the language**: in Japanese court gagaku, ほうしょう (鳳笙) names a specific 17-pipe free-reed mouth organ. In Chinese, 鳳笙 is mainly a poetic epithet rather than the name of one specific instrument — a genuine cross-linguistic narrowing, not a translation mismatch.
 
-**作者, 作家, 着者 — the maker of a work, a writer by calling, and the named author**: [[作者]] is the maker of one particular work — its author, composer or artist. [[作家]] is a writer by calling, and in Japanese also an artist or craftsperson. [[着者]] is the author named on a book, the bibliographic word, whose output is the [[着作]]; both are usually written with 著, which this vault treats as a variant of 着. Creative work in general is the [[作品]].
+**作者, 作家, 着者 — the maker of a work, a writer by calling, and the named author**: [[作者]] is the maker of one particular work — its author, composer or artist. [[作家]] is a writer by calling. [[着者]] is the author named on a book, the bibliographic word, whose output is the [[着作]]; both are usually written with 著, of which 着 is here a variant. Creative work in general is the [[作品]].
 
 **映画 and 電影 — two words for a film**: [[映画]] is the film word of Japanese and Korean, and is also recorded as a regional Chinese word; [[電影]] is the usual word in Chinese. Dan'a'yo keeps both, and the cinema building is the [[映画館]].
 
@@ -472,7 +473,7 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 
 **Related domains**:
 - [[Work]] — [[芸術]] covers craft in its artistic-skill sense; Work's own 技術/技巧 are the practical-technique counterpart, already cross-referenced from that page.
-- [[Knowledge]] — [[経]], the bound root behind 五経 "the Five Classics" above, is covered from the "classic text" angle on that page; the Five Classics themselves live here.
+- [[Knowledge]] — [[経]], the root of 五経, "the Five Classics" above,, is covered from the "classic text" angle on that page; the Five Classics themselves live here.
 - [[Color]] — [[彩色]], [[色彩]] and [[顔料]], pigment, are the painter's colours on that page.
 - [[Speech]] — [[放送]], broadcasting, and [[評論]], criticism, are covered there.
 - [[Society]] — [[芸妓]], the geiko, is covered there with the other trades of entertainment.

@@ -508,7 +508,7 @@ please - <ruby>[[請]]<rt>ㄑㄧㄫ</rt></ruby> (SFP), thank you - <ruby>[[感�
 	- typewriter - <ruby>[[打字机]]<rt>ㄉㄚㄐㄧㄍㄧㄜ</rt></ruby>
 	- scanner - <ruby>[[掃描儀]]<rt>ㄙㄚㄨㄇ⼘ㄨㄜㄧ</rt></ruby>
 - Media :
-	- newspaper - <ruby>[[新聞]]<rt>ㄙㄧㄋㄇㄨㄋ</rt></ruby> *(in Mandarin/Cantonese 新聞 means "news," not the physical paper; see its own Notes)*
+	- newspaper - <ruby>[[日報]]<rt>ㄋㄧㄊㄅㄚㄨ</rt></ruby>
 	- magazine - <ruby>[[雑誌]]<rt>ㄐㄚㄆㄐㄧ</rt></ruby>
 	- telephone - <ruby>[[電話]]<rt>ㄉㄝㄋㄏ⺢ㄧ</rt></ruby>
 	- television - <ruby>[[電視]]<rt>ㄉㄝㄋㄙㄧㄜ</rt></ruby>
