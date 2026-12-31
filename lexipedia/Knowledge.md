@@ -13,12 +13,12 @@ related_domains:
   - "[[Emotions]]"
   - "[[Measurement]]"
 status: complete
-date-last-perfect: 2026-10-31
+date-last-perfect: 2026-12-31
 ---
 
 # Knowledge
 
-Knowledge vocabulary spans cognition and truth (knowing, proving, doubting), the evidentiary and investigative apparatus built on top of it, and the whole institutional ladder of formal education from kindergarten through the doctorate. Because Dan'a'yo also functions as a working auxiliary language, this domain needed a small, deliberately cross-checked layer of epistemic-modality vocabulary — a real gradient from "necessary" down through "probable" to "merely possible" — rather than leaving certainty and probability to context the way conversational usage often does.
+Knowledge vocabulary spans cognition and truth (knowing, proving, doubting), the evidentiary and investigative apparatus built on top of it, and the whole institutional ladder of formal education from kindergarten through the doctorate. It includes a graded vocabulary of certainty, running from "necessary" through "probable" to "possible".
 
 ## Core Vocabulary (A1–A2)
 
@@ -39,7 +39,7 @@ Knowledge vocabulary spans cognition and truth (knowing, proving, doubting), the
 - <ruby>[研究](../words/研究.md)<rt>ㄝㄋㄍ⼜</rt></ruby>: research.
 - <ruby>[大学](../words/大学.md)<rt>ㄉㄚㄧㄏㄚㄎ</rt></ruby>: university (the abbreviated, institutional-name form; contrast [[大学校]] below).
 - <ruby>[事実](../words/事実.md)<rt>ㄐㄧㄙㄧㄊ</rt></ruby>: fact, reality, truth.
-- <ruby>[明白](../words/明白.md)<rt>ㄇ⼶ㄫㄅㄚㄎ</rt></ruby>: clear, obvious, evident.
+- <ruby>[明白](../words/明白.md)<rt>ㄇ⼶ㄫㄅㄚㄎ</rt></ruby>: clear, obvious, evident; to understand.
 - <ruby>[正確](../words/正確.md)<rt>ㄐㄧㄫㄎㄚㄎ</rt></ruby>: accurate, correct, proper.
 - <ruby>[卒業](../words/卒業.md)<rt>ㄐㄨㄊ·ㄝㄆ</rt></ruby>: to graduate, graduation — completion of studies.
 - <ruby>[同学](../words/同学.md)<rt>ㄉㄛㄫㄏㄚㄎ</rt></ruby>: a schoolmate, classmate.
@@ -50,8 +50,6 @@ Knowledge vocabulary spans cognition and truth (knowing, proving, doubting), the
 
 ### Certainty, Possibility & Probability
 
-A deliberately coined epistemic-modality gradient — see Semantic Range Notes for the full writeup, including a genuine homophone pair this cluster surfaced.
-
 - <ruby>[確実](../words/確実.md)<rt>ㄎㄚㄎㄙㄧㄊ</rt></ruby>: certain, true, reliable; also "sure."
 - <ruby>[必然](../words/必然.md)<rt>ㄅㄧㄊㄋ⼶ㄋ</rt></ruby>: necessary, inevitable — the top of the epistemic gradient, paired with [[或然]].
 - <ruby>[可能](../words/可能.md)<rt>ㄎㄜ·ㄋㄜㄫ</rt></ruby>: possible, may, might, perhaps.
@@ -60,7 +58,7 @@ A deliberately coined epistemic-modality gradient — see Semantic Range Notes f
 - <ruby>[概然](../words/概然.md)<rt>ㄍㄚㄧㄋ⼶ㄋ</rt></ruby>: generally so, roughly true, broadly speaking — contrasts with "certain" above by degree of approximation, not likelihood.
 - <ruby>[大略](../words/大略.md)<rt>ㄉㄚㄧㄌ⼘ㄎ</rt></ruby>: roughly, in broad outline — an approximating adverb, and as a noun a rough outline or plan (雄才大略, "heroic talent and grand strategy"); about the level of detail rather than [[概然]]'s degree of probability.
 - <ruby>[大概](../words/大概.md)<rt>ㄉㄚㄧㄍㄚㄧ</rt></ruby>: for the most part, generally, approximately; also, loosely, "probably" — the everyday adverb in the same approximation register as [[概然]], not a graded-likelihood word.
-- <ruby>[偶然](../words/偶然.md)<rt>ㄛㄨㄋ⼶ㄋ</rt></ruby>: accidental, coincidental, random — chance itself, distinct from this cluster's own graded *likelihood* vocabulary (偶然性, "randomness, contingency").
+- <ruby>[偶然](../words/偶然.md)<rt>ㄛㄨㄋ⼶ㄋ</rt></ruby>: accidental, coincidental, random — chance itself, as against the words above for how likely a thing is (偶然性, "randomness, contingency").
 - <ruby>[当然](../words/当然.md)<rt>ㄉㄚㄫㄋ⼶ㄋ</rt></ruby>: of course, natural, inevitable — an epistemic-certainty adverb sitting near the top of this gradient, alongside [[必然]].
 
 
@@ -72,7 +70,7 @@ A deliberately coined epistemic-modality gradient — see Semantic Range Notes f
 - <ruby>[実際](../words/実際.md)<rt>ㄙㄧㄊㄐㄝ</rt></ruby>: actual, real, in fact.
 - <ruby>[実情](../words/実情.md)<rt>ㄙㄧㄊㄑㄧㄫ</rt></ruby>: the actual state of affairs, the real facts.
 - <ruby>[客観](../words/客観.md)<rt>ㄎㄚㄎㄍ⺢ㄋ</rt></ruby>: objective; objectivity.
-- <ruby>[主体](../words/主体.md)<rt>ㄐㄨㄊㄝㄧ</rt></ruby>: subject; principal agent.
+- <ruby>[主体](../words/主体.md)<rt>ㄐㄨㄊㄝㄧ</rt></ruby>: subject; principal agent; the main part.
 - <ruby>[虚偽](../words/虚偽.md)<rt>ㄏ⼄⼔ㄧ</rt></ruby>: falsehood, lie; "fake."
 - <ruby>[錯誤](../words/錯誤.md)<rt>ㄑㄚㄎ·ㄛ</rt></ruby>: to err, to make a mistake; "wrong."
 - <ruby>[誤解](../words/誤解.md)<rt>ㄛㄍ⼘ㄧ</rt></ruby>: to misunderstand, a misunderstanding — a failed [[理解]], distinct from [[錯誤]].
@@ -84,8 +82,8 @@ A deliberately coined epistemic-modality gradient — see Semantic Range Notes f
 - <ruby>[証拠](../words/証拠.md)<rt>ㄐㄧㄫㄍ⼄</rt></ruby>: evidence, proof.
 - <ruby>[憑](../words/憑.md)<rt>ㄅㄧㄫ</rt></ruby>: to rely on, be based on; evidence, a credential (憑証, "voucher, receipt") — a near-synonym of [[証拠]], from the image of leaning on something for support.
 - <ruby>[根拠](../words/根拠.md)<rt>ㄍㄜㄋㄍ⼄</rt></ruby>: grounds, basis — to be according to, to be based on.
-- <ruby>[道理](../words/道理.md)<rt>ㄉㄚㄨㄌㄧ</rt></ruby>: logic, method, way, principle.
-- <ruby>[方法](../words/方法.md)<rt>ㄈㄚㄫㄈㄚㄆ</rt></ruby>: method, way, manner — a near-synonym of 道理 above.
+- <ruby>[道理](../words/道理.md)<rt>ㄉㄚㄨㄌㄧ</rt></ruby>: reason, principle; what makes sense.
+- <ruby>[方法](../words/方法.md)<rt>ㄈㄚㄫㄈㄚㄆ</rt></ruby>: method, way, manner of doing something.
 - <ruby>[前提](../words/前提.md)<rt>ㄐㄝㄋㄙㄝ</rt></ruby>: prerequisite, premise.
 - <ruby>[条件](../words/条件.md)<rt>ㄐㄛㄍ⼶ㄋ</rt></ruby>: condition, prerequisite.
 - <ruby>[理由](../words/理由.md)<rt>ㄌㄧ⼜ㄛ</rt></ruby>: reason, grounds, justification.
@@ -135,8 +133,8 @@ A deliberately coined epistemic-modality gradient — see Semantic Range Notes f
 - <ruby>[叙述](../words/叙述.md)<rt>ㄙ⼄ㄙㄨㄊ</rt></ruby>: to narrate, describe.
 - <ruby>[論争](../words/論争.md)<rt>ㄌㄛㄋㄐㄚㄫ</rt></ruby>: argument, controversy, contention.
 - <ruby>[議論](../words/議論.md)<rt>ㄜㄧㄌㄛㄋ</rt></ruby>: to comment, discuss.
-- <ruby>[理屈](../words/理屈.md)<rt>ㄌㄧ·ㄎㄨㄊ</rt></ruby>: a defeated argument, reasoning exhausted — reason that has yielded; the Japanese neutral "reasoning" sense is secondary here.
-- <ruby>[主意](../words/主意.md)<rt>ㄐㄨㄜ</rt></ruby>: idea — literally "master idea," the one settled on.
+- <ruby>[理屈](../words/理屈.md)<rt>ㄌㄧ·ㄎㄨㄊ</rt></ruby>: to be in the wrong, to have the worse of an argument; a quibbling excuse.
+- <ruby>[主意](../words/主意.md)<rt>ㄐㄨㄜ</rt></ruby>: idea, plan, decision — the one settled on.
 - <ruby>[題目](../words/題目.md)<rt>ㄊㄝㄧㄇㄨㄎ</rt></ruby>: title, heading, topic.
 - <ruby>[標題](../words/標題.md)<rt>ㄅ⼄·ㄊㄝㄧ</rt></ruby>: topic, title, headline.
 - <ruby>[情報](../words/情報.md)<rt>ㄑㄧㄫㄅㄚㄨ</rt></ruby>: information, intelligence.
@@ -172,13 +170,13 @@ A deliberately coined epistemic-modality gradient — see Semantic Range Notes f
 ### Learning & Study
 
 - <ruby>[学習者](../words/学習者.md)<rt>ㄏㄚㄎㄙㄜㄆㄑㄚ</rt></ruby>: a learner.
-- <ruby>[新手](../words/新手.md)<rt>ㄙㄧㄋㄙ⼜</rt></ruby>: a beginner, novice; the word to use where 初心 is avoided.
-- <ruby>[初心](../words/初心.md)<rt>ㄑㄛㄙㄧㄇ</rt></ruby>: beginner's mind; a novice, newcomer — the Japanese-leaning sense (Mandarin 初心 is instead "original aspiration"); marks the learner's stage alongside [[学習者]].
+- <ruby>[新手](../words/新手.md)<rt>ㄙㄧㄋㄙ⼜</rt></ruby>: a beginner, novice, newcomer to a skill.
+- <ruby>[初心](../words/初心.md)<rt>ㄑㄛㄙㄧㄇ</rt></ruby>: the mind one starts with: beginner's mind, a novice; one's first intention.
 - <ruby>[習得](../words/習得.md)<rt>ㄙㄜㄆㄊㄜㄎ</rt></ruby>: acquisition, mastery.
 - <ruby>[経験](../words/経験.md)<rt>ㄍㄝㄫㄝㄇ</rt></ruby>: experience; to go through.
 - <ruby>[了解](../words/了解.md)<rt>ㄌ⼘ㄨㄍ⼘ㄧ</rt></ruby>: to understand, comprehend — a near-synonym of 理解 above; note its Japanese pragmatic narrowing to a stock "understood!, roger!" acknowledgment, distinct from the general Chinese/Dan'a'yo verb sense.
 - <ruby>[理解度](../words/理解度.md)<rt>ㄌㄧ·ㄍ⼘ㄧㄉㄛ</rt></ruby>: degree/level of understanding, comprehension rate — 理解 above + [[度]] "degree."
-- <ruby>[勉強](../words/勉強.md)<rt>ㄇ⼶ㄋㄍ⼘ㄫ</rt></ruby>: to study (this compositional-looking word means "to force oneself" in Mandarin/Cantonese/Vietnamese but has narrowed to specifically "study" in Japanese — see Semantic Range Notes).
+- <ruby>[勉強](../words/勉強.md)<rt>ㄇ⼶ㄋㄍ⼘ㄫ</rt></ruby>: to push oneself: to study hard; reluctantly, grudgingly.
 - <ruby>[暗記](../words/暗記.md)<rt>ㄚㄇㄍㄧ</rt></ruby>: to memorize — to learn by heart, practised in [[復習]].
 - <ruby>[予習](../words/予習.md)<rt>⼄ㄙㄜㄆ</rt></ruby>: to prepare for lessons ahead of time.
 - <ruby>[復習](../words/復習.md)<rt>ㄅㄨㄎㄙㄜㄆ</rt></ruby>: to revise, review lessons already covered.
@@ -189,7 +187,7 @@ A deliberately coined epistemic-modality gradient — see Semantic Range Notes f
 - <ruby>[筆記](../words/筆記.md)<rt>ㄆㄨㄊㄍㄧ</rt></ruby>: take notes.
 - <ruby>[宿題](../words/宿題.md)<rt>ㄙㄨㄎㄊㄝㄧ</rt></ruby>: homework, an assignment — the task carried home from school; also a pending problem.
 - <ruby>[課](../words/課.md)<rt>ㄎ⺢ㄇ</rt></ruby>: lesson, chapter.
-- <ruby>[授業](../words/授業.md)<rt>ㄙ⼜ㄝㄆ</rt></ruby>: to teach, instruct, give a lesson.
+- <ruby>[授業](../words/授業.md)<rt>ㄙ⼜ㄝㄆ</rt></ruby>: to teach, give a lesson; a class or lesson.
 - <ruby>[教学](../words/教学.md)<rt>ㄍ⼄ㄨㄏㄚㄎ</rt></ruby>: education, instruction.
 - <ruby>[借鑑](../words/借鑑.md)<rt>ㄐㄚㄍㄚㄇ</rt></ruby>: draw lessons from; learn from.
 - <ruby>[遊学](../words/遊学.md)<rt>⼜ㄛㄏㄚㄎ</rt></ruby>: travel abroad to study; study abroad.
@@ -233,7 +231,7 @@ A deliberately coined epistemic-modality gradient — see Semantic Range Notes f
 ### Exams, Degrees & Grades
 
 - <ruby>[試験](../words/試験.md)<rt>ㄙㄧㄝㄇ</rt></ruby>: test, examine.
-- <ruby>[験](../words/験.md)<rt>ㄝㄇ</rt></ruby>: to check, examine — the bound root behind [[試験]] above (also 経験, "experience").
+- <ruby>[験](../words/験.md)<rt>ㄝㄇ</rt></ruby>: to check, examine — the root of <ruby>[試験](../words/試験.md)<rt>ㄙㄧㄝㄇ</rt></ruby> above (also 経験, "experience").
 - <ruby>[考試](../words/考試.md)<rt>ㄎㄚㄨㄙㄧ</rt></ruby>: test; exam.
 - <ruby>[入試](../words/入試.md)<rt>ㄋㄧㄆㄙㄧ</rt></ruby>: entrance exam — the test for admission, before [[入学]]; China's national version is [[高考]].
 - <ruby>[受験](../words/受験.md)<rt>ㄙ⼜ㄝㄇ</rt></ruby>: to sit an exam — what a candidate does for [[入試]].
@@ -302,12 +300,12 @@ A deliberately coined epistemic-modality gradient — see Semantic Range Notes f
 - <ruby>[判別式](../words/判別式.md)<rt>ㄆㄚㄋㄅㄝㄊㄙㄧㄎ</rt></ruby>: discriminant — the expression that tells how many roots a quadratic equation has.
 - <ruby>[逆数](../words/逆数.md)<rt>ㄝㄎㄙㄨ</rt></ruby>: reciprocal.
 - <ruby>[溝股](../words/溝股.md)<rt>ㄍㄛㄨㄍㄛ</rt></ruby>: Pythagorean Theorem.
-- <ruby>[域](../words/域.md)<rt>ㄨㄧㄎ</rt></ruby>: a domain, field, scope (領域, "field, domain [of study]") — a similar dual-domain word: its literal "territory, region" sense is geographic, reserved for [Geography](../lexipedia/Geography.md) (unmigrated), while this abstract "field of knowledge" sense sits here.
+- <ruby>[域](../words/域.md)<rt>ㄨㄧㄎ</rt></ruby>: a domain, field, scope (領域, "domain of study"); also a territory or region.
 
 
 ### Classical & Literary Scholarship
 
-- <ruby>[経](../words/経.md)<rt>ㄍㄝㄫ</rt></ruby>: classic (text); also "channel" and "warp" — the bound root behind 五経 "the Five Classics" (see [[Art]]'s own Language Arts section).
+- <ruby>[経](../words/経.md)<rt>ㄍㄝㄫ</rt></ruby>: classic (text); also "channel" and "warp" — the root of 五経, "the Five Classics".
 - <ruby>[九経](../words/九経.md)<rt>ㄎ⼜ㄍㄝㄫ</rt></ruby>: the Nine Classics — a broader canonical grouping than the Five Classics, codified in the Tang-dynasty Kaicheng Stone Classics and forming the core curriculum of the imperial examination system (科挙) for over a millennium.
 - <ruby>[四書五経](../words/四書五経.md)<rt>ㄙㄧㄜㄙ⼄ㄛㄍㄝㄫ</rt></ruby>: the Four Books and Five Classics — the core canon of Confucian learning.
 - <ruby>[論語](../words/論語.md)<rt>ㄌㄛㄋ·⼄</rt></ruby>: Analects.
@@ -318,8 +316,8 @@ A deliberately coined epistemic-modality gradient — see Semantic Range Notes f
 - <ruby>[口訣](../words/口訣.md)<rt>ㄎㄛㄨㄍ⼔ㄊ</rt></ruby>: a mnemonic formula, secret oral formula.
 - <ruby>[百家](../words/百家.md)<rt>ㄅㄚㄎㄍㄚ</rt></ruby>: hundred schools; many schools of thought.
 - <ruby>[百科](../words/百科.md)<rt>ㄅㄚㄎㄎ⺢</rt></ruby>: all knowledge.
-- <ruby>[中庸](../words/中庸.md)<rt>ㄐㄨㄫ⼄ㄫ</rt></ruby>: moderation, the golden mean, the middle way; capitalized, *The Doctrine of the Mean*, one of the Confucian Four Books (the homograph [[大学]] cited above is this page's "university" sense only, not its own Four Books text, *The Great Learning*).
-- <ruby>[夫子](../words/夫子.md)<rt>ㄈㄜㄐㄜ</rt></ruby>: Confucius, the Master.
+- <ruby>[中庸](../words/中庸.md)<rt>ㄐㄨㄫ⼄ㄫ</rt></ruby>: moderation, the golden mean, the middle way; also *The Doctrine of the Mean*, one of the Confucian Four Books.
+- <ruby>[夫子](../words/夫子.md)<rt>ㄈㄜㄐㄜ</rt></ruby>: master, a revered teacher; Confucius.
 - <ruby>[上知](../words/上知.md)<rt>ㄙ⼘ㄫㄐㄨㄧ</rt></ruby>: those wise from birth, innate wisdom.
 - <ruby>[下愚](../words/下愚.md)<rt>ㄏㄚ·ㄨ</rt></ruby>: those foolish from birth — [[上知]]'s direct Analects pairing (論語·陽貨: "only the wisest and the most foolish do not change"), the two limiting cases Confucius held to be beyond the reach of teaching or environment.
 - <ruby>[右学](../words/右学.md)<rt>⼜ㄏㄚㄎ</rt></ruby>: the Right School (a historical institution name).
@@ -345,7 +343,7 @@ A deliberately coined epistemic-modality gradient — see Semantic Range Notes f
 - <ruby>[名媛](../words/名媛.md)<rt>ㄇㄧㄫㄛㄋ</rt></ruby>: a famous woman.
 - <ruby>[賢明](../words/賢明.md)<rt>ㄏㄝㄋㄇ⼶ㄫ</rt></ruby>: wise.
 - <ruby>[智慧](../words/智慧.md)<rt>ㄐㄨㄧㄏ⼔ㄧ</rt></ruby>: wisdom, intelligence.
-- <ruby>[知性](../words/知性.md)<rt>ㄐㄨㄧㄙㄧㄫ</rt></ruby>: intelligent, smart, knowledgeable.
+- <ruby>[知性](../words/知性.md)<rt>ㄐㄨㄧㄙㄧㄫ</rt></ruby>: intellect; intellectual.
 - <ruby>[智者](../words/智者.md)<rt>ㄐㄨㄧㄑㄚ</rt></ruby>: a wise person; a sage.
 
 
@@ -358,21 +356,21 @@ A deliberately coined epistemic-modality gradient — see Semantic Range Notes f
 - <ruby>[瞭然](../words/瞭然.md)<rt>ㄌ⼘ㄨㄋ⼶ㄋ</rt></ruby>: clear, evident — see 一目瞭然 under Idiomatic uses below.
 - <ruby>[明瞭](../words/明瞭.md)<rt>ㄇ⼶ㄫㄌ⼘ㄨ</rt></ruby>: apparent, clear — a near-synonym of Core [[明白]] above.
 - <ruby>[順序](../words/順序.md)<rt>ㄙ⼜ㄋㄙ⼄</rt></ruby>: sequence; pattern; order.
-- <ruby>[育](../words/育.md)<rt>⼜ㄎ</rt></ruby>: to nurture, raise, educate — the bound root behind [[教育]] above (also 体育, "physical education") and, in the child-rearing sense specifically, [[養育]] on [[Kinship]].
+- <ruby>[育](../words/育.md)<rt>⼜ㄎ</rt></ruby>: to nurture, raise, educate — the root of <ruby>[教育](../words/教育.md)<rt>ㄍ⼄ㄨ⼜ㄎ</rt></ruby> above (also 体育, "physical education") and of <ruby>[養育](../words/養育.md)<rt>⼘ㄫ⼜ㄎ</rt></ruby>.
 - <ruby>[信念](../words/信念.md)<rt>ㄙㄧㄋㄋㄝㄇ</rt></ruby>: belief, conviction — a settled view held as true, firmer than an opinion.
 - <ruby>[好奇心](../words/好奇心.md)<rt>ㄏㄚㄨㄍㄨㄧㄙㄧㄇ</rt></ruby>: curiosity — the wish to know more, the motive of [[研究]].
 
 ## Semantic Range Notes
 
-**A deliberately built epistemic-modality gradient.** Dan'a'yo needed a clean scale from necessity down to bare possibility, and assembled it from real, independently attested CJKV vocabulary rather than inventing one: [[必然]] "necessary, inevitable" at the top, then [[蓋然]] "highly probable, likely" (the base of the real 蓋然性/がいぜんせい/개연성, the standard philosophy-and-statistics term for "not certain, but quite likely"), then [[或然]] "probable, contingent" (the base of 或然率/或然性, the classical-logic term paired against 必然 the way Aristotelian modality contrasts necessary and contingent), then bare [[可能]] "possible, may, might," with [[概然]] "generally so, roughly true" sitting to the side as an approximation register rather than a probability register. This last pair, 蓋然 and 概然, is a genuine four-way homophone: 蓋 and 概 share the identical reading in Mandarin (gài), Japanese on'yomi (GAI), Korean (개), and now Dan'a'yo (gai/개/ㄍㄚㄧ) — real, documented source of learner confusion in Japanese and Chinese. Vietnamese is the one daughter language that already keeps them apart (蓋 = *cái*, 概 = *khái*), which is what licenses Dan'a'yo to lean into the real ambiguity and cleanly split the two senses rather than collapsing them into true synonyms.
+**A scale runs from necessity down to possibility.** <ruby>[必然](../words/必然.md)<rt>ㄅㄧㄊㄋ⼶ㄋ</rt></ruby> is necessary, inevitable; <ruby>[蓋然](../words/蓋然.md)<rt>ㄍㄚㄧㄋ⼶ㄋ</rt></ruby> is highly probable; <ruby>[或然](../words/或然.md)<rt>ㄏㄛㄎㄋ⼶ㄋ</rt></ruby> is probable, contingent, the term set against 必然; and <ruby>[可能](../words/可能.md)<rt>ㄎㄜ·ㄋㄜㄫ</rt></ruby> is bare possibility. <ruby>[概然](../words/概然.md)<rt>ㄍㄚㄧㄋ⼶ㄋ</rt></ruby>, "generally so, roughly true", stands to the side as a word of approximation. 蓋然 and 概然 sound alike, so context has to keep probability apart from approximation.
 
-**士 keeps only its "scholar" sense here.** The character's fuller history runs from "war axe" to "soldier, officer" to "scholar, learned gentleman" (韩语/越南语/日本語 all still use its 士-suffix productively for both registers — 武士 "warrior," 博士 "doctor"), but Dan'a'yo's own stored word carries only the scholarly sense; the warrior-adjacent compounds are housed on [War](../lexipedia/War.md), not duplicated here.
+**士 is the scholar.** The word carries the scholarly sense, the learned gentleman. In compounds 士 also marks a person of a calling, warrior as well as scholar, as in 武士 and <ruby>[博士](../words/博士.md)<rt>ㄅㄚㄎㄙㄚㄧ</rt></ruby>.
 
-**勉強 is the clearest cross-linguistic drift in this domain.** In Mandarin, Cantonese, and Vietnamese, 勉強/miễn cưỡng keeps its original, transparent sense — "to force oneself, reluctant, strained." Japanese べんきょう narrowed the same written compound to simply "to study" — the everyday word a Japanese schoolchild uses for homework — with "to force oneself" surviving only as a secondary sense (勉強する, "to give a discount," literally "to strain oneself to lower the price"). Dan'a'yo follows the Japanese narrowing for this domain's "study" slot precisely because it is the one attested sense that is actually about learning.
+**勉強 is to push oneself.** One idea, forcing oneself, covers studying hard and doing something reluctantly or grudgingly. Japanese readers meet it as "study", Chinese and Vietnamese readers as "reluctant, forced". Plain studying is <ruby>[学習](../words/学習.md)<rt>ㄏㄚㄎㄙㄜㄆ</rt></ruby>.
 
-**単位 is a genuine dual-domain word.** Its everyday, most frequent sense is "a unit of measurement" (meters, kilograms, yen) — that belongs primarily to [Measurement](../lexipedia/Measurement.md), not duplicated here. Only its secondary, Japanese/Korean-specific academic sense ("a unit of credit earned toward a degree") is native to Knowledge, placed here alongside [[学位]] specifically for that reason. [[域]] (above) is a similar case, split between an abstract "field of knowledge" sense (native here) and a literal "territory" sense (reserved for Geography).
+**単位 is a unit and a credit.** It is a unit of measurement (see [Measurement](../lexipedia/Measurement.md)) and a unit of credit earned toward a <ruby>[学位](../words/学位.md)<rt>ㄏㄚㄎ·⼔ㄧ</rt></ruby>. <ruby>[域](../words/域.md)<rt>ㄨㄧㄎ</rt></ruby> likewise is both a territory and a field of knowledge.
 
-**経 is the bound root behind the Five Classics.** [[経]] itself covers "classic text," "channel" (経絡, a bodily meridian — [[Body]]'s domain, not duplicated here), and "warp" (the original loom-thread sense); the classic-text sense is what ties it to [[礼記]]/[[易経]]/[[書経]]/[[楽経]]/[[詩経]], already covered under [[Art]]'s own Language Arts section — cross-referenced rather than re-described here.
+**経 is the root of the Five Classics.** [[経]] itself covers "classic text," "channel" (経絡, a bodily meridian), and "warp" (the original loom-thread sense); the classic-text sense is what ties it to [[礼記]]/[[易経]]/[[書経]]/[[楽経]]/[[詩経]].
 
 **知, 知識, 智慧 and 知性 divide knowing, knowledge and wisdom.** [[知]] is the verb "to know" and the root. [[知識]] is knowledge held, the stock of what is known, and [[常識]] is the common stock everyone is expected to share. [[智慧]] is wisdom, the judgment that comes of knowledge, and [[知性]] is intelligence as a quality of mind. [[上知]] and [[智者]] name the wise person. [[無知]] is the opposite of knowing, and [[無学]], without schooling, is a different lack.
 
@@ -401,9 +399,9 @@ A deliberately coined epistemic-modality gradient — see Semantic Range Notes f
 ## See Also
 
 **Related domains**:
-- [[Grammar]] — see 数詞 (numeral part of speech) and the closed pronoun paradigms this domain's own reasoning/description vocabulary presupposes.
-- [[Existence]] — general states-of-being vocabulary bordering this domain's own certainty/reality cluster (真実, 実際).
-- [[Art]] — the Five Classics ([[礼記]]/[[易経]]/[[書経]]/[[楽経]]/[[詩経]]) live on that page; [[経]] covers the shared "classic text" root they're built on.
+- [[Grammar]] — the words of reasoning and description as grammar sorts them.
+- [[Existence]] — general states of being, bordering the words for certainty and reality (真実, 実際).
+- [[Art]] — the Five Classics ([[礼記]]/[[易経]]/[[書経]]/[[楽経]]/[[詩経]]) live on that page.
 - [[Mind]] — thinking itself is housed there: [[記憶]], [[忘却]], [[思考]], [[論理]], [[認識]] and [[仮定]].
 - [[Valuation]] — [[愚]], foolishness, and the grades of excellence ([[優等]], [[劣等]]).
 - [[Law]] — [[証拠]] and [[証明]] are shared with legal proof, and [[律学]] is the study of law.
@@ -412,11 +410,10 @@ A deliberately coined epistemic-modality gradient — see Semantic Range Notes f
 - Speech — [[質問]], [[答]] and [[回答]], the question and the answer.
 - Buildings — [[教室]], [[図書館]] and [[校舎]], the rooms and buildings of a school.
 - Trade — [[成績]], the grades awarded.
-- Geography — [[地図]] and [[地図冊]] are listed here only as reference books.
+- Geography — [[地図]] and [[地図冊]] are listed here as reference books.
 
 **Idiomatic uses**:
 - [[一目瞭然]] — "clear at a single glance," built on [[瞭然]].
-- [[混然一体]] — "utterly unified, a single monad," a different but related sense of clarity/integration built on [[然]]'s own family.
 - [[温故知新]] — "review the old to know the new," on [[知]].
 - [[切磋琢磨]] — "cutting and polishing," improving by mutual study.
 - [[百聞不如一見]] — "hearing a hundred times is not as good as seeing once."
