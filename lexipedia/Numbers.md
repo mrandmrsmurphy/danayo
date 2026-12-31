@@ -217,7 +217,7 @@ Each basic operation has two words: the X法 form names the operation (addition)
 ## See Also
 
 **Related domains**:
-- [[Periodic Table]] — shares the coined Math vocabulary (integers, real/complex numbers) used throughout its own Formula Notation system.
+- [[Periodic Table]] — its formula notation writes atom counts with this domain's numerals.
 - [[Calendar]] — dates and durations are built on this domain's cardinal and ordinal numbers.
 - [[Grammar]] — see `数詞` (numeral part of speech) in [[grammar/文法 - 97品詞|文法 - 97品詞]].
 
