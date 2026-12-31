@@ -4,9 +4,9 @@ tags:
   - periodictable
 cssclasses:
   - wide-page
-date-last-perfect: 2026-10-29
+date-last-perfect: 2026-12-30
 ---
-<ruby>[週期表](../words/週期表.md)<rt>ㄐㄨㄛㄎㄧㄅ⼘ㄨ</rt></ruby> - While many elements have common names across the region, it is necessary to invent an overall system made of #neologism s.  The system is
+<ruby>[週期表](../words/週期表.md)<rt>ㄐㄨㄛㄎㄧㄅ⼘ㄨ</rt></ruby> - While many elements have common names across the region, it is necessary to invent an overall system made of neologisms.  The system is
 - Common names are followed when all agree.
 - Elements in groups 1, 2, and 13-18 end in -素.
 - Lanthanide, Actinide, and groups 3-12 end in 金.
@@ -31,7 +31,7 @@ Examples:
 - Ta₂O₅ (tantalum pentoxide) → **$渇_二養_五$** (see [渇金](../words/渇金.md))
 - Sb₂S₃ (antimony trisulfide / stibnite) → **$墨_二硫_三$** (see [墨素](../words/墨素.md))
 - InP (indium phosphide) → **$紫燐$** (see [紫素](../words/紫素.md))
-- Nb–Ta alloy (columbite-tantalite / coltan) → **$孝渇$** (see [孝金](../words/孝金.md))
+- Niobium with tantalum, as in the ore coltan (columbite-tantalite) → **$孝渇$** (see [孝金](../words/孝金.md))
 - (CH₃)₂CO (acetone) → **$〔炭軽_三〕_二炭養$** — two CH₃ groups (bracketed, ×2), then the remaining C=O
 - Na⁺ (sodium ion) → **$鹸^陽$**
 - Cl⁻ (chloride ion) → **$塩^陰$**
@@ -75,7 +75,7 @@ Element 111 (roentgenium, 錀) also lends its phonetic to <ruby>[錀琴](../word
 
 ## Chemistry Vocabulary
 
-The words around the table, grouped by what they describe. Each is a compound of standard CJKV vocabulary, checked against Mandarin, Japanese and Korean usage.
+The words around the table, grouped by what they describe.
 
 ### Matter & Substances
 
@@ -104,7 +104,7 @@ The words around the table, grouped by what they describe. Each is a compound of
 ### Reactions & Processes
 
 - <ruby>[化学](../words/化学.md)<rt>ㄏ⺢ㄏㄚㄎ</rt></ruby>: chemistry.
-- <ruby>[反応](../words/反応.md)<rt>ㄈㄛㄋ·ㄧㄫ</rt></ruby>: reaction (see [[化学]] for the chemical sense).
+- <ruby>[反応](../words/反応.md)<rt>ㄈㄛㄋ·ㄧㄫ</rt></ruby>: reaction, including a chemical one.
 - <ruby>[養化](../words/養化.md)<rt>⼘ㄫㄏ⺢</rt></ruby>: oxidation — built on [[養素]] (oxygen), the opposite of [[還元]].
 - <ruby>[還元](../words/還元.md)<rt>ㄏ⺢ㄋ⼔ㄋ</rt></ruby>: reduction.
 - <ruby>[燃焼](../words/燃焼.md)<rt>ㄋ⼶ㄋㄙ⼄ㄨ</rt></ruby>: combustion.

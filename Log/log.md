@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-30
 
+- **`lexipedia/Periodic Table.md` re-perfected and stamped** (武明帥 approved): 24 element words now give the Mandarin and Cantonese readings of the standard element character (checked in Wiktionary and Unihan); older Japanese and Korean forms kept by 武明帥's choice; 虹素 takes its name from 霓虹燈; eight metals added to the domain; long notes on 晶金, 孝金, 副金 and 異素 shortened; coltan no longer called an alloy.
+
 - **`lexipedia/Metals.md` re-perfected and stamped** (武明帥 approved): 金 is metal and gold; 鉱石 and 鉱 are ore; 鐘, 鈬 and 鈴 distinguished; forging words settled; excluded senses noted (money is 金銭, not 金); nine everyday metals typed 名詞 and 固有名詞, recorded in the word checklist.
 
 - **`lexipedia/Color.md` re-perfected and stamped** (武明帥 approved): blue (青, 青色) is broad and 緑 is green alone; 藍色 indigo, 水色 pale blue; bare colors are 性詞 and X色 forms 名詞; excluded senses noted on the word pages, keeping communist red and eco-green; 瓊玉 moved to Substances.
