@@ -84,6 +84,7 @@ Knowledge vocabulary spans cognition and truth (knowing, proving, doubting), the
 - <ruby>[根拠](../words/根拠.md)<rt>ㄍㄜㄋㄍ⼄</rt></ruby>: grounds, basis — to be according to, to be based on.
 - <ruby>[道理](../words/道理.md)<rt>ㄉㄚㄨㄌㄧ</rt></ruby>: reason, principle; what makes sense.
 - <ruby>[方法](../words/方法.md)<rt>ㄈㄚㄫㄈㄚㄆ</rt></ruby>: method, way, manner of doing something.
+- <ruby>[秘訣](../words/秘訣.md)<rt>ㄅㄧㄜㄍ⼔ㄊ</rt></ruby>: a secret, knack, trick — the know-how of doing something.
 - <ruby>[前提](../words/前提.md)<rt>ㄐㄝㄋㄙㄝ</rt></ruby>: prerequisite, premise.
 - <ruby>[条件](../words/条件.md)<rt>ㄐㄛㄍ⼶ㄋ</rt></ruby>: condition, prerequisite.
 - <ruby>[理由](../words/理由.md)<rt>ㄌㄧ⼜ㄛ</rt></ruby>: reason, grounds, justification.

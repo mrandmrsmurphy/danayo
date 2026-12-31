@@ -301,7 +301,7 @@ Analysis vocabulary covers the more deliberate, structured operations of the min
 
 ## Advanced / Specialized (C1+)
 
-- <ruby>[秘訣](../words/秘訣.md)<rt>ㄅㄧㄜㄍ⼔ㄊ</rt></ruby>: a secret, knack, trick — see [[Conflict]] for its own citation there.
+- <ruby>[秘訣](../words/秘訣.md)<rt>ㄅㄧㄜㄍ⼔ㄊ</rt></ruby>: a secret, knack, trick — also on [[Knowledge]].
 - <ruby>[乱離](../words/乱離.md)<rt>ㄌㄚㄋㄌㄝㄧ</rt></ruby>: chaos, exile, refugeeism — see [[Conflict]] for its own citation there; specifically wartime upheaval, not disorder in general.
 - <ruby>[抄録](../words/抄録.md)<rt>ㄑㄚㄨㄌㄛㄎ</rt></ruby>: an excerpt, abstract, summary — the noun (a written abstract/summary), not the adjective "abstract" (opposite of concrete), which has no dedicated word.
 - <ruby>[法則](../words/法則.md)<rt>ㄈㄚㄆㄐㄨㄎ</rt></ruby>: a law, rule, code — see [[Law]] for its own citation there.
@@ -352,7 +352,7 @@ Also relevant here without their own new entries: [[謎]] ("riddle, mystery, eni
 - [[Knowledge]] — understanding, learning, and reasoning ([[了解]], [[理解]], [[知性]], [[学科]], [[比較]], [[条件]], [[理由]], [[方法]], [[問題]], [[分析]], [[解析]], [[論理]], [[道理]]) form a continuous scale from Mind's raw cognition to Knowledge's acquired learning.
 - [[Grammar]] — [[意志]] and [[将]] are both glossed "will" but serve entirely different roles, one psychological and one purely grammatical; [[似]] and [[如]] are comparison particles housed there as function words.
 - [[Art]] — [[奥秘]], [[神秘]], and [[謎]] name mystery as an aesthetic and narrative quality there, and as a state of unknowing here.
-- [[Conflict]] — [[秘訣]] and [[乱離]] name a tactical advantage and wartime chaos respectively, cited here for their broader "trick" and "disorder" senses; [[混乱]] (disorder) and [[敢為]] (to dare) are cited there first.
+- [[Conflict]] — [[乱離]] names wartime chaos, cited here for its broader "disorder" sense; [[混乱]] (disorder) and [[敢為]] (to dare) are cited there first.
 - [[Movement]] — [[敏]] names quickness, cited there first.
 - [[Speech]] — [[表示]], [[陳述]], [[要求]], [[斟酌]], and [[暗示]] are acts of saying that begin as thought, cited there first.
 - [[Tools]] — [[準備]], [[措置]], [[甄選]], and [[柄]] name preparing and choosing, cited there first.
