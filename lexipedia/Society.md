@@ -34,6 +34,7 @@ Society vocabulary names the groups people belong to above the level of the fami
 - <ruby>[市民](../words/市民.md)<rt>ㄙㄧ·ㄇㄧㄋ</rt></ruby>: citizen, townsperson — a member of the community of a city; the legal member of a state is the [[公民]].
 - <ruby>[国民](../words/国民.md)<rt>ㄍㄛㄎㄇㄧㄋ</rt></ruby>: nationals, the people of a nation — the citizens of a state taken together.
 - <ruby>[人口](../words/人口.md)<rt>ㄋㄧㄋㄎㄛㄨ</rt></ruby>: population.
+- <ruby>[個人](../words/個人.md)<rt>ㄍㄜ·ㄋㄧㄋ</rt></ruby>: an individual, one person as against a group.
 - <ruby>[群衆](../words/群衆.md)<rt>ㄍㄨㄋㄐㄨㄫ</rt></ruby>: crowd, masses.
 - <ruby>[公共](../words/公共.md)<rt>ㄍㄛㄫㄍ⼄ㄫ</rt></ruby>: public, communal.
 - <ruby>[老人](../words/老人.md)<rt>ㄌㄚㄨㄋㄧㄋ</rt></ruby>: an old person, the elderly — the stage of life; the young counterpart is [[青年]] (on [[Life]]).

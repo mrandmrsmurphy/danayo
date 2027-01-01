@@ -14,8 +14,8 @@ related_domains:
   - "[[Dimensions]]"
   - "[[Efforts]]"
   - "[[Measurement]]"
-status: partial
-date-last-perfect: 2026-11-01
+status: complete
+date-last-perfect: 2026-12-31
 ---
 
 # Containers
@@ -49,7 +49,8 @@ Containers vocabulary covers vessels and holders of every kind — boxes, bags, 
 - <ruby>[鼎](../words/鼎.md)<rt>ㄉㄧㄫ</rt></ruby>: a tripod cauldron, ding.
 - <ruby>[大釜](../words/大釜.md)<rt>ㄉㄚㄧㄅㄨ</rt></ruby>: a big cauldron.
 - <ruby>[皿](../words/皿.md)<rt>ㄇ⼶ㄫ</rt></ruby>: a dish, container.
-- <ruby>[碗](../words/碗.md)<rt>⺢ㄋ</rt></ruby>, <ruby>[鉢](../words/鉢.md)<rt>ㄅㄚㄊ</rt></ruby>: a bowl.
+- <ruby>[碗](../words/碗.md)<rt>⺢ㄋ</rt></ruby>: a bowl.
+- <ruby>[鉢](../words/鉢.md)<rt>ㄅㄚㄊ</rt></ruby>: a bowl or basin, especially a monk's alms bowl.
 - <ruby>[壷](../words/壷.md)<rt>ㄏㄛ</rt></ruby>: a pot, jar, vase. See Semantic Range Notes.
 - <ruby>[水壷](../words/水壷.md)<rt>ㄙㄨㄏㄛ</rt></ruby>: a kettle, water bottle.
 - <ruby>[胡芦](../words/胡芦.md)<rt>ㄏㄛㄨㄌㄛ</rt></ruby>: a bottle gourd, calabash.
@@ -72,8 +73,8 @@ Containers vocabulary covers vessels and holders of every kind — boxes, bags, 
 ### Bags, Baskets & Luggage
 
 - <ruby>[鞄](../words/鞄.md)<rt>ㄆㄚㄎ</rt></ruby>: a bag, luggage.
-- <ruby>[行李](../words/行李.md)<rt>ㄏㄚㄫㄌㄧ</rt></ruby>: luggage, baggage — the belongings one carries when travelling.
-- <ruby>[荷物](../words/荷物.md)<rt>ㄏㄚ·ㄇㄨㄊ</rt></ruby>: luggage, baggage; goods being carried.
+- <ruby>[行李](../words/行李.md)<rt>ㄏㄚㄫㄌㄧ</rt></ruby>: travel luggage — the baggage one carries on a journey.
+- <ruby>[荷物](../words/荷物.md)<rt>ㄏㄚ·ㄇㄨㄊ</rt></ruby>: a load, goods being carried; luggage.
 - <ruby>[包装](../words/包装.md)<rt>ㄅ⼘ㄨㄐ⺢ㄫ</rt></ruby>: to wrap, package.
 - <ruby>[桶](../words/桶.md)<rt>ㄊㄛㄫ</rt></ruby>: a pail, bucket, tub, cask, keg.
 - <ruby>[盆](../words/盆.md)<rt>ㄆㄨㄋ</rt></ruby>: a basin, wide shallow tub or pot — distinct from [[桶]]'s own deeper pail/bucket shape.
@@ -99,25 +100,17 @@ Containers vocabulary covers vessels and holders of every kind — boxes, bags, 
 - <ruby>[容量](../words/容量.md)<rt>⼄ㄫㄌ⼘ㄫ</rt></ruby>: volume, capacity — how much a vessel holds.
 - <ruby>[注入](../words/注入.md)<rt>ㄐㄨ·ㄋㄧㄆ</rt></ruby>: to pour into, to inject — filling a vessel.
 - <ruby>[空虚](../words/空虚.md)<rt>ㄎㄛㄫㄏ⼄</rt></ruby>, <ruby>[空白](../words/空白.md)<rt>ㄎㄛㄫㄅㄚㄎ</rt></ruby>: empty, blank.
-- <ruby>[空手](../words/空手.md)<rt>ㄎㄛㄫㄙ⼜</rt></ruby>: empty-handed, unarmed.
-
-### Individuality
-
-- <ruby>[個](../words/個.md)<rt>ㄍㄜ</rt></ruby>: individual items (a measure word). See Semantic Range Notes.
-- <ruby>[個人](../words/個人.md)<rt>ㄍㄜ·ㄋㄧㄋ</rt></ruby>: an individual (a person). See Semantic Range Notes.
+- <ruby>[空手](../words/空手.md)<rt>ㄎㄛㄫㄙ⼜</rt></ruby>: empty-handed, unarmed; also karate, short for [[空手道]].
 
 ## Advanced / Specialized (C1+)
 
 - <ruby>[肥桶](../words/肥桶.md)<rt>ㄅㄨㄧㄊㄛㄫ</rt></ruby>: a night-soil bucket, manure barrel.
-- <ruby>[制御](../words/制御.md)<rt>ㄐㄝㄧ⼄</rt></ruby>: to control, contain, dominate — a more abstract sense of "contain" than [[包含]].
 
 ## Semantic Range Notes
 
 **収集 vs. 採取 vs. 採集 vs. 聚集 vs. 蒐集 vs. 㪘 — six words for "collect," differing by object and register**: all six converge on "to collect, gather," but the objects differ — 収集 leans toward organized collecting (stamps, garbage, data), 採取/採集 toward harvesting or sampling from nature (specimens, plants, minerals), 聚集/蒐集 toward assembling a group of things or people, and 㪘 toward the older, more literary sense of restraining or drawing something in. None is a strict duplicate of another; which one is idiomatic depends on what's being collected.
 
-**内容 sits at the center of this domain's own name**: "content, substance" — what a container holds — is the abstract counterpart to every concrete vessel word on this page ([[容器]], [[箱]], [[袋]], etc.).
-
-**個人 vs. 個 — a person vs. a counting classifier**: [[個人]] means "an individual" in the human sense — a single person, as opposed to a group or organization. [[個]] is the general-purpose measure word for counting individual items of nearly any kind (一個, 両個, etc.) — related in the abstract "one distinct unit" sense, but not interchangeable: 個人 is never used to count objects, and 個 does not mean "a person" on its own.
+**内容 vs. 容器 — what is inside and what holds it**: [[容器]] is the vessel, and [[内容]] is its content: what is in a box, and also the substance of a book or a talk.
 
 **壷 vs. 瓶 vs. 甕 — three words for a pot or jar**: [[壷]] is the general pot, jar or vase, and [[水壷]] is its compound for a kettle or water bottle. [[瓶]] is the bottle, jug or pot, and [[甕]] is the jar. They overlap, and which is idiomatic depends on the shape and what the vessel holds.
 
@@ -125,7 +118,7 @@ Containers vocabulary covers vessels and holders of every kind — boxes, bags, 
 
 **開 vs. 閉 vs. 包 vs. 覆蓋 — opening, closing, wrapping, covering**: [[開]] opens and [[閉]] shuts, while [[包]] encloses something in a wrapping and [[覆蓋]] covers it over. [[栓]] plugs the opening of a vessel, and [[鍵]] and [[錠]], key and lock, fasten it shut.
 
-**行李 vs. 荷物 vs. 鞄 — luggage and the bag**: [[行李]] is the belongings one carries when travelling, [[荷物]] is luggage or goods being carried, and [[鞄]] is the bag that holds them.
+**行李 vs. 荷物 vs. 鞄 — luggage and the bag**: [[行李]] is the baggage of a traveller, [[荷物]] is any load or goods being carried, luggage included, and [[鞄]] is the bag that holds them.
 
 ## See Also
 

@@ -126,7 +126,7 @@ Chinese, and Dan'a'yo after it, cannot place a number directly before a noun the
 
 ### General
 
-- <ruby>[個](../words/個.md)<rt>ㄍㄜ</rt></ruby>: the general, default classifier for individual discrete items — the catch-all when no more specific classifier applies; see [[Containers]] for its own citation there.
+- <ruby>[個](../words/個.md)<rt>ㄍㄜ</rt></ruby>: the general, default classifier for individual discrete items — the catch-all when no more specific classifier applies.
 
 ### Animals & Elongated Objects
 
@@ -196,7 +196,7 @@ These are nouns (名詞) that name units of measurement. They are not classifier
 
 **数字 and 番号 split abstract numeral from assigned identifier**: [[数字]] is a numeral or digit as a mathematical object — the abstract concept of a number. [[番号]] is a number *assigned* to something for identification — a serial number, a ticket number, a code — closer to English "number" in "what's your phone number" than to "number" in "count to ten."
 
-**Measure words are cross-cited by the thing they count, not duplicated**: seven of the twelve classifiers gathered here already have a primary home on the domain that owns what they count — [[個]] and [[杯]] on [[Containers]], [[匹]] on [[Animals]], [[条]] on [[Dimensions]], [[双]] on [[Numbers]], [[段]] on [[Grammar]], [[番]] on [[Events]]. This page cites all twelve together because the classifier system itself — the grammatical requirement that a number take *some* measure word — is a single coherent phenomenon worth seeing as a whole, the same reasoning behind gathering [[群衆]] across three of its own domains.
+**Measure words are cross-cited by the thing they count, not duplicated**: six of the twelve classifiers gathered here already have a primary home on the domain that owns what they count — [[杯]] on [[Containers]], [[匹]] on [[Animals]], [[条]] on [[Dimensions]], [[双]] on [[Numbers]], [[段]] on [[Grammar]], [[番]] on [[Events]]. This page cites all twelve together because the classifier system itself — the grammatical requirement that a number take *some* measure word — is a single coherent phenomenon worth seeing as a whole, the same reasoning behind gathering [[群衆]] across three of its own domains.
 
 ## See Also
 

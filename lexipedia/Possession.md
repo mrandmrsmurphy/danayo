@@ -98,8 +98,8 @@ The owner is segmented as <ruby>[所有](../words/所有.md)<rt>ㄙㄜ⼜</rt></
 
 ### Storing & Carrying
 
-- <ruby>[貯蔵](../words/貯蔵.md)<rt>ㄐㄛㄑㄚㄫ</rt></ruby>: storage.
-- <ruby>[荷物](../words/荷物.md)<rt>ㄏㄚ·ㄇㄨㄊ</rt></ruby>: luggage, baggage.
+- <ruby>[貯蔵](../words/貯蔵.md)<rt>ㄐㄛㄑㄚㄫ</rt></ruby>: to store; storage.
+- <ruby>[荷物](../words/荷物.md)<rt>ㄏㄚ·ㄇㄨㄊ</rt></ruby>: a load, goods carried; luggage.
 - <ruby>[用度](../words/用度.md)<rt>⼄ㄫㄉㄛ</rt></ruby>: supplies.
 - <ruby>[携帯](../words/携帯.md)<rt>ㄏ⼔ㄧㄊㄚㄧ</rt></ruby>: to carry with one, portable — to have something on one's person; as a noun, the mobile phone in Japanese (携帯電話, shortened).
 
