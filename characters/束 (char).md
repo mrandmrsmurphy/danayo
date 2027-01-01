@@ -55,7 +55,7 @@ boundedness: 90
 - <ruby>[[束]]<rt>ㄙ⼄ㄎ</rt></ruby> "bundle of" (stand-in for 束)
 - <ruby>[[約束]]<rt>⼘ㄎㄙ⼄ㄎ</rt></ruby> "promise"
 - <ruby>[[拘束]]<rt>ㄍㄨㄙ⼄ㄎ</rt></ruby> "constrain, restrain"
-- <ruby>[[結束]]<rt>ㄍㄝㄊㄙ⼄ㄎ</rt></ruby> "unity, solidarity (Japanese/Korean); to end, conclude (Mandarin)"
+- <ruby>[[結束]]<rt>ㄍㄝㄊㄙ⼄ㄎ</rt></ruby> "to bind together; unity, solidarity"
 - <ruby>[[束縛]]<rt>ㄙ⼄ㄎㄈㄚㄎ</rt></ruby> "tie, bind"
 
 ## Derived Characters

@@ -185,7 +185,7 @@ Speech vocabulary covers the acts of saying, asking, answering, reporting, and e
 
 ### Irony
 
-- <ruby>[皮肉](../words/皮肉.md)<rt>ㄅㄧ·ㄋㄨㄎ</rt></ruby>: irony, sarcasm — one word covering both senses. See [Society](../lexipedia/Society.md) for its own citation there.
+- <ruby>[反語](../words/反語.md)<rt>ㄈㄛㄋ·⼄</rt></ruby>: irony — saying the reverse of what is meant.
 
 **Excluded as a false match**: "sign" also loosely matches [[踪影]], but that word means "a trace, sign of" something (evidence), not a semiotic sign or gesture — the semiotic sense is otherwise covered by [[標識]]/[[符号]], already housed on [Shape](../lexipedia/Shape.md) and [Grammar](../lexipedia/Grammar.md) respectively.
 
@@ -241,4 +241,4 @@ Speech vocabulary covers the acts of saying, asking, answering, reporting, and e
 - [Grammar](../lexipedia/Grammar.md) — [[単語]], [[口語]], [[方言]], and [[名称]] are all primarily housed there as metalanguage for talking about language itself, and gathered here for their plain communicative use.
 - [Mind](../lexipedia/Mind.md) — [[表示]], [[陳述]], [[要求]], and [[斟酌]] are all primarily housed there for their cognitive/judgment angle, and gathered here as acts of speech.
 
-**Incidental crossovers**: [[表現]], [[披露]] on [Existence](../lexipedia/Existence.md); [[説明]], [[議論]] on [Knowledge](../lexipedia/Knowledge.md); [[請]], [[提案]], [[皮肉]] on [Society](../lexipedia/Society.md); [[泣]], [[嗚咽]], [[怒号]] on [Emotions](../lexipedia/Emotions.md); [[評論]] on [Conflict](../lexipedia/Conflict.md); [[感嘆]], [[口笛]] on [Body](../lexipedia/Body.md); [[虚偽]] on [Sin](../lexipedia/Sin.md); [[標識]] on [Shape](../lexipedia/Shape.md).
+**Incidental crossovers**: [[表現]], [[披露]] on [Existence](../lexipedia/Existence.md); [[説明]], [[議論]] on [Knowledge](../lexipedia/Knowledge.md); [[請]], [[提案]], [[反語]] on [Society](../lexipedia/Society.md); [[泣]], [[嗚咽]], [[怒号]] on [Emotions](../lexipedia/Emotions.md); [[評論]] on [Conflict](../lexipedia/Conflict.md); [[感嘆]], [[口笛]] on [Body](../lexipedia/Body.md); [[虚偽]] on [Sin](../lexipedia/Sin.md); [[標識]] on [Shape](../lexipedia/Shape.md).

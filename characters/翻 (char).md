@@ -62,5 +62,5 @@ Traditional form (kyūjitai) of 翻, "to flip, to translate". SKIP 1-12-9; 21 st
 ## Words
 - <ruby>[[翻]]<rt>ㄈㄛㄋ</rt></ruby> "flip" (stand-in for 翻)
 - <ruby>[[翻訳]]<rt>ㄈㄛㄋ·⼶ㄎ</rt></ruby> "translate"
-- <ruby>[[翻身]]<rt>ㄈㄛㄋㄙㄧㄋ</rt></ruby> "emancipate"
+- <ruby>[[翻身]]<rt>ㄈㄛㄋㄙㄧㄋ</rt></ruby> "to turn over; to free oneself"
 - <ruby>[[翻飛]]<rt>ㄈㄛㄋㄈㄝㄧ</rt></ruby> "to flutter; to hover with beating wings"

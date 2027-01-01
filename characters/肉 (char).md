@@ -57,7 +57,7 @@ boundedness: 90
 - <ruby>[[狗肉]]<rt>ㄍㄛㄨㄋㄨㄎ</rt></ruby> "dog meat (insult)"
 - <ruby>[[筋肉]]<rt>ㄍㄧㄋㄋㄨㄎ</rt></ruby> "muscles"
 - <ruby>[[豚肉]]<rt>ㄊㄨㄋㄋㄨㄎ</rt></ruby> "pork"
-- <ruby>[[皮肉]]<rt>ㄅㄧ·ㄋㄨㄎ</rt></ruby> "irony, sarcasm, shallow criticism"
+- <ruby>[[皮肉]]<rt>ㄅㄧ·ㄋㄨㄎ</rt></ruby> "skin and flesh; the body"
 - <ruby>[[肉]]<rt>ㄋㄨㄎ</rt></ruby> "meat"
 - <ruby>[[牛肉]]<rt>ㄋ⼜·ㄋㄨㄎ</rt></ruby> "beef"
 - <ruby>[[羊肉]]<rt>⼘ㄫㄋㄨㄎ</rt></ruby> "mutton"

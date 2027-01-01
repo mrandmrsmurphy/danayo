@@ -59,7 +59,7 @@ boundedness: 75
 - <ruby>[[三焦]]<rt>ㄙㄚㄇㄐㄛㄨ</rt></ruby> "triple burner"
 - <ruby>[[三猿]]<rt>ㄙㄚㄇ·ㄛㄋ</rt></ruby> "Three Wise Monkeys"
 - <ruby>[[三稜鏡]]<rt>ㄙㄚㄇㄌㄨㄫㄍ⼶ㄫ</rt></ruby> "prism"
-- <ruby>[[三綱]]<rt>ㄙㄚㄇㄍㄚㄫ</rt></ruby> "the three cardinal relationships"
+- <ruby>[[三綱]]<rt>ㄙㄚㄇㄍㄚㄫ</rt></ruby> "the Three Bonds (Confucian ethics)"
 - <ruby>[[三菱]]<rt>ㄙㄚㄇㄌㄜㄫ</rt></ruby> "Mitsubishi"
 - <ruby>[[三角]]<rt>ㄙㄚㄇㄍㄛㄎ</rt></ruby> "triangle"
 - <ruby>[[三角法]]<rt>ㄙㄚㄇㄍㄛㄎㄈㄚㄆ</rt></ruby> "trigonometry"

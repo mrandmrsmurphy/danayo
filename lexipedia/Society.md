@@ -16,7 +16,7 @@ related_domains:
   - "[[Movement]]"
   - "[[War]]"
 status: complete
-date-last-perfect: 2026-11-01
+date-last-perfect: 2026-12-31
 ---
 
 # Society
@@ -65,7 +65,7 @@ Society vocabulary names the groups people belong to above the level of the fami
 - <ruby>[集団](../words/集団.md)<rt>ㄐㄧㄆㄉ⺢ㄋ</rt></ruby>: group, gang, collective.
 - <ruby>[団体](../words/団体.md)<rt>ㄉ⺢ㄋㄊㄝㄧ</rt></ruby>: a group, organization — a formal, organized body such as a club or a union.
 - <ruby>[団結](../words/団結.md)<rt>ㄉ⺢ㄋㄍㄝㄊ</rt></ruby>: to unite, rally together.
-- <ruby>[結束](../words/結束.md)<rt>ㄍㄝㄊㄙ⼄ㄎ</rt></ruby>: unity, solidarity; to bind together (Japanese, Korean); in Mandarin, to end.
+- <ruby>[結束](../words/結束.md)<rt>ㄍㄝㄊㄙ⼄ㄎ</rt></ruby>: to bind together; unity, solidarity.
 - <ruby>[連帯](../words/連帯.md)<rt>ㄌ⼶ㄋㄊㄚㄧ</rt></ruby>: solidarity; joint (responsibility).
 - <ruby>[部族](../words/部族.md)<rt>ㄅㄛㄨㄐㄛㄎ</rt></ruby>: tribe, clan.
 - <ruby>[宗派](../words/宗派.md)<rt>ㄐㄛㄫㄆㄚㄧ</rt></ruby>: faction, sect.
@@ -97,7 +97,7 @@ Society vocabulary names the groups people belong to above the level of the fami
 - <ruby>[無援](../words/無援.md)<rt>ㄇㄜㄛㄋ</rt></ruby>: unsupported.
 - <ruby>[乞](../words/乞.md)<rt>ㄎㄧㄊ</rt></ruby>: to beg.
 - <ruby>[乞丐](../words/乞丐.md)<rt>ㄎㄧㄊㄍㄚㄧ</rt></ruby>: a beggar.
-- <ruby>[援交](../words/援交.md)<rt>ㄛㄋㄍ⼄ㄨ</rt></ruby>: compensated dating (short for 援助交際) — a Japanese-origin sociological term for schoolgirls who date older men for money; a social problem rather than an ordinary social practice.
+- <ruby>[援交](../words/援交.md)<rt>ㄛㄋㄍ⼄ㄨ</rt></ruby>: compensated dating (short for 援助交際) — of schoolgirls with older men; from Japanese, and a social problem rather than an ordinary practice.
 
 ### Public, Private & Self-Reliance
 
@@ -119,7 +119,7 @@ Society vocabulary names the groups people belong to above the level of the fami
 - <ruby>[大勢](../words/大勢.md)<rt>ㄉㄚㄧㄙㄝ</rt></ruby>: the general trend; the tide of events.
 - <ruby>[教化](../words/教化.md)<rt>ㄍ⼄ㄨㄏ⺢</rt></ruby>: to civilize, cultivate, enlighten.
 - <ruby>[儒学](../words/儒学.md)<rt>ㄋㄨㄏㄚㄎ</rt></ruby>: Confucianism — framed as a field of study, the academic/scholarly tradition.
-- <ruby>[儒教](../words/儒教.md)<rt>ㄋㄨㄍ⼄ㄨ</rt></ruby>: Confucianism — an undocumented near-duplicate of [[儒学]], framed instead as a religious/moral teaching.
+- <ruby>[儒教](../words/儒教.md)<rt>ㄋㄨㄍ⼄ㄨ</rt></ruby>: Confucianism — as a religious or moral teaching, where [[儒学]] is the field of study.
 - <ruby>[儒家](../words/儒家.md)<rt>ㄋㄨㄍㄚ</rt></ruby>: Confucianism, the Ru school.
 - <ruby>[孔教](../words/孔教.md)<rt>ㄎㄛㄫㄍ⼄ㄨ</rt></ruby>: Confucianism, the teaching of Confucius.
 - <ruby>[法家](../words/法家.md)<rt>ㄈㄚㄆㄍㄚ</rt></ruby>: Legalism — the "school of law", one of the Hundred Schools of Thought, holding that order rests on clear public laws backed by strict rewards and punishments, not on the moral cultivation of the Confucians of [[儒学]]; associated with Shang Yang and the Qin.
@@ -138,14 +138,14 @@ Society vocabulary names the groups people belong to above the level of the fami
 - <ruby>[移住者](../words/移住者.md)<rt>⼶ㄧㄐㄨㄑㄚ</rt></ruby>: an immigrant, migrant.
 - <ruby>[移民](../words/移民.md)<rt>⼶ㄧㄇㄧㄋ</rt></ruby>: a migrant, to migrate — covers both the one who leaves and the one who arrives.
 - <ruby>[遊牧](../words/遊牧.md)<rt>⼜ㄛㄇㄨㄎ</rt></ruby>: nomadic.
-- <ruby>[新人](../words/新人.md)<rt>ㄙㄧㄋㄋㄧㄋ</rt></ruby>: a newcomer, rookie, new face — Rosenfelder's "newcomer," distinct from [[移住者]]'s migration-specific sense.
+- <ruby>[新人](../words/新人.md)<rt>ㄙㄧㄋㄋㄧㄋ</rt></ruby>: a newcomer, rookie, new face, distinct from [[移住者]]'s migration-specific sense.
 - <ruby>[難民](../words/難民.md)<rt>ㄋㄚㄋㄇㄧㄋ</rt></ruby>: a refugee.
 - <ruby>[外人](../words/外人.md)<rt>⺢ㄧㄋㄧㄋ</rt></ruby>: a stranger, outsider.
 - <ruby>[疎外](../words/疎外.md)<rt>ㄙㄜ⺢ㄧ</rt></ruby>: alienation, to treat as an outsider — the social side of being kept at a distance; [[異化]] is the philosophical sense.
 - <ruby>[異化](../words/異化.md)<rt>ㄧㄏ⺢</rt></ruby>: alienation; to alienate — also dissimilation; the philosophical and sociological sense of estrangement, the counterpart to [[同化]]'s assimilation.
 - <ruby>[外来](../words/外来.md)<rt>⺢ㄧㄌㄚㄧ</rt></ruby>: foreign.
-- <ruby>[土着](../words/土着.md)<rt>ㄊㄛㄐ⺢ㄎ</rt></ruby>: aborigine, aboriginal, indigenous — the closest existing word to Rosenfelder's "native," though its primary sense is narrower. See Semantic Range Notes.
-- <ruby>[本地](../words/本地.md)<rt>ㄅㄛㄋㄉㄧㄜ</rt></ruby>: local, of this locality — a milder complement to [[../words/土着]]. See Semantic Range Notes.
+- <ruby>[土着](../words/土着.md)<rt>ㄊㄛㄐ⺢ㄎ</rt></ruby>: aborigine, aboriginal, indigenous — a "native" in the sense of the original people. See Semantic Range Notes.
+- <ruby>[本地](../words/本地.md)<rt>ㄅㄛㄋㄉㄧㄜ</rt></ruby>: local, of this locality — a milder complement to [[土着]]. See Semantic Range Notes.
 - <ruby>[居住](../words/居住.md)<rt>ㄍㄧㄐㄨ</rt></ruby>: to reside, dwell.
 - <ruby>[同居](../words/同居.md)<rt>ㄉㄛㄫㄍㄧ</rt></ruby>: to live together, cohabit.
 - <ruby>[出生率](../words/出生率.md)<rt>ㄑㄨㄊㄙㄚㄫㄌㄨㄊ</rt></ruby>: birth rate; natality.
@@ -162,7 +162,6 @@ Society vocabulary names the groups people belong to above the level of the fami
 - <ruby>[匈奴](../words/匈奴.md)<rt>ㄏ⼄ㄫㄋㄛ</rt></ruby>: the Xiongnu.
 - <ruby>[回紇](../words/回紇.md)<rt>ㄏㄛㄧㄏㄜㄊ</rt></ruby>: the Uighurs.
 - <ruby>[苗族](../words/苗族.md)<rt>ㄇ⼘ㄨㄐㄛㄎ</rt></ruby>: the Hmong/Miao ethnicity.
-- <ruby>[倭人](../words/倭人.md)<rt>⼔ㄧㄋㄧㄋ</rt></ruby>: Wajin — the archaic Chinese term for the Japanese people (as in the 3rd-century Chinese chronicle references to the Wa/Yamatai).
 
 ### Nationalities & Names
 
@@ -171,12 +170,13 @@ Society vocabulary names the groups people belong to above the level of the fami
 - <ruby>[美国人](../words/美国人.md)<rt>ㄇㄧㄍㄛㄎㄋㄧㄋ</rt></ruby>: American person.
 - <ruby>[越南人](../words/越南人.md)<rt>⼔ㄊㄋㄚㄇㄋㄧㄋ</rt></ruby>: Vietnamese person.
 - <ruby>[朝鮮人](../words/朝鮮人.md)<rt>ㄐㄚㄨㄙ⼶ㄇㄋㄧㄋ</rt></ruby>: a person of Joseon; a Korean (historically); a North Korean (today).
-- <ruby>[小川](../words/小川.md)<rt>ㄙㄛㄑ⺢ㄋ</rt></ruby>: Ogawa — a Japanese surname, listed as an example of a family name rather than as vocabulary.
+- <ruby>[小川](../words/小川.md)<rt>ㄙㄛㄑ⺢ㄋ</rt></ruby>: Ogawa, a Japanese surname.
 
 ### Outsiders & Pejorative Terms
 
 These terms are insulting or historically condescending. They are listed for recognition, not for use.
 
+- <ruby>[倭人](../words/倭人.md)<rt>⼔ㄧㄋㄧㄋ</rt></ruby>: Wajin, the old Chinese name for the Japanese — dated, and derogatory in Chinese.
 - <ruby>[蛮人](../words/蛮人.md)<rt>ㄇㄚㄋㄋㄧㄋ</rt></ruby>: a barbarian.
 - <ruby>[蛮夷](../words/蛮夷.md)<rt>ㄇㄚㄋ·ㄧㄜ</rt></ruby>: a barbarian, non-Han peoples — a near-synonym of [[蛮人]].
 - <ruby>[東夷](../words/東夷.md)<rt>ㄉㄛㄫㄧㄜ</rt></ruby>: the "Eastern barbarians" — the historical Sinocentric name for the peoples east of ancient China (Korea, Japan, the coast); the eastern one of the four directional barbarian names, beside [[蛮夷]]'s general term.
@@ -198,7 +198,7 @@ These terms are insulting or historically condescending. They are listed for rec
 - <ruby>[紳士](../words/紳士.md)<rt>ㄙㄧㄋㄙㄚㄧ</rt></ruby>: a gentleman.
 - <ruby>[君子](../words/君子.md)<rt>ㄍㄨㄋㄐㄜ</rt></ruby>: a junzi, gentleman, nobleman.
 - <ruby>[精鋭](../words/精鋭.md)<rt>ㄐㄝㄫ⼶</rt></ruby>: elite; chosen; picked.
-- <ruby>[翻身](../words/翻身.md)<rt>ㄈㄛㄋㄙㄧㄋ</rt></ruby>: emancipate.
+- <ruby>[翻身](../words/翻身.md)<rt>ㄈㄛㄋㄙㄧㄋ</rt></ruby>: to turn over; to free oneself.
 - <ruby>[同等](../words/同等.md)<rt>ㄉㄛㄫㄉㄨㄫ</rt></ruby>: equal, equivalent, of the same rank.
 - <ruby>[上位](../words/上位.md)<rt>ㄙ⼘ㄫ⼔ㄧ</rt></ruby>: upper rank, a superior position — the abstract top pole of any ranked system (a leaderboard, an organization's senior ranks), paired with [[下位]]'s bottom pole.
 - <ruby>[下位](../words/下位.md)<rt>ㄏㄚ⼔ㄧ</rt></ruby>: low rank, a subordinate position — [[上位]]'s direct antonym, completing the pair that frames all of Dan'a'yo's ranking/hierarchy vocabulary.
@@ -216,12 +216,12 @@ These terms are insulting or historically condescending. They are listed for rec
 - <ruby>[慈善](../words/慈善.md)<rt>ㄐㄧㄙ⼶ㄋ</rt></ruby>: charity, benevolence.
 - <ruby>[純篤](../words/純篤.md)<rt>ㄐㄨㄋㄉㄛㄎ</rt></ruby>: sincere, genuine and steadfast — pure in character and earnest in devotion; a literary word of praise for plain, unfeigned goodness, the opposite of the counterfeit virtue of [[偽善]].
 - <ruby>[謙遜](../words/謙遜.md)<rt>ㄎㄝㄇㄙㄛㄋ</rt></ruby>: humility, modesty — keeping a low estimate of oneself and deferring to others; the virtue opposite to [[傲慢]]'s pride, shown by self-effacement and by playing down one's own merits.
-- <ruby>[菲薄](../words/菲薄.md)<rt>ㄈㄧㄅㄚㄎ</rt></ruby>: meager, humble; to belittle — of oneself or one's contribution (妄自菲薄, "to demean oneself unjustifiably"); attested in Mandarin and Cantonese, with no confirmed independent use in Japanese, Korean or Vietnamese; beside [[謙遜]]'s humility.
-- <ruby>[和敬](../words/和敬.md)<rt>ㄏ⺢ㄍ⼶ㄫ</rt></ruby>: harmony and respect — an attested compound, best known in Japanese as the first two of the four principles of the tea ceremony, 和敬清寂, attributed to Sen no Rikyū.
+- <ruby>[菲薄](../words/菲薄.md)<rt>ㄈㄧㄅㄚㄎ</rt></ruby>: meager, humble; to belittle — of oneself or one's contribution (妄自菲薄, "to demean oneself unjustifiably"); used in Mandarin and Cantonese, beside [[謙遜]]'s humility.
+- <ruby>[和敬](../words/和敬.md)<rt>ㄏ⺢ㄍ⼶ㄫ</rt></ruby>: harmony and respect — best known in Japanese as the first two of the four principles of the tea ceremony, 和敬清寂, attributed to Sen no Rikyū.
 - <ruby>[賢淑](../words/賢淑.md)<rt>ㄏㄝㄋㄙㄨㄎ</rt></ruby>: virtuous and wise, of refined character — the classical praise-word for a cultivated woman; the stand-in for the bound character 淑.
-- <ruby>[仁徳](../words/仁徳.md)<rt>ㄋㄧㄋㄊㄨㄎ</rt></ruby>: benevolence, goodness — an undocumented near-synonym of [[仁慈]], pairing the same 仁 root with virtue (徳) rather than mercy (慈).
+- <ruby>[仁徳](../words/仁徳.md)<rt>ㄋㄧㄋㄊㄨㄎ</rt></ruby>: benevolence, goodness — close to [[仁慈]], joining 仁 to virtue (徳) rather than mercy (慈).
 - <ruby>[廉](../words/廉.md)<rt>ㄌ⼶ㄇ</rt></ruby>: upright, honest, incorrupt — especially the virtue of resisting bribery (廉潔, 清廉); a secondary sense, "cheap, low-priced," is housed on [Trade](../lexipedia/Trade.md).
-- <ruby>[徳](../words/徳.md)<rt>ㄊㄨㄎ</rt></ruby>: virtue, moral excellence — the bound root behind [[仁徳]] above; a second, unrelated sense ("germanium," the element) is housed on [Periodic Table](../lexipedia/Periodic%20Table.md) instead.
+- <ruby>[徳](../words/徳.md)<rt>ㄊㄨㄎ</rt></ruby>: virtue, moral excellence — also in [[仁徳]]; the element "germanium" is on [Periodic Table](../lexipedia/Periodic%20Table.md).
 - <ruby>[明徳](../words/明徳.md)<rt>ㄇ⼶ㄫㄊㄨㄎ</rt></ruby>: bright virtue; to show virtue.
 - <ruby>[人道](../words/人道.md)<rt>ㄋㄧㄋㄉㄚㄨ</rt></ruby>: humane, humanitarian (人道主義, "humanitarianism") — literally "the proper way for humans," parallel to 天道/地道.
 - <ruby>[倹素](../words/倹素.md)<rt>ㄍㄝㄇㄙㄛ</rt></ruby>: economical and simple, frugal (of a lifestyle).
@@ -238,10 +238,10 @@ These terms are insulting or historically condescending. They are listed for rec
 - <ruby>[乖巧](../words/乖巧.md)<rt>ㄍ⺢ㄧㄎ⼘ㄨ</rt></ruby>: well-behaved and clever, quick-witted — warm praise (most often of a child or young woman), social tact and cleverness together rather than mere passive obedience.
 - <ruby>[乱漫](../words/乱漫.md)<rt>ㄌㄚㄋㄇㄚㄋ</rt></ruby>: natural, unaffected, unrestrained — childlike innocence and artlessness of character (天真乱漫), extended metaphorically from its literal sense of flowers blooming in vivid profusion.
 - <ruby>[忍耐](../words/忍耐.md)<rt>ㄋㄧㄋㄋㄚㄧ</rt></ruby>: patient, patience.
-- <ruby>[耐](../words/耐.md)<rt>ㄋㄚㄧ</rt></ruby>: able to tolerate, endure, resistant — the bound root behind [[忍耐]] above.
+- <ruby>[耐](../words/耐.md)<rt>ㄋㄚㄧ</rt></ruby>: able to tolerate, endure, resistant — as in [[忍耐]] above.
 - <ruby>[堪](../words/堪.md)<rt>ㄎㄚㄇ</rt></ruby>: to withstand, endure, be able to bear (不堪, "unbearable, incorrigible") — a near-synonym of [[耐]].
 - <ruby>[克](../words/克.md)<rt>ㄎㄨㄎ</rt></ruby>: to practice self-restraint, overcome (克己, "self-restraint"; 克服, "to overcome") — a second, unrelated sense ("gram," the metric unit) is housed on [Sophomore List](../lexipedia/Sophomore%20List.md) instead.
-- <ruby>[温柔](../words/温柔.md)<rt>ㄛㄆㄋ⼜</rt></ruby>: gentle, loving, sweet — Rosenfelder's "gentle."
+- <ruby>[温柔](../words/温柔.md)<rt>ㄛㄆㄋ⼜</rt></ruby>: gentle, loving, sweet.
 - <ruby>[斯文](../words/斯文.md)<rt>ㄙㄧ·ㄇㄨㄋ</rt></ruby>: genteel, refined, courteous manner — a near-synonym of [[温柔]], cooler and more about refined bearing than warmth. See Semantic Range Notes.
 - <ruby>[過敏](../words/過敏.md)<rt>ㄍ⺢·ㄇㄧㄋ</rt></ruby>: oversensitive, allergic, hypersensitive — not "gentle," but the excessive-sensitivity contrast worth distinguishing from it.
 - <ruby>[赳赳](../words/赳赳.md)<rt>ㄍ⼜ㄍ⼜</rt></ruby>: strong and valiant — a reduplication.
@@ -268,14 +268,14 @@ These terms are insulting or historically condescending. They are listed for rec
 - <ruby>[敦厚](../words/敦厚.md)<rt>ㄉㄛㄋㄏㄛㄨ</rt></ruby>: honest, candid, sincere.
 - <ruby>[小人](../words/小人.md)<rt>ㄙㄛ·ㄋㄧㄋ</rt></ruby>: a petty person, jerk.
 - <ruby>[唐突](../words/唐突.md)<rt>ㄉ⺢ㄫㄊㄛㄊ</rt></ruby>: blunt, presumptuous.
-- <ruby>[握窄](../words/握窄.md)<rt>ㄚㄎㄐㄚㄎ</rt></ruby>: dirty, petty, recalcitrant.
+- <ruby>[握窄](../words/握窄.md)<rt>ㄚㄎㄐㄚㄎ</rt></ruby>: filthy, vile, petty.
 - <ruby>[尊厳](../words/尊厳.md)<rt>ㄐㄛㄋ·⼄ㄇ</rt></ruby>: dignity, sanctity.
 - <ruby>[尊栄](../words/尊栄.md)<rt>ㄐㄛㄋ·ㄨㄧㄫ</rt></ruby>: honorable and glorious; dignity and glory.
-- <ruby>[説服](../words/説服.md)<rt>ㄙ⼔ㄊㄅㄨㄎ</rt></ruby>: to convince — Rosenfelder's "convince." See Semantic Range Notes.
+- <ruby>[説服](../words/説服.md)<rt>ㄙ⼔ㄊㄅㄨㄎ</rt></ruby>: to convince. See Semantic Range Notes.
 - <ruby>[説得](../words/説得.md)<rt>ㄙ⼔ㄊㄊㄜㄎ</rt></ruby>: to persuade — a near-synonym of [[説服]], the standard word for this concept in Japanese/Korean rather than Mandarin/Vietnamese.
 - <ruby>[欽敬](../words/欽敬.md)<rt>ㄎㄨㄇㄍ⼶ㄫ</rt></ruby>: to admire, respect.
 - <ruby>[委託](../words/委託.md)<rt>⼔ㄧㄊㄚㄎ</rt></ruby>: to entrust, trust (someone with something).
-- <ruby>[印象](../words/印象.md)<rt>ㄧㄋㄙ⼘ㄫ</rt></ruby>: an impression; to impress — Rosenfelder's "impress." See Semantic Range Notes.
+- <ruby>[印象](../words/印象.md)<rt>ㄧㄋㄙ⼘ㄫ</rt></ruby>: an impression; to impress. See Semantic Range Notes.
 
 ### Praise & Admiration
 
@@ -286,7 +286,7 @@ These terms are insulting or historically condescending. They are listed for rec
 - <ruby>[褒](../words/褒.md)<rt>ㄆㄚㄨ</rt></ruby>: to praise.
 - <ruby>[賞](../words/賞.md)<rt>ㄙ⼘ㄫ</rt></ruby>: a reward, prize — also "to admire, to enjoy" (鑑賞, "to appreciate [art]"; 賞賛, "praise").
 - <ruby>[傑出](../words/傑出.md)<rt>ㄍㄝㄊㄑㄨㄊ</rt></ruby>: remarkable, outstanding, brilliant — a person or achievement that stands out from the ordinary (傑出人才, "outstanding talent").
-- <ruby>[鼓舞](../words/鼓舞.md)<rt>ㄍㄛ·ㄇㄨ</rt></ruby>: to encourage, cheer, inspire — literally "to drum and dance." Rosenfelder's "inspire."
+- <ruby>[鼓舞](../words/鼓舞.md)<rt>ㄍㄛ·ㄇㄨ</rt></ruby>: to encourage, cheer, inspire — literally "to drum and dance."
 
 ### Assistance & Support
 
@@ -305,7 +305,7 @@ These terms are insulting or historically condescending. They are listed for rec
 - <ruby>[交友](../words/交友.md)<rt>ㄍ⼄ㄨ⼜ㄛ</rt></ruby>: to make friends.
 - <ruby>[友誼](../words/友誼.md)<rt>⼜ㄛㄜㄧ</rt></ruby>: friendship.
 - <ruby>[交遊](../words/交遊.md)<rt>ㄍ⼄ㄨ⼜ㄛ</rt></ruby>: to socialize, form a wide social network — a true inherited Middle Chinese homophone of [[交友]] (already collapsed in Japanese too), but genuinely distinct in scope: a broad social network (交遊廣闊) rather than 交友's individual close bond.
-- <ruby>[交際](../words/交際.md)<rt>ㄍ⼄ㄨㄐㄝ</rt></ruby>: to socialize, hang out — two sides interacting through proper etiquette, an undocumented near-synonym of [[交遊]].
+- <ruby>[交際](../words/交際.md)<rt>ㄍ⼄ㄨㄐㄝ</rt></ruby>: to socialize, keep company — two sides meeting with proper etiquette; close to [[交遊]].
 - <ruby>[社交](../words/社交.md)<rt>ㄙ⼘ㄍ⼄ㄨ</rt></ruby>: social interaction.
 - <ruby>[知音](../words/知音.md)<rt>ㄐㄨㄧㄨㄇ</rt></ruby>: bosom friend.
 - <ruby>[関係](../words/関係.md)<rt>ㄍ⺢ㄇㄍㄝㄧ</rt></ruby>: relationship; related.
@@ -341,7 +341,7 @@ These terms are insulting or historically condescending. They are listed for rec
 
 - <ruby>[名誉](../words/名誉.md)<rt>ㄇㄧㄫ⼄</rt></ruby>: honor, reputation.
 - <ruby>[声望](../words/声望.md)<rt>ㄙㄧㄫㄇㄚㄫ</rt></ruby>: prestige, popularity.
-- <ruby>[人望](../words/人望.md)<rt>ㄋㄧㄋㄇㄚㄫ</rt></ruby>: popularity, being well-regarded by the people — narrower than [[名誉]], specifically being liked/trusted, not honor in the abstract.
+- <ruby>[人望](../words/人望.md)<rt>ㄋㄧㄋㄇㄚㄫ</rt></ruby>: popularity, esteem — being liked and trusted by people, narrower than [[名誉]]'s honor.
 - <ruby>[人気](../words/人気.md)<rt>ㄋㄧㄋㄎㄧㄜ</rt></ruby>: popularity; popular.
 - <ruby>[勲](../words/勲.md)<rt>ㄏㄨㄋ</rt></ruby>: a meritorious deed, merit.
 - <ruby>[令聞](../words/令聞.md)<rt>ㄌㄝㄫㄇㄨㄋ</rt></ruby>: a good name, reputation (literary register).
@@ -355,14 +355,14 @@ These terms are insulting or historically condescending. They are listed for rec
 - <ruby>[恥辱](../words/恥辱.md)<rt>ㄑㄧ·ㄋㄛㄎ</rt></ruby>: disgrace, shame.
 - <ruby>[慙愧](../words/慙愧.md)<rt>ㄐㄚㄇㄍㄨㄧ</rt></ruby>: ashamed.
 - <ruby>[羞恥](../words/羞恥.md)<rt>ㄙㄨㄛㄑㄧ</rt></ruby>: shame.
-- <ruby>[過失](../words/過失.md)<rt>ㄍ⺢ㄙㄧㄊ</rt></ruby>: a fault, error, slip, mistake, act of negligence — Rosenfelder's "faux pas."
-
+- <ruby>[過失](../words/過失.md)<rt>ㄍ⺢ㄙㄧㄊ</rt></ruby>: a fault, error, slip, mistake, act of negligence
+.
 ### Cynicism & Irony
 
-Rosenfelder's "cynical" is a distinctly Greek philosophical evolution (from the Cynic school) with no single native CJKV equivalent — approximated here with three related but distinct real words rather than one. See Semantic Range Notes.
+English "cynical" is covered by three words: the sneer, the figure of speech and the attitude. See Semantic Range Notes.
 
 - <ruby>[冷笑](../words/冷笑.md)<rt>ㄌㄚㄫㄙ⼄ㄨ</rt></ruby>: to sneer, to laugh coldly — the action itself.
-- <ruby>[皮肉](../words/皮肉.md)<rt>ㄅㄧ·ㄋㄨㄎ</rt></ruby>: irony, sarcasm, shallow criticism — the mode of speech. The worldview itself is named by the chengyu [[玩世不恭]] — see Idiomatic uses below.
+- <ruby>[反語](../words/反語.md)<rt>ㄈㄛㄋ·⼄</rt></ruby>: irony — saying the reverse of what is meant. The worldview is named by the chengyu [[玩世不恭]]; see Idiomatic uses below.
 
 ### Agreement & Proposal
 
@@ -392,23 +392,23 @@ Rosenfelder's "cynical" is a distinctly Greek philosophical evolution (from the 
 - <ruby>[六楽](../words/六楽.md)<rt>ㄌㄨㄎㄌㄚㄎ</rt></ruby>: the Six Musics — the second of the Six Arts of Zhou noble education, six ceremonial dance-and-music suites from the 周禮; the 楽 here is read yuè (music), not lè (joy), as the Notes explain, and follows [[五礼]].
 - <ruby>[妥当](../words/妥当.md)<rt>ㄊㄚㄉㄚㄫ</rt></ruby>: appropriate, proper.
 - <ruby>[得体](../words/得体.md)<rt>ㄊㄜㄎㄊㄝㄧ</rt></ruby>: fitting to the thing's own nature; appropriate, proper, decent. See Semantic Range Notes.
-- <ruby>[圓融](../words/圓融.md)<rt>⼔ㄋ·⼜ㄫ</rt></ruby>: tact, tactful, diplomatically harmonious — Rosenfelder's "tact."
-- <ruby>[融](../words/融.md)<rt>⼜ㄫ</rt></ruby>: to melt, blend, harmonize — the bound root behind [[圓融]] above (also 金融, "finance," and 融合, "fusion").
+- <ruby>[圓融](../words/圓融.md)<rt>⼔ㄋ·⼜ㄫ</rt></ruby>: tact, tactful, diplomatically harmonious.
+- <ruby>[融](../words/融.md)<rt>⼜ㄫ</rt></ruby>: to melt, blend, harmonize — as in [[圓融]] above (also 金融, "finance," and 融合, "fusion").
 - <ruby>[圓滑](../words/圓滑.md)<rt>⼔ㄋㄏ⺢ㄊ</rt></ruby>: slick, glib, smooth (of a person, mildly negative) — a near-synonym of [[圓融]] with a self-serving undertone instead of genuine tact.
 - <ruby>[俗](../words/俗.md)<rt>ㄙㄛㄎ</rt></ruby>: vulgar.
-- <ruby>[世俗](../words/世俗.md)<rt>ㄙㄝㄙㄛㄎ</rt></ruby>: worldly, secular, mundane — Rosenfelder's "worldly," built on the same root as [[俗]] above.
+- <ruby>[世俗](../words/世俗.md)<rt>ㄙㄝㄙㄛㄎ</rt></ruby>: worldly, secular, mundane — built on the same root as [[俗]] above.
 - <ruby>[失礼](../words/失礼.md)<rt>ㄙㄧㄊㄌㄝㄧ</rt></ruby>: rude, impolite.
 - <ruby>[日常](../words/日常.md)<rt>ㄋㄧㄊㄙ⼘ㄫ</rt></ruby>: everyday, routine, ordinary.
 - <ruby>[行列](../words/行列.md)<rt>ㄏㄚㄫㄌㄝㄊ</rt></ruby>: a queue, a procession — the mathematical "matrix" sense is not the one meant here.
 - <ruby>[訃告](../words/訃告.md)<rt>ㄈㄨㄛㄍㄚㄨ</rt></ruby>: obituary; death notice.
 - <ruby>[拝](../words/拝.md)<rt>ㄅ⼶</rt></ruby>: to bow, kowtow.
 - <ruby>[鞠躬](../words/鞠躬.md)<rt>ㄍㄨㄎㄍㄨㄫ</rt></ruby>: to bow respectfully — a near-synonym of [[拝]].
-- <ruby>[恭遜](../words/恭遜.md)<rt>ㄍ⼄ㄫㄙㄛㄋ</rt></ruby>: politeness, courteousness, civility — Rosenfelder's "polite," deliberately not [[客気]]; see Semantic Range Notes.
+- <ruby>[恭遜](../words/恭遜.md)<rt>ㄍ⼄ㄫㄙㄛㄋ</rt></ruby>: politeness, courteousness, civility; see Semantic Range Notes.
 - <ruby>[恭喜](../words/恭喜.md)<rt>ㄍ⼄ㄫㄏㄧ</rt></ruby>: congratulations.
 - <ruby>[歓喜](../words/歓喜.md)<rt>ㄏ⺢ㄋㄏㄧ</rt></ruby>: happy, pleased. See Semantic Range Notes.
-- <ruby>[客気](../words/客気.md)<rt>ㄎㄚㄎㄎㄧㄜ</rt></ruby>: polite or ceremonious in Chinese and Vietnamese, but impetuosity or reckless bravado in Japanese and Korean — a cross-language semantic split; [[恭遜]] is the unambiguous general word for politeness.
+- <ruby>[客気](../words/客気.md)<rt>ㄎㄚㄎㄎㄧㄜ</rt></ruby>: polite, ceremonious — literally a guest's manner; [[恭遜]] is the general word for politeness.
 - <ruby>[武侠](../words/武侠.md)<rt>ㄇㄨㄏㄝㄆ</rt></ruby>: chivalry (also names the wuxia literary genre). See Semantic Range Notes.
-- <ruby>[江湖](../words/江湖.md)<rt>ㄍㄚㄫㄏㄛㄨ</rt></ruby>: the itinerant world outside settled society, the criminal underworld (as in wuxia fiction), or a reclusive life — the "world" [[武侠]]'s wandering swordsmen move through; literally "rivers and lakes," see [Geography](../lexipedia/Geography.md) for that literal sense (reserved, out of scope here).
+- <ruby>[江湖](../words/江湖.md)<rt>ㄍㄚㄫㄏㄛㄨ</rt></ruby>: the itinerant world outside settled society, the underworld of wuxia fiction, or a reclusive life — the world [[武侠]]'s wandering swordsmen move through; literally "rivers and lakes."
 
 ### Guests, Foreigners & Greetings
 
@@ -456,7 +456,7 @@ Rosenfelder's "cynical" is a distinctly Greek philosophical evolution (from the 
 - <ruby>[賭博](../words/賭博.md)<rt>ㄉㄛㄅㄚㄎ</rt></ruby>: to gamble, bet.
 - <ruby>[競争](../words/競争.md)<rt>ㄍ⼶ㄫㄐㄚㄫ</rt></ruby>: to compete.
 - <ruby>[角逐](../words/角逐.md)<rt>ㄍㄛㄎㄉㄨㄎ</rt></ruby>: to compete, contend for (more formal register).
-- <ruby>[迷宮](../words/迷宮.md)<rt>ㄇㄝㄧㄍㄨㄫ</rt></ruby>: a maze, labyrinth — Rosenfelder's "maze."
+- <ruby>[迷宮](../words/迷宮.md)<rt>ㄇㄝㄧㄍㄨㄫ</rt></ruby>: a maze, labyrinth.
 - <ruby>[迷路](../words/迷路.md)<rt>ㄇㄝㄧㄌㄛ</rt></ruby>: to get lost, to lose one's way (Mandarin) / a maze with a findable exit (Japanese/Korean) — see Semantic Range Notes.
 
 ## Advanced / Specialized (C1+)
@@ -469,7 +469,6 @@ Rosenfelder's "cynical" is a distinctly Greek philosophical evolution (from the 
 
 ### Roles & Occupations
 
-- <ruby>[医生](../words/医生.md)<rt>ㄜㄙㄚㄫ</rt></ruby>: a doctor, physician.
 - <ruby>[芸妓](../words/芸妓.md)<rt>ㄝㄍㄧ</rt></ruby>: geisha.
 - <ruby>[花魁](../words/花魁.md)<rt>ㄏ⺢·ㄎㄛㄧ</rt></ruby>: an oiran, leading courtesan (historical Japanese role).
 
@@ -481,39 +480,37 @@ Rosenfelder's "cynical" is a distinctly Greek philosophical evolution (from the 
 
 ## Semantic Range Notes
 
-**植民地 vs. 殖民 — a real orthographic split, not a duplicate**: Japanese conventionally spells "colony" with 植 ("to plant," this vault's chosen form for the place itself), while Mandarin/Cantonese more often spell it with 殖 ("to breed, multiply") — already the vault's existing word [[殖民]] ("colonization, colonial"). Both spellings of the compound are real and attested; 殖民地 is kept as an alias on [[植民地]] rather than picked as primary, so neither existing word had to be renamed.
+**植民地 and 殖民**: [[植民地]] is a colony, the place, written with 植 "to plant" as in Japanese; 殖民地 is its alias. [[殖民]], with 殖 "to breed", is colonization.
 
-**"Native" resolved with two words, neither an exact fit alone**: [[../words/土着]]'s primary, formal sense is "aborigine, indigenous" — narrower than English "native" (a native New Yorker isn't necessarily indigenous to the Americas), though modern colloquial Mandarin also stretches it humorously to mean "long-time local" (北京土著, "a born-and-bred Beijinger"), which lands much closer. [[本地]] gives the milder, more general "local" sense as a complement. Between the two, this vault treats the gap as closed rather than forced into one imperfect word.
+**"Native" takes two words**: [[土着]] is aboriginal, indigenous, narrower than English "native" (a native New Yorker is not indigenous), though colloquial Mandarin stretches it to a long-time local (北京土著). [[本地]] is the milder "local".
 
-**本地 deliberately overrides Japanese's primary sense**: Japanese distinguishes this exact compound by reading — ほんじ (honji) names a major Buddhist theological concept (本地垂迹, "original ground and manifest trace," the doctrine that Shinto kami are avatars of an underlying Buddha/Bodhisattva), while the far less common ほんち (honchi) carries the plain geographic "this locality" sense instead. This vault deliberately uses ほんち, not the historically far more significant ほんじ — an explicit, stated override of Japanese's own dominant usage in favor of the ordinary sense shared by Mandarin and Vietnamese.
+**本地 is the ordinary sense**: this locality, as in Mandarin and Vietnamese and Japanese ほんち. The Japanese Buddhist term ほんじ (本地垂迹) is not claimed.
 
-**斯文's living sense splits by language**: Mandarin narrowed the Analects' original "this culture [of ours]" (天之未喪斯文也) to describe a person's genteel, refined manner — this vault's second "gentle" word, cooler than [[温柔]]'s warmth. Japanese しぶん and Korean 사문 instead keep the older, narrower sense: "Confucian learning/teachings" specifically, not a personality description. Separately, `characters/斯.md` cites `斯文` as its stand-in, since this is a real compound and not a transliteration like 波斯 "Persia".
+**斯文 splits by language**: Mandarin narrowed the Analects' "this culture of ours" (天之未喪斯文也) to a genteel, refined manner, cooler than [[温柔]]'s warmth. Japanese しぶん and Korean 사문 keep the older sense of Confucian learning.
 
-**説服 vs. 説得 — a real root-choice split, not a duplicate pair**: both mean "to convince/persuade," but the sphere splits on which second character carries the concept. Mandarin and Vietnamese build it on 服 ("submit") — [[説服]]/thuyết phục, real and standard in both. Japanese and Korean instead build it on 得 ("achieve") — [[説得]]/설득, real and standard in both, while 説服 itself isn't genuine living Japanese (an in-house note on that word's own page explains the mechanical-reading treatment). Keeping both as separate entries reflects that real split rather than merging them into one supposedly-universal word.
+**説服 and 説得**: both mean to convince or persuade. Mandarin and Vietnamese say [[説服]] (thuyết phục), Japanese and Korean [[説得]] (설득).
 
-**印象 is a calque, not an ancient native term**: despite drawing on genuinely old Buddhist "seal-imprint" imagery for the mind (心印, "mind-seal," describing insight stamped from master to disciple), 印象 as this exact fixed compound is a 19th-century Meiji-era Japanese coinage built specifically to translate the Western psychological concept "impression" — checked against the opposite possibility, an ancient native term later mistaken for a calque.
+**印象 is a modern coinage**: it draws on the old Buddhist image of a seal stamped on the mind (心印), but the compound itself was made in Meiji Japan to translate "impression".
 
-**"Cynical" needed three words, not one**: it's a distinctly Greek philosophical development (from the Cynic school) with no single CJKV equivalent. Dan'a'yo approximates it with a cluster instead: [[冷笑]] names the sneering laugh itself, [[皮肉]] (traced to the Buddhist teaching expression 皮肉骨髄, "skin, flesh, bones, marrow" — 皮肉 originally meant the shallow, surface layer) names the ironic or shallowly critical mode of speech, and the chengyu [[玩世不恭]] names the broader worldview — an irreverent, unserious disengagement from life adopted out of disappointment with reality. No single word does all three jobs at once, and none was force-merged to pretend otherwise.
+**"Cynical" takes three words**: it is a Greek development, from the Cynic school. [[冷笑]] is the sneer, [[反語]] the irony, and the chengyu [[玩世不恭]] the attitude of toying with the world out of disappointment.
 
-**添乗 is the closest match for "guide," but only in one narrow sense**: it specifically means to escort or conduct a tour group (a tour guide/conductor), not "to guide" in general (show someone the way, direct someone's actions). No general-purpose "to guide" word exists yet.
+**添乗 is a narrow "guide"**: it is to escort or conduct a tour group, not to show someone the way in general.
 
-**"Glory" has no exact noun match**: [[光栄]] covers the adjective "glorious, honorable" well, but Dan'a'yo has no dedicated abstract noun "glory" distinct from [[名誉]]'s own "honor, reputation."
+**Glory**: [[光栄]] is "glorious, honorable"; the honor itself is [[名誉]].
 
-**客気 has a cross-language semantic split, and is not the default word for "polite" here**: Mandarin/Cantonese use it for courtesy or standing on ceremony, and Vietnamese khách khí for excessive politeness or ceremony; Japanese かっき and Korean 객기 instead mean impetuosity, superficial courage, or reckless bravado. These are attested lexical meanings, not opposite senses that every speaker must negotiate at once. [[恭遜]] supplies the unambiguous general concept of politeness (Mandarin gōngxùn, Japanese きょうそん, Korean 공손), while 客気 remains documented with its source-language divergence.
+**客気 is a guest's manner**: courtesy, standing on ceremony, as in Chinese and Vietnamese. [[恭遜]] is the general word for politeness.
 
-**武侠 is genre vocabulary as much as a virtue word**: in living usage it names the wuxia genre of martial-heroic fiction/film at least as often as it names the abstract quality "chivalry" itself. Listed here for lack of a more general word, with the caveat stated rather than hidden.
+**武侠 is also a genre**: it names chivalry and, at least as often, the fiction and film of wandering martial heroes.
 
-**A few Games-section entries are the closest available word, not an exact part-of-speech match**: [[歓喜]] means "happy, pleased" (adjective) rather than "to please" (transitive verb, to make someone happy); [[運動家]] means "an athlete" (noun) rather than "athletic" (adjective); [[授与]] means "to award, confer" (verb) rather than "a prize" (the noun object itself). Each is the nearest existing vocabulary, not a perfect gloss.
+**Some English words change part of speech**: "to please" is nearest [[歓喜]] "happy, pleased"; "athletic" nearest [[運動家]] "an athlete"; "a prize" nearest [[授与]] "to award".
 
-**迷宮 vs. 迷路 — a real noun/verb split, not a duplicate**: [[迷宮]] is the dedicated noun for a maze/labyrinth where the exit is genuinely hard to find (also the source of 迷宮入り, "to go cold, unsolved"). [[迷路]] is trickier: in Mandarin it's overwhelmingly a common verb, "to get lost" (我迷路了), while Japanese and Korean use the same characters as a noun for a maze that always has a findable exit (a garden/amusement-park maze) — a genuine cross-linguistic part-of-speech divergence kept on one entry rather than split into two.
+**迷宮 and 迷路**: [[迷宮]] is a labyrinth whose way out is hard to find (hence 迷宮入り, a case gone cold). [[迷路]] is to lose one's way (我迷路了), and in Japanese and Korean also a maze with a way through.
 
-**圓融 vs. 圓滑 — same "round" image, opposite social judgment**: [[圓融]] traces to a real Buddhist philosophical term (Tendai/Huayan "perfect interfusion," each thing keeping its own place while harmonizing with everything else without obstruction) and reads as genuine tact — Rosenfelder's "tact." [[圓滑]] shares the same "round" image with 滑 ("slippery") instead of 融 ("blend, harmonize"), and in Mandarin specifically reads as a mild character flaw — slick, glib, self-servingly smooth — while Japanese/Korean use the cognate mainly of a smooth *process* rather than a person's character. Kept as two distinct entries rather than one, since the valence genuinely differs rather than just the register.
+**圓融 and 圓滑**: the same image of roundness with opposite judgments. [[圓融]], from the Buddhist "perfect interfusion", is tact; [[圓滑]], with 滑 "slippery", is slickness in a person.
 
 **得体 diverges sharply in Japanese**: Mandarin détǐ and Korean 득체 both mean "fitting, appropriate, proper" — matching one's words or conduct to what a situation actually calls for. Japanese えたい, however, survives almost only in 得体の知れない, "of unknown/mysterious nature" — nearly the mirror image of the Chinese sense. Both kept, not silently merged.
 
 **民族 vs. 種族 vs. 族群 — three overlapping general words for "ethnic group," not duplicates**: [[民族]] is the standard, most political term (nation-as-ethnicity, as in 中華民族); [[種族]] leans toward "race" in the biological/classificatory sense; [[族群]] is the most neutral academic/sociological term (closest to English "ethnic group" as used in social science). The four specific ethnonyms ([[回族]], [[壮族]], [[満族]], [[漢族]]) are each built on 族 rather than either of the other two roots, matching the real convention for naming China's recognized ethnic groups.
-
-**医生 sits here for want of a medical page**: "doctor, physician" is fundamentally a Body/Medicine word, not a Society one. It is kept under Roles & Occupations because no dedicated medical-vocabulary lexipedia page exists to hold it yet.
 
 **"Citizen" and "people" are several words, each with its own sphere.** [[市民]] is a member of a city's community, [[公民]] the legal citizen of a state with civic rights and duties, and [[国民]] the nationals of a state taken together as one people. [[人民]] is the people in general, [[庶民]] the ordinary commoner, and [[群衆]] a crowd. A learner reaching for English "citizen" must choose among the city, the legal and the national senses.
 

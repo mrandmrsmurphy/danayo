@@ -61,7 +61,7 @@ Simplified Chinese form of 結. SKIP 1-3-6 (computed: EDRDG does not list it); 9
 
 ## Words
 - <ruby>[[結]]<rt>ㄍㄝㄊ</rt></ruby> "tie, join" (stand-in for 結)
-- <ruby>[[結束]]<rt>ㄍㄝㄊㄙ⼄ㄎ</rt></ruby> "unity, solidarity (Japanese/Korean); to end, conclude (Mandarin)"
+- <ruby>[[結束]]<rt>ㄍㄝㄊㄙ⼄ㄎ</rt></ruby> "to bind together; unity, solidarity"
 - <ruby>[[団結]]<rt>ㄉ⺢ㄋㄍㄝㄊ</rt></ruby> "unite; rally together; unify"
 - <ruby>[[凍結]]<rt>ㄉㄛㄫㄍㄝㄊ</rt></ruby> "freeze"
 - <ruby>[[結合]]<rt>ㄍㄝㄊㄍㄛㄆ</rt></ruby> "combine; unite"

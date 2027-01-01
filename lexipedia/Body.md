@@ -140,6 +140,7 @@ Body vocabulary covers the parts of the human body inside and out — limbs, tor
 - <ruby>[瘡口](../words/瘡口.md)<rt>ㄑ⺢ㄫㄎㄛㄨ</rt></ruby>: a wound opening, open sore. Homophone of [[窓口]] ("window") — unrelated.
 - <ruby>[醜陋](../words/醜陋.md)<rt>ㄑㄨㄛㄌ⼘ㄨ</rt></ruby>: ugly.
 - <ruby>[金髪碧眼](../words/金髪碧眼.md)<rt>ㄍㄧㄇㄈㄚㄊㄅ⼶ㄎ·ㄚㄋ</rt></ruby>: blonde hair, blue eyes.
+- <ruby>[皮肉](../words/皮肉.md)<rt>ㄅㄧ·ㄋㄨㄎ</rt></ruby>: skin and flesh, and so the body (皮肉之苦, bodily suffering).
 - <ruby>[身長](../words/身長.md)<rt>ㄙㄧㄋㄐㄚㄫ</rt></ruby>: height, stature.
 - <ruby>[体重](../words/体重.md)<rt>ㄊㄝㄧㄑㄛㄫ</rt></ruby>: body weight.
 - <ruby>[肥胖](../words/肥胖.md)<rt>ㄅㄨㄧㄅㄚㄋ</rt></ruby>: fat, obese.
@@ -350,6 +351,7 @@ The egg as an animal product, housed here with the other animal body parts.
 
 ### Illness & Medicine
 
+- <ruby>[医生](../words/医生.md)<rt>ㄜㄙㄚㄫ</rt></ruby>: a doctor, physician.
 - <ruby>[生病](../words/生病.md)<rt>ㄙㄚㄫㄅ⼶ㄫ</rt></ruby>: to fall ill, get sick.
 - <ruby>[罹患](../words/罹患.md)<rt>ㄌㄧㄏ⺢ㄇ</rt></ruby>: to contract, suffer from (an illness).
 - <ruby>[症状](../words/症状.md)<rt>ㄐㄧㄫㄐ⺢ㄫ</rt></ruby>: symptom.

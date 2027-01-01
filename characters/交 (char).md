@@ -79,7 +79,7 @@ The simplified form of 膠 ("glue"), with 交 replacing the phonetic 翏; Wiktio
 - <ruby>[[交通]]<rt>ㄍ⼄ㄨㄊㄛㄫ</rt></ruby> "traffic; transportation"
 - <ruby>[[交響]]<rt>ㄍ⼄ㄨㄏ⼘ㄫ</rt></ruby> "symphonic"
 - <ruby>[[外交]]<rt>⺢ㄧㄍ⼄ㄨ</rt></ruby> "foreign relations; diplomacy"
-- <ruby>[[援交]]<rt>ㄛㄋㄍ⼄ㄨ</rt></ruby> "compensated dating"
+- <ruby>[[援交]]<rt>ㄛㄋㄍ⼄ㄨ</rt></ruby> "compensated dating (abbr. of 援助交際)"
 - <ruby>[[社交]]<rt>ㄙ⼘ㄍ⼄ㄨ</rt></ruby> "social interaction; socializing"
 - <ruby>[[雑交]]<rt>ㄐㄚㄆㄍ⼄ㄨ</rt></ruby> "crossbreeding; hybridization"
 - <ruby>[[性交]]<rt>ㄙㄧㄫㄍ⼄ㄨ</rt></ruby> "sexual intercourse"
