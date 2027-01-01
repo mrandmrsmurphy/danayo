@@ -4,6 +4,7 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2027-01-01
 
+- **`lexipedia/Sin.md` re-perfected and stamped** (武明帥 approved): new words 悪徳, 悪人, 悪行, 不倫, 偶像崇拝; 36 existing words added; 暗殺, 赦免, 貪林, 没, 溺 retyped; 刻薄, 強欲, 欺𥈞, 野獣, 激怒 glosses; exclusions on 不義, 自白, 羞恥; page reorganized, working talk removed.
 - **`lexipedia/Life.md` re-perfected and stamped** (武明帥 approved): new words 患者, 出産, 長寿, 遺伝, 感染, 免疫, 注射, 診察, 薬局, 入院, 退院, 救急; added 寿命, 成長, 育, 老, 老人, 嬰児, 生日, 妊娠, 繁殖, 健康, 衰弱, 症状, 細菌, 病菌, 呼吸, 睡眠, 栄養, 墓地; 挽回 taken off; intransitives typed 性詞 and generic 実詞 converted; 養生, 殺身, 昇天, 存亡, 医院 glosses; exclusions on 活, 感冒, 腐敗, 故人, 悪心; page reorganized, working talk removed.
 - **`lexipedia/Light.md` re-perfected and stamped** (武明帥 approved): new words 照明, 照射, 光線, 光源, 燃料, 点火, 消火, 火災; added 昧, 焦, 反射, 反映, 放射, 透明, 日光, 月光, 閃電, 彩虹, 火焰, 烈火, 灰, 炭; 陽 is now a noun "sun; sunlight; yang"; 照, 昭, 明, 焼灼, 虹霓 glosses (character pages and lists); word types on twelve words; exclusions on 光, 火, 照, 陽; page reorganized, working talk removed.
 - **Swadesh "child" is now 孩子, replacing 児子**, and **知 is typed 事詞**, from the Leipzig–Jakarta check (武明帥 approved).

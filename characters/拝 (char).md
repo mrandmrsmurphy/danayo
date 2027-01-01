@@ -59,3 +59,4 @@ Traditional form (kyūjitai) of 拝; Unihan lists 拝 as its Japanese new varian
 - <ruby>[[礼拝]]<rt>ㄌㄝㄧㄅ⼶</rt></ruby> "worship service, religious worship"
 - <ruby>[[崇拝]]<rt>ㄐㄨㄫㄅ⼶</rt></ruby> "worship, adore"
 - <ruby>[[参拝]]<rt>ㄙㄚㄇㄅ⼶</rt></ruby> "visit temple, pay respects at a shrine"
+- <ruby>[[偶像崇拝]]<rt>ㄛㄨㄙ⼘ㄫㄐㄨㄫㄅ⼶</rt></ruby> "idolatry; idol worship"

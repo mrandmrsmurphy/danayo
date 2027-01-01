@@ -162,6 +162,7 @@ An older "person" component, similar to 亻 and 人. SKIP 4-2-4 (computed: EDRDG
 - <ruby>[[大人]]<rt>ㄉㄚㄧㄋㄧㄋ</rt></ruby> "adult; grown up"
 - <ruby>[[恩人]]<rt>ㄜㄋㄋㄧㄋ</rt></ruby> "benefactor; patron"
 - <ruby>[[矮人]]<rt>⺢ㄧㄋㄧㄋ</rt></ruby> "dwarf; short person"
+- <ruby>[[悪人]]<rt>ㄚㄎㄋㄧㄋ</rt></ruby> "wicked person; villain; evildoer"
 
 ## Chengyu
 - <ruby>[[傍若無人]]<rt>ㄆㄚㄫㄋ⼘·ㄇㄜ·ㄋㄧㄋ</rt></ruby> "acting as if no one else were present; brazenly disregarding others"

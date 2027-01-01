@@ -68,3 +68,4 @@ Traditional form of 徳, "virtue". SKIP 1-3-12 (computed: EDRDG does not list it
 - <ruby>[[徳島]]<rt>ㄊㄨㄎㄊㄚㄨ</rt></ruby> "Tokushima Prefecture"
 - <ruby>[[徳]]<rt>ㄊㄨㄎ</rt></ruby> "virtue"
 - <ruby>[[道徳]]<rt>ㄉㄚㄨㄊㄨㄎ</rt></ruby> "morality"
+- <ruby>[[悪徳]]<rt>ㄚㄎㄊㄨㄎ</rt></ruby> "vice; immorality"

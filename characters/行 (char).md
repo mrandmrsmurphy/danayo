@@ -95,6 +95,7 @@ boundedness: 55
 - <ruby>[[歩行]]<rt>ㄅㄛㄏㄚㄫ</rt></ruby> "walk"
 - <ruby>[[行程]]<rt>ㄏㄚㄫㄉㄧㄫ</rt></ruby> "journey"
 - <ruby>[[修行]]<rt>ㄙㄨㄛㄏㄚㄫ</rt></ruby> "spiritual discipline, ascetic practice"
+- <ruby>[[悪行]]<rt>ㄚㄎㄏㄚㄫ</rt></ruby> "evil deed; wrongdoing"
 
 ## Chengyu
 - <ruby>[[令行禁止]]<rt>ㄌㄝㄫㄏㄚㄫㄍㄧㄇㄐㄧ</rt></ruby> "total command discipline"
