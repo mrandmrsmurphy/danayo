@@ -64,7 +64,7 @@ boundedness: 80
 - <ruby>[[更米]]<rt>ㄍㄚㄫㄇㄝㄧ</rt></ruby> "non-glutinous rice"
 
 ## Derived Characters
-- <ruby>[[迷]]<rt>ㄇㄝㄧ</rt></ruby> "be lost; be confused"
+- <ruby>[[迷]]<rt>ㄇㄝㄧ</rt></ruby> "be lost; be confused; fan"
 - <ruby>[[料]]<rt>ㄌ⼘ㄨ</rt></ruby> "material" (as the semantic component "rice," not a phonetic borrowing)
 - <ruby>[[気 (char)|気]]<rt>ㄎㄧㄜ</rt></ruby> "feeling" (as the semantic component "rice," not a phonetic borrowing)
 - <ruby>[[粋]]<rt>ㄙㄨㄧ</rt></ruby> "pure" (as the semantic component "rice," not a phonetic borrowing)

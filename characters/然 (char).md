@@ -62,7 +62,7 @@ boundedness: 90
 - <ruby>[[俄然]]<rt>ㄚ·ㄋ⼶ㄋ</rt></ruby> "suddenly"
 - <ruby>[[然後]]<rt>ㄋ⼶ㄋㄏㄨㄛ</rt></ruby> "then; after; afterwards; after that"
 - <ruby>[[泰然]]<rt>ㄊㄚㄧㄋ⼶ㄋ</rt></ruby> "calm; composed; unruffled"
-- <ruby>[[茫然]]<rt>ㄇㄚㄫㄋ⼶ㄋ</rt></ruby> "thoughtless; clueless"
+- <ruby>[[茫然]]<rt>ㄇㄚㄫㄋ⼶ㄋ</rt></ruby> "dazed; at a loss"
 - <ruby>[[混然]]<rt>ㄏㄛㄋㄋ⼶ㄋ</rt></ruby> "integrated; unified"
 - <ruby>[[無然]]<rt>ㄇㄜ·ㄋ⼶ㄋ</rt></ruby> "disappointed; in low spirits"
 - <ruby>[[瞭然]]<rt>ㄌ⼘ㄨㄋ⼶ㄋ</rt></ruby> "clear; evident"

@@ -16,9 +16,8 @@ skip_number: 2-8-4
 grade_level: "6"
 pos: 事詞
 english:
-  - annoying
-  - confusing
-  - baffling
+  - confused
+  - delude
 羅馬字: hog
 諺文: "혹"
 joyo_level: "高等"
@@ -49,7 +48,7 @@ date-last-perfect: 2026-12-27
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
 
 ## Words
-- <ruby>[[惑]]<rt>ㄏㄛㄎ</rt></ruby> "confusing; bewildering; doubt" (stand-in for 惑)
+- <ruby>[[惑]]<rt>ㄏㄛㄎ</rt></ruby> "confused; delude" (stand-in for 惑)
 - <ruby>[[魅惑]]<rt>ㄇㄧㄜㄏㄛㄎ</rt></ruby> "charm; captivate"
 - <ruby>[[疑惑]]<rt>ㄧㄏㄛㄎ</rt></ruby> "suspicion"
 - <ruby>[[困惑]]<rt>ㄎㄛㄋㄏㄛㄎ</rt></ruby> "perplexity"

@@ -279,7 +279,7 @@ tags: [lookup]
 125. <ruby>[擡](../../characters/擡.md)<rt>ㄉㄚㄧ</rt></ruby> - carry
 126. <ruby>[擢](../../characters/擢.md)<rt>ㄐㄛㄎ</rt></ruby> - select
 127. <ruby>[擦](../../characters/擦%20(char).md)<rt>ㄑㄚㄊ</rt></ruby> - wipe
-128. <ruby>[擬](../../characters/擬%20(char).md)<rt>ㄧ</rt></ruby> - intend
+128. <ruby>[擬](../../characters/擬%20(char).md)<rt>ㄧ</rt></ruby> - draft
 129. <ruby>[擱](../../characters/擱.md)<rt>ㄍㄚㄎ</rt></ruby> - stop writing
 - 擊 --> 撃
 - 擴 --> 拡

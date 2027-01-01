@@ -59,6 +59,6 @@ date-last-perfect: 2026-12-29
 - <ruby>[[或然]]<rt>ㄏㄛㄎㄋ⼶ㄋ</rt></ruby> "probable, contingent"
 
 ## Derived Characters
-- <ruby>[[惑 (char)|惑]]<rt>ㄏㄛㄎ</rt></ruby> "confusing"
+- <ruby>[[惑 (char)|惑]]<rt>ㄏㄛㄎ</rt></ruby> "confused; delude"
 - <ruby>[[域 (char)|域]]<rt>ㄨㄧㄎ</rt></ruby> "domain, level"
 - <ruby>[[国]]<rt>ㄍㄛㄎ</rt></ruby> "nation"

@@ -11,7 +11,7 @@ tags: [lookup]
 ## Strokes
 
 ### +0 Strokes
-1. <ruby>[心](../../characters/心%20(char).md)<rt>ㄙㄧㄇ</rt></ruby> - heart
+1. <ruby>[心](../../characters/心%20(char).md)<rt>ㄙㄧㄇ</rt></ruby> - heart, mind
 - 忆 --> 憶
 
 ### +1 Stroke
@@ -126,7 +126,7 @@ tags: [lookup]
 ### +8 Strokes
 56. <ruby>[悲](../../characters/悲%20(char).md)<rt>ㄅㄧㄜ</rt></ruby> - be sad
 57. <ruby>[悶](../../characters/悶.md)<rt>ㄇㄛㄋ</rt></ruby> - agony
-58. <ruby>[惑](../../characters/惑%20(char).md)<rt>ㄏㄛㄎ</rt></ruby> - annoying
+58. <ruby>[惑](../../characters/惑%20(char).md)<rt>ㄏㄛㄎ</rt></ruby> - confused
 59. <ruby>[惰](../../characters/惰.md)<rt>ㄉ⺢</rt></ruby> - lazy
 60. <ruby>[愉](../../characters/愉.md)<rt>⼜ㄇ</rt></ruby> - pleasure
 61. <ruby>[慌](../../characters/慌.md)<rt>ㄏ⺢ㄫ</rt></ruby> - nervous

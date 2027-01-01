@@ -18,8 +18,8 @@ skip_number: 1-3-14
 grade_level: 先進
 pos: 事詞
 english:
-  - intend
-  - plan
+  - draft
+  - propose
 羅馬字: "'i"
 諺文: 이
 joyo_level: 高等
@@ -61,7 +61,7 @@ Simplified Chinese form of 擬. SKIP 1-3-4 (computed: EDRDG does not list it); 7
 亻 + 疑, "to usurp authority"; a variant of 擬. SKIP 1-2-14; 16 strokes. Radical 009 人. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- [擬](../words/擬.md) "intend, plan" — 擬 stands alone as a word in Dan'a'yo.
+- [擬](../words/擬.md) "draft, propose" — 擬 stands alone as a word in Dan'a'yo.
 - <ruby>[[模擬]]<rt>ㄇㄛㄧ</rt></ruby> "imitate"
 - <ruby>[[擬詞]]<rt>ㄧㄙㄚ</rt></ruby> "ideophone"
-- <ruby>[[擬]]<rt>ㄧ</rt></ruby> "intend, plan" (stand-in for 擬)
+- <ruby>[[擬]]<rt>ㄧ</rt></ruby> "draft; propose" (stand-in for 擬)

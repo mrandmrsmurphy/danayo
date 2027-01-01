@@ -57,7 +57,7 @@ boundedness: 100
 
 ## Words
 - <ruby>[[解]]<rt>ㄍ⼘ㄧ</rt></ruby> "explain" (stand-in for 解)
-- <ruby>[[了解]]<rt>ㄌ⼘ㄨㄍ⼘ㄧ</rt></ruby> "understand"
+- <ruby>[[了解]]<rt>ㄌ⼘ㄨㄍ⼘ㄧ</rt></ruby> "understand; grasp; find out"
 - <ruby>[[理解度]]<rt>ㄌㄧ·ㄍ⼘ㄧㄉㄛ</rt></ruby> "degree of understanding; comprehension level"
 - <ruby>[[理解]]<rt>ㄌㄧ·ㄍ⼘ㄧ</rt></ruby> "comprehend; understand"
 - <ruby>[[解放]]<rt>ㄍ⼘ㄧㄈㄚㄫ</rt></ruby> "liberate; free"
@@ -67,7 +67,7 @@ boundedness: 100
 - <ruby>[[解剖]]<rt>ㄍ⼘ㄧㄈㄛㄨ</rt></ruby> "to dissect; anatomy"
 - <ruby>[[解釈]]<rt>ㄍ⼘ㄧㄙㄝㄎ</rt></ruby> "interpretation; to interpret"
 - <ruby>[[調解]]<rt>ㄐㄨㄛㄍ⼘ㄧ</rt></ruby> "to mediate, settle a dispute"
-- <ruby>[[解析]]<rt>ㄍ⼘ㄧㄙㄝㄎ</rt></ruby> "to analyze (technical/mathematical)"
+- <ruby>[[解析]]<rt>ㄍ⼘ㄧㄙㄝㄎ</rt></ruby> "untangle and solve; analysis"
 - <ruby>[[解雇]]<rt>ㄍ⼘ㄧㄎㄛ</rt></ruby> "dismissal"
 - <ruby>[[和解]]<rt>ㄏ⺢ㄍ⼘ㄧ</rt></ruby> "settlement"
 - <ruby>[[誤解]]<rt>ㄛㄍ⼘ㄧ</rt></ruby> "misunderstanding"

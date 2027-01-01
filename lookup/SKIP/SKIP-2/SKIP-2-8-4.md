@@ -12,7 +12,7 @@ tags: [lookup]
 ## Characters
 
 1. <ruby>[悲](characters/悲%20(char).md)<rt>ㄅㄧㄜ</rt></ruby> "be sad"
-2. <ruby>[惑](characters/惑%20(char).md)<rt>ㄏㄛㄎ</rt></ruby> "annoying"
+2. <ruby>[惑](characters/惑%20(char).md)<rt>ㄏㄛㄎ</rt></ruby> "confused"
 3. <ruby>[斐](characters/斐.md)<rt>ㄈㄨㄧ</rt></ruby> "graceful"
 4. <ruby>[智](characters/智.md)<rt>ㄐㄨㄧ</rt></ruby> "wisdom"
 5. <ruby>[替](characters/替.md)<rt>ㄑㄝㄧ</rt></ruby> "change"

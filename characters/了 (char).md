@@ -59,4 +59,4 @@ boundedness: 100
 - <ruby>[[了]]<rt>ㄌ⼘ㄨ</rt></ruby> "done, finished, over" (stand-in for 了)
 - <ruby>[[完了]]<rt>ㄏ⺢ㄋㄌ⼘ㄨ</rt></ruby> "completion; perfective (aspect)"
 - <ruby>[[終了]]<rt>ㄐㄨㄫㄌ⼘ㄨ</rt></ruby> "end, conclusion"
-- <ruby>[[了解]]<rt>ㄌ⼘ㄨㄍ⼘ㄧ</rt></ruby> "understand, comprehend, learn"
+- <ruby>[[了解]]<rt>ㄌ⼘ㄨㄍ⼘ㄧ</rt></ruby> "understand; grasp; find out"

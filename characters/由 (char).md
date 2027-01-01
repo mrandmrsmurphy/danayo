@@ -60,7 +60,7 @@ boundedness: 90
 - <ruby>[[由]]<rt>⼜ㄛ</rt></ruby> "from; since" (stand-in for 由)
 - <ruby>[[自由]]<rt>ㄐㄧㄜ⼜ㄛ</rt></ruby> "free; at liberty; unconstrained"
 - <ruby>[[理由]]<rt>ㄌㄧ⼜ㄛ</rt></ruby> "reason; grounds; justification"
-- <ruby>[[因由]]<rt>ㄧㄋ·⼜ㄛ</rt></ruby> "reason; cause"
+- <ruby>[[因由]]<rt>ㄧㄋ·⼜ㄛ</rt></ruby> "background of a matter; how it came about"
 - <ruby>[[由鼠]]<rt>⼜ㄛ·ㄙ⼄</rt></ruby> "weasel"
 - <ruby>[[由来]]<rt>⼜ㄛㄌㄚㄧ</rt></ruby> "origin"
 - <ruby>[[自由主義]]<rt>ㄐㄧㄜ⼜ㄛㄐㄨㄜㄧ</rt></ruby> "liberalism"

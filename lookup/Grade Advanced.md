@@ -72,7 +72,7 @@ tags: [lookup]
 58. <ruby>[[叭]]<rt>ㄅㄚㄊ</rt></ruby> - trumpet
 59. <ruby>[[吻]]<rt>ㄇㄨㄋ</rt></ruby> - kiss, lips
 60. <ruby>[[吼 (char)|吼]]<rt>ㄏㄛㄨ</rt></ruby> - roar, howl
-61. <ruby>[[呆 (char)|呆]]<rt>ㄇㄚㄧ</rt></ruby> - confused, foolish, wooden; rigid
+61. <ruby>[[呆 (char)|呆]]<rt>ㄇㄚㄧ</rt></ruby> - dazed, dull
 62. <ruby>[[吝]]<rt>ㄌㄧㄋ</rt></ruby> - stingy
 63. <ruby>[[吠]]<rt>ㄈㄝ</rt></ruby> - bark
 64. <ruby>[[呻]]<rt>ㄙㄧㄋ</rt></ruby> - groan
@@ -221,7 +221,7 @@ tags: [lookup]
 207. <ruby>[[撮 (char)|撮]]<rt>ㄐ⺢ㄊ</rt></ruby> - small amount, pinch
 208. <ruby>[[撇 (char)|撇]]<rt>ㄆㄝㄊ</rt></ruby> - throw away
 209. <ruby>[[撞 (char)|撞]]<rt>ㄊ⺢ㄫ</rt></ruby> - hit, bump
-210. <ruby>[[擬 (char)|擬]]<rt>ㄧ</rt></ruby> - intend, plan
+210. <ruby>[[擬 (char)|擬]]<rt>ㄧ</rt></ruby> - draft, propose
 211. <ruby>[[擱]]<rt>ㄍㄚㄎ</rt></ruby> - stop writing
 212. <ruby>[[擢]]<rt>ㄐㄛㄎ</rt></ruby> - select
 213. <ruby>[[攀]]<rt>ㄆㄚㄋ</rt></ruby> - climb

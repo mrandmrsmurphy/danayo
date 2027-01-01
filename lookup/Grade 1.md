@@ -65,7 +65,7 @@ Each entry shows at most its first three English meanings; the character page li
 49. <ruby>[[六 (char)|六]]<rt>ㄌㄨㄎ</rt></ruby> - six
 50. <ruby>[[元]]<rt>⼔ㄋ</rt></ruby> - element
 51. <ruby>[[少 (char)|少]]<rt>ㄙㄛㄨ</rt></ruby> - few
-52. <ruby>[[心 (char)|心]]<rt>ㄙㄧㄇ</rt></ruby> - heart
+52. <ruby>[[心 (char)|心]]<rt>ㄙㄧㄇ</rt></ruby> - heart, mind
 53. <ruby>[[出 (char)|出]]<rt>ㄑㄨㄊ</rt></ruby> - exit
 54. <ruby>[[市]]<rt>ㄙㄧ</rt></ruby> - city, market
 55. <ruby>[[北]]<rt>ㄅㄨㄎ</rt></ruby> - north

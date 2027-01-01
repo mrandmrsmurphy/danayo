@@ -298,7 +298,7 @@ Mark Rosenfelder, in his ''Language Construction Kit'', has a list that comes af
 - Aspect :
 	- begin - <ruby>[[開始]]<rt>ㄎㄚㄧㄙㄧ</rt></ruby>
 	- finish - <ruby>[[完成]]<rt>ㄏ⺢ㄋㄙㄧㄫ</rt></ruby>
-	- intend to do - <ruby>[[擬]]<rt>ㄧ</rt></ruby> *("intend, plan" — see [[Mind]] for its own citation there)*
+	- intend to do - <ruby>[[擬]]<rt>ㄧ</rt></ruby> *("draft, propose"; for "intend" see [[打算]])*
 	- habitually do - <ruby>[[習慣]]<rt>ㄙㄜㄆㄍ⺢ㄋ</rt></ruby> *("be in the habit of, be accustomed to" — a lexical verb, not a dedicated aspect marker)*
 - Abstractions :
 	- cause - <ruby>[[縁故]]<rt>⼶ㄋㄍㄛ</rt></ruby>

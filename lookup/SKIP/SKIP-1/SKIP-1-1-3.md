@@ -11,7 +11,7 @@ tags: [lookup]
 
 ## Characters
 1. <ruby>[水](characters/水%20(char).md)<rt>ㄙㄨ</rt></ruby> - water
-2. <ruby>[心](characters/心%20(char).md)<rt>ㄙㄧㄇ</rt></ruby> - heart
+2. <ruby>[心](characters/心%20(char).md)<rt>ㄙㄧㄇ</rt></ruby> - heart, mind
 
 ### Aliases
 - 灬 --> 火

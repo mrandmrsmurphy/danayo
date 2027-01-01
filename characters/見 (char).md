@@ -58,7 +58,7 @@ Simplified Chinese form of 見. SKIP 4-4-1 (computed: EDRDG does not list it); 4
 
 ## Words
 - <ruby>[[見]]<rt>ㄍ⼶ㄋ</rt></ruby> "see" (stand-in for 見)
-- <ruby>[[意見]]<rt>ㄜㄍ⼶ㄋ</rt></ruby> "opinion; view"
+- <ruby>[[意見]]<rt>ㄜㄍ⼶ㄋ</rt></ruby> "opinion; view; advice"
 - <ruby>[[発見]]<rt>ㄈㄚㄊㄍ⼶ㄋ</rt></ruby> "discover; find out"
 - <ruby>[[偏見]]<rt>ㄆ⼶ㄋㄍ⼶ㄋ</rt></ruby> "prejudice"
 

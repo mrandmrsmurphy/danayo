@@ -18,9 +18,8 @@ skip_number: 2-3-4
 grade_level: "先進"
 pos: "性詞"
 english:
-  - confused
-  - foolish
-  - wooden; rigid
+  - dazed
+  - dull
 羅馬字: mai
 諺文: "매"
 joyo_level: "表外字"
@@ -62,4 +61,4 @@ date-last-perfect: 2026-12-27
 馬 + 疑 element, "stupid, foolish"; a variant of 呆. SKIP 1-10-7; 17 strokes. Radical 187 馬. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[呆]]<rt>ㄇㄚㄧ</rt></ruby> "confused; dazed; foolish" (stand-in for 呆)
+- <ruby>[[呆]]<rt>ㄇㄚㄧ</rt></ruby> "dazed; dull" (stand-in for 呆)

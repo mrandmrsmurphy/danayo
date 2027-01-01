@@ -19,6 +19,7 @@ grade_level: "1"
 pos: 名詞
 english:
   - heart
+  - mind
 羅馬字: sim
 諺文: 심
 joyo_level: "2"
@@ -56,7 +57,7 @@ boundedness: 90
 艹 + 心, "pith, core"; built on 心. SKIP 2-3-4; 7 strokes. Radical 140 艸. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[心]]<rt>ㄙㄧㄇ</rt></ruby> "heart" (stand-in for 心)
+- <ruby>[[心]]<rt>ㄙㄧㄇ</rt></ruby> "heart; mind" (stand-in for 心)
 - <ruby>[[中心]]<rt>ㄐㄨㄫㄙㄧㄇ</rt></ruby> "center; core; crux"
 - <ruby>[[心理学家]]<rt>ㄙㄧㄇㄌㄧㄏㄚㄎㄍㄚ</rt></ruby> "psychologist"
 - <ruby>[[二心]]<rt>ㄋㄧㄜㄙㄧㄇ</rt></ruby> "duplicity; a divided heart"

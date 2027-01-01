@@ -10,7 +10,7 @@ tags:
 > These are all of [Stroke 07](lookup/Stroke/Stroke%2007.md)
 
 ## Characters
-1. <ruby>[呆](characters/呆%20(char).md)<rt>ㄇㄚㄧ</rt></ruby> "confused"
+1. <ruby>[呆](characters/呆%20(char).md)<rt>ㄇㄚㄧ</rt></ruby> "dazed"
 2. <ruby>[呈](characters/呈%20(char).md)<rt>ㄉㄧㄫ</rt></ruby> "display"
 3. <ruby>[吝](characters/吝.md)<rt>ㄌㄧㄋ</rt></ruby> "stingy"
 4. <ruby>[呂](characters/呂.md)<rt>ㄌ⼄</rt></ruby> "spine"

@@ -146,7 +146,7 @@ Each entry shows at most its first three English meanings; the character page li
 130. <ruby>[[惧]]<rt>ㄍㄨ</rt></ruby> - fear, be afraid of, dread
 131. <ruby>[[惰]]<rt>ㄉ⺢</rt></ruby> - lazy
 132. <ruby>[[慌]]<rt>ㄏ⺢ㄫ</rt></ruby> - nervous, panicky, frantic
-133. <ruby>[[惑 (char)|惑]]<rt>ㄏㄛㄎ</rt></ruby> - annoying, confusing, baffling
+133. <ruby>[[惑 (char)|惑]]<rt>ㄏㄛㄎ</rt></ruby> - confused, delude
 134. <ruby>[[慄 (char)|慄]]<rt>ㄌㄧㄊ</rt></ruby> - tremble, shudder, shiver
 135. <ruby>[[慨 (char)|慨]]<rt>ㄎㄚㄧ</rt></ruby> - sigh
 136. <ruby>[[憎]]<rt>ㄐㄜㄫ</rt></ruby> - hate

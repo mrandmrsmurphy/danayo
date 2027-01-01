@@ -67,7 +67,7 @@ The simplified Chinese form of 爾, officially adopted in 1956; Wiktionary lists
 
 ## Words
 - <ruby>[[爾]]<rt>ㄋㄝ</rt></ruby> "yes" (stand-in for 爾)
-- <ruby>[[偶爾]]<rt>ㄛㄨㄋㄝ</rt></ruby> "by accident; perchance"
+- <ruby>[[偶爾]]<rt>ㄛㄨㄋㄝ</rt></ruby> "occasionally; by chance"
 - <ruby>[[愛爾蘭]]<rt>ㄚㄧㄋㄝㄌㄚㄋ</rt></ruby> "Ireland"
 - <ruby>[[爾等]]<rt>ㄋㄝㄉㄨㄫ</rt></ruby> "ye; you all"
 - <ruby>[[呵爾浜]]<rt>ㄏㄚ·ㄋㄝㄅㄧㄋ</rt></ruby> "Harbin"

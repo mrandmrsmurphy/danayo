@@ -63,7 +63,7 @@ tags: [lookup]
 34. <ruby>[吼](../../characters/吼%20(char).md)<rt>ㄏㄛㄨ</rt></ruby> - roar
 35. <ruby>[吾](../../characters/吾.md)<rt>ㄚ</rt></ruby> - I
 36. <ruby>[呂](../../characters/呂.md)<rt>ㄌ⼄</rt></ruby> - spine
-37. <ruby>[呆](../../characters/呆%20(char).md)<rt>ㄇㄚㄧ</rt></ruby> - confused
+37. <ruby>[呆](../../characters/呆%20(char).md)<rt>ㄇㄚㄧ</rt></ruby> - dazed
 38. <ruby>[呈](../../characters/呈%20(char).md)<rt>ㄉㄧㄫ</rt></ruby> - display
 39. <ruby>[呉](../../characters/呉.md)<rt>ㄛ</rt></ruby> - a warring state
 40. <ruby>[告](../../characters/告.md)<rt>ㄍㄚㄨ</rt></ruby> - inform

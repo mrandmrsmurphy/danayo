@@ -54,7 +54,7 @@ boundedness: 80
 - <ruby>[[算術]]<rt>ㄙ⺢ㄋㄙㄨㄊ</rt></ruby> "arithmetic"
 - <ruby>[[乗算]]<rt>ㄙㄨㄫㄙ⺢ㄋ</rt></ruby> "to multiply"
 - <ruby>[[加算]]<rt>ㄍㄚㄙ⺢ㄋ</rt></ruby> "to add to; increase"
-- <ruby>[[打算]]<rt>ㄉㄚㄙ⺢ㄋ</rt></ruby> "to plan; intend"
+- <ruby>[[打算]]<rt>ㄉㄚㄙ⺢ㄋ</rt></ruby> "reckon on; plan"
 - <ruby>[[減算]]<rt>ㄍㄚㄇㄙ⺢ㄋ</rt></ruby> "to subtract"
 - <ruby>[[除算]]<rt>ㄐㄝㄧㄙ⺢ㄋ</rt></ruby> "to divide; divide by"
 - <ruby>[[計算]]<rt>ㄍㄝㄧㄙ⺢ㄋ</rt></ruby> "calculate"

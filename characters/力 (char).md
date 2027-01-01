@@ -53,7 +53,7 @@ boundedness: 90
 - <ruby>[[協力]]<rt>ㄏㄝㄆㄌㄧㄎ</rt></ruby> "work together"
 - <ruby>[[威力]]<rt>ㄛㄧㄌㄧㄎ</rt></ruby> "might"
 - <ruby>[[魔力]]<rt>ㄇㄚㄌㄧㄎ</rt></ruby> "magical power"
-- <ruby>[[独力]]<rt>ㄉㄛㄎㄌㄧㄎ</rt></ruby> "alone"
+- <ruby>[[独力]]<rt>ㄉㄛㄎㄌㄧㄎ</rt></ruby> "single-handed"
 - <ruby>[[尽力]]<rt>ㄐㄧㄋㄌㄧㄎ</rt></ruby> "exert oneself"
 - <ruby>[[実力]]<rt>ㄙㄧㄊㄌㄧㄎ</rt></ruby> "strength"
 - <ruby>[[能力]]<rt>ㄋㄜㄫㄌㄧㄎ</rt></ruby> "ability; capability"

@@ -53,7 +53,7 @@ boundedness: 90
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
 
 ## Words
-- <ruby>[[迷]]<rt>ㄇㄝㄧ</rt></ruby> "be lost, be confused" (stand-in for 迷 (char))
+- <ruby>[[迷]]<rt>ㄇㄝㄧ</rt></ruby> "be lost; be confused; fan" (stand-in for 迷 (char))
 - <ruby>[[迷宮]]<rt>ㄇㄝㄧㄍㄨㄫ</rt></ruby> "maze, labyrinth"
 - <ruby>[[迷路]]<rt>ㄇㄝㄧㄌㄛ</rt></ruby> "to get lost (Mandarin); a maze (Japanese/Korean)"
 
