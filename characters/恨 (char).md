@@ -21,6 +21,7 @@ pos: 事詞
 english:
   - hate
   - grudge
+  - regret
 羅馬字: han
 諺文: "한"
 joyo_level: "高等"
@@ -51,6 +52,6 @@ boundedness: 75
 - [Grade 3](../lookup/Grade%203.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
 
 ## Words
-- <ruby>[[恨]]<rt>ㄏㄚㄋ</rt></ruby> "hate; grudge" (stand-in for 恨)
+- <ruby>[[恨]]<rt>ㄏㄚㄋ</rt></ruby> "hate; grudge; regret" (stand-in for 恨)
 - <ruby>[[仇恨]]<rt>ㄍ⼜ㄏㄚㄋ</rt></ruby> "hatred, enmity"
 - <ruby>[[怨恨]]<rt>ㄛㄋㄏㄚㄋ</rt></ruby> "grudge"

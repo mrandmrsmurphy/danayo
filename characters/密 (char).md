@@ -60,3 +60,4 @@ boundedness: 70
 - <ruby>[[密陀僧]]<rt>ㄇㄧㄊㄉㄚㄙㄜㄫ</rt></ruby> "litharge; lead monoxide"
 - <ruby>[[密会]]<rt>ㄇㄧㄊㄏ⼔</rt></ruby> "secret meeting; secret date; tryst"
 - <ruby>[[密輸]]<rt>ㄇㄧㄊㄙㄨㄇ</rt></ruby> "smuggling"
+- <ruby>[[親密]]<rt>ㄑㄧㄋㄇㄧㄊ</rt></ruby> "intimate; close"

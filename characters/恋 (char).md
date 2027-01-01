@@ -62,3 +62,4 @@ Traditional form (kyūjitai) of 恋, "to love". SKIP 2-19-4; 23 strokes. It rank
 - <ruby>[[初恋]]<rt>ㄑㄛㄌㄝㄋ</rt></ruby> "first love"
 - <ruby>[[暗恋]]<rt>ㄚㄇㄌㄝㄋ</rt></ruby> "to have a secret crush"
 - <ruby>[[恋人]]<rt>ㄌㄝㄋㄋㄧㄋ</rt></ruby> "the lovers, a couple in love"
+- <ruby>[[恋愛]]<rt>ㄌㄝㄋ·ㄚㄧ</rt></ruby> "love; romance"

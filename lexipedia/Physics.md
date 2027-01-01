@@ -44,6 +44,7 @@ Physics vocabulary covers temperature, forces and motion, waves, the states of m
 - <ruby>[物理](../words/物理.md)<rt>ㄇㄨㄊㄌㄧ</rt></ruby>: physics; also the nature of things.
 - <ruby>[力学](../words/力学.md)<rt>ㄌㄧㄎㄏㄚㄎ</rt></ruby>: mechanics.
 - <ruby>[力](../words/力.md)<rt>ㄌㄧㄎ</rt></ruby>: strength; force.
+- <ruby>[能量](../words/能量.md)<rt>ㄋㄜㄫㄌ⼘ㄫ</rt></ruby>: energy.
 - <ruby>[重力](../words/重力.md)<rt>ㄑㄛㄫㄌㄧㄎ</rt></ruby>: gravity — the pull of the earth.
 - <ruby>[引力](../words/引力.md)<rt>ㄧㄋㄌㄧㄎ</rt></ruby>: attraction, gravitation.
 - <ruby>[質量](../words/質量.md)<rt>ㄐㄧㄊㄌ⼘ㄫ</rt></ruby>: mass.
@@ -70,6 +71,7 @@ Physics vocabulary covers temperature, forces and motion, waves, the states of m
 - <ruby>[周波数](../words/周波数.md)<rt>ㄐㄨㄛㄅㄚㄙㄨ</rt></ruby>: frequency.
 - <ruby>[振動](../words/振動.md)<rt>ㄐㄧㄋㄉㄛㄫ</rt></ruby>: to vibrate; vibration.
 - <ruby>[振幅](../words/振幅.md)<rt>ㄐㄧㄋㄈㄨㄎ</rt></ruby>: amplitude.
+- <ruby>[位相](../words/位相.md)<rt>⼔ㄧㄙㄚㄫ</rt></ruby>: phase.
 - <ruby>[共鳴](../words/共鳴.md)<rt>ㄍ⼄ㄫㄇ⼶ㄫ</rt></ruby>: resonance.
 - <ruby>[音波](../words/音波.md)<rt>ㄨㄇㄅㄚ</rt></ruby>: a sound wave.
 - <ruby>[反射](../words/反射.md)<rt>ㄈㄛㄋㄙ⼘</rt></ruby>: to reflect; reflection.

@@ -63,7 +63,7 @@ tags: [lookup]
 23. <ruby>[怨](../../characters/怨.md)<rt>ㄛㄋ</rt></ruby> - resent
 24. <ruby>[恒](../../characters/恒.md)<rt>ㄏㄨㄫ</rt></ruby> - permanent
 25. <ruby>[恢](../../characters/恢.md)<rt>ㄎㄛㄧ</rt></ruby> - restore
-26. <ruby>[恨](../../characters/恨%20(char).md)<rt>ㄏㄚㄋ</rt></ruby> - hate
+26. <ruby>[恨](../../characters/恨%20(char).md)<rt>ㄏㄚㄋ</rt></ruby> - hate, regret
 27. <ruby>[恰](../../characters/恰%20(char).md)<rt>ㄎㄚㄆ</rt></ruby> - exactly
 28. <ruby>[悔](../../characters/悔.md)<rt>ㄏㄛㄧ</rt></ruby> - repent
 29. <ruby>[恍](../../characters/恍.md)<rt>ㄍ⺢ㄫ</rt></ruby> - vague

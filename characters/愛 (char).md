@@ -85,6 +85,7 @@ A separate literary character (艹 + 愛, "to hide; lush"); Wiktionary's 愛 pag
 - <ruby>[[求愛]]<rt>ㄍ⼜ㄛㄚㄧ</rt></ruby> "to court, woo"
 - <ruby>[[愛慕]]<rt>ㄚㄧㄇㄛ</rt></ruby> "to adore, love and admire"
 - <ruby>[[溺愛]]<rt>ㄋㄧㄎㄚㄧ</rt></ruby> "to dote on, love excessively"
+- <ruby>[[恋愛]]<rt>ㄌㄝㄋ·ㄚㄧ</rt></ruby> "love; romance"
 
 ## Chengyu
 - <ruby>[[愛偕者神]]<rt>ㄚㄧㄍ⼶ㄑㄚㄙㄧㄋ</rt></ruby> "Love YHWH your God"

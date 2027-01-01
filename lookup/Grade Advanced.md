@@ -120,7 +120,7 @@ tags: [lookup]
 106. <ruby>[[墟]]<rt>ㄎ⼄</rt></ruby> - ruins, wasteland
 107. <ruby>[[墾]]<rt>ㄎㄚㄋ</rt></ruby> - cultivate
 108. <ruby>[[壅 (char)|壅]]<rt>ㄛㄫ</rt></ruby> - obstruct
-109. <ruby>[[壱 (char)|壱]]<rt>ㄧㄊ</rt></ruby> - loyal, faithful
+109. <ruby>[[壱 (char)|壱]]<rt>ㄧㄊ</rt></ruby> - one (formal numeral), loyal, faithful
 110. <ruby>[[壴 (char)|壴]]<rt>ㄊㄨㄛ</rt></ruby> - to drum
 111. <ruby>[[夭]]<rt>⼄ㄨ</rt></ruby> - to die young, premature death
 112. <ruby>[[夷]]<rt>ㄧㄜ</rt></ruby> - barbarian

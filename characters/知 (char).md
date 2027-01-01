@@ -79,6 +79,7 @@ A rare glyph kept as a search alias; no connection to 知 found on Wiktionary, a
 - <ruby>[[無知]]<rt>ㄇㄜㄐㄨㄧ</rt></ruby> "ignorance"
 - <ruby>[[知事]]<rt>ㄐㄨㄧㄐㄧ</rt></ruby> "governor"
 - <ruby>[[感知]]<rt>ㄍㄚㄇㄐㄨㄧ</rt></ruby> "to perceive, sense"
+- <ruby>[[知己]]<rt>ㄐㄨㄧㄍㄧ</rt></ruby> "close friend; bosom friend"
 
 ## Chengyu
 - <ruby>[[温故知新]]<rt>ㄛㄆㄍㄛㄐㄨㄧㄙㄧㄋ</rt></ruby> "review the old, discover the new"

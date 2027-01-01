@@ -30,7 +30,7 @@ tags:
 18. <ruby>[後](characters/後%20(char).md)<rt>ㄏㄨㄛ</rt></ruby> "after"
 19. <ruby>[待](characters/待.md)<rt>ㄉㄚㄧ</rt></ruby> "wait"
 20. <ruby>[律](characters/律.md)<rt>ㄌㄨㄊ</rt></ruby> "statute"
-21. <ruby>[恨](characters/恨%20(char).md)<rt>ㄏㄚㄋ</rt></ruby> "hate"
+21. <ruby>[恨](characters/恨%20(char).md)<rt>ㄏㄚㄋ</rt></ruby> "hate; regret"
 22. <ruby>[恰](characters/恰%20(char).md)<rt>ㄎㄚㄆ</rt></ruby> "exactly"
 23. <ruby>[恒](characters/恒.md)<rt>ㄏㄨㄫ</rt></ruby> "constant"
 24. <ruby>[恢](characters/恢.md)<rt>ㄎㄛㄧ</rt></ruby> "restore"

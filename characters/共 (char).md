@@ -59,6 +59,8 @@ boundedness: 90
 - <ruby>[[共通]]<rt>ㄍ⼄ㄫㄊㄛㄫ</rt></ruby> "common, shared"
 - <ruby>[[共同体]]<rt>ㄍ⼄ㄫㄉㄛㄫㄊㄝㄧ</rt></ruby> "community"
 - <ruby>[[共産主義]]<rt>ㄍ⼄ㄫㄙㄚㄋㄐㄨㄜㄧ</rt></ruby> "communism"
+- <ruby>[[共鳴]]<rt>ㄍ⼄ㄫㄇ⼶ㄫ</rt></ruby> "resonate; resonance"
+
 ## Derived Characters
 - <ruby>[[拱 (char)|拱]]<rt>ㄍ⼄ㄫ</rt></ruby> "arch"
 - <ruby>[[供]]<rt>ㄍ⼄ㄫ</rt></ruby> "supply, provide for"
@@ -67,7 +69,6 @@ boundedness: 90
 - <ruby>[[洪]]<rt>ㄏㄛㄫ</rt></ruby> "deluge, flood"
 - <ruby>[[龔]]<rt>ㄍㄛㄫ</rt></ruby> "give, present"
 - <ruby>[[巷]]<rt>ㄏㄚㄫ</rt></ruby> "alley; lane"
-- <ruby>[[共鳴]]<rt>ㄍ⼄ㄫㄇ⼶ㄫ</rt></ruby> "resonate; resonance"
 
 ## Chengyu
 - <ruby>[[不共戴天]]<rt>ㄅㄛㄊㄍ⼄ㄫㄊㄚㄧㄊㄝㄋ</rt></ruby> "absolutely irreconcilable"

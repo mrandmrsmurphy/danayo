@@ -138,7 +138,7 @@ Each entry shows at most its first three English meanings; the character page li
 122. <ruby>[[忠]]<rt>ㄊㄨㄫ</rt></ruby> - loyalty, devotion, fidelity
 123. <ruby>[[性]]<rt>ㄙㄧㄫ</rt></ruby> - gender, sex, quality
 124. <ruby>[[怒 (char)|怒]]<rt>ㄋㄛ</rt></ruby> - angry
-125. <ruby>[[恨 (char)|恨]]<rt>ㄏㄚㄋ</rt></ruby> - hate, grudge
+125. <ruby>[[恨 (char)|恨]]<rt>ㄏㄚㄋ</rt></ruby> - hate, grudge, regret
 126. <ruby>[[息]]<rt>ㄙㄧㄎ</rt></ruby> - tell news, breathe
 127. <ruby>[[悟]]<rt>ㄛ</rt></ruby> - realize
 128. <ruby>[[悦]]<rt>⼶ㄊ</rt></ruby> - ecstatic, overjoyed, pleased

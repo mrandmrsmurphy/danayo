@@ -57,3 +57,4 @@ boundedness: 100
 - <ruby>[[好奇]]<rt>ㄏㄚㄨㄍㄨㄧ</rt></ruby> "curious"
 - <ruby>[[偏好]]<rt>ㄆ⼶ㄋㄏㄚㄨ</rt></ruby> "preference"
 - <ruby>[[好色]]<rt>ㄏㄚㄨㄙㄧㄎ</rt></ruby> "a womanizer; lustful"
+- <ruby>[[好感]]<rt>ㄏㄚㄨㄍㄚㄇ</rt></ruby> "liking; good impression"

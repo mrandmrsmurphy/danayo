@@ -14,7 +14,7 @@ tags:
 2. <ruby>[呈](characters/呈%20(char).md)<rt>ㄉㄧㄫ</rt></ruby> "display"
 3. <ruby>[吝](characters/吝.md)<rt>ㄌㄧㄋ</rt></ruby> "stingy"
 4. <ruby>[呂](characters/呂.md)<rt>ㄌ⼄</rt></ruby> "spine"
-5. <ruby>[壱](characters/壱%20(char).md)<rt>ㄧㄊ</rt></ruby> "loyal"
+5. <ruby>[壱](characters/壱%20(char).md)<rt>ㄧㄊ</rt></ruby> "one (formal); loyal"
 6. <ruby>[声](characters/声.md)<rt>ㄙㄧㄫ</rt></ruby> "sound"
 7. <ruby>[売](characters/売.md)<rt>ㄇㄚㄧ</rt></ruby> "sell"
 8. <ruby>[宋](characters/宋.md)<rt>ㄙㄛㄫ</rt></ruby> "Song"

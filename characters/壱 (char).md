@@ -17,6 +17,7 @@ skip_number: 2-3-4
 grade_level: "先進"
 pos: 性詞
 english:
+  - one (formal numeral)
   - loyal
   - faithful
 羅馬字: "'id"
@@ -60,7 +61,7 @@ Traditional form of 壱, the formal (financial) numeral "one". SKIP 2-3-9; 12 st
 An archaic formal numeral "one". SKIP 3-3-1; 4 strokes. Radical 056 弋. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[壱]]<rt>ㄧㄊ</rt></ruby> "loyal; faithful" (stand-in for 壱 (char); 壹 was dropped from the Korean MS hanja list in 2000)
+- <ruby>[[壱]]<rt>ㄧㄊ</rt></ruby> "one (formal numeral); loyal; faithful" (stand-in for 壱 (char); 壹 was dropped from the Korean MS hanja list in 2000)
 
 ## Derived Characters
 - <ruby>[[懿]]<rt>ㄧㄜ</rt></ruby> "esteemed; beautiful"
