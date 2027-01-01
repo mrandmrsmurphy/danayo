@@ -84,6 +84,7 @@ Ancient variant form of 下. SKIP 4-2-1; 2 strokes. It has no rank of its own in
 - <ruby>[[以下]]<rt>ㄧㄏㄚ</rt></ruby> "below; or less; the following"
 - <ruby>[[下載]]<rt>ㄏㄚㄐㄚㄧ</rt></ruby> "download"
 - <ruby>[[下龍湾]]<rt>ㄏㄚㄌ⼄ㄫ⺢ㄇ</rt></ruby> "Ha Long Bay"
+- <ruby>[[地下]]<rt>ㄉㄧㄜㄏㄚ</rt></ruby> "underground; basement"
 
 ## Chengyu
 - <ruby>[[李下瓜田]]<rt>ㄌㄧㄏㄚㄍ⺢ㄉㄝㄋ</rt></ruby> "avoid even the appearance of impropriety"

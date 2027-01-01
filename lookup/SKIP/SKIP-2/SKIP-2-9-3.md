@@ -13,7 +13,7 @@ tags: [lookup]
 1. <ruby>[喪](/characters/喪.md)<rt>ㄙㄚㄫ</rt></ruby> "lose"
 2. <ruby>[堅](/characters/堅.md)<rt>ㄍㄝㄋ</rt></ruby> "hard; firm"
 3. <ruby>[堡](/characters/堡.md)<rt>ㄅㄚㄨ</rt></ruby> "fort"
-4. <ruby>[奥](characters/奥%20(char).md)<rt>ㄨㄎ</rt></ruby> "deep"
+4. <ruby>[奥](characters/奥%20(char).md)<rt>ㄨㄎ</rt></ruby> "deep; inner recesses"
 5. <ruby>[幇](/characters/幇.md)<rt>ㄅㄚㄫ</rt></ruby> "help"
 6. <ruby>[尞](characters/尞%20(char).md)<rt>ㄌ⼘</rt></ruby> "bonfire"
 

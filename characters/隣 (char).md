@@ -63,6 +63,7 @@ Simplified Chinese form of 鄰. SKIP 1-5-2 (computed: EDRDG does not list it); 7
 - <ruby>[[隣人]]<rt>ㄌㄧㄋㄋㄧㄋ</rt></ruby> "neighbor; neighborhood"
 - <ruby>[[隣国]]<rt>ㄌㄧㄋㄍㄛㄎ</rt></ruby> "neighboring country"
 - <ruby>[[隣接]]<rt>ㄌㄧㄋㄐㄛㄆ</rt></ruby> "to be adjacent to, adjoin"
+- <ruby>[[近隣]]<rt>ㄍㄧㄋㄌㄧㄋ</rt></ruby> "neighborhood; nearby"
 
 ## Chengyu
 - <ruby>[[勿貪隣物]]<rt>ㄇㄨㄊㄊㄚㄇㄌㄧㄋㄇㄨㄊ</rt></ruby> "don't covet neighbor's things"

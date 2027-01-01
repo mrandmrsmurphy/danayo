@@ -95,6 +95,7 @@ The simplified Chinese form of 魎 (鬼 around 両), used in 魍魉; not linked 
 - <ruby>[[両江]]<rt>ㄌ⼘ㄫㄍㄚㄫ</rt></ruby> "Ryanggang"
 - <ruby>[[英両]]<rt>ㄝㄫㄌ⼘ㄫ</rt></ruby> "ounce"
 - <ruby>[[両班]]<rt>ㄌ⼘ㄫㄆㄚㄋ</rt></ruby> "yangban"
+- <ruby>[[両側]]<rt>ㄌ⼘ㄫㄐㄧㄎ</rt></ruby> "both sides"
 
 ## Chengyu
 - <ruby>[[一刀両断]]<rt>ㄧㄊㄊㄚㄨㄌ⼘ㄫㄉ⺢ㄋ</rt></ruby> "swift and decisive action"

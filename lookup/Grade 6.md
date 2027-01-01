@@ -90,7 +90,7 @@ Each entry shows at most its first three English meanings; the character page li
 74. <ruby>[[壇 (char)|壇]]<rt>ㄉㄚㄋ</rt></ruby> - altar
 75. <ruby>[[契]]<rt>ㄎㄝㄧ</rt></ruby> - deed, contract
 76. <ruby>[[奏]]<rt>ㄙㄛㄨ</rt></ruby> - play music
-77. <ruby>[[奥 (char)|奥]]<rt>ㄨㄎ</rt></ruby> - deep
+77. <ruby>[[奥 (char)|奥]]<rt>ㄨㄎ</rt></ruby> - deep, inner recesses
 78. <ruby>[[妃]]<rt>ㄈㄧ</rt></ruby> - emperor's wife, queen, ruler's wife
 79. <ruby>[[妄]]<rt>ㄇㄚㄫ</rt></ruby> - delusion, vain
 80. <ruby>[[妊 (char)|妊]]<rt>ㄋㄧㄇ</rt></ruby> - be pregnant, conceive

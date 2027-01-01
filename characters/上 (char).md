@@ -88,6 +88,7 @@ The ancient form of 上, "above" ([Wiktionary: 丄](https://en.wiktionary.org/wi
 - <ruby>[[上下]]<rt>ㄙ⼘ㄫㄏㄚ</rt></ruby> "up and down"
 - <ruby>[[上限]]<rt>ㄙ⼘ㄫㄏㄚㄋ</rt></ruby> "upper limit"
 - <ruby>[[陸上]]<rt>ㄌㄨㄎㄙ⼘ㄫ</rt></ruby> "on land; ashore"
+- <ruby>[[地上]]<rt>ㄉㄧㄜㄙ⼘ㄫ</rt></ruby> "above ground; on the ground"
 
 ## Chengyu
 - <ruby>[[上下無偶]]<rt>ㄙ⼘ㄫㄏㄚ·ㄇㄜㄛㄨ</rt></ruby> "Above and below, no idols"

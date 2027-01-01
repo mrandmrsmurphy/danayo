@@ -17,6 +17,7 @@ grade_level: "6"
 pos: 性詞
 english:
   - deep
+  - inner recesses
 羅馬字: "'ug"
 諺文: 욱
 joyo_level: 高等
@@ -58,7 +59,7 @@ Traditional form (kyūjitai) of 奥, "inner, depths". SKIP 2-10-3; 13 strokes. I
 氵 + 奧, "bay, inlet"; built on 奧 as phonetic. SKIP 1-3-13; 15 strokes. Radical 085 水. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[奥]]<rt>ㄨㄎ</rt></ruby> "deep" (stand-in for 奥)
+- <ruby>[[奥]]<rt>ㄨㄎ</rt></ruby> "deep; inner recesses" (stand-in for 奥)
 - <ruby>[[奥秘]]<rt>ㄨㄎㄅㄧㄜ</rt></ruby> "secret, mystery"
 - <ruby>[[深奥]]<rt>ㄙㄧㄇ·ㄨㄎ</rt></ruby> "abstruse"
 - <ruby>[[奥門]]<rt>ㄨㄎㄇㄛㄋ</rt></ruby> "Macau"

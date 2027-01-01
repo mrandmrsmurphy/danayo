@@ -63,7 +63,7 @@ tags: [lookup]
 
 ### +9 Strokes
 19. <ruby>[奢](../../characters/奢.md)<rt>ㄙ⼘</rt></ruby> - extravagant
-20. <ruby>[奥](../../characters/奥%20(char).md)<rt>ㄨㄎ</rt></ruby> - deep
+20. <ruby>[奥](../../characters/奥%20(char).md)<rt>ㄨㄎ</rt></ruby> - deep, inner recesses
 - 奡 --> 傲
 - 奠 --> 鄭
 

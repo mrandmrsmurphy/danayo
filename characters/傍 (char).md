@@ -20,8 +20,8 @@ skip_number: 1-2-10
 grade_level: "5"
 pos: 修飾語
 english:
+  - side
   - beside
-  - close
 羅馬字: pang
 諺文: "팡"
 joyo_level: "高等"
@@ -53,7 +53,7 @@ date-last-perfect: 2026-12-27
 
 ## Words
 - <ruby>[[依傍]]<rt>ㄧㄜㄆㄚㄫ</rt></ruby> "lie against, be close beside"
-- <ruby>[[傍]]<rt>ㄆㄚㄫ</rt></ruby> "beside, close" (stand-in for 傍)
+- <ruby>[[傍]]<rt>ㄆㄚㄫ</rt></ruby> "side; beside" (stand-in for 傍)
 
 ## Chengyu
 - <ruby>[[傍若無人]]<rt>ㄆㄚㄫㄋ⼘·ㄇㄜ·ㄋㄧㄋ</rt></ruby> "acting as if no one else were present; brazenly disregarding others"

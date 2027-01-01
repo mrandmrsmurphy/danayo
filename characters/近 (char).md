@@ -62,6 +62,7 @@ boundedness: 80
 - <ruby>[[附近]]<rt>ㄅㄨㄍㄧㄋ</rt></ruby> "vicinity"
 - <ruby>[[漸近線]]<rt>ㄐㄝㄇㄍㄧㄋㄙ⼶ㄋ</rt></ruby> "asymptote"
 - <ruby>[[近所]]<rt>ㄍㄧㄋㄙㄜ</rt></ruby> "neighborhood"
+- <ruby>[[近隣]]<rt>ㄍㄧㄋㄌㄧㄋ</rt></ruby> "neighborhood; nearby"
 
 ## Chengyu
 - <ruby>[[遠交近攻]]<rt>ㄛㄋㄍ⼄ㄨㄍㄧㄋㄍㄛㄫ</rt></ruby> "ally with the distant, attack the near"

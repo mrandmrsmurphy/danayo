@@ -226,7 +226,7 @@ aliases:
 116. <ruby>[偉](../../characters/偉.md)<rt>ㄨㄧ</rt></ruby> - great
 117. <ruby>[傀](../../characters/傀.md)<rt>ㄎㄛㄧ</rt></ruby> - puppet
 118. <ruby>[傅](../../characters/傅.md)<rt>ㄅㄨ</rt></ruby> - tutor
-119. <ruby>[傍](../../characters/傍%20(char).md)<rt>ㄆㄚㄫ</rt></ruby> - beside
+119. <ruby>[傍](../../characters/傍%20(char).md)<rt>ㄆㄚㄫ</rt></ruby> - side, beside
 120. <ruby>[傘](../../characters/傘.md)<rt>ㄙㄚㄋ</rt></ruby> - umbrella
 121. <ruby>[備](../../characters/備.md)<rt>ㄅㄧㄜ</rt></ruby> - prepare
 122. <ruby>[僅](../../characters/僅.md)<rt>ㄍㄧㄋ</rt></ruby> - only

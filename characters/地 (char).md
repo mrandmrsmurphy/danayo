@@ -88,6 +88,8 @@ boundedness: 90
 - <ruby>[[地軸]]<rt>ㄉㄧㄜㄉㄨㄎ</rt></ruby> "Earth's axis"
 - <ruby>[[目的地]]<rt>ㄇㄨㄎㄉㄝㄎㄉㄧㄜ</rt></ruby> "destination"
 - <ruby>[[地獄]]<rt>ㄉㄧㄜ⼄ㄎ</rt></ruby> "hell"
+- <ruby>[[地上]]<rt>ㄉㄧㄜㄙ⼘ㄫ</rt></ruby> "above ground; on the ground"
+- <ruby>[[地下]]<rt>ㄉㄧㄜㄏㄚ</rt></ruby> "underground; basement"
 
 ## Chengyu
 - <ruby>[[塩地光世]]<rt>⼶ㄇㄉㄧㄜㄎ⺢ㄫㄙㄝ</rt></ruby> "salt of the earth and light of the world"

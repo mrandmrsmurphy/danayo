@@ -33,7 +33,7 @@ Each entry shows at most its first three English meanings; the character page li
 17. <ruby>[[倶 (char)|倶]]<rt>ㄍㄨ</rt></ruby> - accompany, be with
 18. <ruby>[[偶]]<rt>ㄛㄨ</rt></ruby> - image, doppelganger
 19. <ruby>[[偏 (char)|偏]]<rt>ㄆ⼶ㄋ</rt></ruby> - slanted, inclined, biased
-20. <ruby>[[傍 (char)|傍]]<rt>ㄆㄚㄫ</rt></ruby> - beside, close
+20. <ruby>[[傍 (char)|傍]]<rt>ㄆㄚㄫ</rt></ruby> - side, beside
 21. <ruby>[[僅]]<rt>ㄍㄧㄋ</rt></ruby> - only, merely, barely
 22. <ruby>[[債]]<rt>ㄐㄚㄧ</rt></ruby> - debt, loan
 23. <ruby>[[傾]]<rt>ㄎㄝㄫ</rt></ruby> - lean, incline

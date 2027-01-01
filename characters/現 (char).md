@@ -72,6 +72,7 @@ The simplified Chinese form of 現 (王 + 见); Wiktionary's 现 page redirects 
 - <ruby>[[現実]]<rt>ㄏ⼶ㄋㄙㄧㄊ</rt></ruby> "reality"
 - <ruby>[[現存]]<rt>ㄏ⼶ㄋㄐㄛㄋ</rt></ruby> "extant"
 - <ruby>[[現金]]<rt>ㄏ⼶ㄋㄍㄧㄇ</rt></ruby> "cash — money in notes and coins"
+- <ruby>[[現場]]<rt>ㄏ⼶ㄋㄐㄚㄫ</rt></ruby> "the spot; the scene"
 
 ## Chengyu
 - <ruby>[[文言現代]]<rt>ㄇㄨㄋ·ㄝㄋㄏ⼶ㄋㄉㄚㄧ</rt></ruby> "Classical Chinese, Modern Day"
