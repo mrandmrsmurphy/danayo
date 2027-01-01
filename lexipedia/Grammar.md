@@ -13,8 +13,8 @@ related_domains:
   - "[[Numbers]]"
   - "[[Events]]"
   - "[[Clothing]]"
-status: partial
-date-last-perfect: 2026-11-02
+status: complete
+date-last-perfect: 2026-12-31
 ---
 
 # Grammar
@@ -201,7 +201,7 @@ The particles for these cases include:
 
 ## Function Words
 - <ruby>[助詞](../words/助詞.md)<rt>ㄐㄛㄙㄚ</rt></ruby>: particle (grammar)
-- <ruby>[特詞](../words/特詞.md)<rt>ㄉㄜㄎㄙㄚ</rt></ruby>: particle
+- <ruby>[特詞](../words/特詞.md)<rt>ㄉㄜㄎㄙㄚ</rt></ruby>: a particle; a special word that does not inflect, such as an interjection or ideophone.
 - <ruby>[関詞](../words/関詞.md)<rt>ㄍ⺢ㄇㄙㄚ</rt></ruby>: relator, relational particle
 - <ruby>[介詞](../words/介詞.md)<rt>ㄍ⼶ㄙㄚ</rt></ruby>: adposition (preposition/postposition), the grammatical category linking a noun phrase to its clause
 - <ruby>[後置](../words/後置.md)<rt>ㄏㄨㄛㄑㄧ</rt></ruby>: place after, postposition (verb)
@@ -214,10 +214,10 @@ The particles for these cases include:
 - <ruby>[擬詞](../words/擬詞.md)<rt>ㄧㄙㄚ</rt></ruby>: ideophone
 - <ruby>[向](../words/向.md)<rt>ㄏ⼘ㄫ</rt></ruby>: toward, -ward
 - <ruby>[依](../words/依.md)<rt>ㄧㄜ</rt></ruby>: according to, in accordance with (co-verb: 依法, 'in accordance with the law')
-- <ruby>[為](../words/為.md)<rt>⼔ㄋ</rt></ruby>: for, because of, to act as, namely (co-verb: 因為, 'because'; 為了, 'in order to') — not the same as the still-uncoined clause-linking conjunction 'because,' above
+- <ruby>[為](../words/為.md)<rt>⼔ㄋ</rt></ruby>: namely: introduces a verbal noun as its complement.
 - <ruby>[共](../words/共.md)<rt>ㄍ⼄ㄫ</rt></ruby>: with, together with (comitative case particle, 共格: 共父走, 'run together with father') — distinct from the instrumental [[以]], which marks a tool rather than a companion
 - <ruby>[然](../words/然.md)<rt>ㄋ⼶ㄋ</rt></ruby>: so; bound manner-adverb suffix ('-ly,' in a certain manner): 自然, 'naturally'; 忽然, 'suddenly' — distinct from [[焉]]/[[所以]]'s causal 'therefore,' above
-- <ruby>[就](../words/就.md)<rt>ㄑ⺢ㄧ</rt></ruby>: then, at once, already, as early as (marks the immediacy or earliness of an action: 一…就…, 'as soon as…, then…')
+- <ruby>[就](../words/就.md)<rt>ㄑ⺢ㄧ</rt></ruby>: about; let; just, merely (after a topic); then, at once (marking time).
 - <ruby>[耶](../words/耶.md)<rt>⼶</rt></ruby>: questioning particle, yeah (interjection)
 - <ruby>[哇](../words/哇.md)<rt>⺢ㄨ</rt></ruby>: wow (interjection)
 - <ruby>[哉](../words/哉.md)<rt>ㄐㄚㄧ</rt></ruby>: O (vocative case particle, 呼格, marking direct address: 善哉, 'Excellent!'; also an exclamatory sentence-final particle)
@@ -284,7 +284,7 @@ Terms of grammatical description. Dan'a'yo itself may not have every feature the
 - <ruby>[語法](../words/語法.md)<rt>⼄ㄈㄚㄆ</rt></ruby>: grammar
 - <ruby>[語順](../words/語順.md)<rt>⼄ㄙ⼜ㄋ</rt></ruby>: word order
 - <ruby>[方言](../words/方言.md)<rt>ㄈㄚㄫㄝㄋ</rt></ruby>: dialect
-- <ruby>[世界語](../words/世界語.md)<rt>ㄙㄝㄍ⼶⼄</rt></ruby>: Esperanto (lit. "world language," 世界語's standard Sinographic name, not a generic "universal language" concept)
+- <ruby>[世界語](../words/世界語.md)<rt>ㄙㄝㄍ⼶⼄</rt></ruby>: a world language, a universal language; in Chinese also the name of Esperanto.
 - CJKV language names are on [China](China.md), [Japan](Japan.md), [Korea](Korea.md) and [Vietnam](Vietnam.md).
 - <ruby>[西洋語](../words/西洋語.md)<rt>ㄙㄝㄧ⼘ㄫ⼄</rt></ruby>: Western languages (the Euro-American contrast class to the CJKV languages)
 - <ruby>[外来語](../words/外来語.md)<rt>⺢ㄧㄌㄚㄧ⼄</rt></ruby>: loanword, foreign-origin word (as in 外来語転写, transcription of foreign words)

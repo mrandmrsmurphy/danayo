@@ -4,6 +4,7 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-31
 
+- **`lexipedia/Grammar.md` re-perfected, completed and stamped** (武明帥): 為 stays "namely", introducing a verbal noun complement; 就 "about; let; just, merely; then, at once" (sentence-final particle and time marker); 特詞 keeps "particle" with "special word" added; 世界語 a world or universal language; 自我 left alone. Also 不要, 当, 仮借, 発声 glosses, word types, 以・由・至・様・故而・然後 added, working talk and "not yet coined" lines removed.
 - **加沙 is both the kāṣāya and Gaza** (武明帥).
 - **`lexipedia/Clothing.md` re-perfected, completed and stamped** (武明帥 approved): 繰 no longer "bolt of cloth"; 布帛, 錦繍, 服装, 裁縫, 縫製, 蝉冠, 衣襟, 編織 reglossed; word types set; 白粉 "heroin" noted as not claimed; 包装 taken off the page; 肩章 moved to Garments; working talk removed.
 - **`lexipedia/Government.md` re-perfected, completed and stamped** (武明帥 approved): 国子, 公衆, 将軍, 君臣, 強国, 国営, 国旗, 建国, 衆議院 corrected; 女皇 "empress regnant", 皇后 "empress consort", 帝王, 大臣, 税金, 権謀, 部署, 抑止, 改善, 代表 reglossed; word types set; 通行証 "prerequisite" noted as not claimed; 制御 added; working talk and the "Not Yet Coined" section removed. 譲 left as "permit"; character pages and syllables unchanged.
