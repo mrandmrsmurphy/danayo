@@ -11,13 +11,13 @@ related_domains:
   - "[[Kinship]]"
   - "[[Geography]]"
   - "[[Mind]]"
-status: partial
-date-last-perfect: 2026-11-02
+status: complete
+date-last-perfect: 2026-12-31
 ---
 
 # Government
 
-Government vocabulary spans monarchy and titles of rank, officials and bureaucracy, political parties and systems, elections and assemblies, permission and prohibition, and the compensation and obedience that bind rulers to those who serve them. To rule and to preside are [[主宰]], and to serve is [[伺候]].
+Government vocabulary spans monarchy and titles of rank, officials and bureaucracy, political parties and systems, elections and assemblies, permission and prohibition, and the compensation and obedience that bind rulers to those who serve them.
 
 ## Core Vocabulary (A1–A2)
 
@@ -35,11 +35,11 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 - <ruby>[国王](../words/国王.md)<rt>ㄍㄛㄎ·⺢ㄫ</rt></ruby>: a king, sovereign, monarch.
 - <ruby>[帝国](../words/帝国.md)<rt>ㄊㄝㄧㄍㄛㄎ</rt></ruby>: empire.
 - <ruby>[行政](../words/行政.md)<rt>ㄏㄚㄫㄐㄧㄫ</rt></ruby>: administration, government, the executive.
-- <ruby>[主宰](../words/主宰.md)<rt>ㄐㄨㄐㄚㄧ</rt></ruby>: to rule, superintend, dominate
+- <ruby>[主宰](../words/主宰.md)<rt>ㄐㄨㄐㄚㄧ</rt></ruby>: to rule, superintend, dominate.
 - <ruby>[許可](../words/許可.md)<rt>ㄏ⼄·ㄎㄜ</rt></ruby>: permission, authorization.
 - <ruby>[許](../words/許.md)<rt>ㄏ⼄</rt></ruby>: to permit, allow.
 - <ruby>[禁止](../words/禁止.md)<rt>ㄍㄧㄇㄐㄧ</rt></ruby>: to forbid, prohibit.
-- <ruby>[税金](../words/税金.md)<rt>ㄙㄝㄍㄧㄇ</rt></ruby>: duty, tax.
+- <ruby>[税金](../words/税金.md)<rt>ㄙㄝㄍㄧㄇ</rt></ruby>: a tax.
 - <ruby>[徴税](../words/徴税.md)<rt>ㄉㄧㄫㄙㄝ</rt></ruby>: to collect taxes, levy taxes — the state's act of exacting [[税金]].
 - <ruby>[官僚](../words/官僚.md)<rt>ㄍ⺢ㄋㄌ⼄ㄨ</rt></ruby>: a bureaucrat.
 - <ruby>[自治](../words/自治.md)<rt>ㄐㄧㄜㄑㄧ</rt></ruby>: autonomy, self-government.
@@ -61,10 +61,11 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 - <ruby>[冠冕](../words/冠冕.md)<rt>ㄍ⺢ㄋㄇ⼶ㄋ</rt></ruby>: a crown, an official's hat — more literary than [[王冠]], the plain word for a monarch's crown.
 - <ruby>[王朝](../words/王朝.md)<rt>⺢ㄫㄐㄚㄨ</rt></ruby>: a dynasty, reign, court.
 - <ruby>[朝廷](../words/朝廷.md)<rt>ㄐㄚㄨㄉㄝㄫ</rt></ruby>: the imperial or royal court, the government of the throne — distinct from [[宮廷]], housed on [Buildings](../lexipedia/Buildings.md), and from [[王朝]], a dynasty.
-- <ruby>[帝王](../words/帝王.md)<rt>ㄊㄝㄧ⺢ㄫ</rt></ruby>, <ruby>[皇帝](../words/皇帝.md)<rt>ㄏ⺢ㄫㄊㄝㄧ</rt></ruby>: an emperor.
+- <ruby>[帝王](../words/帝王.md)<rt>ㄊㄝㄧ⺢ㄫ</rt></ruby>: a monarch, emperor.
+- <ruby>[皇帝](../words/皇帝.md)<rt>ㄏ⺢ㄫㄊㄝㄧ</rt></ruby>: an emperor.
 - <ruby>[万乗](../words/万乗.md)<rt>ㄇㄛㄋㄙㄨㄫ</rt></ruby>: sovereignty; literally "ten thousand chariots."
 - <ruby>[万歳](../words/万歳.md)<rt>ㄇㄛㄋㄙㄝ</rt></ruby>: hooray; "ten thousand years!" — literally an extremely long period of time.
-- <ruby>[皇后](../words/皇后.md)<rt>ㄏ⺢ㄫㄏㄛㄨ</rt></ruby>: an empress, queen consort.
+- <ruby>[皇后](../words/皇后.md)<rt>ㄏ⺢ㄫㄏㄛㄨ</rt></ruby>: an empress consort, queen consort.
 - <ruby>[王妃](../words/王妃.md)<rt>⺢ㄫㄈㄧ</rt></ruby>: a queen consort, princess consort.
 - <ruby>[女王](../words/女王.md)<rt>ㄋㄜ⺢ㄫ</rt></ruby>: a queen regnant, queen.
 - <ruby>[皇太子](../words/皇太子.md)<rt>ㄏ⺢ㄫㄊㄚㄧㄐㄜ</rt></ruby>: the crown prince.
@@ -73,10 +74,10 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 - <ruby>[陛下](../words/陛下.md)<rt>ㄅㄝㄧㄏㄚ</rt></ruby>: your majesty.
 - <ruby>[王室](../words/王室.md)<rt>⺢ㄫㄙㄧㄊ</rt></ruby>: the royal family, royal court.
 - <ruby>[王族](../words/王族.md)<rt>⺢ㄫㄐㄛㄎ</rt></ruby>: royalty, the royal clan.
-- <ruby>[国子](../words/国子.md)<rt>ㄍㄛㄎㄐㄜ</rt></ruby>: princes, sons of the state.
+- <ruby>[国子](../words/国子.md)<rt>ㄍㄛㄎㄐㄜ</rt></ruby>: the sons of the nobility, and the students of the imperial academy.
 - <ruby>[天皇](../words/天皇.md)<rt>ㄊㄝㄋㄏ⺢ㄫ</rt></ruby>: the Emperor of Japan, Mikado.
 - <ruby>[天子](../words/天子.md)<rt>ㄊㄝㄋㄐㄜ</rt></ruby>: the Son of Heaven.
-- <ruby>[女皇](../words/女皇.md)<rt>ㄋㄜㄏ⺢ㄫ</rt></ruby>: an empress.
+- <ruby>[女皇](../words/女皇.md)<rt>ㄋㄜㄏ⺢ㄫ</rt></ruby>: an empress regnant, who rules in her own right.
 - <ruby>[姫](../words/姫.md)<rt>ㄍㄧ</rt></ruby>: a princess (Japanese ひめ); a concubine, a palace lady.
 - <ruby>[大王](../words/大王.md)<rt>ㄉㄚㄧ⺢ㄫ</rt></ruby>: a great king.
 - <ruby>[即位](../words/即位.md)<rt>ㄐㄜㄎ·⼔ㄧ</rt></ruby>: to ascend the throne.
@@ -86,7 +87,7 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 - <ruby>[柄国](../words/柄国.md)<rt>ㄅ⼶ㄫㄍㄛㄎ</rt></ruby>: to rule, hold the reins of state (literary).
 - <ruby>[明君](../words/明君.md)<rt>ㄇ⼶ㄫㄍㄨㄋ</rt></ruby>: a wise ruler, enlightened monarch.
 - <ruby>[暴君](../words/暴君.md)<rt>ㄅㄛㄎㄍㄨㄋ</rt></ruby>: a tyrant, despot.
-- <ruby>[諡号](../words/諡号.md)<rt>ㄙㄧㄜㄏㄚㄨ</rt></ruby>: a posthumous name, honorary posthumous title — the stand-in for the bound character 諡.
+- <ruby>[諡号](../words/諡号.md)<rt>ㄙㄧㄜㄏㄚㄨ</rt></ruby>: a posthumous name, an honorific title conferred after death.
 - <ruby>[朕](../words/朕.md)<rt>ㄐㄨㄇ</rt></ruby>: "we/I" — the imperial first person, reserved for the emperor or empress dowager since the Qin dynasty.
 - <ruby>[七事](../words/七事.md)<rt>ㄑㄧㄊㄐㄧ</rt></ruby>: the Seven Duties of a Sovereign — a classical/historical canonical list (offering sacrifice, giving audience, administering jointly, receiving guests, running the army, attending to farm work, and mourning ceremonies).
 - <ruby>[侯](../words/侯.md)<rt>ㄏㄛㄨ</rt></ruby>: a marquis — one of the Five Ranks of Nobility (五等爵), below [[公爵]] and above [[伯爵]]; also "aristocrat, nobleman" more generally.
@@ -112,7 +113,7 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 - <ruby>[大夫](../words/大夫.md)<rt>ㄉㄚㄧㄈㄜ</rt></ruby>: a grandee, an official of rank (historical). See Semantic Range Notes.
 - <ruby>[官人](../words/官人.md)<rt>ㄍ⺢ㄋㄋㄧㄋ</rt></ruby>: an official, public servant, officer.
 - <ruby>[官吏](../words/官吏.md)<rt>ㄍ⺢ㄋㄌㄧ</rt></ruby>: an official, public servant.
-- <ruby>[大臣](../words/大臣.md)<rt>ㄉㄚㄧㄙㄧㄋ</rt></ruby>: a minister, high official.
+- <ruby>[大臣](../words/大臣.md)<rt>ㄉㄚㄧㄙㄧㄋ</rt></ruby>: a minister of state.
 - <ruby>[首相](../words/首相.md)<rt>ㄙ⼜ㄙㄚㄫ</rt></ruby>: the prime minister.
 - <ruby>[総理](../words/総理.md)<rt>ㄐㄛㄫㄌㄧ</rt></ruby>: premier; prime minister.
 - <ruby>[宰相](../words/宰相.md)<rt>ㄐㄚㄧㄙㄚㄫ</rt></ruby>: a supreme chancellor, prime minister, premier.
@@ -126,7 +127,7 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 - <ruby>[幹部](../words/幹部.md)<rt>ㄍㄚㄋㄅㄛㄨ</rt></ruby>: a leader, officer, executive.
 - <ruby>[尉](../words/尉.md)<rt>ㄨㄊ</rt></ruby>: an officer (military rank).
 - <ruby>[将校](../words/将校.md)<rt>ㄐ⺢ㄫㄏ⼘ㄨ</rt></ruby>: a commissioned officer.
-- <ruby>[将軍](../words/将軍.md)<rt>ㄐ⺢ㄫㄍㄨㄋ</rt></ruby>: a shogun, supreme commander.
+- <ruby>[将軍](../words/将軍.md)<rt>ㄐ⺢ㄫㄍㄨㄋ</rt></ruby>: a general; in Japan, the shogun.
 - <ruby>[提督](../words/提督.md)<rt>ㄙㄝㄉㄛㄎ</rt></ruby>: an admiral; in imperial China, a provincial military commander — beside [[将軍]], the supreme commander.
 - <ruby>[僕射](../words/僕射.md)<rt>ㄅㄛㄎㄙ⼘</rt></ruby>: Vice Director — a historical executive-assistant or deputy-minister office.
 - <ruby>[首領](../words/首領.md)<rt>ㄙ⼜ㄌㄧㄫ</rt></ruby>: a supreme leader, chief.
@@ -179,9 +180,9 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 - <ruby>[投票](../words/投票.md)<rt>ㄉㄛㄨㄆ⼘ㄨ</rt></ruby>: to vote, cast a ballot.
 - <ruby>[議会](../words/議会.md)<rt>ㄜㄧㄏ⼔</rt></ruby>: an assembly, a legislature.
 - <ruby>[国会](../words/国会.md)<rt>ㄍㄛㄎㄏ⼔</rt></ruby>: a parliament, national assembly.
-- <ruby>[衆議院](../words/衆議院.md)<rt>ㄐㄨㄫㄜㄧ⼔ㄋ</rt></ruby>: House of Representatives; House of Commons.
+- <ruby>[衆議院](../words/衆議院.md)<rt>ㄐㄨㄫㄜㄧ⼔ㄋ</rt></ruby>: a House of Representatives, a lower house.
 - <ruby>[議員](../words/議員.md)<rt>ㄜㄧㄨㄋ</rt></ruby>: a member of parliament, congressman.
-- <ruby>[代表](../words/代表.md)<rt>ㄉㄚㄧㄅ⼘ㄨ</rt></ruby>: represent.
+- <ruby>[代表](../words/代表.md)<rt>ㄉㄚㄧㄅ⼘ㄨ</rt></ruby>: to represent; a representative.
 - <ruby>[民意](../words/民意.md)<rt>ㄇㄧㄋ·ㄜ</rt></ruby>: the will of the people, public opinion.
 
 ### Government Bodies & Offices
@@ -189,7 +190,7 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 - <ruby>[内閣](../words/内閣.md)<rt>ㄋㄛㄧㄍㄚㄎ</rt></ruby>: the cabinet (government).
 - <ruby>[省](../words/省.md)<rt>ㄙ⼶ㄫ</rt></ruby>: a government ministry.
 - <ruby>[公邸](../words/公邸.md)<rt>ㄍㄛㄫㄉㄝㄧ</rt></ruby>: an officeholder's official residence, distinct from the working office; <ruby>[公館](../words/公館.md)<rt>ㄍㄛㄫㄍ⺢ㄋ</rt></ruby>: the larger official residence or building.
-- <ruby>[部署](../words/部署.md)<rt>ㄅㄛㄨㄙ⼄</rt></ruby>: a government office, department.
+- <ruby>[部署](../words/部署.md)<rt>ㄅㄛㄨㄙ⼄</rt></ruby>: a government office, department or post.
 - <ruby>[支部](../words/支部.md)<rt>ㄐㄝㄅㄛㄨ</rt></ruby>: a branch, chapter.
 - <ruby>[机関](../words/机関.md)<rt>ㄍㄧㄜㄍ⺢ㄇ</rt></ruby>: an organ, agency, organization; a machine.
 - <ruby>[部門](../words/部門.md)<rt>ㄅㄛㄨㄇㄛㄋ</rt></ruby>: section; division.
@@ -216,7 +217,7 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 - <ruby>[兪允](../words/兪允.md)<rt>⼜ㄇ·⼜ㄋ</rt></ruby>: to consent to, permit (specifically of the emperor).
 - <ruby>[免除](../words/免除.md)<rt>ㄇ⼶ㄋㄐㄝㄧ</rt></ruby>: to excuse, relieve, exempt.
 - <ruby>[厳禁](../words/厳禁.md)<rt>⼄ㄇㄍㄧㄇ</rt></ruby>, <ruby>[禁制](../words/禁制.md)<rt>ㄍㄧㄇㄐㄝㄧ</rt></ruby>: strictly forbidden, prohibited.
-- <ruby>[厳](../words/厳.md)<rt>⼄ㄇ</rt></ruby>: strict, rigorous, stern — the bound root behind [[厳禁]] above (also [[厳重]], "serious, rigorous"; [[尊厳]], "dignity").
+- <ruby>[厳](../words/厳.md)<rt>⼄ㄇ</rt></ruby>: strict, rigorous, stern — as in [[厳禁]], [[厳重]] (serious, rigorous) and [[尊厳]] (dignity).
 - <ruby>[禁煙](../words/禁煙.md)<rt>ㄍㄧㄇ·ㄝㄋ</rt></ruby>: no smoking, tobacco prohibition.
 - <ruby>[禁酒](../words/禁酒.md)<rt>ㄍㄧㄇㄐㄨㄛ</rt></ruby>: prohibition of alcohol, temperance.
 - <ruby>[解禁](../words/解禁.md)<rt>ㄍ⼘ㄧㄍㄧㄇ</rt></ruby>: to lift a ban, rescind a prohibition.
@@ -226,12 +227,13 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 
 ### Command, Authority & Obedience
 
+- <ruby>[制御](../words/制御.md)<rt>ㄐㄝㄧ⼄</rt></ruby>: to control, as a machine or a reaction.
 - <ruby>[主導](../words/主導.md)<rt>ㄐㄨㄉㄚㄨ</rt></ruby>: to lead.
 - <ruby>[指揮](../words/指揮.md)<rt>ㄐㄧㄜㄏㄨㄧ</rt></ruby>: to command; to conduct (an orchestra).
 - <ruby>[主席](../words/主席.md)<rt>ㄐㄨㄙㄝㄎ</rt></ruby>: a chairman, chairperson.
 - <ruby>[副](../words/副.md)<rt>ㄈㄨㄎ</rt></ruby>: vice-, deputy, secondary (副主席, "vice chairman"; 副業, "side job").
 - <ruby>[主従](../words/主従.md)<rt>ㄐㄨㄐㄛㄫ</rt></ruby>: master and servant, lord and retainer.
-- <ruby>[君臣](../words/君臣.md)<rt>ㄍㄨㄋㄙㄧㄋ</rt></ruby>: ruler and minister; fealty.
+- <ruby>[君臣](../words/君臣.md)<rt>ㄍㄨㄋㄙㄧㄋ</rt></ruby>: ruler and subjects; fealty.
 - <ruby>[主掌](../words/主掌.md)<rt>ㄐㄨㄐㄚㄫ</rt></ruby>: to be in charge of, administer.
 - <ruby>[統率](../words/統率.md)<rt>ㄊㄛㄫㄌㄨㄊ</rt></ruby>: to command, lead.
 - <ruby>[統治](../words/統治.md)<rt>ㄊㄛㄫㄑㄧ</rt></ruby>: govern; rule.
@@ -249,7 +251,8 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 - <ruby>[二心](../words/二心.md)<rt>ㄋㄧㄜㄙㄧㄇ</rt></ruby>: duplicity, a divided heart, disloyalty.
 - <ruby>[壱](../words/壱.md)<rt>ㄧㄊ</rt></ruby>: faithful, committed (Classical Chinese) — also the formal numeral variant of [[一]] used in financial and legal documents.
 - <ruby>[規律](../words/規律.md)<rt>ㄍㄨㄧㄌㄨㄊ</rt></ruby>: rule, regularity, discipline.
-- <ruby>[抑制](../words/抑制.md)<rt>ㄧㄎㄐㄝㄧ</rt></ruby>, <ruby>[抑止](../words/抑止.md)<rt>ㄧㄎㄐㄧ</rt></ruby>: to suppress, restrain, inhibit.
+- <ruby>[抑制](../words/抑制.md)<rt>ㄧㄎㄐㄝㄧ</rt></ruby>: to suppress, restrain, inhibit.
+- <ruby>[抑止](../words/抑止.md)<rt>ㄧㄎㄐㄧ</rt></ruby>: to restrain, deter.
 - <ruby>[拘束](../words/拘束.md)<rt>ㄍㄨㄙ⼄ㄎ</rt></ruby>: to constrain, restrain.
 
 ### Compensation & Duty
@@ -286,10 +289,10 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 - <ruby>[伺候](../words/伺候.md)<rt>ㄙㄧㄏㄛㄨ</rt></ruby>: to wait upon, serve, attend to a master or superior.
 - <ruby>[郭清](../words/郭清.md)<rt>ㄍ⺢ㄎㄑㄧㄫ</rt></ruby>: to purge, clear away (also, literally, surgical dissection). See Semantic Range Notes.
 - <ruby>[改革](../words/改革.md)<rt>ㄍㄚㄧㄎㄧㄎ</rt></ruby>: reform — a deliberate change to a system, institution or policy.
-- <ruby>[改善](../words/改善.md)<rt>ㄍㄚㄧㄙ·⼶ㄋ</rt></ruby>: improvement, reform.
+- <ruby>[改善](../words/改善.md)<rt>ㄍㄚㄧㄙ·⼶ㄋ</rt></ruby>: to improve; an improvement.
 - <ruby>[頒布](../words/頒布.md)<rt>ㄆㄚㄋㄅㄛ</rt></ruby>, <ruby>[諭示](../words/諭示.md)<rt>⼜ㄇㄍㄝ</rt></ruby>: to promulgate, issue officially.
 - <ruby>[勅令](../words/勅令.md)<rt>ㄑㄧㄎㄌㄝㄫ</rt></ruby>: an imperial edict, decree — what [[頒布]] and [[諭示]] promulgate.
-- <ruby>[詔書](../words/詔書.md)<rt>ㄐㄛㄨㄙ⼄</rt></ruby>: an imperial edict, the written proclamation — where [[勅令]] names the command; the stand-in for the bound character 詔.
+- <ruby>[詔書](../words/詔書.md)<rt>ㄐㄛㄨㄙ⼄</rt></ruby>: an imperial edict, the written proclamation — where [[勅令]] names the command.
 - <ruby>[時局](../words/時局.md)<rt>ㄙㄧㄍ⼄ㄎ</rt></ruby>: the current political situation.
 - <ruby>[陰謀](../words/陰謀.md)<rt>ㄧㄇㄇㄨㄛ</rt></ruby>: a plot, conspiracy, intrigue.
 
@@ -304,7 +307,7 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 - <ruby>[同盟](../words/同盟.md)<rt>ㄉㄛㄫㄇ⼶ㄫ</rt></ruby>: an alliance, league.
 - <ruby>[国連](../words/国連.md)<rt>ㄍㄛㄎㄌ⼶ㄋ</rt></ruby>: the League of Nations (国際連盟) — a Split with Japanese, where 国連 is the United Nations. See Semantic Range Notes.
 - <ruby>[肇造](../words/肇造.md)<rt>ㄐㄚㄨㄑㄚㄨ</rt></ruby>: found; establish.
-- <ruby>[建国](../words/建国.md)<rt>ㄍㄝㄋㄍㄛㄎ</rt></ruby>: founding a nation, to establish.
+- <ruby>[建国](../words/建国.md)<rt>ㄍㄝㄋㄍㄛㄎ</rt></ruby>: to found a country.
 - <ruby>[独立](../words/独立.md)<rt>ㄉㄛㄎㄌㄧㄆ</rt></ruby>: independence; independent.
 - <ruby>[独立国](../words/独立国.md)<rt>ㄉㄛㄎㄌㄧㄆㄍㄛㄎ</rt></ruby>: independent country.
 - <ruby>[自主](../words/自主.md)<rt>ㄐㄧㄜㄐㄨ</rt></ruby>: be independent; autonomy.
@@ -317,49 +320,44 @@ Government vocabulary spans monarchy and titles of rank, officials and bureaucra
 - <ruby>[国籍](../words/国籍.md)<rt>ㄍㄛㄎㄐㄝㄎ</rt></ruby>: nationality.
 - <ruby>[国旗](../words/国旗.md)<rt>ㄍㄛㄎㄎㄧ</rt></ruby>: the national flag.
 - <ruby>[国歌](../words/国歌.md)<rt>ㄍㄛㄎㄍㄜ</rt></ruby>: the national anthem.
-- <ruby>[強国](../words/強国.md)<rt>ㄍ⼘ㄫㄍㄛㄎ</rt></ruby>: a superpower, strong country.
-- <ruby>[国営](../words/国営.md)<rt>ㄍㄛㄎ·⼶ㄫ</rt></ruby>: state management, nationalization.
+- <ruby>[強国](../words/強国.md)<rt>ㄍ⼘ㄫㄍㄛㄎ</rt></ruby>: a strong country, great power.
+- <ruby>[国営](../words/国営.md)<rt>ㄍㄛㄎ·⼶ㄫ</rt></ruby>: state-run.
 - <ruby>[金甌](../words/金甌.md)<rt>ㄍㄧㄇ·ㄛㄨ</rt></ruby>: the nation, the country (literary, figurative); literally a golden chalice (see [金甌無缺](../chengyu/金甌無缺.md)); the same spelling is Cà Mau, listed on [Vietnam](Vietnam.md).
 
 ### The Public
 
-- <ruby>[公共](../words/公共.md)<rt>ㄍㄛㄫㄍ⼄ㄫ</rt></ruby>, <ruby>[公衆](../words/公衆.md)<rt>ㄍㄛㄫㄐㄨㄫ</rt></ruby>: public, communal.
+- <ruby>[公共](../words/公共.md)<rt>ㄍㄛㄫㄍ⼄ㄫ</rt></ruby>: public, communal.
+- <ruby>[公衆](../words/公衆.md)<rt>ㄍㄛㄫㄐㄨㄫ</rt></ruby>: the public.
 - <ruby>[大衆](../words/大衆.md)<rt>ㄉㄚㄧㄐㄨㄫ</rt></ruby>: the masses, public, multitude.
 - <ruby>[群衆](../words/群衆.md)<rt>ㄍㄨㄋㄐㄨㄫ</rt></ruby>: the crowd, masses, the public — see also [[Society]]'s own Core Vocabulary, where this same word covers the general "crowd" sense.
 - <ruby>[臣民](../words/臣民.md)<rt>ㄙㄧㄋㄇㄧㄋ</rt></ruby>: officials and commoners, subjects (of a monarch).
 - <ruby>[紳士](../words/紳士.md)<rt>ㄙㄧㄋㄙㄚㄧ</rt></ruby>: a gentleman.
 - <ruby>[奴隷](../words/奴隷.md)<rt>ㄋㄛㄌㄝㄧ</rt></ruby>: a slave.
 
-### Not Yet Coined
-
-Rosenfelder terms with no Dan'a'yo word yet: a boss, a lady, "to lead" in general (beyond [[主導]]), "to let", a peer, "to support", a loyalist, an estate, a steward. A reformer is [[改革]] plus the suffix －者, and a council is [[会議]] or [[議会]].
-
 ## Semantic Range Notes
 
-**郭清 spans political purging and literal surgery**: English Wiktionary glosses Japanese 郭清 as, literary, "removal of evil" and, in medicine, "dissection". The same word is used for a political purge and for surgical dissection.
+**郭清 spans political purging and literal surgery**: [[郭清]] is the removal of abuses, and in medicine the surgical removal of tissue.
 
 **允許/准許/兪允 — three "to grant/permit," graded by who's granting**: 允許 and 准許 are largely interchangeable general terms for granting permission. 兪允 is narrower and more formal, specifically an emperor's or sovereign's consent.
 
 **輔佐/輔弼 assist a ruler, 諌議 remonstrates with one**: [[輔佐]] and [[輔弼]] are literary words for assisting a ruler in governing, and 輔弼 also names a counsellor. [[諌議]] is to remonstrate tactfully with a monarch or superior. See [[Society]]'s Assistance & Support cluster for the general words.
 
-**群衆 is deliberately cross-cited, not duplicated**: this exact word already anchors [[Society]]'s Core Vocabulary for the general sense "crowd, gathering." It is cited again here for its political sense, "the masses, the public."
-
-**王妃/皇后/女王 — consort and sovereign**: [[王妃]] is a queen consort or princess consort, [[皇后]] is an empress consort, and [[女王]] is a queen who reigns in her own right. The sovereign empress is [[女皇]].
+**王妃/皇后/女王 — consort and sovereign**: [[王妃]] is a queen consort or princess consort, [[皇后]] is an empress consort, and [[女王]] is a queen who reigns in her own right. The empress who reigns is [[女皇]].
 
 **大夫 is an official, not a doctor, here**: [[大夫]] is the historical grandee or official of rank. In colloquial Chinese the word also means a doctor, so it is a Split on [文法 - 91疑義語](../grammar/文法%20-%2091疑義語.md).
 
-**国連 is the League of Nations, not the United Nations, here**: [[国連]] follows Mandarin 国联. English Wiktionary glosses Japanese 国連 as "the UN", so it is a Split on [文法 - 91疑義語](../grammar/文法%20-%2091疑義語.md); the United Nations is [[連合国]].
+**国連 is the League of Nations, not the United Nations, here**: [[国連]] follows Mandarin 国联. Japanese uses the same spelling for the United Nations, which in Dan'a'yo is [[連合国]], so it is a Split on [文法 - 91疑義語](../grammar/文法%20-%2091疑義語.md).
 
-**選挙/投票/議会/国会 — elections and assemblies**: [[選挙]] is an election and [[投票]] is to vote, with [[投票率]] the turnout. [[議会]] is an assembly or legislature in general and [[国会]] is the national one, beside [[衆議院]], the House of Representatives. All are spelled with the Dan'a'yo forms of the characters, with the traditional spellings as aliases.
+**選挙/投票/議会/国会 — elections and assemblies**: [[選挙]] is an election and [[投票]] is to vote, with [[投票率]] the turnout. [[議会]] is an assembly or legislature in general and [[国会]] is the national one, beside [[衆議院]], the House of Representatives.
 
-**保守/急進 — conservative and radical**: [[保守]] is conservative and [[急進]] is radical, with [[極右]] and [[極左]] the extreme ends. English Wiktionary glosses Chinese 急進 as "radical; extreme" as well as "to advance rapidly", so the two senses sit close together.
+**保守/急進 — conservative and radical**: [[保守]] is conservative and [[急進]] is radical, with [[極右]] and [[極左]] the extreme ends.
 
 **竄奪 is spelled with 竄**: the word for to usurp is spelled 竄奪, because 竄 reads as 篡 does. 篡 and 簒 are aliases of the character 竄, and 篡奪 and 簒奪 are aliases of the word.
 
 ## See Also
 
 **Related domains**:
-- [[Society]] — [[群衆]] is shared between both pages (see Semantic Range Notes); that page's own status and rank vocabulary (公民, 庶民, 紳士) and this page's monarchy and officialdom vocabulary cover adjacent territory from different angles.
+- [[Society]] — [[群衆]] is shared between both pages; that page's own status and rank vocabulary (公民, 庶民, 紳士) and this page's monarchy and officialdom vocabulary cover adjacent territory from different angles.
 - [[Law]] — [[許可]], [[憲法]], [[立法]], [[司法]] and [[権威]] are listed on both.
 - [[Conflict]] — [[同盟]], [[陰謀]] and [[革命]] are listed on both.
 - [[Work]] — [[部長]], [[会議]], [[管理]], [[昇叙]], [[晋升]], [[抜擢]], [[辞任]], [[罷免]], [[廃黜]], [[俸祿]] and [[部下]] are listed on both.

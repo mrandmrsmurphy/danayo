@@ -4,6 +4,7 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-31
 
+- **`lexipedia/Government.md` re-perfected, completed and stamped** (武明帥 approved): 国子, 公衆, 将軍, 君臣, 強国, 国営, 国旗, 建国, 衆議院 corrected; 女皇 "empress regnant", 皇后 "empress consort", 帝王, 大臣, 税金, 権謀, 部署, 抑止, 改善, 代表 reglossed; word types set; 通行証 "prerequisite" noted as not claimed; 制御 added; working talk and the "Not Yet Coined" section removed. 譲 left as "permit"; character pages and syllables unchanged.
 - **`lexipedia/Containers.md` re-perfected, completed and stamped** (武明帥 approved): 制御 and 個 taken off the page; 個人 moved to Society; 空手 now "empty-handed; unarmed; karate"; 荷物 "load, goods carried; luggage", 行李 "travel luggage", 貯蔵 "to store; storage"; 鉢 set apart from 碗 on the page; verb and adjective word types set; 鍾 "bell", 檻 "doorsill", 盆 "Obon" and 套 "condom" noted as not claimed. Single-character word meanings left unchanged (武明帥 is wary of the syllable ripple).
 - **`lexipedia/Food.md` re-perfected, completed and stamped** (武明帥 approved): 野菜 is now "wild greens" and 菜蔬 is the stand-in for 菜; 包子 filled, 饅頭 plain; 南京 no longer "pumpkin"; 苦, 辣, 梨, 卵子 added; "salty" is "of salt"; glosses, excluded senses and word types fixed; working talk removed.
 - **New word 矮人** "dwarf; short person" (武明帥): on Dimensions beside 侏儒, linked from 矮 and 人.
