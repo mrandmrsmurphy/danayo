@@ -19,6 +19,7 @@ pos: "事詞"
 english:
   - mix
   - exchange
+  - cross
 羅馬字: gyou
 諺文: 굣
 joyo_level: "2"
@@ -60,7 +61,7 @@ The simplified form of 膠 ("glue"), with 交 replacing the phonetic 翏; Wiktio
 淆 (氵 + 肴, "confused, mixed") is an endopassive derivative of 交 with initial voicing, per Schuessler (Wiktionary). SKIP 1-3-8; 11 strokes. Radical 085 水. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[交]]<rt>ㄍ⼄ㄨ</rt></ruby> "mix; exchange"
+- <ruby>[[交]]<rt>ㄍ⼄ㄨ</rt></ruby> "mix; exchange; cross"
 - <ruby>[[交叉]]<rt>ㄍ⼄ㄨㄑㄚㄧ</rt></ruby> "intersect, cross, overlap"
 - <ruby>[[交友]]<rt>ㄍ⼄ㄨ⼜ㄛ</rt></ruby> "make friends"
 - <ruby>[[交遊]]<rt>ㄍ⼄ㄨ⼜ㄛ</rt></ruby> "make friendship; form companionship"
@@ -75,7 +76,7 @@ The simplified form of 膠 ("glue"), with 交 replacing the phonetic 翏; Wiktio
 - <ruby>[[交易]]<rt>ㄍ⼄ㄨ⼶ㄎ</rt></ruby> "trade, transact"
 - <ruby>[[交溝]]<rt>ㄍ⼄ㄨㄍㄛㄨ</rt></ruby> "copulate"
 - <ruby>[[交点]]<rt>ㄍ⼄ㄨㄉㄝㄇ</rt></ruby> "intersection; node"
-- <ruby>[[交際]]<rt>ㄍ⼄ㄨㄐㄝ</rt></ruby> "socialize, hang out"
+- <ruby>[[交際]]<rt>ㄍ⼄ㄨㄐㄝ</rt></ruby> "socialize, hang out, date"
 - <ruby>[[交通]]<rt>ㄍ⼄ㄨㄊㄛㄫ</rt></ruby> "traffic; transportation"
 - <ruby>[[交響]]<rt>ㄍ⼄ㄨㄏ⼘ㄫ</rt></ruby> "symphonic"
 - <ruby>[[外交]]<rt>⺢ㄧㄍ⼄ㄨ</rt></ruby> "foreign relations; diplomacy"

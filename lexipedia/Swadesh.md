@@ -1,6 +1,6 @@
 ---
 language: English
-date-last-perfect: 2026-12-31
+date-last-perfect: 2027-01-01
 cssclasses:
   - wide-page
 ---
@@ -60,7 +60,7 @@ cssclasses:
 | 36  |      woman      |  女   |   女人   |   女人   |          女           | <ruby>女子<rt>여자</rt></ruby> | <ruby>婦女<rt>phụ nữ</rt></ruby> |    <ruby>[[女人]]<rt>ㄋㄜ·ㄋㄧㄋ</rt></ruby>    |     |
 | 37  |       man       |  男   |   男人   |   男人   |          男           | <ruby>男子<rt>남자</rt></ruby> | <ruby>彈翁<rt>đàn ông</rt></ruby> |    <ruby>[[男人]]<rt>ㄋㄚㄇㄋㄧㄋ</rt></ruby>    |     |
 | 38  |     person      |  人   |   人    |   人    |          人           | <ruby>人<rt>인</rt></ruby> (사람) | <ruby>𠊛<rt>người</rt></ruby> |    <ruby>[[人]]<rt>ㄋㄧㄋ</rt></ruby>    |     |
-| 39  |      child      |  子   |   孩子   |   細路   |          子           | <ruby>倪<rt>예</rt></ruby> (어린이), <ruby>子<rt>자</rt></ruby> (아들) | <ruby>𥘷㛪<rt>trẻ em</rt></ruby> |    <ruby>[[児子]]<rt>ㄝㄧㄐㄜ</rt></ruby>    |     |
+| 39  |      child      |  子   |   孩子   |   細路   |          子           | <ruby>倪<rt>예</rt></ruby> (어린이), <ruby>子<rt>자</rt></ruby> (아들) | <ruby>𥘷㛪<rt>trẻ em</rt></ruby> |    <ruby>[[孩子]]<rt>ㄏㄚㄧㄐㄜ</rt></ruby>    |     |
 | 40  |      wife       |  妻   |   妻子   |   老婆   |          妻           | <ruby>妻<rt>처</rt></ruby> (아내) | <ruby>𡞕<rt>vợ</rt></ruby> |    <ruby>[[妻]]<rt>ㄑㄝㄧ</rt></ruby>    |     |
 | 41  |     husband     |  夫   |   丈夫   |   老公   |          夫           | <ruby>男便<rt>남편</rt></ruby>, <ruby>夫<rt>부</rt></ruby> (지아비) | <ruby>重+夫<rt>chồng</rt></ruby> |    <ruby>[[丈夫]]<rt>ㄑㄚㄫㄈㄜ</rt></ruby>    |     |
 | 42  |     mother      |  母   |   母親   |   阿媽   |          母           | <ruby>母<rt>모</rt></ruby> (어미) | <ruby>媄<rt>mẹ</rt></ruby> |    <ruby>[[母親]]<rt>ㄇㄛㄨㄑㄧㄋ</rt></ruby>    |     |

@@ -65,7 +65,7 @@ tags: [lookup]
 20. <ruby>[陵](../../characters/陵.md)<rt>ㄌㄜㄫ</rt></ruby> - mausoleum
 21. <ruby>[陶](../../characters/陶.md)<rt>ㄉㄚㄨ</rt></ruby> - pottery
 22. <ruby>[陸](../../characters/陸.md)<rt>ㄌㄨㄎ</rt></ruby> - continent
-23. <ruby>[険](../../characters/険%20(char).md)<rt>ㄏㄝㄇ</rt></ruby> - precipitous
+23. <ruby>[険](../../characters/険%20(char).md)<rt>ㄏㄝㄇ</rt></ruby> - precipitous, steep, dangerous
 24. <ruby>[隆](../../characters/隆%20(char).md)<rt>ㄌㄨㄫ</rt></ruby> - prosperous
 - 隄 --> 堤
 - 隈 --> 畏

@@ -240,7 +240,7 @@ Each entry shows at most its first three English meanings; the character page li
 224. <ruby>[[溺 (char)|溺]]<rt>ㄋㄧㄎ</rt></ruby> - drown
 225. <ruby>[[溝 (char)|溝]]<rt>ㄍㄛㄨ</rt></ruby> - ditch, drain
 226. <ruby>[[溶]]<rt>⼄ㄫ</rt></ruby> - melt, fuse
-227. <ruby>[[滑 (char)|滑]]<rt>ㄏ⺢ㄊ</rt></ruby> - slippery
+227. <ruby>[[滑 (char)|滑]]<rt>ㄏ⺢ㄊ</rt></ruby> - slippery, smooth, slide
 228. <ruby>[[滞]]<rt>ㄐㄝ</rt></ruby> - stagnate
 229. <ruby>[[漬 (char)|漬]]<rt>ㄐㄝ</rt></ruby> - pickle, salt, soak
 230. <ruby>[[潟]]<rt>ㄙㄝㄎ</rt></ruby> - lagoon

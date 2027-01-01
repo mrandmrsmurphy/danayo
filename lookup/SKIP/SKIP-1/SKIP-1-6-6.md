@@ -10,7 +10,7 @@ tags:
 > These are all of [Stroke 12](lookup/Stroke/Stroke%2012.md)
 
 ## Characters
-1. <ruby>[刺](characters/刺%20(char).md)<rt>ㄑㄧㄎ</rt></ruby> "stab"
+1. <ruby>[刺](characters/刺%20(char).md)<rt>ㄑㄧㄎ</rt></ruby> "stab; prick; sting; thorn"
 2. <ruby>[棘](characters/棘.md)<rt>ㄍㄧㄎ</rt></ruby> "jujube"
 3. <ruby>[粧](characters/粧.md)<rt>ㄐ⺢ㄫ</rt></ruby> "put on make up"
 4. <ruby>[糾](characters/糾%20(char).md)<rt>ㄍ⼜ㄛ</rt></ruby> "twist"

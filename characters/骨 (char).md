@@ -76,5 +76,5 @@ boundedness: 20
 - <ruby>[[骨肉相連]]<rt>ㄍㄛㄊㄋㄨㄎㄙㄚㄫㄌ⼶ㄋ</rt></ruby> "Bone of my bone and flesh of my flesh"
 
 ## Derived Characters
-- <ruby>[[滑 (char)|滑]]<rt>ㄏ⺢ㄊ</rt></ruby> "slippery"
+- <ruby>[[滑 (char)|滑]]<rt>ㄏ⺢ㄊ</rt></ruby> "slippery; smooth; slide"
 - <ruby>[[骸]]<rt>ㄏ⼶</rt></ruby> "corpse" (as the semantic component "bone," not a phonetic borrowing)

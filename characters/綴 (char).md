@@ -19,8 +19,10 @@ skip_number: 1-6-8
 grade_level: "先進"
 pos: 事詞
 english:
-  - bind
-  - stop
+  - stitch
+  - join
+  - bind (books)
+  - spell
 羅馬字: jwed
 諺文: "줟"
 joyo_level: "日本人名用漢字"
@@ -58,4 +60,4 @@ date-last-perfect: 2026-12-27
 Simplified Chinese form of 綴. SKIP 1-3-8 (computed: EDRDG does not list it); 11 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[綴]]<rt>ㄐ⼔ㄊ</rt></ruby> "bind, stop" (stand-in for 綴)
+- <ruby>[[綴]]<rt>ㄐ⼔ㄊ</rt></ruby> "stitch; join; bind (books); spell" (stand-in for 綴)

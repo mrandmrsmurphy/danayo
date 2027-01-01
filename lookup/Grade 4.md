@@ -320,7 +320,7 @@ Each entry shows at most its first three English meanings; the character page li
 304. <ruby>[[附 (char)|附]]<rt>ㄅㄨ</rt></ruby> - affix, adhere
 305. <ruby>[[院]]<rt>⼔ㄋ</rt></ruby> - institution, courtyard, public building
 306. <ruby>[[陸]]<rt>ㄌㄨㄎ</rt></ruby> - continent
-307. <ruby>[[険 (char)|険]]<rt>ㄏㄝㄇ</rt></ruby> - precipitous
+307. <ruby>[[険 (char)|険]]<rt>ㄏㄝㄇ</rt></ruby> - precipitous, steep, dangerous
 308. <ruby>[[隊 (char)|隊]]<rt>ㄉㄛㄧ</rt></ruby> - group, team
 309. <ruby>[[階]]<rt>ㄍ⼶ㄧ</rt></ruby> - storey, stairs
 310. <ruby>[[際 (char)|際]]<rt>ㄐㄝ</rt></ruby> - border, occasion

@@ -60,6 +60,7 @@ boundedness: 75
 - <ruby>[[反切]]<rt>ㄈㄛㄋㄑㄝㄊ</rt></ruby> "fanqie"
 - <ruby>[[切]]<rt>ㄑㄝㄊ</rt></ruby> "cut; mince; carve"
 - <ruby>[[切望]]<rt>ㄑㄝㄊㄇㄚㄫ</rt></ruby> "earnest wish"
+- <ruby>[[切断]]<rt>ㄑㄝㄊㄉ⺢ㄋ</rt></ruby> "cut off; sever"
 
 ## Chengyu
 - <ruby>[[切磋琢磨]]<rt>ㄑㄝㄊㄑㄚ·ㄊㄚㄎㄇㄚ</rt></ruby> "iron sharpens iron, friendly competition"

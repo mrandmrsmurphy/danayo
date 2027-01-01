@@ -17,6 +17,8 @@ grade_level: "4"
 pos: 性詞
 english:
   - precipitous
+  - steep
+  - dangerous
 羅馬字: hem
 諺文: 험
 joyo_level: "5"
@@ -58,7 +60,7 @@ Traditional form (kyūjitai) of 険, "steep, dangerous"; this is the form the Cl
 Simplified Chinese form of 險. SKIP 1-3-6 (computed: EDRDG does not list it); 9 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[険]]<rt>ㄏㄝㄇ</rt></ruby> "precipitous" (stand-in for 険 (char))
+- <ruby>[[険]]<rt>ㄏㄝㄇ</rt></ruby> "precipitous; steep; dangerous" (stand-in for 険 (char))
 - <ruby>[[危険]]<rt>⼔ㄧㄏㄝㄇ</rt></ruby> "dangerous, risky, perilous"
 - <ruby>[[冒険]]<rt>ㄇㄚㄨㄏㄝㄇ</rt></ruby> "adventure; risk"
 - <ruby>[[保険]]<rt>ㄅㄚㄨㄏㄝㄇ</rt></ruby> "insure"

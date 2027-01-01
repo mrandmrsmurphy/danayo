@@ -18,6 +18,8 @@ grade_level: "6"
 pos: 性詞
 english:
   - slippery
+  - smooth
+  - to slide
 羅馬字: hwad
 諺文: 홛
 joyo_level: 高等

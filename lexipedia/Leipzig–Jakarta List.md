@@ -1,6 +1,6 @@
 ---
 language: English
-date-last-perfect: 2026-11-25
+date-last-perfect: 2027-01-01
 ---
 
 # Leipzig–Jakarta List
@@ -19,7 +19,7 @@ The list comes from Uri Tadmor (2009), “Loanwords in the world’s languages: 
 | 6 | tongue | <ruby>[舌](../words/舌.md)<rt>ㄙㄝㄊ</rt></ruby> |  |
 | 7 | blood | <ruby>[血](../words/血.md)<rt>ㄏ⼔ㄊ</rt></ruby> |  |
 | 8 | bone | <ruby>[骨](../words/骨.md)<rt>ㄍㄛㄊ</rt></ruby> |  |
-| 9 | 2sg pronoun | <ruby>[君](../words/君.md)<rt>ㄍㄨㄋ</rt></ruby> |  |
+| 9 | 2sg pronoun | <ruby>[君](../words/君.md)<rt>ㄍㄨㄋ</rt></ruby> | Plain ‘you’. 汝 is intimate. |
 | 10 | root | <ruby>[根](../words/根.md)<rt>ㄍㄜㄋ</rt></ruby> |  |
 | 11 | to come | <ruby>[来](../words/来.md)<rt>ㄌㄚㄧ</rt></ruby> |  |
 | 12 | breast | <ruby>[乳房](../words/乳房.md)<rt>ㄋㄨㄅㄚㄫ</rt></ruby> | Anatomical breast. 胸部 is the chest or thorax. |
@@ -27,7 +27,7 @@ The list comes from Uri Tadmor (2009), “Loanwords in the world’s languages: 
 | 14 | 1sg pronoun | <ruby>[我](../words/我.md)<rt>ㄚ</rt></ruby> |  |
 | 15 | name | <ruby>[名](../words/名.md)<rt>ㄇㄧㄫ</rt></ruby> |  |
 | 16 | louse | <ruby>[虱](../words/虱.md)<rt>ㄙㄛㄊ</rt></ruby> |  |
-| 17 | wing | <ruby>[羽翼](../words/羽翼.md)<rt>ㄨㄧㄎ</rt></ruby> |  |
+| 17 | wing | <ruby>[羽翼](../words/羽翼.md)<rt>ㄨㄧㄎ</rt></ruby> | Literally feather-wing. |
 | 18 | flesh/meat | <ruby>[肉](../words/肉.md)<rt>ㄋㄨㄎ</rt></ruby> |  |
 | 19 | arm/hand | <ruby>[腕](../words/腕.md)<rt>⺢ㄋ</rt></ruby>, <ruby>[手](../words/手.md)<rt>ㄙ⼜</rt></ruby> | 腕 covers arm or wrist. 手 is the hand. |
 | 20 | fly | <ruby>[家蝿](../words/家蝿.md)<rt>ㄍㄚㄧㄫ</rt></ruby> | Insect. 家蝿 is specifically a housefly and is the stand-in for 蝿. |
@@ -38,9 +38,9 @@ The list comes from Uri Tadmor (2009), “Loanwords in the world’s languages: 
 | 25 | to do/make | <ruby>[作](../words/作.md)<rt>ㄐㄚㄎ</rt></ruby> |  |
 | 26 | house | <ruby>[住宅](../words/住宅.md)<rt>ㄐㄨㄐㄚㄎ</rt></ruby> | 住宅 is a dwelling. 房室 also covers rooms and apartments. |
 | 27 | stone/rock | <ruby>[石](../words/石.md)<rt>ㄙㄝㄎ</rt></ruby> |  |
-| 28 | bitter | <ruby>[苦](../words/苦.md)<rt>ㄎㄛ</rt></ruby> |  |
+| 28 | bitter | <ruby>[苦](../words/苦.md)<rt>ㄎㄛ</rt></ruby> | Also ‘suffering’. |
 | 29 | to say | <ruby>[言](../words/言.md)<rt>ㄝㄋ</rt></ruby> |  |
-| 30 | tooth | <ruby>[歯](../words/歯.md)<rt>ㄑㄧ</rt></ruby> |  |
+| 30 | tooth | <ruby>[歯](../words/歯.md)<rt>ㄑㄧ</rt></ruby> | Also a gear’s tooth. |
 | 31 | hair | <ruby>[頭髪](../words/頭髪.md)<rt>ㄊㄛㄨㄈㄚㄊ</rt></ruby> | Head hair. 毛 covers body hair or fur. |
 | 32 | big | <ruby>[大](../words/大.md)<rt>ㄉㄚㄧ</rt></ruby> |  |
 | 33 | one | <ruby>[一](../words/一.md)<rt>ㄧㄊ</rt></ruby> |  |
@@ -62,7 +62,7 @@ The list comes from Uri Tadmor (2009), “Loanwords in the world’s languages: 
 | 49 | smoke | <ruby>[煙気](../words/煙気.md)<rt>ㄝㄋㄎㄧㄜ</rt></ruby> |  |
 | 50 | what? | <ruby>[何](../words/何.md)<rt>ㄏㄚ</rt></ruby> |  |
 | 51 | child (kin term) | <ruby>[孩子](../words/孩子.md)<rt>ㄏㄚㄧㄐㄜ</rt></ruby>, <ruby>[子子](../words/子子.md)<rt>ㄐㄜㄐㄜ</rt></ruby> | 孩子 can mean one’s child at any age. 子子 is affectionate for one’s own child. 児子 also means son. |
-| 52 | egg | <ruby>[卵子](../words/卵子.md)<rt>ㄌㄚㄋㄐㄜ</rt></ruby> | Also used in Swadesh. The word page gives the biological sense ‘ovum’. |
+| 52 | egg | <ruby>[卵子](../words/卵子.md)<rt>ㄌㄚㄋㄐㄜ</rt></ruby> | The egg of any animal. 鶏卵 is hen’s eggs. |
 | 53 | to give | <ruby>[送](../words/送.md)<rt>ㄙㄛㄫ</rt></ruby> | 送 covers give or send. Swadesh uses the more formal 贈与, ‘bestow, donate’. |
 | 54 | new | <ruby>[新](../words/新.md)<rt>ㄙㄧㄋ</rt></ruby> |  |
 | 55 | to burn (intr.) | <ruby>[燃焼](../words/燃焼.md)<rt>ㄋ⼶ㄋㄙ⼄ㄨ</rt></ruby> | Intransitive stative ‘burn, combust’. |
@@ -72,26 +72,26 @@ The list comes from Uri Tadmor (2009), “Loanwords in the world’s languages: 
 | 59 | knee | <ruby>[膝蓋](../words/膝蓋.md)<rt>ㄙㄜㄊㄍㄚㄧ</rt></ruby> | The word page covers both the knee and the kneecap. |
 | 60 | sand | <ruby>[沙](../words/沙.md)<rt>ㄙㄚ</rt></ruby> |  |
 | 61 | to laugh | <ruby>[笑](../words/笑.md)<rt>ㄙ⼄ㄨ</rt></ruby> |  |
-| 62 | to hear | <ruby>[聞](../words/聞.md)<rt>ㄇㄨㄋ</rt></ruby> |  |
+| 62 | to hear | <ruby>[聞](../words/聞.md)<rt>ㄇㄨㄋ</rt></ruby> | Mandarin wén now mostly means ‘smell’. |
 | 63 | soil | <ruby>[土](../words/土.md)<rt>ㄊㄛ</rt></ruby> |  |
 | 64 | leaf | <ruby>[葉](../words/葉.md)<rt>⼄ㄆ</rt></ruby> |  |
 | 65 | red | <ruby>[紅](../words/紅.md)<rt>ㄏㄛㄫ</rt></ruby> |  |
 | 66 | liver | <ruby>[肝臓](../words/肝臓.md)<rt>ㄍㄚㄋㄐㄚㄫ</rt></ruby> |  |
 | 67 | to hide | <ruby>[隠蔵](../words/隠蔵.md)<rt>ㄜㄋㄑㄚㄫ</rt></ruby> | Transitive ‘conceal’. 潜伏 is to hide oneself or lie low. [WOLD sense](https://wold.clld.org/meaning/12-27) |
-| 68 | skin/hide | <ruby>[皮膚](../words/皮膚.md)<rt>ㄅㄧㄈㄜ</rt></ruby>, <ruby>[皮革](../words/皮革.md)<rt>ㄅㄧ·ㄎㄧㄎ</rt></ruby> | 皮膚 is skin. 皮革 is processed hide or leather. Raw detached hide may need a separate term. |
+| 68 | skin/hide | <ruby>[皮膚](../words/皮膚.md)<rt>ㄅㄧㄈㄜ</rt></ruby>, <ruby>[皮革](../words/皮革.md)<rt>ㄅㄧ·ㄎㄧㄎ</rt></ruby> | 皮膚 is skin; 皮革 is leather; 毛皮 is a pelt. |
 | 69 | to suck | <ruby>[吸](../words/吸.md)<rt>ㄏㄧㄆ</rt></ruby> |  |
 | 70 | to carry | <ruby>[携帯](../words/携帯.md)<rt>ㄏ⼔ㄧㄊㄚㄧ</rt></ruby>, <ruby>[負](../words/負.md)<rt>ㄅ⼜</rt></ruby> | 携帯 is carry along with oneself. 負 is bear a load or burden. |
 | 71 | ant | <ruby>[蟻](../words/蟻.md)<rt>ㄜㄧ</rt></ruby> |  |
 | 72 | heavy | <ruby>[重](../words/重.md)<rt>ㄑㄛㄫ</rt></ruby> |  |
-| 73 | to take | <ruby>[取得](../words/取得.md)<rt>ㄑㄛㄨㄊㄜㄎ</rt></ruby> | ‘Take, acquire, obtain’. The source prompt specifies taking a concrete object into one’s hand. |
-| 74 | old | <ruby>[老](../words/老.md)<rt>ㄌㄚㄨ</rt></ruby> | Adjective ‘old, aged’, of a person. |
+| 73 | to take | <ruby>[取得](../words/取得.md)<rt>ㄑㄛㄨㄊㄜㄎ</rt></ruby> | ‘Acquire, obtain’; 持 is to hold. |
+| 74 | old | <ruby>[老](../words/老.md)<rt>ㄌㄚㄨ</rt></ruby> | Aged, of a living thing. 旧 is old as in former. |
 | 75 | to eat | <ruby>[食](../words/食.md)<rt>ㄙㄧㄎ</rt></ruby> |  |
 | 76 | thigh | <ruby>[大腿](../words/大腿.md)<rt>ㄉㄚㄧㄊㄧㄜ</rt></ruby> |  |
 | 77 | thick | <ruby>[厚](../words/厚.md)<rt>ㄏㄛㄨ</rt></ruby> |  |
 | 78 | long | <ruby>[長](../words/長.md)<rt>ㄐㄚㄫ</rt></ruby> |  |
-| 79 | to blow | <ruby>[吹](../words/吹.md)<rt>ㄑㄨㄧ</rt></ruby> | Intransitive stative, as in ‘the wind blows’. |
-| 80 | wood | <ruby>[木](../words/木.md)<rt>ㄇㄛㄎ</rt></ruby> |  |
-| 81 | to run | <ruby>[走](../words/走.md)<rt>ㄙㄛㄨ</rt></ruby> |  |
+| 79 | to blow | <ruby>[吹](../words/吹.md)<rt>ㄑㄨㄧ</rt></ruby> | Of wind or breath. |
+| 80 | wood | <ruby>[木](../words/木.md)<rt>ㄇㄛㄎ</rt></ruby> | Also ‘tree’. |
+| 81 | to run | <ruby>[走](../words/走.md)<rt>ㄙㄛㄨ</rt></ruby> | The older sense, kept in Cantonese; Mandarin zǒu is ‘walk’. |
 | 82 | to fall | <ruby>[落下](../words/落下.md)<rt>ㄌㄚㄎㄏㄚ</rt></ruby> | Intransitive stative ‘fall downward’. |
 | 83 | eye | <ruby>[目](../words/目.md)<rt>ㄇㄨㄎ</rt></ruby> |  |
 | 84 | ash | <ruby>[灰](../words/灰.md)<rt>ㄏㄛㄧ</rt></ruby> |  |

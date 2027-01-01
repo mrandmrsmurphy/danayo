@@ -48,7 +48,7 @@ Each entry shows at most its first three English meanings; the character page li
 32. <ruby>[[具]]<rt>ㄍㄨ</rt></ruby> - tool, implement
 33. <ruby>[[冠]]<rt>ㄍ⺢ㄋ</rt></ruby> - crown
 34. <ruby>[[削 (char)|削]]<rt>ㄙ⼘ㄎ</rt></ruby> - scrape, whittle, trim
-35. <ruby>[[刺 (char)|刺]]<rt>ㄑㄧㄎ</rt></ruby> - stab, prick, sting
+35. <ruby>[[刺 (char)|刺]]<rt>ㄑㄧㄎ</rt></ruby> - stab, prick, sting, thorn
 36. <ruby>[[励]]<rt>ㄌㄝ</rt></ruby> - encourage
 37. <ruby>[[勿 (char)|勿]]<rt>ㄇㄨㄊ</rt></ruby> - do not ever
 38. <ruby>[[升 (char)|升]]<rt>ㄙㄨㄫ</rt></ruby> - litre, liter

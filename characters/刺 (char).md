@@ -25,6 +25,7 @@ english:
   - stab
   - prick
   - sting
+  - thorn
 羅馬字: cig
 諺文: 칙
 joyo_level: 高等
@@ -67,7 +68,7 @@ The original form of 刺, "thorn". SKIP 4-6-3; 6 strokes. Radical 075 木. It ha
 - <ruby>[[刺身]]<rt>ㄑㄧㄎㄙㄧㄋ</rt></ruby> "sashimi"
 - <ruby>[[名刺]]<rt>ㄇㄧㄫㄑㄧㄎ</rt></ruby> "business card"
 - <ruby>[[風刺]]<rt>ㄈㄨㄫㄑㄧㄎ</rt></ruby> "satirize; mock"
-- <ruby>[[刺]]<rt>ㄑㄧㄎ</rt></ruby> "stab; prick; sting"
+- <ruby>[[刺]]<rt>ㄑㄧㄎ</rt></ruby> "stab; prick; sting; thorn"
 - <ruby>[[刺繍]]<rt>ㄑㄧㄎㄙ⼜</rt></ruby> "embroidery"
 
 ## Derived Characters

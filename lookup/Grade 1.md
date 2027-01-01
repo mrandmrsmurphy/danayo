@@ -121,7 +121,7 @@ Each entry shows at most its first three English meanings; the character page li
 105. <ruby>[[灯 (char)|灯]]<rt>ㄉㄨㄫ</rt></ruby> - lamp
 106. <ruby>[[羊]]<rt>⼘ㄫ</rt></ruby> - sheep, goat
 107. <ruby>[[百 (char)|百]]<rt>ㄅㄚㄎ</rt></ruby> - hundred
-108. <ruby>[[交 (char)|交]]<rt>ㄍ⼄ㄨ</rt></ruby> - mix, exchange
+108. <ruby>[[交 (char)|交]]<rt>ㄍ⼄ㄨ</rt></ruby> - mix, exchange, cross
 109. <ruby>[[早 (char)|早]]<rt>ㄐㄚㄨ</rt></ruby> - early
 110. <ruby>[[足 (char)|足]]<rt>ㄐㄛㄎ</rt></ruby> - foot
 111. <ruby>[[走 (char)|走]]<rt>ㄙㄛㄨ</rt></ruby> - run, flee

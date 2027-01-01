@@ -17,7 +17,7 @@ tags: [lookup]
 2. <ruby>[亢](../../characters/亢.md)<rt>ㄍㄚㄫ</rt></ruby> - high
 
 ### +4 Strokes
-3. <ruby>[交](../../characters/交%20(char).md)<rt>ㄍ⼄ㄨ</rt></ruby> - mix
+3. <ruby>[交](../../characters/交%20(char).md)<rt>ㄍ⼄ㄨ</rt></ruby> - mix, exchange, cross
 4. <ruby>[亥](../../characters/亥.md)<rt>ㄏㄚㄧ</rt></ruby> - dozen
 5. <ruby>[亦](../../characters/亦%20(char).md)<rt>ㄜㄎ</rt></ruby> - too
 - 产 --> 産

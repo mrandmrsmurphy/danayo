@@ -12,7 +12,7 @@ tags: [lookup]
 ## Characters
 
 1. <ruby>[争](/characters/争.md)<rt>ㄐㄚㄫ</rt></ruby> "fight"
-2. <ruby>[交](/characters/交%20(char).md)<rt>ㄍ⼄ㄨ</rt></ruby> "mix"
+2. <ruby>[交](/characters/交%20(char).md)<rt>ㄍ⼄ㄨ</rt></ruby> "mix; exchange; cross"
 3. <ruby>[亥](/characters/亥.md)<rt>ㄏㄚㄧ</rt></ruby> "dozen"
 4. <ruby>[亦](/characters/亦%20(char).md)<rt>ㄜㄎ</rt></ruby> "too"
 5. <ruby>[企](/characters/企.md)<rt>ㄎㄝ</rt></ruby> "plan"

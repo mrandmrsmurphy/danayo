@@ -232,7 +232,7 @@ tags: [lookup]
 130. <ruby>[溶](../../characters/溶.md)<rt>⼄ㄫ</rt></ruby> - melt
 131. <ruby>[溺](../../characters/溺%20(char).md)<rt>ㄋㄧㄎ</rt></ruby> - drown
 132. <ruby>[滅](../../characters/滅%20(char).md)<rt>ㄇㄝㄊ</rt></ruby> - wipe out
-133. <ruby>[滑](../../characters/滑%20(char).md)<rt>ㄏ⺢ㄊ</rt></ruby> - slippery
+133. <ruby>[滑](../../characters/滑%20(char).md)<rt>ㄏ⺢ㄊ</rt></ruby> - slippery, smooth, slide
 134. <ruby>[滞](../../characters/滞.md)<rt>ㄐㄝ</rt></ruby> - stagnate
 135. <ruby>[漠](../../characters/漠.md)<rt>ㄇㄚㄎ</rt></ruby> - desert
 136. <ruby>[漢](../../characters/漢.md)<rt>ㄏㄚㄋ</rt></ruby> - Han (Chinese)

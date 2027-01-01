@@ -129,7 +129,7 @@ tags:
 85. <ruby>[陵](/characters/陵.md)<rt>ㄌㄜㄫ</rt></ruby> - hill, mound; imperial tomb
 86. <ruby>[陶](/characters/陶.md)<rt>ㄉㄚㄨ</rt></ruby> - pottery, ceramics; delight in
 87. <ruby>[陸](/characters/陸.md)<rt>ㄌㄨㄎ</rt></ruby> - land, shore; six (formal)
-88. <ruby>[険](/characters/険%20(char).md)<rt>ㄏㄝㄇ</rt></ruby> - steep, dangerous, treacherous
+88. <ruby>[険](/characters/険%20(char).md)<rt>ㄏㄝㄇ</rt></ruby> - precipitous, steep, dangerous, treacherous
 89. <ruby>[隆](/characters/隆%20(char).md)<rt>ㄌㄨㄫ</rt></ruby> - prosperous, grand; bulging
 90. <ruby>[徘](/characters/徘.md)<rt>ㄈㄛㄧ</rt></ruby> - pace back and forth
 

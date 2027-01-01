@@ -61,3 +61,4 @@ Simplified Chinese form of 縮. SKIP 1-3-11 (computed: EDRDG does not list it); 
 - <ruby>[[縮]]<rt>ㄙㄨㄎ</rt></ruby> "shrink, contract" (stand-in for 縮)
 - <ruby>[[萎縮]]<rt>⼔ㄧㄙㄨㄎ</rt></ruby> "wither; atrophy; slump"
 - <ruby>[[縮小]]<rt>ㄙㄨㄎㄙㄛ</rt></ruby> "shrink"
+- <ruby>[[圧縮]]<rt>ㄚㄊㄙㄨㄎ</rt></ruby> "compress; compression"

@@ -83,7 +83,7 @@ tags:
 32. <ruby>[剰](../../characters/剰.md)<rt>ㄙㄧㄫ</rt></ruby> - remainder
 
 ### +10 Strokes
-34. <ruby>[刺](../../characters/刺%20(char).md)<rt>ㄑㄧㄎ</rt></ruby> - stab
+34. <ruby>[刺](../../characters/刺%20(char).md)<rt>ㄑㄧㄎ</rt></ruby> - stab, prick, sting, thorn
 35. <ruby>[割](../../characters/割%20(char).md)<rt>ㄍㄚㄊ</rt></ruby> - cut
 36. <ruby>[創](../../characters/創.md)<rt>ㄑ⺢ㄫ</rt></ruby> - originate
 - 剩 --> 剰

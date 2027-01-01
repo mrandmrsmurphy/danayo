@@ -68,7 +68,7 @@ Movement vocabulary covers the ordinary verbs of getting from one place to anoth
 - <ruby>[穿](../words/穿.md)<rt>ㄑㄝㄋ</rt></ruby>: to pierce, drill — to make a hole through, where [[貫通]] is to go right through from end to end.
 - <ruby>[践踏](../words/践踏.md)<rt>ㄐㄝㄋㄊㄚㄆ</rt></ruby>: to trample.
 
-**Not yet coined**: "draft" (a current of air), "hop," "pace" and "slide."
+**Not yet coined**: "draft" (a current of air), "hop" and "pace." "Slide" is [[滑]].
 
 ## Intermediate (B1–B2)
 

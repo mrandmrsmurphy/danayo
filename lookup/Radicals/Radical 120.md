@@ -154,7 +154,7 @@ tags: [lookup]
 46. <ruby>[維](../../characters/維.md)<rt>⼶ㄧ</rt></ruby> - support
 47. <ruby>[綱](../../characters/綱.md)<rt>ㄍㄚㄫ</rt></ruby> - heavy rope
 48. <ruby>[網](../../characters/網%20(char).md)<rt>ㄇㄚㄫ</rt></ruby> - netting
-49. <ruby>[綴](../../characters/綴%20(char).md)<rt>ㄐ⼔ㄊ</rt></ruby> - bind
+49. <ruby>[綴](../../characters/綴%20(char).md)<rt>ㄐ⼔ㄊ</rt></ruby> - stitch, join, bind (books), spell
 50. <ruby>[綻](../../characters/綻.md)<rt>ㄉㄚㄋ</rt></ruby> - tear
 51. <ruby>[綽](../../characters/綽.md)<rt>ㄑㄚㄎ</rt></ruby> - graceful
 52. <ruby>[綿](../../characters/綿.md)<rt>ㄇ⼶ㄋ</rt></ruby> - cotton

@@ -66,3 +66,4 @@ Simplified Chinese form of 壓, written 厂 around 土. SKIP 3-2-4 (computed: ED
 - <ruby>[[鎮圧]]<rt>ㄑㄧㄋ·ㄚㄊ</rt></ruby> "suppression"
 - <ruby>[[圧力]]<rt>ㄚㄊㄌㄧㄎ</rt></ruby> "pressure"
 - <ruby>[[電圧]]<rt>ㄉㄝㄋㄚㄊ</rt></ruby> "voltage"
+- <ruby>[[圧縮]]<rt>ㄚㄊㄙㄨㄎ</rt></ruby> "compress; compression"

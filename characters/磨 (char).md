@@ -63,6 +63,7 @@ date-last-perfect: 2026-12-27
 - <ruby>[[磨耗]]<rt>ㄇㄚㄏㄚㄨ</rt></ruby> "wear, abrasion"
 - <ruby>[[琢磨]]<rt>ㄊㄚㄎㄇㄚ</rt></ruby> "polish jewels"
 - <ruby>[[磨坊]]<rt>ㄇㄚㄈㄚㄫ</rt></ruby> "mill"
+- <ruby>[[研磨]]<rt>ㄝㄋㄇㄚ</rt></ruby> "grind; polish"
 
 ## Chengyu
 - <ruby>[[磨穿鉄硯]]<rt>ㄇㄚㄑㄝㄋㄊㄝㄊ·ㄝㄋ</rt></ruby> "work with such relentless dedication that even iron yields"

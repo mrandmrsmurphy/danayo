@@ -392,7 +392,7 @@ tags: [lookup]
 378. <ruby>[[紮 (char)|紮]]<rt>ㄐㄚㄊ</rt></ruby> - tie, fasten, bind
 379. <ruby>[[絆]]<rt>ㄅㄚㄋ</rt></ruby> - band, fetter
 380. <ruby>[[綻]]<rt>ㄉㄚㄋ</rt></ruby> - tear, rip
-381. <ruby>[[綴 (char)|綴]]<rt>ㄐ⼔ㄊ</rt></ruby> - bind, stop
+381. <ruby>[[綴 (char)|綴]]<rt>ㄐ⼔ㄊ</rt></ruby> - stitch, join, bind (books), spell
 382. <ruby>[[緯]]<rt>ㄨㄧ</rt></ruby> - lines of latitude
 383. <ruby>[[縞]]<rt>ㄍㄚㄨ</rt></ruby> - stripe
 384. <ruby>[[繍]]<rt>ㄙ⼜</rt></ruby> - embroidery, ornament
