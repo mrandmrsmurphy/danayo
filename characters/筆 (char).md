@@ -64,4 +64,4 @@ The Chinese simplified form of 筆, "brush, pen". SKIP 2-6-4; 10 strokes. It has
 - <ruby>[[鉛筆]]<rt>⼶ㄋㄆㄨㄊ</rt></ruby> "pencil"
 - <ruby>[[筆順]]<rt>ㄆㄨㄊㄙ⼜ㄋ</rt></ruby> "stroke order"
 - <ruby>[[随筆]]<rt>ㄙㄨㄧㄆㄨㄊ</rt></ruby> "essay"
-
+- <ruby>[[筆戦]]<rt>ㄆㄨㄊㄐㄝㄋ</rt></ruby> "flame war; war of words in writing"

@@ -60,3 +60,4 @@ Simplified Chinese form of 滾 (氵 + 衮) (Wiktionary). SKIP 1-3-10 (computed: 
 
 ## Words
 - <ruby>[[滾]]<rt>ㄍ⺢ㄋ</rt></ruby> "boil; roll" (stand-in for 滾)
+- <ruby>[[揺滾]]<rt>⼄ㄨㄍ⺢ㄋ</rt></ruby> "rock music; rock and roll"

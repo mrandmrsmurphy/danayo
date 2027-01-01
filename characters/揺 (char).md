@@ -62,3 +62,4 @@ The Chinese simplified form of 搖. SKIP 1-3-10; 13 strokes. It has no rank of i
 - <ruby>[[揺]]<rt>⼄ㄨ</rt></ruby> "swing, shake, rock" (stand-in for 揺)
 - <ruby>[[動揺]]<rt>ㄉㄛㄫ⼄ㄨ</rt></ruby> "agitation"
 - <ruby>[[揺籃]]<rt>⼄ㄨㄌㄚㄇ</rt></ruby> "a cradle"
+- <ruby>[[揺滾]]<rt>⼄ㄨㄍ⺢ㄋ</rt></ruby> "rock music; rock and roll"

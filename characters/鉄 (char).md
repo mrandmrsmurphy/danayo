@@ -80,6 +80,7 @@ Variant form of 鉄, "iron" (as in 嵎銕). SKIP 1-8-6; 14 strokes. It has no ra
 - <ruby>[[鋼鉄]]<rt>ㄍㄚㄫㄊㄝㄊ</rt></ruby> "steel"
 - <ruby>[[鉄柱]]<rt>ㄊㄝㄊㄐㄨ</rt></ruby> "iron pillar"
 - <ruby>[[鉄線]]<rt>ㄊㄝㄊㄙ⼶ㄋ</rt></ruby> "wire"
+- <ruby>[[地下鉄]]<rt>ㄉㄧㄜㄏㄚㄊㄝㄊ</rt></ruby> "subway; underground railway; metro"
 
 ## Chengyu
 - <ruby>[[磨穿鉄硯]]<rt>ㄇㄚㄑㄝㄋㄊㄝㄊ·ㄝㄋ</rt></ruby> "work with such relentless dedication that even iron yields"

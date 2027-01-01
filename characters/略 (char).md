@@ -58,3 +58,4 @@ date-last-perfect: 2026-12-27
 - <ruby>[[侵略]]<rt>ㄑㄧㄇㄌ⼘ㄎ</rt></ruby> "invade"
 - <ruby>[[略語]]<rt>ㄌ⼘ㄎ·⼄</rt></ruby> "abbreviation"
 - <ruby>[[戦略]]<rt>ㄐㄝㄋㄌ⼘ㄎ</rt></ruby> "strategy, a strategic plan"
+- <ruby>[[計略]]<rt>ㄍㄝㄧㄌ⼘ㄎ</rt></ruby> "trick; scheme; stratagem"

@@ -90,6 +90,7 @@ boundedness: 90
 - <ruby>[[地獄]]<rt>ㄉㄧㄜ⼄ㄎ</rt></ruby> "hell"
 - <ruby>[[地上]]<rt>ㄉㄧㄜㄙ⼘ㄫ</rt></ruby> "above ground; on the ground"
 - <ruby>[[地下]]<rt>ㄉㄧㄜㄏㄚ</rt></ruby> "underground; basement"
+- <ruby>[[地下鉄]]<rt>ㄉㄧㄜㄏㄚㄊㄝㄊ</rt></ruby> "subway; underground railway; metro"
 
 ## Chengyu
 - <ruby>[[塩地光世]]<rt>⼶ㄇㄉㄧㄜㄎ⺢ㄫㄙㄝ</rt></ruby> "salt of the earth and light of the world"

@@ -253,369 +253,373 @@ Mark Rosenfelder, in his *Language Construction Kit*, has a list that comes afte
 
 ## Verbs
 - Life and Death :
-	- be - <ruby>[[是]]<rt>ㄙㄝ</rt></ruby> *(the copula; existential "be" is <ruby>[[在]]<rt>ㄐㄚㄧ</rt></ruby> and <ruby>[[有]]<rt>⼜</rt></ruby>, see [[Grammar]])*
-	- seem - <ruby>[[似]]<rt>ㄙㄚ</rt></ruby> *("it's as if…" — see [[Grammar]]'s Particles)*
-	- born - <ruby>[[出生]]<rt>ㄑㄨㄊㄙㄚㄫ</rt></ruby> *("be born"; <ruby>[[誕生]]<rt>ㄉㄚㄋㄙㄚㄫ</rt></ruby> is the same sense, more formal)*
+	- be - <ruby>[是](../words/是.md)<rt>ㄙㄝ</rt></ruby> (the copula; for existence see <ruby>[在](../words/在.md)<rt>ㄐㄚㄧ</rt></ruby> and <ruby>[有](../words/有.md)<rt>⼜</rt></ruby>)
+	- seem - <ruby>[似](../words/似.md)<rt>ㄙㄚ</rt></ruby>
+	- born - <ruby>[出生](../words/出生.md)<rt>ㄑㄨㄊㄙㄚㄫ</rt></ruby>; more formally <ruby>[誕生](../words/誕生.md)<rt>ㄉㄚㄋㄙㄚㄫ</rt></ruby>
 - Everyday :
-	- work - <ruby>[[工作]]<rt>ㄍㄛㄫㄐㄚㄎ</rt></ruby>
-	- wake - <ruby>[[起床]]<rt>ㄎㄧㄙ⼘ㄇ</rt></ruby> *("get out of bed, rise")*
-	- dream - <ruby>[[夢]]<rt>ㄇㄨㄫ</rt></ruby>
-	- cook - <ruby>[[炊]]<rt>ㄑㄨㄧ</rt></ruby>
-	- use - <ruby>[[使用]]<rt>ㄙㄧ⼄ㄫ</rt></ruby>
-	- grow - <ruby>[[栽培]]<rt>ㄐㄚㄧㄈㄛㄧ</rt></ruby>
+	- work - <ruby>[工作](../words/工作.md)<rt>ㄍㄛㄫㄐㄚㄎ</rt></ruby>
+	- wake - <ruby>[起床](../words/起床.md)<rt>ㄎㄧㄙ⼘ㄇ</rt></ruby>
+	- dream - <ruby>[夢](../words/夢.md)<rt>ㄇㄨㄫ</rt></ruby>
+	- cook - <ruby>[料理](../words/料理.md)<rt>ㄌ⼘ㄨㄌㄧ</rt></ruby>
+	- use - <ruby>[使用](../words/使用.md)<rt>ㄙㄧ⼄ㄫ</rt></ruby>
+	- grow - <ruby>[成長](../words/成長.md)<rt>ㄙㄧㄫㄐㄚㄫ</rt></ruby>; to grow crops - <ruby>[栽培](../words/栽培.md)<rt>ㄐㄚㄧㄈㄛㄧ</rt></ruby>
 - Writing :
-	- write - <ruby>[[書写]]<rt>ㄙ⼄ㄙ⼘</rt></ruby>
-	- read - <ruby>[[読書]]<rt>ㄉㄛㄎㄙ⼄</rt></ruby>
-	- translate - <ruby>[[翻訳]]<rt>ㄈㄛㄋ·⼶ㄎ</rt></ruby>
-	- create - <ruby>[[創造]]<rt>ㄑ⺢ㄫㄑㄚㄨ</rt></ruby>
-	- study - <ruby>[[学習]]<rt>ㄏㄚㄎㄙㄜㄆ</rt></ruby>
-	- learn - <ruby>[[了解]]<rt>ㄌ⼘ㄨㄍ⼘ㄧ</rt></ruby>
-	- copy - <ruby>[[複製]]<rt>ㄅㄨㄎㄐㄝ</rt></ruby>
+	- write - <ruby>[書写](../words/書写.md)<rt>ㄙ⼄ㄙ⼘</rt></ruby>
+	- read - <ruby>[読書](../words/読書.md)<rt>ㄉㄛㄎㄙ⼄</rt></ruby>
+	- translate - <ruby>[翻訳](../words/翻訳.md)<rt>ㄈㄛㄋ·⼶ㄎ</rt></ruby>
+	- create - <ruby>[創造](../words/創造.md)<rt>ㄑ⺢ㄫㄑㄚㄨ</rt></ruby>
+	- study - <ruby>[学習](../words/学習.md)<rt>ㄏㄚㄎㄙㄜㄆ</rt></ruby>
+	- learn - <ruby>[習得](../words/習得.md)<rt>ㄙㄜㄆㄊㄜㄎ</rt></ruby>
+	- copy - <ruby>[複製](../words/複製.md)<rt>ㄅㄨㄎㄐㄝ</rt></ruby>
 - Affection :
-	- love - <ruby>[[愛]]<rt>ㄚㄧ</rt></ruby>
-	- hate - <ruby>[[憎悪]]<rt>ㄐㄜㄫㄚㄎ</rt></ruby>
-	- like - <ruby>[[愛好]]<rt>ㄚㄧㄏㄚㄨ</rt></ruby>
-	- care - <ruby>[[関心]]<rt>ㄍ⺢ㄇㄙㄧㄇ</rt></ruby>
-	- want - <ruby>[[願意]]<rt>⼔ㄋ·ㄜ</rt></ruby>
-	- wish - <ruby>[[願意]]<rt>⼔ㄋ·ㄜ</rt></ruby> *(CJKV do not split want, wish and hope; the stronger form is <ruby>[[切望]]<rt>ㄑㄝㄊㄇㄚㄫ</rt></ruby>, the noun is <ruby>[[願望]]<rt>⼔ㄋㄇㄚㄫ</rt></ruby>)*
-	- marry - <ruby>[[結婚]]<rt>ㄍㄝㄊㄏㄛㄋ</rt></ruby>
+	- love - <ruby>[愛](../words/愛.md)<rt>ㄚㄧ</rt></ruby>
+	- hate - <ruby>[憎悪](../words/憎悪.md)<rt>ㄐㄜㄫㄚㄎ</rt></ruby>
+	- like - <ruby>[愛好](../words/愛好.md)<rt>ㄚㄧㄏㄚㄨ</rt></ruby>
+	- care - <ruby>[関心](../words/関心.md)<rt>ㄍ⺢ㄇㄙㄧㄇ</rt></ruby>
+	- want - <ruby>[願意](../words/願意.md)<rt>⼔ㄋ·ㄜ</rt></ruby>
+	- wish - <ruby>[願意](../words/願意.md)<rt>⼔ㄋ·ㄜ</rt></ruby>
+	- marry - <ruby>[結婚](../words/結婚.md)<rt>ㄍㄝㄊㄏㄛㄋ</rt></ruby>
 - Knowledge :
-	- understand - <ruby>[[理解]]<rt>ㄌㄧㄍ⼘ㄧ</rt></ruby>
-	- believe - <ruby>[[信用]]<rt>ㄙㄧㄋ·⼄ㄫ</rt></ruby>
-	- doubt - <ruby>[[懐疑]]<rt>ㄏ⺢ㄧ·ㄧ</rt></ruby>
-	- expect - <ruby>[[期待]]<rt>ㄎㄧㄉㄚㄧ</rt></ruby> *("expect, look forward to")*
-	- remember - <ruby>[[記憶]]<rt>ㄍㄧㄧㄎ</rt></ruby>
-	- forget - <ruby>[[忘却]]<rt>ㄇㄚㄫㄎ⼘ㄎ</rt></ruby>
+	- understand - <ruby>[理解](../words/理解.md)<rt>ㄌㄧ·ㄍ⼘ㄧ</rt></ruby>
+	- believe - <ruby>[信用](../words/信用.md)<rt>ㄙㄧㄋ·⼄ㄫ</rt></ruby>
+	- doubt - <ruby>[懐疑](../words/懐疑.md)<rt>ㄏ⺢ㄧ·ㄧ</rt></ruby>
+	- expect - <ruby>[期待](../words/期待.md)<rt>ㄎㄧㄉㄚㄧ</rt></ruby>
+	- remember - <ruby>[記憶](../words/記憶.md)<rt>ㄍㄧㄧㄎ</rt></ruby>
+	- forget - <ruby>[忘却](../words/忘却.md)<rt>ㄇㄚㄫㄎ⼘ㄎ</rt></ruby>
 - Emotions :
-	- hope - <ruby>[[希望]]<rt>ㄏㄧㄜㄇㄚㄫ</rt></ruby>
-	- worry - <ruby>[[憂慮]]<rt>⼜ㄌ⼄</rt></ruby>
-	- regret - <ruby>[[後悔]]<rt>ㄏㄨㄛㄏㄛㄧ</rt></ruby>
-	- surprise - <ruby>[[喫驚]]<rt>ㄎㄝㄎㄍ⼶ㄫ</rt></ruby> *(same word already used above for "startling/arresting")*
+	- hope - <ruby>[希望](../words/希望.md)<rt>ㄏㄧㄜㄇㄚㄫ</rt></ruby>
+	- worry - <ruby>[憂慮](../words/憂慮.md)<rt>⼜ㄌ⼄</rt></ruby>
+	- regret - <ruby>[後悔](../words/後悔.md)<rt>ㄏㄨㄛㄏㄛㄧ</rt></ruby>
+	- surprise - <ruby>[喫驚](../words/喫驚.md)<rt>ㄎㄝㄎㄍ⼶ㄫ</rt></ruby>
 - Modals :
-	- can - <ruby>[[可]]<rt>ㄎㄜ</rt></ruby>
-	- must - <ruby>[[不可不]]<rt>ㄅㄛㄊㄎㄜㄅㄛㄊ</rt></ruby> *("cannot not" — see [[Grammar]]'s Modals)*
-	- should - <ruby>[[該]]<rt>ㄍㄛㄧ</rt></ruby>
+	- can - <ruby>[可](../words/可.md)<rt>ㄎㄜ</rt></ruby>
+	- must - <ruby>[不可不](../words/不可不.md)<rt>ㄅㄛㄊㄎㄜㄅㄛㄊ</rt></ruby>
+	- should - <ruby>[該](../words/該.md)<rt>ㄍㄛㄧ</rt></ruby>
 - Aspect :
-	- begin - <ruby>[[開始]]<rt>ㄎㄚㄧㄙㄧ</rt></ruby>
-	- finish - <ruby>[[完成]]<rt>ㄏ⺢ㄋㄙㄧㄫ</rt></ruby>
-	- intend to do - <ruby>[[擬]]<rt>ㄧ</rt></ruby> *("draft, propose"; for "intend" see [[打算]])*
-	- habitually do - <ruby>[[習慣]]<rt>ㄙㄜㄆㄍ⺢ㄋ</rt></ruby> *("be in the habit of, be accustomed to" — a lexical verb, not a dedicated aspect marker)*
+	- begin - <ruby>[開始](../words/開始.md)<rt>ㄎㄚㄧㄙㄧ</rt></ruby>
+	- finish - <ruby>[完成](../words/完成.md)<rt>ㄏ⺢ㄋㄙㄧㄫ</rt></ruby>
+	- intend to do - <ruby>[意図](../words/意図.md)<rt>ㄜㄉㄛ</rt></ruby>
+	- habitually do - <ruby>[習慣](../words/習慣.md)<rt>ㄙㄜㄆㄍ⺢ㄋ</rt></ruby>
 - Abstractions :
-	- cause - <ruby>[[縁故]]<rt>⼶ㄋㄍㄛ</rt></ruby>
-	- mean - <ruby>[[意味]]<rt>ㄜ·ㄇㄨㄧ</rt></ruby>
-	- measure - <ruby>[[測量]]<rt>ㄑㄜㄎㄌ⼘ㄫ</rt></ruby>
-	- place - <ruby>[[位置]]<rt>⼔ㄧㄑㄧ</rt></ruby>
+	- cause - <ruby>[原因](../words/原因.md)<rt>⼔ㄋ·ㄧㄋ</rt></ruby>
+	- mean - <ruby>[意味](../words/意味.md)<rt>ㄜ·ㄇㄨㄧ</rt></ruby>
+	- measure - <ruby>[測量](../words/測量.md)<rt>ㄑㄜㄎㄌ⼘ㄫ</rt></ruby>
+	- place - <ruby>[場所](../words/場所.md)<rt>ㄐㄚㄫㄙㄜ</rt></ruby>
 - Shapes :
-	- square - <ruby>[[正方形]]<rt>ㄐㄧㄫㄈㄚㄫㄏㄝㄫ</rt></ruby> *(corrected from <ruby>[[広場]]<rt>ㄍ⺢ㄫㄐㄚㄫ</rt></ruby>, a false match — that word means "town square, plaza," not the geometric shape; see [[Shape]])*
-	- circle - <ruby>[[圓]]<rt>⼔ㄋ</rt></ruby>
-	- line - <ruby>[[縄]]<rt>ㄙㄜㄫ</rt></ruby>
-	- edge - <ruby>[[辺界]]<rt>ㄅㄝㄋㄍ⼶</rt></ruby>
-	- side - <ruby>[[側面]]<rt>ㄐㄧㄎㄇ⼶ㄋ</rt></ruby>
+	- square - <ruby>[正方形](../words/正方形.md)<rt>ㄐㄧㄫㄈㄚㄫㄏㄝㄫ</rt></ruby>
+	- circle - <ruby>[圓](../words/圓.md)<rt>⼔ㄋ</rt></ruby>
+	- line - <ruby>[直線](../words/直線.md)<rt>ㄐㄧㄊㄙ⼶ㄋ</rt></ruby>
+	- edge - <ruby>[辺界](../words/辺界.md)<rt>ㄅㄝㄋㄍ⼶</rt></ruby>
+	- side - <ruby>[側面](../words/側面.md)<rt>ㄐㄧㄎㄇ⼶ㄋ</rt></ruby>
 - Perceptions :
-	- touch - <ruby>[[接触]]<rt>ㄐㄛㄆㄑㄛㄎ</rt></ruby>
-	- taste *(needs a word — [[趣味]] means "hobby, aesthetic taste," not the physical/gustatory sense)*
+	- touch - <ruby>[接触](../words/接触.md)<rt>ㄐㄛㄆㄑㄛㄎ</rt></ruby>
+	- taste - <ruby>[味覚](../words/味覚.md)<rt>ㄇㄨㄧㄍㄚㄎ</rt></ruby>
 - Speech Acts :
-	- answer - <ruby>[[答]]<rt>ㄉㄚㄆ</rt></ruby>
-	- ask - <ruby>[[質問]]<rt>ㄐㄧㄊㄇㄨㄋ</rt></ruby>
-	- thank - <ruby>[[感謝]]<rt>ㄍㄚㄇㄙ⼘</rt></ruby>
-	- greet - <ruby>[[迎接]]<rt>⼶ㄫㄐㄛㄆ</rt></ruby> *("greet, welcome, receive")*
-	- lie - <ruby>[[虚偽]]<rt>ㄏ⼄⼔ㄧ</rt></ruby>
-	- joke - <ruby>[[笑話]]<rt>ㄙ⼄ㄨㄏ⺢ㄧ</rt></ruby>
-	- call - <ruby>[[呼]]<rt>ㄏㄛ</rt></ruby>
-	- offer - <ruby>[[提供]]<rt>ㄙㄝㄍ⼄ㄫ</rt></ruby> *("offer, supply, provide"; <ruby>[[献上]]<rt>ㄏㄝㄋㄙ⼘ㄫ</rt></ruby> is the "offer as tribute" register)*
-	- choose - <ruby>[[選択]]<rt>ㄙ⼔ㄋㄉㄚㄎ</rt></ruby>
+	- answer - <ruby>[答](../words/答.md)<rt>ㄉㄚㄆ</rt></ruby>
+	- ask - <ruby>[質問](../words/質問.md)<rt>ㄐㄧㄊㄇㄨㄋ</rt></ruby>
+	- thank - <ruby>[感謝](../words/感謝.md)<rt>ㄍㄚㄇㄙ⼘</rt></ruby>
+	- greet - <ruby>[迎接](../words/迎接.md)<rt>⼶ㄫㄐㄛㄆ</rt></ruby>
+	- lie - <ruby>[虚偽](../words/虚偽.md)<rt>ㄏ⼄⼔ㄧ</rt></ruby>
+	- joke - <ruby>[笑話](../words/笑話.md)<rt>ㄙ⼄ㄨㄏ⺢ㄧ</rt></ruby>
+	- call - <ruby>[呼](../words/呼.md)<rt>ㄏㄛ</rt></ruby>
+	- offer - <ruby>[提供](../words/提供.md)<rt>ㄙㄝㄍ⼄ㄫ</rt></ruby>
+	- choose - <ruby>[選択](../words/選択.md)<rt>ㄙ⼔ㄋㄉㄚㄎ</rt></ruby>
 - Movements :
-	- leave - <ruby>[[離別]]<rt>ㄌㄝㄧㄅㄝㄊ</rt></ruby>
-	- go - <ruby>[[去]]<rt>ㄎ⼄</rt></ruby>
-	- follow - <ruby>[[追]]<rt>ㄊㄨㄧ</rt></ruby>
-	- hide - <ruby>[[隠蔵]]<rt>ㄜㄋㄑㄚㄫ</rt></ruby>
-	- run - <ruby>[[走]]<rt>ㄙㄛㄨ</rt></ruby>
-	- roll - <ruby>[[滾]]<rt>ㄍ⺢ㄋ</rt></ruby> *(tumbling/rolling motion, as of a ball; distinct from <ruby>[[巻]]<rt>ㄍ⼔ㄋ</rt></ruby> "to roll up," as a scroll)*
+	- leave - <ruby>[離別](../words/離別.md)<rt>ㄌㄝㄧㄅㄝㄊ</rt></ruby>
+	- go - <ruby>[去](../words/去.md)<rt>ㄎ⼄</rt></ruby>
+	- follow - <ruby>[追随](../words/追随.md)<rt>ㄊㄨㄧㄙㄨㄧ</rt></ruby>
+	- hide - <ruby>[隠匿](../words/隠匿.md)<rt>ㄜㄋㄋㄧㄎ</rt></ruby>
+	- run - <ruby>[走](../words/走.md)<rt>ㄙㄛㄨ</rt></ruby>
+	- roll - <ruby>[滾](../words/滾.md)<rt>ㄍ⺢ㄋ</rt></ruby>
 - Bodily :
-	- dance - <ruby>[[跳舞]]<rt>ㄊㄛㄨㄇㄨ</rt></ruby>
-	- kiss - <ruby>[[接吻]]<rt>ㄐㄛㄆㄇㄨㄋ</rt></ruby>
-	- smile - <ruby>[[笑]]<rt>ㄙ⼄ㄨ</rt></ruby>
-	- cry - <ruby>[[哭]]<rt>ㄎㄛㄎ</rt></ruby>
-	- point - <ruby>[[点]]<rt>ㄉㄝㄇ</rt></ruby>
+	- dance - <ruby>[跳舞](../words/跳舞.md)<rt>ㄊㄛㄨㄇㄨ</rt></ruby>
+	- kiss - <ruby>[接吻](../words/接吻.md)<rt>ㄐㄛㄆㄇㄨㄋ</rt></ruby>
+	- smile - <ruby>[笑](../words/笑.md)<rt>ㄙ⼄ㄨ</rt></ruby>
+	- cry - <ruby>[哭](../words/哭.md)<rt>ㄎㄛㄎ</rt></ruby>
+	- point - <ruby>[指示](../words/指示.md)<rt>ㄐㄧㄜㄍㄝ</rt></ruby>
 - Conflict :
-	- annoy - <ruby>[[刺激]]<rt>ㄑㄧㄎㄍㄝㄎ</rt></ruby> *("provoke, irritate")*
-	- hurt - <ruby>[[傷害]]<rt>ㄙ⼘ㄫㄏㄚㄧ</rt></ruby> *("wound, injure, hurt, assault")*
-	- crime - <ruby>[[犯罪]]<rt>ㄅㄚㄇㄐㄛㄧ</rt></ruby>
-	- destroy - <ruby>[[毀]]<rt>ㄏ⼔ㄧ</rt></ruby>
-	- trick - <ruby>[[秘訣]]<rt>ㄅㄧㄜㄍ⼔ㄊ</rt></ruby>
+	- annoy - <ruby>[煩](../words/煩.md)<rt>ㄈㄛㄇ</rt></ruby>
+	- hurt - <ruby>[傷害](../words/傷害.md)<rt>ㄙ⼘ㄫㄏㄚㄧ</rt></ruby>
+	- crime - <ruby>[犯罪](../words/犯罪.md)<rt>ㄅㄚㄇㄐㄛㄧ</rt></ruby>
+	- destroy - <ruby>[毀](../words/毀.md)<rt>ㄏ⼔ㄧ</rt></ruby>
+	- trick - <ruby>[計略](../words/計略.md)<rt>ㄍㄝㄧㄌ⼘ㄎ</rt></ruby>
 - Society :
-	- allow - <ruby>[[許]]<rt>ㄏ⼄</rt></ruby>
-	- meet - <ruby>[[会]]<rt>ㄏ⼔</rt></ruby>
-	- help - <ruby>[[幇助]]<rt>ㄅㄚㄫㄐㄛ</rt></ruby>
+	- allow - <ruby>[許](../words/許.md)<rt>ㄏ⼄</rt></ruby>
+	- meet - <ruby>[会](../words/会.md)<rt>ㄏ⼔</rt></ruby>
+	- help - <ruby>[幇助](../words/幇助.md)<rt>ㄅㄚㄫㄐㄛ</rt></ruby>
 - Manipulations :
-	- put - <ruby>[[置]]<rt>ㄑㄧ</rt></ruby>
-	- take - <ruby>[[拿捕]]<rt>ㄋㄚㄅㄛ</rt></ruby>
-	- have - <ruby>[[有]]<rt>⼜</rt></ruby>
-	- build - <ruby>[[建築]]<rt>ㄍㄝㄋㄐㄨㄎ</rt></ruby>
-	- fold - <ruby>[[折畳]]<rt>ㄐㄝㄊㄉㄝㄆ</rt></ruby>
-	- add - <ruby>[[添加]]<rt>ㄊㄝㄇㄍㄚ</rt></ruby>
+	- put - <ruby>[置](../words/置.md)<rt>ㄑㄧ</rt></ruby>
+	- take - <ruby>[取得](../words/取得.md)<rt>ㄑㄛㄨㄊㄜㄎ</rt></ruby>
+	- have - <ruby>[有](../words/有.md)<rt>⼜</rt></ruby>
+	- build - <ruby>[建築](../words/建築.md)<rt>ㄍㄝㄋㄐㄨㄎ</rt></ruby>
+	- fold - <ruby>[折畳](../words/折畳.md)<rt>ㄐㄝㄊㄉㄝㄆ</rt></ruby>
+	- add - <ruby>[添加](../words/添加.md)<rt>ㄊㄝㄇㄍㄚ</rt></ruby>
 - Acquisitions :
-	- buy - <ruby>[[購買]]<rt>ㄍㄛㄨㄇㄚㄧ</rt></ruby>
-	- sell - <ruby>[[販売]]<rt>ㄈㄛㄋㄇㄚㄧ</rt></ruby>
-	- need - <ruby>[[需要]]<rt>ㄙㄨ⼄ㄨ</rt></ruby>
-	- get - <ruby>[[獲得]]<rt>ㄏ⺢ㄎㄊㄜㄎ</rt></ruby>
-	- lose - <ruby>[[喪失]]<rt>ㄙㄚㄫㄙㄧㄊ</rt></ruby>
-	- search - <ruby>[[探索]]<rt>ㄊㄚㄇㄙㄚㄎ</rt></ruby>
-	- find - <ruby>[[発見]]<rt>ㄈㄚㄊㄍ⼶ㄋ</rt></ruby> *("discover, find out" — the discovery sense of "find," not "locate a lost thing")*
-	- trade - <ruby>[[貿易]]<rt>ㄇㄛㄨ⼶ㄎ</rt></ruby>
-	- keep - <ruby>[[維持]]<rt>⼶ㄧㄉㄧ</rt></ruby>
+	- buy - <ruby>[購買](../words/購買.md)<rt>ㄍㄛㄨㄇㄚㄧ</rt></ruby>
+	- sell - <ruby>[販売](../words/販売.md)<rt>ㄈㄛㄋㄇㄚㄧ</rt></ruby>
+	- need - <ruby>[必要](../words/必要.md)<rt>ㄅㄧㄊ⼄ㄨ</rt></ruby>
+	- get - <ruby>[獲得](../words/獲得.md)<rt>ㄏ⺢ㄎㄊㄜㄎ</rt></ruby>
+	- lose - <ruby>[喪失](../words/喪失.md)<rt>ㄙㄚㄫㄙㄧㄊ</rt></ruby>
+	- search - <ruby>[探索](../words/探索.md)<rt>ㄊㄚㄇㄙㄚㄎ</rt></ruby>
+	- find - <ruby>[発見](../words/発見.md)<rt>ㄈㄚㄊㄍ⼶ㄋ</rt></ruby>
+	- trade - <ruby>[貿易](../words/貿易.md)<rt>ㄇㄛㄨ⼶ㄎ</rt></ruby>
+	- keep - <ruby>[維持](../words/維持.md)<rt>⼶ㄧㄉㄧ</rt></ruby>
 - Containers :
-	- open - <ruby>[[開啓]]<rt>ㄎㄚㄧㄎㄝㄧ</rt></ruby>
-	- close - <ruby>[[閉]]<rt>ㄅㄝㄧ</rt></ruby>
-	- cover - <ruby>[[遮蔽]]<rt>ㄐㄚ·ㄆㄝ</rt></ruby>
+	- open - <ruby>[開啓](../words/開啓.md)<rt>ㄎㄚㄧㄎㄝㄧ</rt></ruby>
+	- close - <ruby>[閉](../words/閉.md)<rt>ㄅㄝㄧ</rt></ruby>
+	- cover - <ruby>[覆蓋](../words/覆蓋.md)<rt>ㄈㄨㄎㄍㄚㄧ</rt></ruby>
 
 ## Grammar
 - Conjunctions :
-	- but - <ruby>[[但]]<rt>ㄉㄚㄋ</rt></ruby>
-	- or - <ruby>[[或]]<rt>ㄏㄛㄎ</rt></ruby>
-	- though - <ruby>[[雖]]<rt>ㄙㄨㄧ</rt></ruby> *(concessive linker, "although, even though")*
-	- until - <ruby>[[至]]<rt>ㄐㄧㄜ</rt></ruby>
+	- but - <ruby>[但](../words/但.md)<rt>ㄉㄚㄋ</rt></ruby>
+	- or - <ruby>[或](../words/或.md)<rt>ㄏㄛㄎ</rt></ruby>
+	- though - <ruby>[雖](../words/雖.md)<rt>ㄙㄨㄧ</rt></ruby>
+	- until - <ruby>[至](../words/至.md)<rt>ㄐㄧㄜ</rt></ruby>
 - Prepositions :
-	- toward - <ruby>[[向]]<rt>ㄏ⼘ㄫ</rt></ruby>
-	- for - <ruby>[[為]]<rt>⼔ㄋ</rt></ruby> *(the co-verb "for, because of," as in Japanese 為 and Korean 위하여; the plain recipient is the dative 于 — see [[Grammar]])*
-	- without - <ruby>[[無]]<rt>ㄇㄜ</rt></ruby> *("lack, not have": 無X, as in Japanese なし, Korean 없이 and Chinese 無/沒有 — see [[Locatives]])*
-	- against - <ruby>[[反対]]<rt>ㄈㄛㄋㄉㄛㄧ</rt></ruby> *("be opposite, oppose," the stand-in for 対; CJKV say "facing" rather than a separate preposition — see [[Locatives]])*
-	- on - <ruby>[[上]]<rt>ㄙ⼘ㄫ</rt></ruby> *(CJKV make no on/above split: the relational noun 上 follows the landmark and the whole phrase takes 於, as in 机之上於. Contact is made explicit with <ruby>[[表面]]<rt>ㄅ⼘ㄨㄇ⼶ㄋ</rt></ruby> "surface, face": 机之表面於 — see [[Locatives]])*
-	- about - <ruby>[[就]]<rt>ㄑ⺢ㄧ</rt></ruby>
-	- behind - <ruby>[[背後]]<rt>ㄅㄛㄧㄏㄨㄛ</rt></ruby>
-	- across - <ruby>[[亙]]<rt>ㄍㄨㄫ</rt></ruby>
-	- over - <ruby>[[了]]<rt>ㄌ⼘ㄨ</rt></ruby>
-	- under - <ruby>[[下]]<rt>ㄏㄚ</rt></ruby>
+	- toward - <ruby>[向](../words/向.md)<rt>ㄏ⼘ㄫ</rt></ruby>
+	- for - <ruby>[為](../words/為.md)<rt>⼔ㄋ</rt></ruby>
+	- without - <ruby>[無](../words/無.md)<rt>ㄇㄜ</rt></ruby>
+	- against - <ruby>[反対](../words/反対.md)<rt>ㄈㄛㄋㄉㄛㄧ</rt></ruby>
+	- on - <ruby>[上](../words/上.md)<rt>ㄙ⼘ㄫ</rt></ruby>
+	- about - <ruby>[就](../words/就.md)<rt>ㄑ⺢ㄧ</rt></ruby>
+	- behind - <ruby>[背後](../words/背後.md)<rt>ㄅㄛㄧㄏㄨㄛ</rt></ruby>
+	- across - <ruby>[亙](../words/亙.md)<rt>ㄍㄨㄫ</rt></ruby>
+	- over - <ruby>[了](../words/了.md)<rt>ㄌ⼘ㄨ</rt></ruby> (as said on the radio or online, like "roger")
+	- under - <ruby>[下](../words/下.md)<rt>ㄏㄚ</rt></ruby>
 - Adverbs :
-	- perhaps - <ruby>[[可能]]<rt>ㄎㄜ·ㄋㄜㄫ</rt></ruby>
-	- indeed - <ruby>[[矣]]<rt>⼔</rt></ruby>
-	- thus - <ruby>[[焉]]<rt>ㄝㄋ</rt></ruby>, <ruby>[[所以]]<rt>ㄙㄜㄧ</rt></ruby> *(also "therefore, so, consequently" — see [[Grammar]])*
+	- perhaps - <ruby>[可能](../words/可能.md)<rt>ㄎㄜ·ㄋㄜㄫ</rt></ruby>
+	- indeed - <ruby>[矣](../words/矣.md)<rt>⼔</rt></ruby>
+	- thus - <ruby>[焉](../words/焉.md)<rt>ㄝㄋ</rt></ruby>, <ruby>[所以](../words/所以.md)<rt>ㄙㄜㄧ</rt></ruby>
 - Time :
-	- now - <ruby>[[現在]]<rt>ㄏ⼶ㄋㄐㄚㄧ</rt></ruby>
-	- then - <ruby>[[然後]]<rt>ㄋ⼶ㄋㄏㄨㄛ</rt></ruby>
-	- again - <ruby>[[再度]]<rt>ㄐㄚㄧㄉㄛ</rt></ruby>
-	- next - 次– *(the prefix 次, whose stand-in is <ruby>[[次第]]<rt>ㄑㄧㄜㄉㄝㄧ</rt></ruby>, as in <ruby>[[次日]]<rt>ㄑㄧㄜㄋㄧㄊ</rt></ruby> "next day"; <ruby>[[隣]]<rt>ㄌㄧㄋ</rt></ruby> "adjacent, next door" for position)*
+	- now - <ruby>[現在](../words/現在.md)<rt>ㄏ⼶ㄋㄐㄚㄧ</rt></ruby>
+	- then - <ruby>[然後](../words/然後.md)<rt>ㄋ⼶ㄋㄏㄨㄛ</rt></ruby>
+	- again - <ruby>[再度](../words/再度.md)<rt>ㄐㄚㄧㄉㄛ</rt></ruby>
+	- next - 次–
 - Degree :
-	- very - <ruby>[[頗]]<rt>ㄈㄚ</rt></ruby>
-	- too - <ruby>[[亦]]<rt>ㄜㄎ</rt></ruby>
-	- enough - <ruby>[[充分]]<rt>ㄑㄨㄫㄅㄨㄋ</rt></ruby>
+	- very - <ruby>[頗](../words/頗.md)<rt>ㄈㄚ</rt></ruby>
+	- too - <ruby>[過度](../words/過度.md)<rt>ㄍ⺢ㄉㄛ</rt></ruby>
+	- enough - <ruby>[充分](../words/充分.md)<rt>ㄑㄨㄫㄅㄨㄋ</rt></ruby>
 
 ## Courtesy
-please - <ruby>[[請]]<rt>ㄑㄧㄫ</rt></ruby> (SFP), thank you - <ruby>[[感謝]]<rt>ㄍㄚㄇㄙ⼘</rt></ruby> (I thank you), you're welcome - gamsya+<ruby>[[別]]<rt>ㄅㄝㄊ</rt></ruby>, welcome  - <ruby>[[歓迎]]<rt>ㄏ⺢ㄋ·⼶ㄫ</rt></ruby>, hello/goodbye = <ruby>[[今日安]]<rt>ㄍㄧㄇㄋㄧㄊ·ㄚㄋ</rt></ruby>, yes - <ruby>[[爾]]<rt>ㄋㄝ</rt></ruby>, no - <ruby>[[否]]<rt>ㄈㄚㄨ</rt></ruby>
+- please - <ruby>[請](../words/請.md)<rt>ㄑㄧㄫ</rt></ruby> (sentence-final particle)
+- thank you - <ruby>[感謝](../words/感謝.md)<rt>ㄍㄚㄇㄙ⼘</rt></ruby> (I thank you)
+- you're welcome - <ruby>[感謝](../words/感謝.md)<rt>ㄍㄚㄇㄙ⼘</rt></ruby><ruby>[別](../words/別.md)<rt>ㄅㄝㄊ</rt></ruby>
+- welcome - <ruby>[歓迎](../words/歓迎.md)<rt>ㄏ⺢ㄋ·⼶ㄫ</rt></ruby>
+- hello - <ruby>[今日安](../words/今日安.md)<rt>ㄍㄧㄇㄋㄧㄊ·ㄚㄋ</rt></ruby>
+- goodbye - <ruby>[再見](../words/再見.md)<rt>ㄐㄚㄧㄍ⼶ㄋ</rt></ruby>
+- yes - <ruby>[爾](../words/爾.md)<rt>ㄋㄝ</rt></ruby>
+- no - <ruby>[否](../words/否.md)<rt>ㄈㄚㄨ</rt></ruby>
 
 ## Modern
 - Air :
-	- airport - <ruby>[[空港]]<rt>ㄎㄛㄫㄏㄛㄫ</rt></ruby>
-	- airplane - <ruby>[[../words/飛行机|飛行机]]<rt>ㄈㄝㄧㄏㄚㄫㄍㄧㄜ</rt></ruby>
+	- airport - <ruby>[空港](../words/空港.md)<rt>ㄎㄛㄫㄏㄛㄫ</rt></ruby>
+	- airplane - <ruby>[飛行机](../words/飛行机.md)<rt>ㄈㄝㄧㄏㄚㄫㄍㄧㄜ</rt></ruby>
 - Cars :
-	- car - <ruby>[[車]]<rt>ㄑ⺢</rt></ruby>
-	- bus - <ruby>[[公車]]<rt>ㄍㄛㄫㄑ⺢</rt></ruby> *(literally "public vehicle")*
-	- license - <ruby>[[駕照]]<rt>ㄍㄚㄐㄛㄨ</rt></ruby> *(driver's license)*
-	- gas station - <ruby>[[加油站]]<rt>ㄍㄚ⼜ㄐㄚㄇ</rt></ruby>
-	- motor - <ruby>[[発動机]]<rt>ㄈㄚㄊㄉㄛㄫㄍㄧㄜ</rt></ruby>
-	- taxi - <ruby>[[計程車]]<rt>ㄍㄝㄧㄉㄧㄫㄑ⺢</rt></ruby>
-	- truck - <ruby>[[貨車]]<rt>ㄏ⺢ㄑ⺢</rt></ruby>
-	- gasoline - <ruby>[[汽油]]<rt>ㄎㄧㄜ⼜</rt></ruby>
+	- car - <ruby>[車](../words/車.md)<rt>ㄑ⺢</rt></ruby>
+	- bus - <ruby>[公車](../words/公車.md)<rt>ㄍㄛㄫㄑ⺢</rt></ruby>
+	- license - <ruby>[駕照](../words/駕照.md)<rt>ㄍㄚㄐㄛㄨ</rt></ruby>
+	- gas station - <ruby>[加油站](../words/加油站.md)<rt>ㄍㄚ⼜ㄐㄚㄇ</rt></ruby>
+	- motor - <ruby>[発動机](../words/発動机.md)<rt>ㄈㄚㄊㄉㄛㄫㄍㄧㄜ</rt></ruby>
+	- taxi - <ruby>[計程車](../words/計程車.md)<rt>ㄍㄝㄧㄉㄧㄫㄑ⺢</rt></ruby>
+	- truck - <ruby>[貨車](../words/貨車.md)<rt>ㄏ⺢ㄑ⺢</rt></ruby>
+	- gasoline - <ruby>[汽油](../words/汽油.md)<rt>ㄎㄧㄜ⼜</rt></ruby>
 - Other :
-	- bicycle - <ruby>[[自転車]]<rt>ㄐㄧㄜㄐ⼔ㄋㄑ⺢</rt></ruby>
-	- railroad - <ruby>[[鉄道]]<rt>ㄊㄝㄊㄉㄚㄨ</rt></ruby>
-	- train station - <ruby>[[駅]]<rt>⼶ㄎ</rt></ruby> *("station," now the everyday word for a rail station; see also <ruby>[[列車]]<rt>ㄌㄝㄊㄑ⺢</rt></ruby>)*
-	- subway - <ruby>[[地下道]]<rt>ㄉㄧㄜㄏㄚㄉㄚㄨ</rt></ruby> *(its own gloss is "tunnel, underpass, subway" — likely the British "pedestrian underpass" sense, not confirmed for "underground train system")*
-	- spaceship - <ruby>[[宇宙船]]<rt>ㄨㄐㄨㄛㄙ⼔ㄇ</rt></ruby>
+	- bicycle - <ruby>[自転車](../words/自転車.md)<rt>ㄐㄧㄜㄐ⼔ㄋㄑ⺢</rt></ruby>
+	- railroad - <ruby>[鉄道](../words/鉄道.md)<rt>ㄊㄝㄊㄉㄚㄨ</rt></ruby>
+	- train station - <ruby>[駅](../words/駅.md)<rt>⼶ㄎ</rt></ruby>
+	- subway - <ruby>[地下鉄](../words/地下鉄.md)<rt>ㄉㄧㄜㄏㄚㄊㄝㄊ</rt></ruby>
+	- spaceship - <ruby>[宇宙船](../words/宇宙船.md)<rt>ㄨㄐㄨㄛㄙ⼔ㄇ</rt></ruby>
 - Computer :
-	- computer - <ruby>[[電脳]]<rt>ㄉㄝㄋㄋㄚㄨ</rt></ruby>
-	- disk - <ruby>[[磁盤]]<rt>ㄐㄧㄅㄚㄋ</rt></ruby>
-	- chip - <ruby>[[晶片]]<rt>ㄐㄧㄫㄆㄝㄋ</rt></ruby>
-	- CPU - <ruby>[[中央処理器]]<rt>ㄐㄨㄫ⼘ㄫㄑㄛㄌㄧ·ㄎㄧㄜ</rt></ruby>
+	- computer - <ruby>[電脳](../words/電脳.md)<rt>ㄉㄝㄋㄋㄚㄨ</rt></ruby>
+	- disk - <ruby>[磁盤](../words/磁盤.md)<rt>ㄐㄧㄅㄚㄋ</rt></ruby>
+	- chip - <ruby>[晶片](../words/晶片.md)<rt>ㄐㄧㄫㄆㄝㄋ</rt></ruby>
+	- CPU - <ruby>[中央処理器](../words/中央処理器.md)<rt>ㄐㄨㄫ⼘ㄫㄑㄛㄌㄧ·ㄎㄧㄜ</rt></ruby>
 - Accessories :
-	- DVD *(needs a word)*
-	- hard drive - <ruby>[[硬盤]]<rt>ㄚㄫㄅㄚㄋ</rt></ruby>
-	- keyboard - <ruby>[[鍵盤]]<rt>ㄍ⼶ㄋㄅㄚㄋ</rt></ruby>
-	- mouse - <ruby>[[滑鼠]]<rt>ㄏ⺢ㄊㄙ⼄</rt></ruby>
-	- monitor - <ruby>[[顕示器]]<rt>ㄏㄝㄋㄍㄝ·ㄎㄧㄜ</rt></ruby>
+	- hard drive - <ruby>[硬盤](../words/硬盤.md)<rt>ㄚㄫㄅㄚㄋ</rt></ruby>
+	- keyboard - <ruby>[鍵盤](../words/鍵盤.md)<rt>ㄍ⼶ㄋㄅㄚㄋ</rt></ruby>
+	- mouse - <ruby>[滑鼠](../words/滑鼠.md)<rt>ㄏ⺢ㄊㄙ⼄</rt></ruby>
+	- monitor - <ruby>[顕示器](../words/顕示器.md)<rt>ㄏㄝㄋㄍㄝ·ㄎㄧㄜ</rt></ruby>
 - Programs :
-	- program - <ruby>[[程序]]<rt>ㄉㄧㄫㄙ⼄</rt></ruby>
-	- game - <ruby>[[遊戯]]<rt>⼜ㄛㄏㄨㄧ</rt></ruby> *(same word as above; CJKV call a video game by the same word as a game)*
-	- word processor *(needs a word)*
-	- compiler - <ruby>[[編訳器]]<rt>ㄅ⼶ㄋ⼶ㄎㄎㄧㄜ</rt></ruby>
+	- program - <ruby>[程序](../words/程序.md)<rt>ㄉㄧㄫㄙ⼄</rt></ruby>
+	- game - <ruby>[遊戯](../words/遊戯.md)<rt>⼜ㄛㄏㄨㄧ</rt></ruby>
+	- word processor
+	- compiler - <ruby>[編訳器](../words/編訳器.md)<rt>ㄅ⼶ㄋ⼶ㄎㄎㄧㄜ</rt></ruby>
 - Internet :
-	- internet - <ruby>[[互連網]]<rt>ㄏㄛㄌ⼶ㄋㄇㄚㄫ</rt></ruby>
-	- email - <ruby>[[電子郵件]]<rt>ㄉㄝㄋㄐㄜㄨㄛㄍ⼶ㄋ</rt></ruby>
-	- web - <ruby>[[網絡]]<rt>ㄇㄚㄫㄌㄚㄎ</rt></ruby>
-	- website - <ruby>[[網站]]<rt>ㄇㄚㄫㄐㄚㄇ</rt></ruby>
-	- download - <ruby>[[下載]]<rt>ㄏㄚㄐㄚㄧ</rt></ruby>
-	- browser - <ruby>[[閲覧]]<rt>⼶ㄊㄌㄚㄇ</rt></ruby> *(the act: 閲覧; a browser is the 閲覧 software, 閲覧 + 器 on the 顕示器 pattern, not coined separately)*
-	- blog - <ruby>[[部落格]]<rt>ㄅㄛㄨㄌㄚㄎㄍㄚㄎ</rt></ruby>
-	- post - <ruby>[[投稿]]<rt>ㄉㄛㄨㄍㄚㄨ</rt></ruby> *(to post writing online; <ruby>[[郵便]]<rt>ㄨㄛㄅ⼶ㄋ</rt></ruby> is postal mail)*
-	- flame - <ruby>[[火炎]]<rt>ㄏ⺢ㄝㄇ</rt></ruby>
-	- lurker - <ruby>[[潜水]]<rt>ㄐㄝㄇㄙㄨ</rt></ruby> *(to dive; to lurk — read a forum without posting)*
-	- newb - <ruby>[[新手]]<rt>ㄙㄧㄋㄙ⼜</rt></ruby> *("beginner, novice, newcomer")*
-	- chat - <ruby>[[聊]]<rt>ㄌ⼘ㄨ</rt></ruby>
+	- internet - <ruby>[互連網](../words/互連網.md)<rt>ㄏㄛㄌ⼶ㄋㄇㄚㄫ</rt></ruby>
+	- email - <ruby>[電子郵件](../words/電子郵件.md)<rt>ㄉㄝㄋㄐㄜㄨㄛㄍ⼶ㄋ</rt></ruby>
+	- web - <ruby>[網絡](../words/網絡.md)<rt>ㄇㄚㄫㄌㄚㄎ</rt></ruby>
+	- website - <ruby>[網站](../words/網站.md)<rt>ㄇㄚㄫㄐㄚㄇ</rt></ruby>
+	- download - <ruby>[下載](../words/下載.md)<rt>ㄏㄚㄐㄚㄧ</rt></ruby>
+	- browser - <ruby>[閲覧](../words/閲覧.md)<rt>⼶ㄊㄌㄚㄇ</rt></ruby>
+	- blog - <ruby>[部落格](../words/部落格.md)<rt>ㄅㄛㄨㄌㄚㄎㄍㄚㄎ</rt></ruby>
+	- post - <ruby>[投稿](../words/投稿.md)<rt>ㄉㄛㄨㄍㄚㄨ</rt></ruby>
+	- flame - <ruby>[筆戦](../words/筆戦.md)<rt>ㄆㄨㄊㄐㄝㄋ</rt></ruby>
+	- lurker - <ruby>[潜水](../words/潜水.md)<rt>ㄐㄝㄇㄙㄨ</rt></ruby> (literally "to dive")
+	- newb - <ruby>[新手](../words/新手.md)<rt>ㄙㄧㄋㄙ⼜</rt></ruby>
+	- chat - <ruby>[聊](../words/聊.md)<rt>ㄌ⼘ㄨ</rt></ruby>
 - Disciplines :
-	- physics - <ruby>[[物理学]]<rt>ㄇㄨㄊㄌㄧㄏㄚㄎ</rt></ruby>
-	- chemistry - <ruby>[[化学]]<rt>ㄏ⺢ㄏㄚㄎ</rt></ruby>
-	- biology - <ruby>[[生物学]]<rt>ㄙㄚㄫㄇㄨㄊㄏㄚㄎ</rt></ruby>
-	- electricity - <ruby>[[電気]]<rt>ㄉㄝㄋㄎㄧㄜ</rt></ruby>
-	- magnetism - <ruby>[[磁性]]<rt>ㄐㄧㄙㄧㄫ</rt></ruby>
-	- mathematics - <ruby>[[数学]]<rt>ㄙㄨㄏㄚㄎ</rt></ruby>
+	- physics - <ruby>[物理学](../words/物理学.md)<rt>ㄇㄨㄊㄌㄧㄏㄚㄎ</rt></ruby>
+	- chemistry - <ruby>[化学](../words/化学.md)<rt>ㄏ⺢ㄏㄚㄎ</rt></ruby>
+	- biology - <ruby>[生物学](../words/生物学.md)<rt>ㄙㄚㄫㄇㄨㄊㄏㄚㄎ</rt></ruby>
+	- electricity - <ruby>[電気](../words/電気.md)<rt>ㄉㄝㄋㄎㄧㄜ</rt></ruby>
+	- magnetism - <ruby>[磁性](../words/磁性.md)<rt>ㄐㄧㄙㄧㄫ</rt></ruby>
+	- mathematics - <ruby>[数学](../words/数学.md)<rt>ㄙㄨㄏㄚㄎ</rt></ruby>
 - Physics
-	- atom - <ruby>[[原子]]<rt>⼔ㄋㄐㄧ</rt></ruby>,
-	- molecule - <ruby>[[分子]]<rt>ㄅㄨㄋㄐㄚ</rt></ruby>,
-	- energy - <ruby>[[能量]]<rt>ㄋㄜㄫㄌ⼘ㄫ</rt></ruby>
-	- nuclear - <ruby>[[核]]<rt>ㄏㄚㄎ</rt></ruby> *("nucleus," used attributively)*
-	- particle - <ruby>[[粒子]]<rt>ㄌㄨㄆㄐㄜ</rt></ruby>,
-	- photon - <ruby>[[光子]]<rt>ㄍ⺢ㄫㄐㄧ</rt></ruby>,
-	- proton - <ruby>[[陽子]]<rt>⼘ㄫㄐㄧ</rt></ruby>,
-	- neutron - <ruby>[[中性子]]<rt>ㄐㄨㄫㄙㄧㄫㄐㄜ</rt></ruby>
-	- electron - <ruby>[[電子]]<rt>ㄉㄝㄋㄐㄧ</rt></ruby>
+	- atom - <ruby>[原子](../words/原子.md)<rt>⼔ㄋㄐㄜ</rt></ruby>,
+	- molecule - <ruby>[分子](../words/分子.md)<rt>ㄅㄨㄋㄐㄜ</rt></ruby>,
+	- energy - <ruby>[能量](../words/能量.md)<rt>ㄋㄜㄫㄌ⼘ㄫ</rt></ruby>
+	- nuclear - <ruby>[核](../words/核.md)<rt>ㄏㄚㄎ</rt></ruby>
+	- particle - <ruby>[粒子](../words/粒子.md)<rt>ㄌㄨㄆㄐㄜ</rt></ruby>,
+	- photon - <ruby>[光子](../words/光子.md)<rt>ㄎ⺢ㄫㄐㄜ</rt></ruby>,
+	- proton - <ruby>[陽子](../words/陽子.md)<rt>⼘ㄫㄐㄜ</rt></ruby>,
+	- neutron - <ruby>[中性子](../words/中性子.md)<rt>ㄐㄨㄫㄙㄧㄫㄐㄜ</rt></ruby>
+	- electron - <ruby>[電子](../words/電子.md)<rt>ㄉㄝㄋㄐㄜ</rt></ruby>
 - Biology :
-	- cell - <ruby>[[細胞]]<rt>ㄙㄝㄧㄅ⼘ㄨ</rt></ruby>,
-	- evolution - <ruby>[[進化]]<rt>ㄐㄧㄋㄏ⺢</rt></ruby><ruby>[[事]]<rt>ㄐㄧ</rt></ruby>,
-	- gene - <ruby>[[遺伝子]]<rt>⼶ㄧㄐ⼔ㄋㄐㄜ</rt></ruby>
+	- cell - <ruby>[細胞](../words/細胞.md)<rt>ㄙㄝㄧㄅ⼘ㄨ</rt></ruby>,
+	- evolution - <ruby>[進化](../words/進化.md)<rt>ㄐㄧㄋㄏ⺢</rt></ruby>
+	- gene - <ruby>[遺伝子](../words/遺伝子.md)<rt>⼶ㄧㄐ⼔ㄋㄐㄜ</rt></ruby>
 - Substance :
-	- plastic - <ruby>[[塑膠]]<rt>ㄙㄛㄍ⼄ㄨ</rt></ruby>
+	- plastic - <ruby>[塑膠](../words/塑膠.md)<rt>ㄙㄛㄍ⼄ㄨ</rt></ruby>
 - Appliance :
-	- stove - <ruby>[[火炉]]<rt>ㄏ⺢ㄌㄛ</rt></ruby> *(furnace, boiler; CJKV use one word for stove, hearth and furnace)*
-	- sink - <ruby>[[水槽]]<rt>ㄙㄨㄐㄚㄨ</rt></ruby> *(the fixture; "water tank, trough")*
-	- dishwasher - <ruby>[[洗碗机]]<rt>ㄙㄝㄋ·⺢ㄋㄍㄧㄜ</rt></ruby>
-	- refrigerator - <ruby>[[冷蔵庫]]<rt>ㄌㄚㄫㄑㄚㄫㄎㄛ</rt></ruby>
-	- washer - <ruby>[[洗衣机]]<rt>ㄙㄝㄋ·ㄧㄜㄍㄧㄜ</rt></ruby>
-	- dryer - <ruby>[[乾燥机]]<rt>ㄍ⼶ㄋㄙㄚㄨㄍㄧㄜ</rt></ruby>
-	- furnace - <ruby>[[火炉]]<rt>ㄏ⺢ㄌㄛ</rt></ruby>
-	- AC - <ruby>[[空調]]<rt>ㄎㄛㄫㄐㄨㄛ</rt></ruby>
+	- stove - <ruby>[火炉](../words/火炉.md)<rt>ㄏ⺢ㄌㄛ</rt></ruby>
+	- sink - <ruby>[水槽](../words/水槽.md)<rt>ㄙㄨㄐㄚㄨ</rt></ruby>
+	- dishwasher - <ruby>[洗碗机](../words/洗碗机.md)<rt>ㄙㄝㄋ·⺢ㄋㄍㄧㄜ</rt></ruby>
+	- refrigerator - <ruby>[冷蔵庫](../words/冷蔵庫.md)<rt>ㄌㄚㄫㄑㄚㄫㄎㄛ</rt></ruby>
+	- washer - <ruby>[洗衣机](../words/洗衣机.md)<rt>ㄙㄝㄋ·ㄧㄜㄍㄧㄜ</rt></ruby>
+	- dryer - <ruby>[乾燥机](../words/乾燥机.md)<rt>ㄍ⼶ㄋㄙㄚㄨㄍㄧㄜ</rt></ruby>
+	- furnace - <ruby>[火炉](../words/火炉.md)<rt>ㄏ⺢ㄌㄛ</rt></ruby>
+	- AC - <ruby>[空調](../words/空調.md)<rt>ㄎㄛㄫㄐㄨㄛ</rt></ruby>
 - Film :
-	- camera - <ruby>[[照相机]]<rt>ㄐㄛㄨㄙㄚㄫㄍㄧㄜ</rt></ruby>
-	- film - <ruby>[[膠片]]<rt>ㄍ⼄ㄨ·ㄆㄝㄋ</rt></ruby> *(the physical film; the finished movie is 映画)*
-	- photo - <ruby>[[写真]]<rt>ㄙ⼘ㄐㄧㄋ</rt></ruby> *("photograph")*
-	- movie/video - <ruby>[[電影]]<rt>ㄉㄝㄋ·⼶ㄫ</rt></ruby>
-	- animation - <ruby>[[動画]]<rt>ㄉㄛㄫㄏ⺢ㄎ</rt></ruby>
-	- theater - <ruby>[[劇場]]<rt>ㄍㄝㄎㄐㄚㄫ</rt></ruby>
+	- camera - <ruby>[照相机](../words/照相机.md)<rt>ㄐㄛㄨㄙㄚㄫㄍㄧㄜ</rt></ruby>
+	- film - <ruby>[膠片](../words/膠片.md)<rt>ㄍ⼄ㄨ·ㄆㄝㄋ</rt></ruby>
+	- photo - <ruby>[写真](../words/写真.md)<rt>ㄙ⼘ㄐㄧㄋ</rt></ruby>
+	- movie/video - <ruby>[電影](../words/電影.md)<rt>ㄉㄝㄋ·⼶ㄫ</rt></ruby>
+	- animation - <ruby>[動画](../words/動画.md)<rt>ㄉㄛㄫㄏ⺢ㄎ</rt></ruby>
+	- theater - <ruby>[劇場](../words/劇場.md)<rt>ㄍㄝㄎㄐㄚㄫ</rt></ruby>
 - Recording :
-	- CD - <ruby>[[光盤]]<rt>ㄎ⺢ㄫㄅㄚㄋ</rt></ruby>
-	- record - <ruby>[[唱片]]<rt>ㄑ⺢ㄫㄆㄝㄋ</rt></ruby>
-	- tape - <ruby>[[磁帯]]<rt>ㄐㄧ·ㄊㄚㄧ</rt></ruby>
-	- stereo - <ruby>[[立体声]]<rt>ㄌㄧㄆㄊㄝㄧㄙㄧㄫ</rt></ruby>
+	- CD - <ruby>[光盤](../words/光盤.md)<rt>ㄎ⺢ㄫㄅㄚㄋ</rt></ruby>
+	- record - <ruby>[唱片](../words/唱片.md)<rt>ㄑ⺢ㄫㄆㄝㄋ</rt></ruby>
+	- tape - <ruby>[磁帯](../words/磁帯.md)<rt>ㄐㄧ·ㄊㄚㄧ</rt></ruby>
+	- stereo - <ruby>[立体声](../words/立体声.md)<rt>ㄌㄧㄆㄊㄝㄧㄙㄧㄫ</rt></ruby>
 - Weaponry :
-	- gun - <ruby>[[銃]]<rt>ㄑㄨㄫ</rt></ruby>
-	- rifle - <ruby>[[歩槍]]<rt>ㄅㄛㄑ⺢ㄫ</rt></ruby>
-	- tank - <ruby>[[戦車]]<rt>ㄐㄝㄋㄑ⺢</rt></ruby>
-	- infantry - <ruby>[[歩兵]]<rt>ㄅㄛㄅ⼶ㄫ</rt></ruby>
-	- cavalry - <ruby>[[騎兵]]<rt>ㄍㄨㄧㄅ⼶ㄫ</rt></ruby>
-	- artillery - <ruby>[[砲兵]]<rt>ㄅ⼘ㄨㄅ⼶ㄫ</rt></ruby>
-	- bomb - <ruby>[[爆弾]]<rt>ㄅㄛㄎㄉㄚㄋ</rt></ruby>
+	- gun - <ruby>[銃](../words/銃.md)<rt>ㄑㄨㄫ</rt></ruby>
+	- rifle - <ruby>[歩槍](../words/歩槍.md)<rt>ㄅㄛㄑ⺢ㄫ</rt></ruby>
+	- tank - <ruby>[戦車](../words/戦車.md)<rt>ㄐㄝㄋㄑ⺢</rt></ruby>
+	- infantry - <ruby>[歩兵](../words/歩兵.md)<rt>ㄅㄛㄅ⼶ㄫ</rt></ruby>
+	- cavalry - <ruby>[騎兵](../words/騎兵.md)<rt>ㄍㄨㄧㄅ⼶ㄫ</rt></ruby>
+	- artillery - <ruby>[砲兵](../words/砲兵.md)<rt>ㄅ⼘ㄨㄅ⼶ㄫ</rt></ruby>
+	- bomb - <ruby>[爆弾](../words/爆弾.md)<rt>ㄅㄛㄎㄉㄚㄋ</rt></ruby>
 - Office :
-	- copier - <ruby>[[複印机]]<rt>ㄅㄨㄎ·ㄧㄋㄍㄧㄜ</rt></ruby>
-	- typewriter - <ruby>[[打字机]]<rt>ㄉㄚㄐㄧㄍㄧㄜ</rt></ruby>
-	- scanner - <ruby>[[掃描儀]]<rt>ㄙㄚㄨㄇ⼘ㄨㄜㄧ</rt></ruby>
+	- copier - <ruby>[複印机](../words/複印机.md)<rt>ㄅㄨㄎ·ㄧㄋㄍㄧㄜ</rt></ruby>
+	- typewriter - <ruby>[打字机](../words/打字机.md)<rt>ㄉㄚㄐㄧㄍㄧㄜ</rt></ruby>
+	- scanner - <ruby>[掃描儀](../words/掃描儀.md)<rt>ㄙㄚㄨㄇ⼘ㄨㄜㄧ</rt></ruby>
 - Media :
-	- newspaper - <ruby>[[日報]]<rt>ㄋㄧㄊㄅㄚㄨ</rt></ruby>
-	- magazine - <ruby>[[雑誌]]<rt>ㄐㄚㄆㄐㄧ</rt></ruby>
-	- telephone - <ruby>[[電話]]<rt>ㄉㄝㄋㄏ⺢ㄧ</rt></ruby>
-	- television - <ruby>[[電視]]<rt>ㄉㄝㄋㄙㄧㄜ</rt></ruby>
-	- radio - <ruby>[[収音机]]<rt>ㄙㄨㄛㄨㄇㄍㄧㄜ</rt></ruby>
-	- comic - <ruby>[[漫画]]<rt>ㄇㄚㄋㄏ⺢ㄎ</rt></ruby> *("comic, cartoon, manga")*
+	- newspaper - <ruby>[日報](../words/日報.md)<rt>ㄋㄧㄊㄅㄚㄨ</rt></ruby>
+	- magazine - <ruby>[雑誌](../words/雑誌.md)<rt>ㄐㄚㄆㄐㄧ</rt></ruby>
+	- telephone - <ruby>[電話](../words/電話.md)<rt>ㄉㄝㄋㄏ⺢ㄧ</rt></ruby>
+	- television - <ruby>[電視](../words/電視.md)<rt>ㄉㄝㄋㄙㄧㄜ</rt></ruby>
+	- radio - <ruby>[収音机](../words/収音机.md)<rt>ㄙㄨㄛㄨㄇㄍㄧㄜ</rt></ruby>
+	- comic - <ruby>[漫画](../words/漫画.md)<rt>ㄇㄚㄋㄏ⺢ㄎ</rt></ruby>
 - Other :
-	- elevator - <ruby>[[昇降机]]<rt>ㄙㄨㄫㄍㄚㄫㄍㄧㄜ</rt></ruby>
-	- laser - <ruby>[[激光]]<rt>ㄍㄝㄎㄎ⺢ㄫ</rt></ruby>
-	- light bulb - <ruby>[[電灯]]<rt>ㄉㄝㄋㄉㄨㄫ</rt></ruby> *("lamp, electric light")*
-	- watch - <ruby>[[時計]]<rt>ㄙㄧㄍㄝㄧ</rt></ruby>
+	- elevator - <ruby>[昇降机](../words/昇降机.md)<rt>ㄙㄨㄫㄍㄚㄫㄍㄧㄜ</rt></ruby>
+	- laser - <ruby>[激光](../words/激光.md)<rt>ㄍㄝㄎㄎ⺢ㄫ</rt></ruby>
+	- light bulb - <ruby>[電灯](../words/電灯.md)<rt>ㄉㄝㄋㄉㄨㄫ</rt></ruby>
+	- watch - <ruby>[時計](../words/時計.md)<rt>ㄙㄧㄍㄝㄧ</rt></ruby>
 - Measures :
-	- pound - <ruby>[[英斤]]<rt>ㄝㄫㄍㄧㄋ</rt></ruby> *(weight; neologism on the 英里 pattern)*
-	- foot - <ruby>[[足]]<rt>ㄐㄛㄎ</rt></ruby> *(body-part word extended to the unit of length, uncertain if attested that way)*
-	- mile - <ruby>[[英里]]<rt>ㄝㄫㄌㄧ</rt></ruby> *(see [[Measurement]])*
-	- ounce - <ruby>[[英両]]<rt>ㄝㄫㄌ⼘ㄫ</rt></ruby> *(neologism on the 英里 pattern)*
-	- cup - <ruby>[[杯]]<rt>ㄅㄛㄧ</rt></ruby> *(also the measure: 一杯 "one cup," as in Chinese and Japanese)*
-	- gram - <ruby>[[克]]<rt>ㄎㄨㄎ</rt></ruby> *(one sense among several — also "practice self-restraint, overcome")*
-	- kg - <ruby>[[公斤]]<rt>ㄍㄛㄫㄍㄧㄋ</rt></ruby> *("kilogram")*
-	- meter - <ruby>[[公尺]]<rt>ㄍㄛㄫㄑㄝㄎ</rt></ruby>
-	- km - <ruby>[[公里]]<rt>ㄍㄛㄫㄌㄧ</rt></ruby>
-	- ml - <ruby>[[毫升]]<rt>ㄏㄚㄨㄙㄨㄫ</rt></ruby>
-	- l - <ruby>[[升]]<rt>ㄙㄨㄫ</rt></ruby>
+	- pound - <ruby>[英斤](../words/英斤.md)<rt>ㄝㄫㄍㄧㄋ</rt></ruby>
+	- foot - <ruby>[英尺](../words/英尺.md)<rt>ㄝㄫㄑㄝㄎ</rt></ruby>
+	- mile - <ruby>[英里](../words/英里.md)<rt>ㄝㄫㄌㄧ</rt></ruby>
+	- ounce - <ruby>[英両](../words/英両.md)<rt>ㄝㄫㄌ⼘ㄫ</rt></ruby>
+	- cup - <ruby>[杯](../words/杯.md)<rt>ㄅㄛㄧ</rt></ruby>
+	- gram - <ruby>[克](../words/克.md)<rt>ㄎㄨㄎ</rt></ruby>
+	- kg - <ruby>[公斤](../words/公斤.md)<rt>ㄍㄛㄫㄍㄧㄋ</rt></ruby>
+	- meter - <ruby>[公尺](../words/公尺.md)<rt>ㄍㄛㄫㄑㄝㄎ</rt></ruby>
+	- km - <ruby>[公里](../words/公里.md)<rt>ㄍㄛㄫㄌㄧ</rt></ruby>
+	- ml - <ruby>[毫升](../words/毫升.md)<rt>ㄏㄚㄨㄙㄨㄫ</rt></ruby>
+	- l - <ruby>[升](../words/升.md)<rt>ㄙㄨㄫ</rt></ruby>
 - Lifestyle :
-	- lifestyle - <ruby>[[生活]]<rt>ㄙㄚㄫㄏ⺢ㄊ</rt></ruby> *(same word already used for "live, life" — see [[Life]])*
-	- ATM - <ruby>[[提款机]]<rt>ㄙㄝ·ㄎ⺢ㄋㄍㄧㄜ</rt></ruby>
-	- suburb - <ruby>[[近郊]]<rt>ㄍㄧㄋㄍ⼄ㄨ</rt></ruby> *("suburbs, outskirts")*
+	- lifestyle - <ruby>[生活](../words/生活.md)<rt>ㄙㄚㄫㄏ⺢ㄊ</rt></ruby>
+	- ATM - <ruby>[提款机](../words/提款机.md)<rt>ㄙㄝ·ㄎ⺢ㄋㄍㄧㄜ</rt></ruby>
+	- suburb - <ruby>[近郊](../words/近郊.md)<rt>ㄍㄧㄋㄍ⼄ㄨ</rt></ruby>
 - Jobs :
-	- secretary - <ruby>[[書記]]<rt>ㄙ⼄ㄍㄧ</rt></ruby> *(<ruby>[[部長]]<rt>ㄅㄛㄨㄐㄚㄫ</rt></ruby>, which also glosses "secretary," means "department head, chief, minister" — a leadership title, not the clerical job)*
-	- babysitter - <ruby>[[保母]]<rt>ㄅㄚㄨㄇㄛㄨ</rt></ruby> *("governess, nanny, babysitter")*
-	- bureaucrat - <ruby>[[官僚]]<rt>ㄍ⺢ㄋㄌ⼄ㄨ</rt></ruby>
-	- manager - <ruby>[[経理]]<rt>ㄍㄝㄫㄌㄧ</rt></ruby>
+	- secretary - <ruby>[書記](../words/書記.md)<rt>ㄙ⼄ㄍㄧ</rt></ruby>
+	- babysitter - <ruby>[保母](../words/保母.md)<rt>ㄅㄚㄨㄇㄛㄨ</rt></ruby>
+	- bureaucrat - <ruby>[官僚](../words/官僚.md)<rt>ㄍ⺢ㄋㄌ⼄ㄨ</rt></ruby>
+	- manager - <ruby>[管理者](../words/管理者.md)<rt>ㄍ⺢ㄋㄌㄧㄑㄚ</rt></ruby>
 - Education :
-	- college - <ruby>[[大学校]]<rt>ㄉㄚㄧㄏㄚㄎㄏ⼘ㄨ</rt></ruby>
-	- degree - <ruby>[[学位]]<rt>ㄏㄚㄎ·⼔ㄧ</rt></ruby> *("academic degree" — resolves the gap noted below; <ruby>[[程度]]<rt>ㄉㄧㄫㄉㄛ</rt></ruby>, which also glosses "degree," means "extent, degree" in the abstract sense, not this academic one)*
-	- masters *(needs a word — no dedicated term for this specific degree level, distinct from [[学位]]'s general "academic degree")*
-	- Ph.D - <ruby>[[博士]]<rt>ㄅㄚㄎㄙㄚㄧ</rt></ruby> *("doctor," the degree-holder, used generically for the degree itself)*
+	- college - <ruby>[大学校](../words/大学校.md)<rt>ㄉㄚㄧㄏㄚㄎㄏ⼘ㄨ</rt></ruby>
+	- degree - <ruby>[学位](../words/学位.md)<rt>ㄏㄚㄎ·⼔ㄧ</rt></ruby>
+	- masters - <ruby>[碩士](../words/碩士.md)<rt>ㄙㄝㄎㄙㄚㄧ</rt></ruby>
+	- Ph.D - <ruby>[博士](../words/博士.md)<rt>ㄅㄚㄎㄙㄚㄧ</rt></ruby>
 - Economy :
-	- economy - <ruby>[[経済]]<rt>ㄍㄝㄫㄐㄝㄧ</rt></ruby>
-	- banknote - <ruby>[[紙幣]]<rt>ㄐㄝ·ㄆㄝ</rt></ruby>
-	- credit card - <ruby>[[信用]]<rt>ㄙㄧㄋ·⼄ㄫ</rt></ruby><ruby>[[－証]]<rt>ㄐㄧㄫ</rt></ruby> *("credit" + the productive suffix －証 "card, certificate"; segmented, not coined)*
-	- dollar - <ruby>[[美圓]]<rt>ㄇㄧ⼔ㄋ</rt></ruby>
-	- euro - <ruby>[[欧圓]]<rt>ㄛㄨ⼔ㄋ</rt></ruby>
-	- expenses - <ruby>[[経費]]<rt>ㄍㄝㄫㄈㄚㄧ</rt></ruby>
-	- income - <ruby>[[収入]]<rt>ㄙㄨㄛㄋㄧㄆ</rt></ruby>
-	- inflation - <ruby>[[騰貴]]<rt>ㄉㄜㄫㄍㄨㄧ</rt></ruby> *("to soar in price, price inflation")*
-	- standard of living - <ruby>[[生活水準]]<rt>ㄙㄚㄫㄏ⺢ㄊㄙㄨㄐㄨㄋ</rt></ruby>
-	- unemployed - <ruby>[[失業]]<rt>ㄙㄧㄊ·ㄝㄆ</rt></ruby> *(verb, "become unemployed, lose one's job")*
-	- union - <ruby>[[連合]]<rt>ㄌ⼶ㄋㄍㄛㄆ</rt></ruby> *("unite, ally with, alliance, union" — the general political/labor sense; distinct from <ruby>[[連邦]]<rt>ㄌ⼶ㄋㄅㄚㄫ</rt></ruby>'s federal "union of states")*
-	- welfare - <ruby>[[福祉]]<rt>ㄈㄨㄎㄑㄧ</rt></ruby>
-	- yen - <ruby>[[日圓]]<rt>ㄋㄧㄊ·⼔ㄋ</rt></ruby>
-	- yuan - <ruby>[[人民幣]]<rt>ㄋㄧㄋㄇㄧㄋㄆㄝ</rt></ruby>
-	- won - <ruby>[[韓圓]]<rt>ㄏㄚㄋ·⼔ㄋ</rt></ruby>
-	- taxes - <ruby>[[税金]]<rt>ㄙㄝㄍㄧㄇ</rt></ruby> *(CJKV do not mark the plural)*
+	- economy - <ruby>[経済](../words/経済.md)<rt>ㄍㄝㄫㄐㄝㄧ</rt></ruby>
+	- banknote - <ruby>[紙幣](../words/紙幣.md)<rt>ㄐㄝ·ㄆㄝ</rt></ruby>
+	- credit card - <ruby>[信用](../words/信用.md)<rt>ㄙㄧㄋ·⼄ㄫ</rt></ruby><ruby>[－証](../words/－証.md)<rt>ㄐㄧㄫ</rt></ruby>
+	- dollar - <ruby>[美圓](../words/美圓.md)<rt>ㄇㄧ⼔ㄋ</rt></ruby>
+	- euro - <ruby>[欧圓](../words/欧圓.md)<rt>ㄛㄨ⼔ㄋ</rt></ruby>
+	- expenses - <ruby>[経費](../words/経費.md)<rt>ㄍㄝㄫㄈㄚㄧ</rt></ruby>
+	- income - <ruby>[収入](../words/収入.md)<rt>ㄙㄨㄛㄋㄧㄆ</rt></ruby>
+	- inflation - <ruby>[騰貴](../words/騰貴.md)<rt>ㄉㄜㄫㄍㄨㄧ</rt></ruby>
+	- standard of living - <ruby>[生活水準](../words/生活水準.md)<rt>ㄙㄚㄫㄏ⺢ㄊㄙㄨㄐㄨㄋ</rt></ruby>
+	- unemployed - <ruby>[失業](../words/失業.md)<rt>ㄙㄧㄊ·ㄝㄆ</rt></ruby>
+	- union - <ruby>[連合](../words/連合.md)<rt>ㄌ⼶ㄋㄍㄛㄆ</rt></ruby>
+	- welfare - <ruby>[福祉](../words/福祉.md)<rt>ㄈㄨㄎㄑㄧ</rt></ruby>
+	- yen - <ruby>[日圓](../words/日圓.md)<rt>ㄋㄧㄊ·⼔ㄋ</rt></ruby>
+	- yuan - <ruby>[人民幣](../words/人民幣.md)<rt>ㄋㄧㄋㄇㄧㄋㄆㄝ</rt></ruby>
+	- won - <ruby>[韓圓](../words/韓圓.md)<rt>ㄏㄚㄋ·⼔ㄋ</rt></ruby>
+	- taxes - <ruby>[税金](../words/税金.md)<rt>ㄙㄝㄍㄧㄇ</rt></ruby>
 - Avocations :
-	- chess - <ruby>[[将棋]]<rt>ㄐ⺢ㄫㄍㄧ</rt></ruby>
-	- rock - <ruby>[[石頭]]<rt>ㄙㄝㄎㄊㄛㄨ</rt></ruby>
-	- soccer - <ruby>[[蹴球]]<rt>ㄑㄨㄎㄍ⼜</rt></ruby>
-	- cigarette - <ruby>[[香煙]]<rt>ㄏ⼘ㄫㄝㄋ</rt></ruby>
-	- drugs - <ruby>[[麻薬]]<rt>ㄇㄚ⼘ㄎ</rt></ruby>
+	- chess - <ruby>[将棋](../words/将棋.md)<rt>ㄐ⺢ㄫㄍㄧ</rt></ruby>
+	- rock - <ruby>[揺滾](../words/揺滾.md)<rt>⼄ㄨㄍ⺢ㄋ</rt></ruby>
+	- soccer - <ruby>[蹴球](../words/蹴球.md)<rt>ㄑㄨㄎㄍ⼜</rt></ruby>
+	- cigarette - <ruby>[香煙](../words/香煙.md)<rt>ㄏ⼘ㄫㄝㄋ</rt></ruby>
+	- drugs - <ruby>[麻薬](../words/麻薬.md)<rt>ㄇㄚ⼘ㄎ</rt></ruby>
 - Clothing :
-	- bikini *(needs a word)*
-	- bra - <ruby>[[乳押]]<rt>ㄋㄨ·ㄚㄆ</rt></ruby>
-	- jeans *(needs a word)*
-	- T-shirt *(needs a word)*
-	- lipstick - <ruby>[[口紅]]<rt>ㄎㄛㄨㄏㄛㄫ</rt></ruby>
+	- bikini
+	- bra - <ruby>[乳押](../words/乳押.md)<rt>ㄋㄨㄚㄆ</rt></ruby>
+	- T-shirt
+	- lipstick - <ruby>[口紅](../words/口紅.md)<rt>ㄎㄛㄨㄏㄛㄫ</rt></ruby>
 - Health :
-	- AIDS/HIV - <ruby>[[愛滋病]]<rt>ㄚㄧㄐㄜㄅ⼶ㄫ</rt></ruby>
-	- allergy - <ruby>[[過敏]]<rt>ㄍ⺢·ㄇㄧㄋ</rt></ruby> *("oversensitive, allergic, hypersensitive" — the adjective; see [[Society]])*
-	- addict *(needs a word)*
-	- antibiotics - <ruby>[[抗生素]]<rt>ㄏㄚㄫㄙㄚㄫㄙㄛ</rt></ruby>
-	- bacteria - <ruby>[[細菌]]<rt>ㄙㄝㄧㄍ⼜ㄋ</rt></ruby>
-	- vaccine - <ruby>[[疫苗]]<rt>⼶ㄎㄇ⼘ㄨ</rt></ruby>
-	- virus - <ruby>[[病毒]]<rt>ㄅ⼶ㄫㄉㄛㄎ</rt></ruby>
-	- vitamin - <ruby>[[維他命]]<rt>⼶ㄧ·ㄊㄜ·ㄇ⼶ㄫ</rt></ruby>
+	- AIDS/HIV - <ruby>[愛滋病](../words/愛滋病.md)<rt>ㄚㄧㄐㄜㄅ⼶ㄫ</rt></ruby>
+	- allergy - <ruby>[過敏](../words/過敏.md)<rt>ㄍ⺢·ㄇㄧㄋ</rt></ruby>
+	- addict - <ruby>[中毒者](../words/中毒者.md)<rt>ㄐㄨㄫㄉㄛㄎㄑㄚ</rt></ruby>
+	- antibiotics - <ruby>[抗生素](../words/抗生素.md)<rt>ㄏㄚㄫㄙㄚㄫㄙㄛ</rt></ruby>
+	- bacteria - <ruby>[細菌](../words/細菌.md)<rt>ㄙㄝㄧㄍ⼜ㄋ</rt></ruby>
+	- vaccine - <ruby>[疫苗](../words/疫苗.md)<rt>⼶ㄎㄇ⼘ㄨ</rt></ruby>
+	- virus - <ruby>[病毒](../words/病毒.md)<rt>ㄅ⼶ㄫㄉㄛㄎ</rt></ruby>
+	- vitamin - <ruby>[維他命](../words/維他命.md)<rt>⼶ㄧ·ㄊㄜ·ㄇ⼶ㄫ</rt></ruby>
 - Food :
-	- candy - <ruby>[[果子]]<rt>ㄍ⺢ㄐㄜ</rt></ruby>
-	- hamburger *(needs a word)*
-	- hot dog *(needs a word)*
-	- pizza *(needs a word)*
-	- sushi - <ruby>[[寿司]]<rt>ㄙ⼜ㄙㄚ</rt></ruby>
-	- taco *(needs a word)*
-	- tofu - <ruby>[[豆腐]]<rt>ㄉㄛㄨㄆㄨ</rt></ruby>
-	- tomato - <ruby>[[番茄]]<rt>ㄈㄚㄋㄍㄚ</rt></ruby>
+	- candy - <ruby>[果子](../words/果子.md)<rt>ㄍ⺢ㄐㄜ</rt></ruby>
+	- hamburger
+	- hot dog
+	- sushi - <ruby>[寿司](../words/寿司.md)<rt>ㄙ⼜ㄙㄚ</rt></ruby>
+	- taco
+	- tofu - <ruby>[豆腐](../words/豆腐.md)<rt>ㄉㄛㄨㄆㄨ</rt></ruby>
+	- tomato - <ruby>[番茄](../words/番茄.md)<rt>ㄈㄚㄋㄍㄚ</rt></ruby>
 - Belief :
-	- communism - <ruby>[[共産主義]]<rt>ㄍ⼄ㄫㄙㄚㄋㄐㄨㄜㄧ</rt></ruby>
-	- socialism - <ruby>[[社会主義]]<rt>ㄙ⼘ㄏ⼔ㄐㄨㄜㄧ</rt></ruby>
-	- fascism - <ruby>[[法西斯主義]]<rt>ㄈㄚㄆㄙㄝㄧㄙㄧㄐㄨㄜㄧ</rt></ruby>
-	- republic - <ruby>[[共和国]]<rt>ㄍ⼄ㄫㄏ⺢ㄍㄛㄎ</rt></ruby>
-	- democracy - <ruby>[[民主]]<rt>ㄇㄧㄋㄐㄨ</rt></ruby>
-	- Green - <ruby>[[緑党]]<rt>ㄌㄛㄎㄉㄚㄫ</rt></ruby>
-	- human rights - <ruby>[[人権]]<rt>ㄋㄧㄋㄍ⼔ㄋ</rt></ruby>
-	- liberal - <ruby>[[自由主義]]<rt>ㄐㄧㄜ⼜ㄛㄐㄨㄜㄧ</rt></ruby>
-	- conservative - <ruby>[[保守]]<rt>ㄅㄚㄨㄙ⼜</rt></ruby>
+	- communism - <ruby>[共産主義](../words/共産主義.md)<rt>ㄍ⼄ㄫㄙㄚㄋㄐㄨㄜㄧ</rt></ruby>
+	- socialism - <ruby>[社会主義](../words/社会主義.md)<rt>ㄙ⼘ㄏ⼔ㄐㄨㄜㄧ</rt></ruby>
+	- fascism - <ruby>[法西斯主義](../words/法西斯主義.md)<rt>ㄈㄚㄆㄙㄝㄧㄙㄧㄐㄨㄜㄧ</rt></ruby>
+	- republic - <ruby>[共和国](../words/共和国.md)<rt>ㄍ⼄ㄫㄏ⺢ㄍㄛㄎ</rt></ruby>
+	- democracy - <ruby>[民主](../words/民主.md)<rt>ㄇㄧㄋㄐㄨ</rt></ruby>
+	- Green - <ruby>[緑党](../words/緑党.md)<rt>ㄌㄛㄎㄉㄚㄫ</rt></ruby>
+	- human rights - <ruby>[人権](../words/人権.md)<rt>ㄋㄧㄋㄍ⼔ㄋ</rt></ruby>
+	- liberal - <ruby>[自由主義](../words/自由主義.md)<rt>ㄐㄧㄜ⼜ㄛㄐㄨㄜㄧ</rt></ruby>
+	- conservative - <ruby>[保守](../words/保守.md)<rt>ㄅㄚㄨㄙ⼜</rt></ruby>
 - Position :
-	- president - <ruby>[[総統]]<rt>ㄐㄛㄫㄊㄛㄫ</rt></ruby>
-	- prime minister - <ruby>[[宰相]]<rt>ㄐㄚㄧㄙㄚㄫ</rt></ruby>
-	- representative - <ruby>[[代表]]<rt>ㄉㄚㄧㄅ⼘ㄨ</rt></ruby> *("represent," the verb, used generically for the noun; see [[Mind]]. Genuine Dan'a'yo homophone with <ruby>[[大砲]]<rt>ㄉㄚㄧㄅ⼘ㄨ</rt></ruby> "cannon, gun")*
-	- parliament - <ruby>[[国会]]<rt>ㄍㄛㄎㄏ⼔</rt></ruby> *("national assembly, parliament, congress"; see also <ruby>[[議会]]<rt>ㄜㄧㄏ⼔</rt></ruby>)*
-	- council - <ruby>[[議会]]<rt>ㄜㄧㄏ⼔</rt></ruby> *(same word as under Politics above)*
-	- dictator - <ruby>[[独裁者]]<rt>ㄉㄛㄎㄑㄚㄧㄑㄚ</rt></ruby>
-	- party - <ruby>[[政党]]<rt>ㄐㄧㄫㄉㄚㄫ</rt></ruby> *("political party")*
+	- president - <ruby>[総統](../words/総統.md)<rt>ㄐㄛㄫㄊㄛㄫ</rt></ruby>
+	- prime minister - <ruby>[首相](../words/首相.md)<rt>ㄙ⼜ㄙㄚㄫ</rt></ruby>
+	- representative - <ruby>[代表](../words/代表.md)<rt>ㄉㄚㄧㄅ⼘ㄨ</rt></ruby>
+	- parliament - <ruby>[国会](../words/国会.md)<rt>ㄍㄛㄎㄏ⼔</rt></ruby>
+	- council - <ruby>[議会](../words/議会.md)<rt>ㄜㄧㄏ⼔</rt></ruby>
+	- dictator - <ruby>[独裁者](../words/独裁者.md)<rt>ㄉㄛㄎㄑㄚㄧㄑㄚ</rt></ruby>
+	- party - <ruby>[政党](../words/政党.md)<rt>ㄐㄧㄫㄉㄚㄫ</rt></ruby>
 - Religions :
-	- Islam - <ruby>[[回教]]<rt>ㄏㄛㄧㄍ⼄ㄨ</rt></ruby>
-	- Judaism - <ruby>[[猶太教]]<rt>⼜ㄛㄊㄚㄧㄍ⼄ㄨ</rt></ruby>
-	- Christianity - <ruby>[[基督教]]<rt>ㄍㄧㄉㄛㄎㄍ⼄ㄨ</rt></ruby>
-	- Hinduism - <ruby>[[印度教]]<rt>ㄧㄋㄉㄛㄍ⼄ㄨ</rt></ruby>
-	- Buddhism - <ruby>[[佛教]]<rt>ㄅㄨㄊㄍ⼄ㄨ</rt></ruby>
+	- Islam - <ruby>[回教](../words/回教.md)<rt>ㄏㄛㄧㄍ⼄ㄨ</rt></ruby>
+	- Judaism - <ruby>[猶太教](../words/猶太教.md)<rt>⼜ㄛㄊㄚㄧㄍ⼄ㄨ</rt></ruby>
+	- Christianity - <ruby>[基督教](../words/基督教.md)<rt>ㄍㄧㄉㄛㄎㄍ⼄ㄨ</rt></ruby>
+	- Hinduism - <ruby>[印度教](../words/印度教.md)<rt>ㄧㄋㄉㄛㄍ⼄ㄨ</rt></ruby>
+	- Buddhism - <ruby>[佛教](../words/佛教.md)<rt>ㄅㄨㄊㄍ⼄ㄨ</rt></ruby>
 
 ## Place Names
 _These are for place names, not the words themselves_

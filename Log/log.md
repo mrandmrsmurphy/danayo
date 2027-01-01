@@ -4,6 +4,7 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2027-01-01
 
+- **`lexipedia/Sophomore List.md`, second third (Verbs, Grammar, Courtesy, Modern)** (武明帥 approved): new words 地下鉄, 再見, 過度, 意図, 指示, 計略, 筆戦, 管理者, 中毒者, 揺滾; entries moved to better words; 了 kept as radio "over"; DVD, jeans and pizza dropped; 習得, 使用, 維持 retyped 事詞; links, readings and commentary cleaned. Rule recorded in `AIOS/memory/`: no single-character words without permission. Not yet stamped.
 - **`lexipedia/Sophomore List.md`, first third (Adjectives, Nouns)** (武明帥 approved): new words 淡, 樹枝, 年少, 小刀 (the character 淡 is now "淡 (char)", with the word as its stand-in); 13 entries moved to better words; 清潔, 自然, 疲労 retyped; links, readings and commentary cleaned. 来日 stays "tomorrow". Not yet stamped.
 - **`lexipedia/Locatives.md` re-perfected and stamped** (武明帥 approved): new words 場所, 室内, 室外, 地上, 地下, 国内, 国外, 海外, 郊外, 現場, 近隣, 両側; 34 existing words added; 以下, 以後, 之間 typed 副用名詞, 配置 and 定位 事詞, 傍 名詞; 傍, 奥, 裏面, 定位, 安置 glosses (character pages and lists); exclusions on 占, 亙, 処; page reorganized, working talk removed.
 - **`lexipedia/Sin.md` re-perfected and stamped** (武明帥 approved): new words 悪徳, 悪人, 悪行, 不倫, 偶像崇拝; 36 existing words added; 暗殺, 赦免, 貪林, 没, 溺 retyped; 刻薄, 強欲, 欺𥈞, 野獣, 激怒 glosses; exclusions on 不義, 自白, 羞恥; page reorganized, working talk removed.

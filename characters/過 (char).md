@@ -71,3 +71,4 @@ The simplified Chinese form of 過 (辶 + 寸), also an unorthodox Japanese vari
 - <ruby>[[過程]]<rt>ㄍ⺢ㄉㄧㄫ</rt></ruby> "a process"
 - <ruby>[[超過勤務]]<rt>ㄊㄚㄨㄍ⺢ㄍㄧㄋㄇㄨ</rt></ruby> "overtime"
 - <ruby>[[超過]]<rt>ㄊㄚㄨㄍ⺢</rt></ruby> "excess"
+- <ruby>[[過度]]<rt>ㄍ⺢ㄉㄛ</rt></ruby> "excessive; too much"

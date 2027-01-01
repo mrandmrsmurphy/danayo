@@ -61,6 +61,7 @@ Simplified Chinese form of 見. SKIP 4-4-1 (computed: EDRDG does not list it); 4
 - <ruby>[[意見]]<rt>ㄜㄍ⼶ㄋ</rt></ruby> "opinion; view; advice"
 - <ruby>[[発見]]<rt>ㄈㄚㄊㄍ⼶ㄋ</rt></ruby> "discover; find out"
 - <ruby>[[偏見]]<rt>ㄆ⼶ㄋㄍ⼶ㄋ</rt></ruby> "prejudice"
+- <ruby>[[再見]]<rt>ㄐㄚㄧㄍ⼶ㄋ</rt></ruby> "goodbye; see you again"
 
 ## Chengyu
 - <ruby>[[百聞不如一見]]<rt>ㄅㄚㄎㄇㄨㄋㄅㄛㄊㄋ⼄ㄧㄊㄍ⼶ㄋ</rt></ruby> "Hearing something one hundred times is not as good as seeing it once"

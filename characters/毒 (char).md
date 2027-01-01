@@ -56,3 +56,4 @@ date-last-perfect: 2026-12-27
 - <ruby>[[悪毒]]<rt>ㄚㄎㄉㄛㄎ</rt></ruby> "malicious, vicious"
 - <ruby>[[病毒]]<rt>ㄅ⼶ㄫㄉㄛㄎ</rt></ruby> "virus"
 - <ruby>[[毒薬]]<rt>ㄉㄛㄎ⼘ㄎ</rt></ruby> "poison, a poisonous drug"
+- <ruby>[[中毒者]]<rt>ㄐㄨㄫㄉㄛㄎㄑㄚ</rt></ruby> "addict"
