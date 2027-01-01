@@ -73,6 +73,8 @@ boundedness: 90
 - <ruby>[[高価]]<rt>ㄍㄚㄨㄍㄚ</rt></ruby> "expensive, high-priced"
 - <ruby>[[高潮]]<rt>ㄍㄚㄨㄑㄚㄨ</rt></ruby> "an orgasm; a climax"
 - <ruby>[[最高級]]<rt>ㄐ⼔ㄍㄚㄨㄍㄧㄆ</rt></ruby> "superlative"
+- <ruby>[[高速]]<rt>ㄍㄚㄨㄙㄛㄎ</rt></ruby> "high-speed; high speed"
+- <ruby>[[高貴]]<rt>ㄍㄚㄨㄍㄨㄧ</rt></ruby> "noble"
 
 ## Derived Characters
 - <ruby>[[敲 (char)|敲]]<rt>ㄎ⼘ㄨ</rt></ruby> "to knock; tap; rap"

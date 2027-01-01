@@ -60,3 +60,4 @@ Traditional form (kyūjitai) of 湿, "wet". SKIP 1-3-14; 17 strokes. It ranks 16
 - <ruby>[[湿]]<rt>ㄙㄧㄆ</rt></ruby> "wet, damp" (stand-in for 湿)
 - <ruby>[[湿度]]<rt>ㄙㄧㄆㄉㄛ</rt></ruby> "humidity"
 - <ruby>[[除湿]]<rt>ㄐㄝㄧㄙㄧㄆ</rt></ruby> "dehumidify"
+- <ruby>[[湿地]]<rt>ㄙㄧㄆㄉㄧㄜ</rt></ruby> "marsh; wetland"

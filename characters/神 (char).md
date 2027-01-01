@@ -74,6 +74,7 @@ boundedness: 90
 - <ruby>[[神助]]<rt>ㄙㄧㄋㄐㄛ</rt></ruby> "Eleazar; Lazarus"
 - <ruby>[[神聴]]<rt>ㄙㄧㄋㄑㄝㄫ</rt></ruby> "Ishmael, the son of Abraham and Hagar"
 - <ruby>[[神社]]<rt>ㄙㄧㄋㄙ⼘</rt></ruby> "Shinto shrine"
+- <ruby>[[神殿]]<rt>ㄙㄧㄋㄉㄧㄋ</rt></ruby> "shrine; sanctuary"
 
 ## Chengyu
 - <ruby>[[神経衰弱]]<rt>ㄙㄧㄋㄍㄝㄫㄙ⼔ㄧㄋ⼘ㄎ</rt></ruby> "neurasthenia"

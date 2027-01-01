@@ -78,3 +78,4 @@ Ancient variant of 角, "horn". SKIP 1-17-8 (computed: EDRDG does not list it); 
 - <ruby>[[海角]]<rt>ㄏㄚㄧㄍㄛㄎ</rt></ruby> "cape"
 - <ruby>[[角度]]<rt>ㄍㄛㄎㄉㄛ</rt></ruby> "angle"
 - <ruby>[[三角洲]]<rt>ㄙㄚㄇㄍㄛㄎㄐㄨㄛ</rt></ruby> "delta"
+- <ruby>[[岬角]]<rt>ㄍㄚㄆㄍㄛㄎ</rt></ruby> "cape; headland; point"

@@ -52,3 +52,4 @@ boundedness: 90
 ## Words
 - <ruby>[[雄]]<rt>ㄨㄫ</rt></ruby> "manly; male" (stand-in for 雄)
 - <ruby>[[英雄]]<rt>ㄝㄫㄨㄫ</rt></ruby> "hero"
+- <ruby>[[雄羊]]<rt>ㄨㄫ⼘ㄫ</rt></ruby> "ram"

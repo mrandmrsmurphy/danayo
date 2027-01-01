@@ -1,6 +1,6 @@
 ---
 language: English
-date-last-perfect: 2026-11-06
+date-last-perfect: 2027-01-01
 ---
 
 Mark Rosenfelder, in his *Language Construction Kit*, has a list that comes after Swadesh, which he calls his "Sophomore List".  For more words, see [Lexipedia](Lexipedia.md).
@@ -626,177 +626,177 @@ _These are for place names, not the words themselves_
 
 ### Geography
 - Plains :
-	- plain - <ruby>[[平原]]<rt>ㄅ⼶ㄫ⼔ㄋ</rt></ruby>
-	- savannah - <ruby>[[草原]]<rt>ㄑㄚㄨ⼔ㄋ</rt></ruby> *(same word as "prairie" below — covers the whole open-grassland cluster; see [[Plants]])*
-	- meadow - <ruby>[[草地]]<rt>ㄑㄚㄨㄉㄧㄜ</rt></ruby>
-	- field - <ruby>[[田野]]<rt>ㄉㄝㄋ·⼘</rt></ruby> *(<ruby>[[球場]]<rt>ㄍ⼜ㄐㄚㄫ</rt></ruby>, which also glosses "field," means a sports stadium — not cited here)*
-	- prairie - <ruby>[[草原]]<rt>ㄑㄚㄨ⼔ㄋ</rt></ruby>
+	- plain - <ruby>[平原](../words/平原.md)<rt>ㄅ⼶ㄫ⼔ㄋ</rt></ruby>
+	- savannah - <ruby>[草原](../words/草原.md)<rt>ㄑㄚㄨ⼔ㄋ</rt></ruby>
+	- meadow - <ruby>[草地](../words/草地.md)<rt>ㄑㄚㄨㄉㄧㄜ</rt></ruby>
+	- field - <ruby>[田野](../words/田野.md)<rt>ㄉㄝㄋ·⼘</rt></ruby>
+	- prairie - <ruby>[草原](../words/草原.md)<rt>ㄑㄚㄨ⼔ㄋ</rt></ruby>
 - Forest :
-	- forest/woods - <ruby>[[森林]]<rt>ㄙㄨㄇㄌㄧㄇ</rt></ruby> *(stand-in word for the bound character 森)*
-	- grove/copse - <ruby>[[林]]<rt>ㄌㄧㄇ</rt></ruby>
+	- forest/woods - <ruby>[森林](../words/森林.md)<rt>ㄙㄨㄇㄌㄧㄇ</rt></ruby>
+	- grove/copse - <ruby>[林](../words/林.md)<rt>ㄌㄧㄇ</rt></ruby>
 - Hills:
-	- hill - <ruby>[[丘]]<rt>ㄎ⼜</rt></ruby> *(same word already used above in Nouns > Geographical)*
-	- down - <ruby>[[丘陵]]<rt>ㄎ⼜ㄌㄜㄫ</rt></ruby> *("hills, rolling uplands")*
-	- mountain - <ruby>[[山]]<rt>ㄙㄚㄋ</rt></ruby>
-	- range - <ruby>[[山脈]]<rt>ㄙㄚㄋㄇㄚㄎ</rt></ruby> *("mountain range")*
-	- plateau - <ruby>[[高原]]<rt>ㄍㄚㄨ⼔ㄋ</rt></ruby>
-	- crest - <ruby>[[稜線]]<rt>ㄌㄨㄫㄙ⼶ㄋ</rt></ruby>
-	- peak - <ruby>[[高峰]]<rt>ㄍㄚㄨㄈㄛㄫ</rt></ruby>
+	- hill - <ruby>[丘](../words/丘.md)<rt>ㄎ⼜</rt></ruby>
+	- down - <ruby>[丘陵](../words/丘陵.md)<rt>ㄎ⼜ㄌㄜㄫ</rt></ruby>
+	- mountain - <ruby>[山](../words/山.md)<rt>ㄙㄚㄋ</rt></ruby>
+	- range - <ruby>[山脈](../words/山脈.md)<rt>ㄙㄚㄋㄇㄚㄎ</rt></ruby>
+	- plateau - <ruby>[高原](../words/高原.md)<rt>ㄍㄚㄨ⼔ㄋ</rt></ruby>
+	- crest - <ruby>[稜線](../words/稜線.md)<rt>ㄌㄨㄫㄙ⼶ㄋ</rt></ruby>
+	- peak - <ruby>[高峰](../words/高峰.md)<rt>ㄍㄚㄨㄈㄛㄫ</rt></ruby>
 - Valley :
-	- valley - <ruby>[[谷]]<rt>ㄍㄛㄎ</rt></ruby>
-	- canyon - <ruby>[[峡谷]]<rt>ㄏㄚㄆㄍㄛㄎ</rt></ruby>
-	- cliff - <ruby>[[崖]]<rt>ㄚㄧ</rt></ruby>
+	- valley - <ruby>[谷](../words/谷.md)<rt>ㄍㄛㄎ</rt></ruby>
+	- canyon - <ruby>[峡谷](../words/峡谷.md)<rt>ㄏㄚㄆㄍㄛㄎ</rt></ruby>
+	- cliff - <ruby>[崖](../words/崖.md)<rt>ㄚㄧ</rt></ruby>
 - Harsh :
-	- marsh - <ruby>[[薮沢]]<rt>ㄙㄛㄨㄉㄚㄎ</rt></ruby>
-	- swamp - <ruby>[[沼沢]]<rt>ㄐㄛㄨㄉㄚㄎ</rt></ruby>
-	- desert - <ruby>[[沙漠]]<rt>ㄙㄚ·ㄇㄚㄎ</rt></ruby>
-	- wilderness - <ruby>[[広野]]<rt>ㄍ⺢ㄫ⼘</rt></ruby>
-	- jungle - <ruby>[[森林]]<rt>ㄙㄨㄇㄌㄧㄇ</rt></ruby>
+	- marsh - <ruby>[湿地](../words/湿地.md)<rt>ㄙㄧㄆㄉㄧㄜ</rt></ruby>
+	- swamp - <ruby>[沼沢](../words/沼沢.md)<rt>ㄐㄛㄨㄉㄚㄎ</rt></ruby>
+	- desert - <ruby>[沙漠](../words/沙漠.md)<rt>ㄙㄚ·ㄇㄚㄎ</rt></ruby>
+	- wilderness - <ruby>[荒野](../words/荒野.md)<rt>ㄏ⺢ㄫ⼘</rt></ruby>
+	- jungle - <ruby>[叢林](../words/叢林.md)<rt>ㄐㄛㄫㄌㄧㄇ</rt></ruby>
 - Rivers :
-	- river - <ruby>[[川]]<rt>ㄑ⺢ㄋ</rt></ruby>
-	- stream - <ruby>[[小河]]<rt>ㄙㄛㄏㄚ</rt></ruby> *(stand-in word for the bound character 河)*
-	- brook - <ruby>[[大江]]<rt>ㄉㄚㄧㄍㄚㄫ</rt></ruby> *(stand-in word for the bound character 江)*
-	- channel - <ruby>[[水道]]<rt>ㄙㄨㄉㄚㄨ</rt></ruby>
-	- rapids - <ruby>[[急流]]<rt>ㄍㄧㄆㄌ⼜</rt></ruby> *("rapids, torrent")*
-	- portage - <ruby>[[陸上]]<rt>ㄌㄨㄎㄙ⼘ㄫ</rt></ruby><ruby>[[運送]]<rt>ㄨㄋㄙㄛㄫ</rt></ruby> *("transport on land," a phrase, not a separate word)*
-	- source - <ruby>[[源泉]]<rt>⼔ㄋㄐ⼔ㄋ</rt></ruby>
-	- confluence - <ruby>[[合流]]<rt>ㄍㄛㄆㄌ⼜</rt></ruby>
-	- delta - <ruby>[[三角洲]]<rt>ㄙㄚㄇㄍㄛㄎㄐㄨㄛ</rt></ruby>
-	- bank - <ruby>[[灘]]<rt>ㄊㄚㄋ</rt></ruby>
-	- waterfall - <ruby>[[瀑布]]<rt>ㄅㄛㄎㄅㄛ</rt></ruby>
-	- spring - <ruby>[[泉水]]<rt>ㄐ⼔ㄋㄙㄨ</rt></ruby> *(the water source)*
+	- river - <ruby>[川](../words/川.md)<rt>ㄑ⺢ㄋ</rt></ruby>
+	- stream - <ruby>[小河](../words/小河.md)<rt>ㄙㄛㄏㄚ</rt></ruby>
+	- brook - <ruby>[渓流](../words/渓流.md)<rt>ㄎㄝㄧㄌ⼜</rt></ruby>
+	- channel - <ruby>[水道](../words/水道.md)<rt>ㄙㄨㄉㄚㄨ</rt></ruby>
+	- rapids - <ruby>[急流](../words/急流.md)<rt>ㄍㄧㄆㄌ⼜</rt></ruby>
+	- portage - <ruby>[陸上](../words/陸上.md)<rt>ㄌㄨㄎㄙ⼘ㄫ</rt></ruby><ruby>[運送](../words/運送.md)<rt>ㄨㄋㄙㄛㄫ</rt></ruby> (a phrase)
+	- source - <ruby>[源泉](../words/源泉.md)<rt>⼔ㄋㄐ⼔ㄋ</rt></ruby>
+	- confluence - <ruby>[合流](../words/合流.md)<rt>ㄍㄛㄆㄌ⼜</rt></ruby>
+	- delta - <ruby>[三角洲](../words/三角洲.md)<rt>ㄙㄚㄇㄍㄛㄎㄐㄨㄛ</rt></ruby>
+	- bank - <ruby>[岸](../words/岸.md)<rt>ㄚㄋ</rt></ruby>
+	- waterfall - <ruby>[瀑布](../words/瀑布.md)<rt>ㄅㄛㄎㄅㄛ</rt></ruby>
+	- spring - <ruby>[泉水](../words/泉水.md)<rt>ㄐ⼔ㄋㄙㄨ</rt></ruby>
 - Lake :
-	- lake - <ruby>[[湖水]]<rt>ㄏㄛㄨㄙㄨ</rt></ruby> *(stand-in word for the bound character 湖)*
-	- pond - <ruby>[[池]]<rt>ㄐㄨㄧ</rt></ruby>
+	- lake - <ruby>[湖水](../words/湖水.md)<rt>ㄏㄛㄨㄙㄨ</rt></ruby>
+	- pond - <ruby>[池](../words/池.md)<rt>ㄐㄨㄧ</rt></ruby>
 - Sea :
-	- sea - <ruby>[[海洋]]<rt>ㄏㄚㄧ⼘ㄫ</rt></ruby>
-	- ocean - <ruby>[[大洋]]<rt>ㄉㄚㄧ⼘ㄫ</rt></ruby> *(stand-in word for the bound character 洋)*
-	- bay - <ruby>[[海湾]]<rt>ㄏㄚㄧ⺢ㄇ</rt></ruby> *(stand-in word for the bound character 湾)*
-	- strait - <ruby>[[海峡]]<rt>ㄏㄚㄧㄏㄚㄆ</rt></ruby>
+	- sea - <ruby>[海洋](../words/海洋.md)<rt>ㄏㄚㄧ⼘ㄫ</rt></ruby>
+	- ocean - <ruby>[大洋](../words/大洋.md)<rt>ㄉㄚㄧ⼘ㄫ</rt></ruby>
+	- bay - <ruby>[海湾](../words/海湾.md)<rt>ㄏㄚㄧ⺢ㄇ</rt></ruby>
+	- strait - <ruby>[海峡](../words/海峡.md)<rt>ㄏㄚㄧㄏㄚㄆ</rt></ruby>
 - Coastline :
-	- coast - <ruby>[[浜]]<rt>ㄅㄧㄋ</rt></ruby>
-	- beach - <ruby>[[海辺]]<rt>ㄏㄚㄧㄅㄝㄋ</rt></ruby>
-	- peninsula - <ruby>[[半島]]<rt>ㄅㄚㄋㄊㄚㄨ</rt></ruby>
-	- cape - <ruby>[[海角]]<rt>ㄏㄚㄧㄍㄛㄎ</rt></ruby>
-	- point - <ruby>[[海角]]<rt>ㄏㄚㄧㄍㄛㄎ</rt></ruby> *(a headland, "sea corner"; Japanese 岬)*
+	- coast - <ruby>[海岸](../words/海岸.md)<rt>ㄏㄚㄧㄚㄋ</rt></ruby>
+	- beach - <ruby>[浜](../words/浜.md)<rt>ㄅㄧㄋ</rt></ruby>
+	- peninsula - <ruby>[半島](../words/半島.md)<rt>ㄅㄚㄋㄊㄚㄨ</rt></ruby>
+	- cape - <ruby>[岬角](../words/岬角.md)<rt>ㄍㄚㄆㄍㄛㄎ</rt></ruby>
+	- point - <ruby>[岬角](../words/岬角.md)<rt>ㄍㄚㄆㄍㄛㄎ</rt></ruby>
 - Island :
-	- island - <ruby>[[島]]<rt>ㄊㄚㄨ</rt></ruby>
-	- archipelago - <ruby>[[列島]]<rt>ㄌㄝㄊㄊㄚㄨ</rt></ruby> & <ruby>[[群島]]<rt>ㄍㄨㄋㄊㄚㄨ</rt></ruby>
-	- atoll - <ruby>[[環礁]]<rt>ㄏ⺢ㄋㄐㄚㄨ</rt></ruby>
+	- island - <ruby>[島](../words/島.md)<rt>ㄊㄚㄨ</rt></ruby>
+	- archipelago - <ruby>[列島](../words/列島.md)<rt>ㄌㄝㄊㄊㄚㄨ</rt></ruby> & <ruby>[群島](../words/群島.md)<rt>ㄍㄨㄋㄊㄚㄨ</rt></ruby>
+	- atoll - <ruby>[環礁](../words/環礁.md)<rt>ㄏ⺢ㄋㄐㄚㄨ</rt></ruby>
 - Local :
-	- rock - <ruby>[[石]]<rt>ㄙㄝㄎ</rt></ruby>
-	- tree - <ruby>[[木]]<rt>ㄇㄛㄎ</rt></ruby>
-	- bridge - <ruby>[[橋梁]]<rt>ㄍ⼘ㄨㄌ⼘ㄫ</rt></ruby>
-	- ford - <ruby>[[渉]]<rt>ㄙㄝㄆ</rt></ruby> *("to ford, wade across" — the verb; Rosenfelder's noun sense "a fording place" is not separately attested)*
-	- dam - <ruby>[[堰堤]]<rt>ㄝㄋㄙㄝ</rt></ruby>
-	- park - <ruby>[[公園]]<rt>ㄍㄛㄫㄛㄋ</rt></ruby>
-	- oasis - <ruby>[[緑洲]]<rt>ㄌㄛㄎㄐㄨㄛ</rt></ruby>
+	- rock - <ruby>[石](../words/石.md)<rt>ㄙㄝㄎ</rt></ruby>
+	- tree - <ruby>[木](../words/木.md)<rt>ㄇㄛㄎ</rt></ruby>
+	- bridge - <ruby>[橋](../words/橋.md)<rt>ㄍ⼘ㄨ</rt></ruby>
+	- ford - <ruby>[渉](../words/渉.md)<rt>ㄙㄝㄆ</rt></ruby> (the verb, to wade across)
+	- dam - <ruby>[堰堤](../words/堰堤.md)<rt>ㄝㄋㄙㄝ</rt></ruby>
+	- park - <ruby>[公園](../words/公園.md)<rt>ㄍㄛㄫㄛㄋ</rt></ruby>
+	- oasis - <ruby>[緑洲](../words/緑洲.md)<rt>ㄌㄛㄎㄐㄨㄛ</rt></ruby>
 - Tree :
-	- aspen - <ruby>[[楊樹]]<rt>⼘ㄫㄙㄨ</rt></ruby> *("poplar, aspen")*
-	- birch - <ruby>[[樺木]]<rt>ㄏ⺢·ㄇㄛㄎ</rt></ruby>
-	- cedar - <ruby>[[柏]]<rt>ㄅ⼘ㄎ</rt></ruby>
-	- elm - <ruby>[[兪木]]<rt>⼜ㄇㄇㄛㄎ</rt></ruby> *(兪 (alias 榆) + 木, the X木 tree pattern)*
-	- oak - <ruby>[[楢木]]<rt>⼜ㄛ·ㄇㄛㄎ</rt></ruby> *(楢 + 木, the X木 tree pattern)*
-	- palm - <ruby>[[棗椰]]<rt>ㄐㄚㄨ⼘</rt></ruby> *("date palm" — the tree, not the hand's <ruby>[[手掌]]<rt>ㄙ⼜ㄐㄚㄫ</rt></ruby>)*
-	- pine - <ruby>[[松]]<rt>ㄙ⼄ㄫ</rt></ruby>
-	- willow - <ruby>[[柳]]<rt>ㄌ⼜</rt></ruby>
+	- aspen - <ruby>[楊樹](../words/楊樹.md)<rt>⼘ㄫㄙㄨ</rt></ruby>
+	- birch - <ruby>[樺木](../words/樺木.md)<rt>ㄏ⺢·ㄇㄛㄎ</rt></ruby>
+	- cedar - <ruby>[杉木](../words/杉木.md)<rt>ㄙㄚㄇㄇㄛㄎ</rt></ruby>
+	- elm - <ruby>[兪木](../words/兪木.md)<rt>⼜ㄇㄇㄛㄎ</rt></ruby>
+	- oak - <ruby>[楢木](../words/楢木.md)<rt>⼜ㄛ·ㄇㄛㄎ</rt></ruby>
+	- palm - <ruby>[棗椰](../words/棗椰.md)<rt>ㄐㄚㄨ⼘</rt></ruby> (date palm)
+	- pine - <ruby>[松](../words/松.md)<rt>ㄙ⼄ㄫ</rt></ruby>
+	- willow - <ruby>[柳](../words/柳.md)<rt>ㄌ⼜</rt></ruby>
 ### Human
 - Settlements :
-	- city - <ruby>[[都市]]<rt>ㄉㄛㄙㄧ</rt></ruby> *(stand-in word for the bound character 市)*
-	- town - <ruby>[[市鎮]]<rt>ㄙㄧㄑㄧㄋ</rt></ruby>
-	- village - <ruby>[[里]]<rt>ㄌㄧ</rt></ruby>
-	- colony - <ruby>[[植民地]]<rt>ㄙㄧㄎㄇㄧㄋㄉㄧㄜ</rt></ruby>
-	- port - <ruby>[[港湾]]<rt>ㄏㄛㄫ⺢ㄇ</rt></ruby> *("harbor, port")*
-	- market - <ruby>[[市場]]<rt>ㄙㄧㄐㄚㄫ</rt></ruby> *(stand-in word for the bound character 場)*
-	- capital - <ruby>[[京城]]<rt>ㄍ⼶ㄫㄙㄧㄫ</rt></ruby> *(stand-in word for the bound character 京)*
+	- city - <ruby>[都市](../words/都市.md)<rt>ㄉㄛㄙㄧ</rt></ruby>
+	- town - <ruby>[市鎮](../words/市鎮.md)<rt>ㄙㄧㄑㄧㄋ</rt></ruby>
+	- village - <ruby>[村落](../words/村落.md)<rt>ㄑㄛㄋㄌㄚㄎ</rt></ruby>
+	- colony - <ruby>[植民地](../words/植民地.md)<rt>ㄙㄧㄎㄇㄧㄋㄉㄧㄜ</rt></ruby>
+	- port - <ruby>[港湾](../words/港湾.md)<rt>ㄏㄛㄫ⺢ㄇ</rt></ruby>
+	- market - <ruby>[市場](../words/市場.md)<rt>ㄙㄧㄐㄚㄫ</rt></ruby>
+	- capital - <ruby>[首都](../words/首都.md)<rt>ㄙ⼜ㄉㄛ</rt></ruby>
 - Military :
-	- fort - <ruby>[[要塞]]<rt>⼄ㄨㄙㄚㄧ</rt></ruby> *("fortress, stronghold")*
-	- castle - <ruby>[[城堡]]<rt>ㄙㄧㄫㄅㄚㄨ</rt></ruby>
-	- wall - <ruby>[[壁]]<rt>ㄅㄝㄎ</rt></ruby> *(same word already used above for a building's wall)*
-	- camp - <ruby>[[屯]]<rt>ㄉㄨㄋ</rt></ruby>
+	- fort - <ruby>[要塞](../words/要塞.md)<rt>⼄ㄨㄙㄚㄧ</rt></ruby>
+	- castle - <ruby>[城堡](../words/城堡.md)<rt>ㄙㄧㄫㄅㄚㄨ</rt></ruby>
+	- wall - <ruby>[城壁](../words/城壁.md)<rt>ㄙㄧㄫㄅㄝㄎ</rt></ruby>
+	- camp - <ruby>[屯](../words/屯.md)<rt>ㄉㄨㄋ</rt></ruby>
 - Religion :
-	- shrine - <ruby>[[龕]]<rt>ㄎㄚㄇ</rt></ruby> *("shrine, alcove" — a small household/niche shrine; cp. <ruby>[[精舎]]<rt>ㄐㄝㄫㄙ⼘</rt></ruby> "vihara, shrine, retreat," the larger Buddhist monastic-complex register)*
-	- oracle - <ruby>[[神諭]]<rt>ㄙㄧㄋ·⼜ㄇ</rt></ruby>
-	- temple - <ruby>[[寺刹]]<rt>ㄙㄚㄑㄚㄊ</rt></ruby> *(stand-in word for the bound character 寺)*
-	- church - <ruby>[[教堂]]<rt>ㄍ⼄ㄨㄉㄚㄫ</rt></ruby>
-	- chapel *(same word as church, [[教堂]], covers both senses)*
-	- monastery - <ruby>[[院落]]<rt>⼔ㄋㄌㄚㄎ</rt></ruby> *(stand-in word for the bound character 院)*
+	- shrine - <ruby>[神殿](../words/神殿.md)<rt>ㄙㄧㄋㄉㄧㄋ</rt></ruby>
+	- oracle - <ruby>[神諭](../words/神諭.md)<rt>ㄙㄧㄋ·⼜ㄇ</rt></ruby>
+	- temple - <ruby>[寺院](../words/寺院.md)<rt>ㄙㄚ⼔ㄋ</rt></ruby>
+	- church - <ruby>[教堂](../words/教堂.md)<rt>ㄍ⼄ㄨㄉㄚㄫ</rt></ruby>
+	- chapel - <ruby>[礼拝堂](../words/礼拝堂.md)<rt>ㄌㄝㄧㄅ⼶ㄉㄚㄫ</rt></ruby>
+	- monastery - <ruby>[修道院](../words/修道院.md)<rt>ㄙㄨㄛㄉㄚㄨ⼔ㄋ</rt></ruby>
 - Other :
-	- mine - <ruby>[[鉱山]]<rt>ㄍ⺢ㄫㄙㄚㄋ</rt></ruby>
-	- inn - <ruby>[[旅館]]<rt>ㄌ⼄ㄍ⺢ㄋ</rt></ruby>
-	- stopping-point - <ruby>[[駅]]<rt>⼶ㄎ</rt></ruby> *("station," originally a courier post-station where travellers changed horses)*
-	- post - <ruby>[[駅]]<rt>⼶ㄎ</rt></ruby> *(a courier post-station)*
-	- lodge - <ruby>[[宿舎]]<rt>ㄙㄨㄎㄙ⼘</rt></ruby>
-	- mill - <ruby>[[磨坊]]<rt>ㄇㄚㄈㄚㄫ</rt></ruby>
-	- house - <ruby>[[房室]]<rt>ㄅㄚㄫㄙㄧㄊ</rt></ruby> *(same word already used above in Nouns > Houses)*
+	- mine - <ruby>[鉱山](../words/鉱山.md)<rt>ㄍ⺢ㄫㄙㄚㄋ</rt></ruby>
+	- inn - <ruby>[旅館](../words/旅館.md)<rt>ㄌ⼄ㄍ⺢ㄋ</rt></ruby>
+	- stopping-point - <ruby>[駅](../words/駅.md)<rt>⼶ㄎ</rt></ruby> (a courier station)
+	- post - <ruby>[駅](../words/駅.md)<rt>⼶ㄎ</rt></ruby> (a courier station)
+	- lodge - <ruby>[山荘](../words/山荘.md)<rt>ㄙㄚㄋㄐ⺢ㄫ</rt></ruby>
+	- mill - <ruby>[製粉所](../words/製粉所.md)<rt>ㄐㄝㄈㄨㄋㄙㄜ</rt></ruby>
+	- house - <ruby>[住宅](../words/住宅.md)<rt>ㄐㄨㄐㄚㄎ</rt></ruby>
 - Road :
-	- road - <ruby>[[道路]]<rt>ㄉㄚㄨㄌㄛ</rt></ruby>
-	- highway - <ruby>[[国道]]<rt>ㄍㄛㄎㄉㄚㄨ</rt></ruby> *("national highway")*
-	- trail - <ruby>[[小道]]<rt>ㄙㄛㄉㄚㄨ</rt></ruby> *("path, trail")*
-	- way - <ruby>[[方法]]<rt>ㄈㄚㄫㄈㄚㄆ</rt></ruby> *(the "method, manner" sense, not necessarily a literal road)*
+	- road - <ruby>[道路](../words/道路.md)<rt>ㄉㄚㄨㄌㄛ</rt></ruby>
+	- highway - <ruby>[高速](../words/高速.md)<rt>ㄍㄚㄨㄙㄛㄎ</rt></ruby><ruby>[道路](../words/道路.md)<rt>ㄉㄚㄨㄌㄛ</rt></ruby>
+	- trail - <ruby>[小道](../words/小道.md)<rt>ㄙㄛㄉㄚㄨ</rt></ruby>
+	- way - <ruby>[道](../words/道.md)<rt>ㄉㄚㄨ</rt></ruby>
 ### Adjectives
 - Age:
-	- new - <ruby>[[新]]<rt>ㄙㄧㄋ</rt></ruby>
-	- old - <ruby>[[古代]]<rt>ㄍㄛㄉㄚㄧ</rt></ruby> *(stand-in word for the bound character 古)*
+	- new - <ruby>[新](../words/新.md)<rt>ㄙㄧㄋ</rt></ruby>
+	- old - <ruby>[旧](../words/旧.md)<rt>ㄍ⼜ㄛ</rt></ruby>
 - Shapes :
-	- round - <ruby>[[圓]]<rt>⼔ㄋ</rt></ruby>
-	- flat - <ruby>[[扁平]]<rt>ㄆ⼶ㄋㄅ⼶ㄫ</rt></ruby>
-	- wide - <ruby>[[広]]<rt>ㄍ⺢ㄫ</rt></ruby>
-	- narrow - <ruby>[[狭窄]]<rt>ㄏㄚㄆㄐㄚㄎ</rt></ruby>
+	- round - <ruby>[圓](../words/圓.md)<rt>⼔ㄋ</rt></ruby>
+	- flat - <ruby>[扁平](../words/扁平.md)<rt>ㄆ⼶ㄋㄅ⼶ㄫ</rt></ruby>
+	- wide - <ruby>[広](../words/広.md)<rt>ㄍ⺢ㄫ</rt></ruby>
+	- narrow - <ruby>[狭小](../words/狭小.md)<rt>ㄏㄚㄆㄙㄛ</rt></ruby>
 - Locations :
-	- central - <ruby>[[中央]]<rt>ㄐㄨㄫ⼘ㄫ</rt></ruby>
-	- upper/high - <ruby>[[上]]<rt>ㄙ⼘ㄫ</rt></ruby>
-	- lower/low - <ruby>[[下]]<rt>ㄏㄚ</rt></ruby>
-	- near - <ruby>[[近]]<rt>ㄍㄧㄋ</rt></ruby>
-	- far - <ruby>[[遠]]<rt>ㄛㄋ</rt></ruby>
+	- central - <ruby>[中央](../words/中央.md)<rt>ㄐㄨㄫ⼘ㄫ</rt></ruby>
+	- upper/high - <ruby>[上](../words/上.md)<rt>ㄙ⼘ㄫ</rt></ruby>
+	- lower/low - <ruby>[下](../words/下.md)<rt>ㄏㄚ</rt></ruby>
+	- near - <ruby>[近](../words/近.md)<rt>ㄍㄧㄋ</rt></ruby>
+	- far - <ruby>[遠](../words/遠.md)<rt>ㄛㄋ</rt></ruby>
 - Directions :
-	- north - <ruby>[[北方]]<rt>ㄅㄨㄎㄈㄚㄫ</rt></ruby> *(stand-in word for the bound character 北)*
-	- south - <ruby>[[南方]]<rt>ㄋㄚㄇㄈㄚㄫ</rt></ruby> *(stand-in word for the bound character 南)*
-	- east - <ruby>[[東方]]<rt>ㄉㄛㄫㄈㄚㄫ</rt></ruby> *(stand-in word for the bound character 東)*
-	- west - <ruby>[[西方]]<rt>ㄙㄝㄧㄈㄚㄫ</rt></ruby> *(stand-in word for the bound character 西)*
+	- north - <ruby>[北方](../words/北方.md)<rt>ㄅㄨㄎㄈㄚㄫ</rt></ruby>
+	- south - <ruby>[南方](../words/南方.md)<rt>ㄋㄚㄇㄈㄚㄫ</rt></ruby>
+	- east - <ruby>[東方](../words/東方.md)<rt>ㄉㄛㄫㄈㄚㄫ</rt></ruby>
+	- west - <ruby>[西方](../words/西方.md)<rt>ㄙㄝㄧㄈㄚㄫ</rt></ruby>
 - Respect :
-	- great/grand - <ruby>[[太]]<rt>ㄊㄚㄧ</rt></ruby>
-	- glorious - <ruby>[[光栄]]<rt>ㄎ⺢ㄫㄨㄧㄫ</rt></ruby>
-	- noble - <ruby>[[貴重]]<rt>ㄍㄨㄧㄑㄛㄫ</rt></ruby> *(stand-in word for the bound character 貴)*
-	- holy - <ruby>[[神聖]]<rt>ㄙㄧㄋㄙㄧㄫ</rt></ruby> *(stand-in word for the bound character 聖)*
-	- royal - <ruby>[[帝王]]<rt>ㄊㄝㄧ⺢ㄫ</rt></ruby> *(stand-in word for the bound character 帝)*
+	- great/grand - <ruby>[偉大](../words/偉大.md)<rt>ㄨㄧㄉㄚㄧ</rt></ruby>
+	- glorious - <ruby>[光栄](../words/光栄.md)<rt>ㄎ⺢ㄫㄨㄧㄫ</rt></ruby>
+	- noble - <ruby>[高貴](../words/高貴.md)<rt>ㄍㄚㄨㄍㄨㄧ</rt></ruby>
+	- holy - <ruby>[神聖](../words/神聖.md)<rt>ㄙㄧㄋㄙㄧㄫ</rt></ruby>
+	- royal - <ruby>[王室](../words/王室.md)<rt>⺢ㄫㄙㄧㄊ</rt></ruby>
 - Salesmanship :
-	- fertile - <ruby>[[肥沃]]<rt>ㄅㄨㄧㄛㄎ</rt></ruby>
-	- beautiful - <ruby>[[美]]<rt>ㄇㄧ</rt></ruby> *(same word already used above in Adjectives > Opposites)*
-	- lucky - <ruby>[[幸運]]<rt>ㄏㄚㄫㄨㄋ</rt></ruby> *(same word already used above in Adjectives > Character)*
-	- pleasant - <ruby>[[愉快]]<rt>⼜ㄇㄎ⺢ㄧ</rt></ruby>
-	- quiet - <ruby>[[安静]]<rt>ㄚㄋㄐㄝㄫ</rt></ruby>
-	- gold - <ruby>[[words/金]]<rt>ㄍㄧㄇ</rt></ruby>
-	- silver - <ruby>[[words/銀]]<rt>ㄧㄋ</rt></ruby>
-	- jewel - <ruby>[[明月]]<rt>ㄇ⼶ㄫ⼔ㄊ</rt></ruby> *(literally "bright moon" — a poetic extension, not a dedicated word for "gem/jewel")*
+	- fertile - <ruby>[肥沃](../words/肥沃.md)<rt>ㄅㄨㄧㄛㄎ</rt></ruby>
+	- beautiful - <ruby>[美](../words/美.md)<rt>ㄇㄧ</rt></ruby>
+	- lucky - <ruby>[幸運](../words/幸運.md)<rt>ㄏㄚㄫㄨㄋ</rt></ruby>
+	- pleasant - <ruby>[愉快](../words/愉快.md)<rt>⼜ㄇㄎ⺢ㄧ</rt></ruby>
+	- quiet - <ruby>[安静](../words/安静.md)<rt>ㄚㄋㄐㄝㄫ</rt></ruby>
+	- gold - <ruby>[金色](../words/金色.md)<rt>ㄍㄧㄇㄙㄧㄎ</rt></ruby>
+	- silver - <ruby>[銀色](../words/銀色.md)<rt>ㄧㄋㄙㄧㄎ</rt></ruby>
+	- jewel - <ruby>[宝石](../words/宝石.md)<rt>ㄅㄚㄨㄙㄝㄎ</rt></ruby>
 - Descriptive :
-	- windy - 風強 *(a clause, not an adjective: CJKV say "the wind is strong," Chinese 風大, Japanese 風が強い — [[風]] + [[強]])*
-	- stinky - <ruby>[[臭]]<rt>ㄑㄨ</rt></ruby>
-- Color : 
-	- white - <ruby>[[白]]<rt>ㄅㄚㄎ</rt></ruby>
-	- black - <ruby>[黒](/words/黒.md)<rt>ㄏㄨㄎ</rt></ruby>
-	- green - <ruby>[[緑]]<rt>ㄌㄛㄎ</rt></ruby>
-	- yellow - <ruby>[[../words/黄]]<rt>ㄏ⺢ㄫ</rt></ruby>
-	- blue - <ruby>[[紺]]<rt>ㄍㄚㄇ</rt></ruby> *(same word already used above in Adjectives > Colors)*
-	- red - <ruby>[[紅]]<rt>ㄏㄛㄫ</rt></ruby>
-	- orange - <ruby>[[橙色]]<rt>ㄉㄨㄫㄙㄧㄎ</rt></ruby>
-	- brown - <ruby>[[褐]]<rt>ㄏㄚㄊ</rt></ruby>
+	- windy - <ruby>[風](../words/風.md)<rt>ㄈㄨㄫ</rt></ruby><ruby>[強](../words/強.md)<rt>ㄍ⼘ㄫ</rt></ruby> ("the wind is strong")
+	- stinky - <ruby>[臭](../words/臭.md)<rt>ㄑㄨ</rt></ruby>
+- Color :
+	- white - <ruby>[白](../words/白.md)<rt>ㄅㄚㄎ</rt></ruby>
+	- black - <ruby>[黒](../words/黒.md)<rt>ㄏㄨㄎ</rt></ruby>
+	- green - <ruby>[緑](../words/緑.md)<rt>ㄌㄛㄎ</rt></ruby>
+	- yellow - <ruby>[黄](../words/黄.md)<rt>ㄏ⺢ㄫ</rt></ruby>
+	- blue - <ruby>[青](../words/青.md)<rt>ㄑㄝㄫ</rt></ruby>
+	- red - <ruby>[紅](../words/紅.md)<rt>ㄏㄛㄫ</rt></ruby>
+	- orange - <ruby>[橙色](../words/橙色.md)<rt>ㄉㄨㄫㄙㄧㄎ</rt></ruby>
+	- brown - <ruby>[褐](../words/褐.md)<rt>ㄏㄚㄊ</rt></ruby>
 - Water :
-	- fast - <ruby>[[速]]<rt>ㄙㄛㄎ</rt></ruby> *(same word already used above in Adjectives > Opposites)*
-	- slow - <ruby>[[緩慢]]<rt>ㄏ⺢ㄋㄇㄚㄋ</rt></ruby> *(same word already used above in Adjectives > Opposites)*
-	- clear - <ruby>[[清澈]]<rt>ㄑㄧㄫㄐㄝㄊ</rt></ruby> *("clear, limpid" (of water, sky, sound))*
-	- muddy - <ruby>[[混濁]]<rt>ㄏㄛㄋㄉㄚㄎ</rt></ruby>
-	- noisy - <ruby>[[騒]]<rt>ㄙㄚㄨ</rt></ruby> *("boisterous, noisy"; also <ruby>[[喧嘩]]<rt>ㄏㄛㄋㄏ⺢</rt></ruby> "commotion")*
-	- laughing - <ruby>[[湧]]<rt>⼄ㄫ</rt></ruby> *(the idea is the "bubbling brook": 湧 "gush, bubble up"; the babbling sound is an ideophone — see [[Grammar]])*
-	- reedy - 多<ruby>[[芦葦]]<rt>"ㄌㄛㄏㄨㄧ"</rt></ruby> *("many reeds": 多 + noun is the CJKV way to say "full of X," not a separate adjective)*
+	- fast - <ruby>[速](../words/速.md)<rt>ㄙㄛㄎ</rt></ruby>
+	- slow - <ruby>[緩慢](../words/緩慢.md)<rt>ㄏ⺢ㄋㄇㄚㄋ</rt></ruby>
+	- clear - <ruby>[清澈](../words/清澈.md)<rt>ㄑㄧㄫㄐㄝㄊ</rt></ruby>
+	- muddy - <ruby>[混濁](../words/混濁.md)<rt>ㄏㄛㄋㄉㄚㄎ</rt></ruby>
+	- noisy - <ruby>[騒](../words/騒.md)<rt>ㄙㄚㄨ</rt></ruby>
+	- laughing - <ruby>[笑](../words/笑.md)<rt>ㄙ⼄ㄨ</rt></ruby>
+	- reedy - <ruby>[多](../words/多.md)<rt>ㄉㄜ</rt></ruby><ruby>[芦葦](../words/芦葦.md)<rt>ㄌㄛㄏㄨㄧ</rt></ruby> ("many reeds")
 - Animals :
-	- horse - <ruby>[[馬]]<rt>ㄇㄚ</rt></ruby>
-	- ox - <ruby>[[牛]]<rt>ㄋ⼜</rt></ruby>
-	- lion - <ruby>[[獅子]]<rt>ㄙㄧㄜㄐㄜ</rt></ruby>
-	- fox - <ruby>[[狐狸]]<rt>ㄏㄛㄌㄜ</rt></ruby>
-	- deer - <ruby>[[鹿]]<rt>ㄌㄛㄎ</rt></ruby>
-	- panther - <ruby>[[虎]]<rt>ㄏㄛ</rt></ruby>
-	- hawk - <ruby>[[../words/鷹]]<rt>ㄧㄫ</rt></ruby>
-	- eagle - <ruby>[[../words/鵰]]<rt>ㄑㄨㄛ</rt></ruby>
-	- dragon - <ruby>[[龍]]<rt>ㄌ⼄ㄫ</rt></ruby>
-	- ram - <ruby>[[綿羊]]<rt>ㄇ⼶ㄋ·⼘ㄫ</rt></ruby>
+	- horse - <ruby>[馬](../words/馬.md)<rt>ㄇㄚ</rt></ruby>
+	- ox - <ruby>[牛](../words/牛.md)<rt>ㄋ⼜</rt></ruby>
+	- lion - <ruby>[獅子](../words/獅子.md)<rt>ㄙㄧㄜㄐㄜ</rt></ruby>
+	- fox - <ruby>[狐狸](../words/狐狸.md)<rt>ㄏㄛㄌㄜ</rt></ruby>
+	- deer - <ruby>[鹿](../words/鹿.md)<rt>ㄌㄛㄎ</rt></ruby>
+	- panther - <ruby>[黒豹](../words/黒豹.md)<rt>ㄏㄨㄎㄅ⼘ㄨ</rt></ruby>
+	- hawk - <ruby>[鷹](../words/鷹.md)<rt>ㄧㄫ</rt></ruby>
+	- eagle - <ruby>[鵰](../words/鵰.md)<rt>ㄑㄨㄛ</rt></ruby>
+	- dragon - <ruby>[龍](../words/龍.md)<rt>ㄌ⼄ㄫ</rt></ruby>
+	- ram - <ruby>[雄羊](../words/雄羊.md)<rt>ㄨㄫ⼘ㄫ</rt></ruby>

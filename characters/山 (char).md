@@ -90,6 +90,7 @@ boundedness: 75
 - <ruby>[[漢拿山]]<rt>ㄏㄚㄋㄋㄚㄙㄚㄋ</rt></ruby> "Mount Halla"
 - <ruby>[[金剛山]]<rt>ㄍㄧㄇㄍㄚㄫㄙㄚㄋ</rt></ruby> "Mount Kumgang"
 - <ruby>[[西山朝]]<rt>ㄙㄝㄧㄙㄚㄋㄐㄚㄨ</rt></ruby> "Tay Son dynasty"
+- <ruby>[[山荘]]<rt>ㄙㄚㄋㄐ⺢ㄫ</rt></ruby> "mountain lodge; mountain villa"
 
 ## Chengyu
 - <ruby>[[千山萬水]]<rt>ㄑㄝㄋㄙㄚㄋㄇㄛㄋㄙㄨ</rt></ruby> "countless mountains and rivers; a long, arduous journey"

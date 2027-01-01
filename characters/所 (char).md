@@ -66,3 +66,4 @@ boundedness: 90
 - <ruby>[[避難所]]<rt>ㄅㄝㄋㄚㄋㄙㄜ</rt></ruby> "a shelter, refuge"
 - <ruby>[[醸造所]]<rt>ㄋ⼘ㄫㄑㄚㄨㄙㄜ</rt></ruby> "a brewery"
 - <ruby>[[場所]]<rt>ㄐㄚㄫㄙㄜ</rt></ruby> "place; location"
+- <ruby>[[製粉所]]<rt>ㄐㄝㄈㄨㄋㄙㄜ</rt></ruby> "flour mill; mill"

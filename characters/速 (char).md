@@ -56,3 +56,4 @@ boundedness: 80
 - <ruby>[[速度]]<rt>ㄙㄛㄎㄉㄛ</rt></ruby> "speed"
 - <ruby>[[加速]]<rt>ㄍㄚㄙㄛㄎ</rt></ruby> "accelerate"
 - <ruby>[[減速]]<rt>ㄍㄚㄇㄙㄛㄎ</rt></ruby> "decelerate"
+- <ruby>[[高速]]<rt>ㄍㄚㄨㄙㄛㄎ</rt></ruby> "high-speed; high speed"

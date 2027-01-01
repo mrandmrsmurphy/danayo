@@ -57,6 +57,7 @@ date-last-perfect: 2026-12-27
 - <ruby>[[小麦粉]]<rt>ㄙㄛ·ㄇㄚㄎㄈㄨㄋ</rt></ruby> "wheat flour"
 - <ruby>[[米粉]]<rt>ㄇㄝㄧㄈㄨㄋ</rt></ruby> "rice flour; rice noodles"
 - <ruby>[[粉砕]]<rt>ㄈㄨㄋㄙㄛㄧ</rt></ruby> "pulverize; crush; smash to pieces"
+- <ruby>[[製粉所]]<rt>ㄐㄝㄈㄨㄋㄙㄜ</rt></ruby> "flour mill; mill"
 
 ## Chengyu
 - <ruby>[[粉骨砕身]]<rt>ㄈㄨㄋㄍㄛㄊㄙㄛㄧㄙㄧㄋ</rt></ruby> "to have one's body smashed to pieces; to die the most cruel death"

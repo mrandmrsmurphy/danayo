@@ -64,3 +64,4 @@ Archaic form of 岸, "cliff, rock cave". SKIP 3-2-3; 5 strokes. Radical 027 厂.
 ## Words
 - <ruby>[[岸]]<rt>ㄚㄋ</rt></ruby> "bank; shore" (stand-in for 岸)
 - <ruby>[[堤岸]]<rt>ㄙㄝㄚㄋ</rt></ruby> "embankment; Chợ Lớn, the Chinese quarter of Saigon"
+- <ruby>[[海岸]]<rt>ㄏㄚㄧㄚㄋ</rt></ruby> "coast; seacoast"

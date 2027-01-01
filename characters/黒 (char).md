@@ -66,6 +66,7 @@ Traditional form of 黒, "black" (Radical 203); this is the form the Classical C
 - <ruby>[[黒猩]]<rt>ㄏㄨㄎㄙㄝㄫ</rt></ruby> "chimpanzee"
 - <ruby>[[黒金]]<rt>ㄏㄨㄎㄍㄧㄇ</rt></ruby> "hassium" (黒 alone is the abbreviation for it)
 - <ruby>[[黒龍江]]<rt>ㄏㄨㄎㄌ⼄ㄫㄍㄚㄫ</rt></ruby> "Amur River; Heilongjiang"
+- <ruby>[[黒豹]]<rt>ㄏㄨㄎㄅ⼘ㄨ</rt></ruby> "panther; black panther"
 
 ## Derived Characters
 - <ruby>[[黙]]<rt>ㄇㄨㄎ</rt></ruby> "quiet, still, dark"
