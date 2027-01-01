@@ -4,6 +4,8 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-31
 
+- **New word 矮人** "dwarf; short person" (武明帥): on Dimensions beside 侏儒, linked from 矮 and 人.
+- **倭 no longer glossed "dwarf"** (武明帥: "dwarf" is 矮人; 倭人 is an old derogatory term for the Japanese): character lists and lookup pages now say "Wajin"; 倭猩 explains its 倭 as "small".
 - **`lexipedia/Society.md` re-perfected and stamped** (武明帥 approved): new word 反語 "irony"; 皮肉 now "skin and flesh; the body" and moved to Body; 医生 moved to Body; 倭人 moved to the pejorative terms and 倭 reglossed "Wajin"; 結束 "bind together; unity", 客気 "polite, ceremonious", 三綱, 握窄, 翻身, 人望, 援交 reglossed; excluded senses noted; broken 土着 link fixed; working talk removed; word types.
 - **Existence lexipedia re-checked and stamped** (武明帥's decisions). 莫 is the negative of 在 ("not be at, not exist"), with "none can" (莫能) as a literary use. 非 "is not", 興 "rise, prosper", 陥 "sink into", 崩 "die" only of a monarch, 残 "left over", 成立, 本来 and 因果 reglossed; 万物/萬物 put the right way round; word types corrected; excluded senses noted on 架空, 縁故, 随性, 成分, 抽象 and 提示. 有様 keeps "forbearingly" (宥様); the Japanese "state of affairs" is not claimed.
 - **Body lexipedia re-checked and stamped; new word 瞳子** (武明帥's decisions). 瞳子 is the everyday "pupil", 瞳孔 the anatomical one, 眼睛 "eye". 膣 stays vulgar by choice, now said on its page. 腕 "arm" only, 欠 adds "lack, owe", 腹 "belly", 大便, 炎症, 懸垂, 掲, 口笛 and 癒合 corrected; word types corrected; excluded senses noted on 顔色, 人中, 呼吸器, 卵子 and 陰道.

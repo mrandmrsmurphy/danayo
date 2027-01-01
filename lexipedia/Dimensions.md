@@ -122,6 +122,7 @@ Degree and limiting words — "only," "very," "also" — measuring the force of 
 - <ruby>[肥胖](../words/肥胖.md)<rt>ㄅㄨㄧㄅㄚㄋ</rt></ruby>: fat, obese.
 - <ruby>[痩](../words/痩.md)<rt>ㄙ⼜</rt></ruby>: thin (of a person or animal's body).
 - <ruby>[矮](../words/矮.md)<rt>⺢ㄧ</rt></ruby>: short, of short stature — specifically a person's height, distinct from [[短]]'s objects and durations.
+- <ruby>[矮人](../words/矮人.md)<rt>⺢ㄧㄋㄧㄋ</rt></ruby>: a dwarf, a very short person.
 - <ruby>[侏儒](../words/侏儒.md)<rt>ㄐㄨㄋㄨ</rt></ruby>: a dwarf, pygmy, midget — a specific noun for a person of unusually short stature, distinct from [[矮]]'s general adjective.
 
 ### Near, Far & Local

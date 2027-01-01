@@ -59,7 +59,7 @@ boundedness: 95
 - <ruby>[[委託]]<rt>⼔ㄧㄊㄚㄎ</rt></ruby> "entrust, trust"
 
 ## Derived Characters
-- <ruby>[[倭]]<rt>⼔ㄧ</rt></ruby> "dwarf"
+- <ruby>[[倭]]<rt>⼔ㄧ</rt></ruby> "Wajin"
 - <ruby>[[萎]]<rt>⼔ㄧ</rt></ruby> "wither"
 - <ruby>[[矮 (char)|矮]]<rt>⺢ㄧ</rt></ruby> "short (person)"
 - <ruby>[[魏]]<rt>ㄝ</rt></ruby> "Wei"

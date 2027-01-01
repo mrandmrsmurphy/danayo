@@ -31,7 +31,7 @@ tags: [lookup]
 17. <ruby>[[俵]]<rt>ㄅ⼘ㄨ</rt></ruby> - to divide, distribute, straw bag (Japanese)
 18. <ruby>[[俸]]<rt>ㄈㄛㄫ</rt></ruby> - salary, wages
 19. <ruby>[[倣]]<rt>ㄈㄚㄫ</rt></ruby> - imitate, emulate
-20. <ruby>[[倭]]<rt>⼔ㄧ</rt></ruby> - dwarf
+20. <ruby>[[倭]]<rt>⼔ㄧ</rt></ruby> - Wajin (old name for the Japanese)
 21. <ruby>[[偕]]<rt>ㄍ⼶</rt></ruby> - accompany
 22. <ruby>[[僵]]<rt>ㄍ⼘ㄫ</rt></ruby> - stiff, rigid
 23. <ruby>[[僻]]<rt>ㄆㄝㄎ</rt></ruby> - remote, far away

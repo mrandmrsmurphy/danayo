@@ -26,7 +26,7 @@ tags:
 14. <ruby>[倣](characters/倣.md)<rt>ㄈㄚㄫ</rt></ruby> "imitate"
 15. <ruby>[値](characters/値.md)<rt>ㄉㄧ</rt></ruby> "value"
 16. <ruby>[倫](characters/倫.md)<rt>ㄌㄨㄋ</rt></ruby> "ethics"
-17. <ruby>[倭](characters/倭.md)<rt>⼔ㄧ</rt></ruby> "dwarf"
+17. <ruby>[倭](characters/倭.md)<rt>⼔ㄧ</rt></ruby> "Wajin (old name for the Japanese)"
 18. <ruby>[倹](characters/倹.md)<rt>ㄍㄝㄇ</rt></ruby> "temperate"
 19. <ruby>[凄](characters/凄.md)<rt>ㄑㄝㄧ</rt></ruby> "miserable"
 20. <ruby>[准](characters/准.md)<rt>ㄐㄨㄋ</rt></ruby> "allow"

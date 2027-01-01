@@ -50,3 +50,4 @@ date-last-perfect: 2026-12-26
 ## Words
 - <ruby>[[矮]]<rt>⺢ㄧ</rt></ruby> "short (person)" (stand-in for 矮)
 - <ruby>[[矮行星]]<rt>⺢ㄧㄏㄚㄫㄙㄝㄫ</rt></ruby> "dwarf planet"
+- <ruby>[[矮人]]<rt>⺢ㄧㄋㄧㄋ</rt></ruby> "dwarf; short person"

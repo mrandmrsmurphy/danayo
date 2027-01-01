@@ -186,7 +186,7 @@ aliases:
 96. <ruby>[倣](../../characters/倣.md)<rt>ㄈㄚㄫ</rt></ruby> - imitate
 97. <ruby>[値](../../characters/値.md)<rt>ㄉㄧ</rt></ruby> - value
 98. <ruby>[倫](../../characters/倫.md)<rt>ㄌㄨㄋ</rt></ruby> - ethics
-99. <ruby>[倭](../../characters/倭.md)<rt>⼔ㄧ</rt></ruby> - dwarf
+99. <ruby>[倭](../../characters/倭.md)<rt>⼔ㄧ</rt></ruby> - Wajin (old name for the Japanese)
 100. <ruby>[倶](../../characters/倶%20(char).md)<rt>ㄍㄨ</rt></ruby> - accompany
 101. <ruby>[倹](../../characters/倹.md)<rt>ㄍㄝㄇ</rt></ruby> - temperate
 - 债 --> 債
