@@ -51,7 +51,7 @@ boundedness: 40
 ## Words
 - <ruby>[[木]]<rt>ㄇㄛㄎ</rt></ruby> "tree; wood" (stand-in for 木)
 - <ruby>[[栃木]]<rt>ㄌㄝㄎㄇㄛㄎ</rt></ruby> "Tochigi Prefecture"
-- <ruby>[[楠木]]<rt>ㄋㄚㄇㄇㄛㄎ</rt></ruby> "camphor wood"
+- <ruby>[[楠木]]<rt>ㄋㄚㄇㄇㄛㄎ</rt></ruby> "nanmu"
 - <ruby>[[木板]]<rt>ㄇㄛㄎㄆㄚㄋ</rt></ruby> "board; plank"
 - <ruby>[[木偶]]<rt>ㄇㄛㄎ·ㄛㄨ</rt></ruby> "puppet, marionette"
 - <ruby>[[木版]]<rt>ㄇㄛㄎㄆㄚㄋ</rt></ruby> "printing block"

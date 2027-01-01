@@ -88,6 +88,7 @@ Substances vocabulary covers raw physical matter — stone, sand, paper, glass, 
 
 - <ruby>[油](../words/油.md)<rt>⼜</rt></ruby>: oil.
 - <ruby>[溶液](../words/溶液.md)<rt>⼄ㄫ⼶ㄎ</rt></ruby>: solution (chemistry).
+- <ruby>[乾溜](../words/乾溜.md)<rt>ㄍ⼶ㄋㄌ⼜</rt></ruby>: dry distillation, pyrolysis.
 - <ruby>[漆](../words/漆.md)<rt>ㄑㄧㄊ</rt></ruby>: varnish.
 - <ruby>[灰](../words/灰.md)<rt>ㄏㄛㄧ</rt></ruby>: ashes.
 - <ruby>[珍珠](../words/珍珠.md)<rt>ㄑㄧㄋㄐㄨ</rt></ruby>: pearl.

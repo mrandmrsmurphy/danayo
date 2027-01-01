@@ -66,7 +66,10 @@ Plants vocabulary covers the botanical world — trees, grasses, flowers, and cr
 - <ruby>[原木](../words/原木.md)<rt>⼔ㄋㄇㄛㄎ</rt></ruby>: a log — the unprocessed trunk, before it is sawn into lumber.
 - <ruby>[棕枝](../words/棕枝.md)<rt>ㄐㄛㄫㄐㄝ</rt></ruby>: a palm tree.
 - <ruby>[棗椰](../words/棗椰.md)<rt>ㄐㄚㄨ⼘</rt></ruby>: the date palm (Phoenix dactylifera) — a specific palm species, beside the general [[棕枝]] "palm tree."
-- <ruby>[杉木](../words/杉木.md)<rt>ㄙㄚㄇㄇㄛㄎ</rt></ruby>: a Chinese fir.
+- <ruby>[杉木](../words/杉木.md)<rt>ㄙㄚㄇㄇㄛㄎ</rt></ruby>: cedar, China fir.
+- <ruby>[梓木](../words/梓木.md)<rt>ㄐㄜ·ㄇㄛㄎ</rt></ruby>: catalpa wood.
+- <ruby>[楠木](../words/楠木.md)<rt>ㄋㄚㄇㄇㄛㄎ</rt></ruby>: nanmu, the tree and its wood.
+- <ruby>[樺木](../words/樺木.md)<rt>ㄏ⺢·ㄇㄛㄎ</rt></ruby>: birch, birch wood.
 - <ruby>[松](../words/松.md)<rt>ㄙ⼄ㄫ</rt></ruby>: pine, fir — the evergreen conifer of longevity and steadfastness (松柏, "pine and cypress"), beside [[柏]].
 - <ruby>[針葉樹](../words/針葉樹.md)<rt>ㄐㄧㄇ⼄ㄆㄙㄨ</rt></ruby>: a conifer, softwood tree — pine, cedar and the like.
 - <ruby>[針葉林](../words/針葉林.md)<rt>ㄐㄧㄇ⼄ㄆㄌㄧㄇ</rt></ruby>: the taiga, a conifer forest — the cold northern forest belt.

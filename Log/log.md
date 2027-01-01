@@ -4,6 +4,7 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2027-01-01
 
+- **`lexipedia/Elements.md` re-perfected, completed and stamped** (武明帥 approved): 楠・楠木 "nanmu" (camphor is 樟); 杉・杉木 "cedar; China fir" (syllable list entries too); 相乗 "multiplication; synergy; overacting"; 梓木, 楠木, 樺木 moved to Plants and 乾溜 to Substances; excluded senses on 大気, 湯, 五常, 陰陽; repeated lines removed from 木; working talk removed.
 - **`lexipedia/Dimensions.md` re-perfected, completed and stamped** (武明帥): 圏 is "round thing; zone", of any number of dimensions (character, word, syllable ㄍ⼔ㄋ and homophone lines); 希薄 "dilute"; 間隔, 不過, 壮大, 低下, 拡張 glosses; word types; excluded senses recorded on 大量, 壮大, 低下, 高低, 長短, 大小, 一切, 身長; 太太 note trimmed; working talk removed from the page.
 
 ## 2026-12-31
