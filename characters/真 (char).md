@@ -74,6 +74,7 @@ A separate character, 鷏 (真 + 鳥, the jungle nightjar), a variant of 鷆. SK
 - <ruby>[[写真]]<rt>ㄙ⼘ㄐㄧㄋ</rt></ruby> "photograph"
 - <ruby>[[真理]]<rt>ㄐㄧㄋㄌㄧ</rt></ruby> "truth"
 - <ruby>[[真核]]<rt>ㄐㄧㄋㄏㄚㄎ</rt></ruby> "eukaryotic"
+- <ruby>[[真空]]<rt>ㄐㄧㄋㄎㄛㄫ</rt></ruby> "vacuum"
 
 ## Chengyu
 - <ruby>[[天真乱漫]]<rt>ㄊㄝㄋㄐㄧㄋㄌㄚㄋㄇㄚㄋ</rt></ruby> "simple and artless"

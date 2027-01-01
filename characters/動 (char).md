@@ -97,3 +97,4 @@ Simplified Chinese form of 慟. SKIP 1-3-6 (computed: EDRDG does not list it); 9
 - <ruby>[[助動詞]]<rt>ㄐㄛㄉㄛㄫㄙㄚ</rt></ruby> "auxiliary verb"
 - <ruby>[[発動机]]<rt>ㄈㄚㄊㄉㄛㄫㄍㄧㄜ</rt></ruby> "motor, engine"
 - <ruby>[[動画]]<rt>ㄉㄛㄫㄏ⺢ㄎ</rt></ruby> "animation"
+- <ruby>[[波動]]<rt>ㄅㄚㄉㄛㄫ</rt></ruby> "wave; undulation (physics)"

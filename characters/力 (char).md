@@ -67,6 +67,7 @@ boundedness: 90
 - <ruby>[[引力]]<rt>ㄧㄋㄌㄧㄎ</rt></ruby> "attraction, gravitation"
 - <ruby>[[浮力]]<rt>ㄅㄨㄛㄌㄧㄎ</rt></ruby> "buoyancy"
 - <ruby>[[業力]]<rt>ㄝㄆㄌㄧㄎ</rt></ruby> "the power of sin"
+- <ruby>[[力学]]<rt>ㄌㄧㄎㄏㄚㄎ</rt></ruby> "mechanics"
 
 ## Chengyu
 - <ruby>[[心性意力]]<rt>ㄙㄧㄇㄙㄧㄫㄜㄌㄧㄎ</rt></ruby> "heart, soul, mind, and strength"

@@ -55,6 +55,7 @@ date-last-perfect: 2026-12-27
 ## Words
 - <ruby>[[池]]<rt>ㄐㄨㄧ</rt></ruby> "pond, reservoir" (stand-in for 池)
 - <ruby>[[湯池]]<rt>ㄊㄚㄫㄐㄨㄧ</rt></ruby> "city moat, hot springs (literary)"
+- <ruby>[[電池]]<rt>ㄉㄝㄋㄐㄨㄧ</rt></ruby> "battery"
 
 ## Chengyu
 - <ruby>[[金城湯池]]<rt>ㄍㄧㄇㄙㄧㄫㄊㄚㄫㄐㄨㄧ</rt></ruby> "sure thing, impenetrable city"

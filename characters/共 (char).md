@@ -67,6 +67,7 @@ boundedness: 90
 - <ruby>[[洪]]<rt>ㄏㄛㄫ</rt></ruby> "deluge, flood"
 - <ruby>[[龔]]<rt>ㄍㄛㄫ</rt></ruby> "give, present"
 - <ruby>[[巷]]<rt>ㄏㄚㄫ</rt></ruby> "alley; lane"
+- <ruby>[[共鳴]]<rt>ㄍ⼄ㄫㄇ⼶ㄫ</rt></ruby> "resonate; resonance"
 
 ## Chengyu
 - <ruby>[[不共戴天]]<rt>ㄅㄛㄊㄍ⼄ㄫㄊㄚㄧㄊㄝㄋ</rt></ruby> "absolutely irreconcilable"

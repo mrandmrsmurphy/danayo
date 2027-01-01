@@ -73,6 +73,7 @@ A separate character, 叛 (半 as phonetic + 反 as semantic, "to rebel, to betr
 - <ruby>[[反感]]<rt>ㄈㄛㄋㄍㄚㄇ</rt></ruby> "antipathy"
 - <ruby>[[反抗]]<rt>ㄈㄛㄋㄏㄚㄫ</rt></ruby> "resistance"
 - <ruby>[[反語]]<rt>ㄈㄛㄋ·⼄</rt></ruby> "irony"
+- <ruby>[[反射]]<rt>ㄈㄛㄋㄙ⼘</rt></ruby> "reflect; reflection"
 
 ## Chengyu
 - <ruby>[[創反救成]]<rt>ㄑ⺢ㄫㄈㄛㄋㄍ⼜ㄙㄧㄫ</rt></ruby> "creation, fall, redemption, consummation"

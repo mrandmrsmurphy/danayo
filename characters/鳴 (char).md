@@ -58,6 +58,7 @@ The simplified Chinese form of 鳴 (口 + 鸟); Wiktionary's 鸣 page names 鳴 
 - <ruby>[[鳴]]<rt>ㄇ⼶ㄫ</rt></ruby> "cry, chirp" (stand-in for 鳴)
 - <ruby>[[鶏鳴]]<rt>ㄍㄝㄧㄇ⼶ㄫ</rt></ruby> "cock's crow, daybreak, 2 a.m."
 - <ruby>[[悲鳴]]<rt>ㄅㄧㄜㄇ⼶ㄫ</rt></ruby> "scream"
+- <ruby>[[共鳴]]<rt>ㄍ⼄ㄫㄇ⼶ㄫ</rt></ruby> "resonate; resonance"
 
 ## Chengyu
 - <ruby>[[鶏鳴狗盗]]<rt>ㄍㄝㄧㄇ⼶ㄫㄍㄛㄨㄉㄚㄨ</rt></ruby> "despicable people resort to petty tricks"
