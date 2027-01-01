@@ -17,6 +17,7 @@ skip_number: 1-3-6
 grade_level: "1"
 pos: 名詞
 english:
+  - behind
   - after
 羅馬字: huo
 諺文: 훗
@@ -28,7 +29,7 @@ mc_id: 60
 graphemic_classification: 会意
 stand_in: 後
 注音: ㄏㄨㄛ
-date-last-perfect: 2026-12-27
+date-last-perfect: 2027-01-01
 kwin: false
 tags:
   - character

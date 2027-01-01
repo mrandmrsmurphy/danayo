@@ -86,6 +86,9 @@ Movement vocabulary covers the ordinary verbs of getting from one place to anoth
 
 - <ruby>[回避](../words/回避.md)<rt>ㄏㄛㄧ·ㄅㄝ</rt></ruby>: to avoid.
 - <ruby>[趨](../words/趨.md)<rt>ㄑㄨ</rt></ruby>: to take many small steps toward, to hasten.
+- <ruby>[送](../words/送.md)<rt>ㄙㄛㄫ</rt></ruby>: to send; to give; to see off.
+- <ruby>[逓送](../words/逓送.md)<rt>ㄊㄝㄧㄙㄛㄫ</rt></ruby>: to send, to forward, to transmit.
+- <ruby>[遣](../words/遣.md)<rt>ㄎㄝㄋ</rt></ruby>: to dispatch, to send, as an envoy or agent.
 
 ### Ascending, Descending & Falling
 
@@ -96,6 +99,7 @@ Movement vocabulary covers the ordinary verbs of getting from one place to anoth
 - <ruby>[勃興](../words/勃興.md)<rt>ㄅㄛㄊㄏㄜㄫ</rt></ruby>: to rise — of a movement, power, or trend, not a physical body.
 - <ruby>[倒](../words/倒.md)<rt>ㄊㄚㄨ</rt></ruby>: to fall over, topple, overturn, invert — distinct from [[下降]]'s gradual descent and [[墜落]]'s crashing drop; also, in compounds (倒班), "to take turns, rotate shifts," via the idea of alternation.
 - <ruby>[絆倒](../words/絆倒.md)<rt>ㄅㄚㄋㄊㄚㄨ</rt></ruby>: to trip, fetter and fell.
+- <ruby>[攀縁](../words/攀縁.md)<rt>ㄆㄚㄋ·⼶ㄋ</rt></ruby>: to climb, to scramble up, to cling to for support.
 
 ### Speed: Fast & Slow
 
@@ -184,6 +188,7 @@ Movement vocabulary covers the ordinary verbs of getting from one place to anoth
 - <ruby>[随行](../words/随行.md)<rt>ㄙㄨㄧㄏㄚㄫ</rt></ruby>: accompany; go with.
 - <ruby>[添乗](../words/添乗.md)<rt>ㄊㄝㄇㄙㄨㄫ</rt></ruby>: to escort, accompany, guide — see [[Society]] for its own citation there; a professional tour-guide sense.
 - <ruby>[陪](../words/陪.md)<rt>ㄅㄛㄧ</rt></ruby>: to accompany, be with, keep company — see [[Society]] for its own citation there.
+- <ruby>[扶](../words/扶.md)<rt>ㄅㄨ</rt></ruby>: to hold on to for support; to help someone up.
 
 ### Burying, Wandering & Walking
 

@@ -232,6 +232,8 @@ These terms are insulting or historically condescending. They are listed for rec
 - <ruby>[感謝](../words/感謝.md)<rt>ㄍㄚㄇㄙ⼘</rt></ruby>: to thank, appreciate.
 - <ruby>[恩人](../words/恩人.md)<rt>ㄜㄋㄋㄧㄋ</rt></ruby>: a benefactor, patron.
 - <ruby>[感恩](../words/感恩.md)<rt>ㄍㄚㄇ·ㄜㄋ</rt></ruby>: to feel thankful, be grateful.
+- <ruby>[親切](../words/親切.md)<rt>ㄑㄧㄋㄑㄝㄊ</rt></ruby>: kind, helpful, friendly.
+- <ruby>[徳沢](../words/徳沢.md)<rt>ㄊㄨㄎㄉㄚㄎ</rt></ruby>: grace, beneficence, aid.
 
 ### Temperament & Manner
 
@@ -277,6 +279,8 @@ These terms are insulting or historically condescending. They are listed for rec
 - <ruby>[欽敬](../words/欽敬.md)<rt>ㄎㄨㄇㄍ⼶ㄫ</rt></ruby>: to admire, respect.
 - <ruby>[委託](../words/委託.md)<rt>⼔ㄧㄊㄚㄎ</rt></ruby>: to entrust, trust (someone with something).
 - <ruby>[印象](../words/印象.md)<rt>ㄧㄋㄙ⼘ㄫ</rt></ruby>: an impression; to impress. See Semantic Range Notes.
+- <ruby>[年歳](../words/年歳.md)<rt>ㄋㄝㄋㄙㄝ</rt></ruby>: age (a polite word).
+- <ruby>[軽視](../words/軽視.md)<rt>ㄎㄧㄫㄙㄧㄜ</rt></ruby>: to look down on, to disdain, to underestimate.
 
 ### Praise & Admiration
 
@@ -316,6 +320,7 @@ These terms are insulting or historically condescending. They are listed for rec
 - <ruby>[媒介](../words/媒介.md)<rt>ㄇㄛㄧㄍ⼶</rt></ruby>: a medium, intermediary, agent of transmission.
 - <ruby>[仲媒](../words/仲媒.md)<rt>ㄉㄨㄫㄇㄛㄧ</rt></ruby>: a matchmaker.
 - <ruby>[庇護](../words/庇護.md)<rt>ㄅㄧㄜㄏㄛ</rt></ruby>: to protect, shelter.
+- <ruby>[交情](../words/交情.md)<rt>ㄍ⼄ㄨㄑㄧㄫ</rt></ruby>: friendship, friendly relations.
 
 ### Discipleship & Attendance
 
@@ -429,6 +434,7 @@ English "cynical" is covered by three words: the sneer, the figure of speech and
 - <ruby>[今昼安](../words/今昼安.md)<rt>ㄍㄧㄇㄐㄨㄛㄚㄋ</rt></ruby>: good day — the daytime member of the greeting set with [[今朝安]], [[今晩安]] and [[今夜安]].
 - <ruby>[今晩安](../words/今晩安.md)<rt>ㄍㄧㄇㄇㄛㄋ·ㄚㄋ</rt></ruby>: good evening — an arrival greeting, the evening-hours counterpart to [[今昼安]] and distinct from [[今夜安]]'s bedtime/parting sense.
 - <ruby>[今夜安](../words/今夜安.md)<rt>ㄍㄧㄇ·⼘ㄚㄋ</rt></ruby>: good night — a bedtime/parting farewell, part of a 今+[time of day]+安 coinage family alongside [[今朝安]] ("good morning") and [[今昼安]] ("good day").
+- <ruby>[嘉賓](../words/嘉賓.md)<rt>ㄍㄚㄅㄧㄋ</rt></ruby>: a guest of honour.
 
 ### Games & Recreation
 

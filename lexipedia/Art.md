@@ -110,6 +110,7 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 - <ruby>[電影](../words/電影.md)<rt>ㄉㄝㄋ·⼶ㄫ</rt></ruby>: film, movie.
 - <ruby>[電視](../words/電視.md)<rt>ㄉㄝㄋㄙㄧㄜ</rt></ruby>: television.
 - <ruby>[録音](../words/録音.md)<rt>ㄌㄛㄎ·ㄨㄇ</rt></ruby>: record sound.
+- <ruby>[導演](../words/導演.md)<rt>ㄉㄚㄨ⼶ㄋ</rt></ruby>: to direct a film or play; a director.
 
 ### Letters & Documents
 
@@ -205,6 +206,7 @@ Art vocabulary spans the whole range of aesthetic and cultural production: perfo
 - <ruby>[雑誌](../words/雑誌.md)<rt>ㄐㄚㄆㄐㄧ</rt></ruby>: magazine.
 - <ruby>[画報](../words/画報.md)<rt>ㄏ⺢ㄎㄅㄚㄨ</rt></ruby>: pictorial, picture magazine.
 - <ruby>[小冊子](../words/小冊子.md)<rt>ㄙㄛㄑㄚㄎㄐㄜ</rt></ruby>: a booklet.
+- <ruby>[転載](../words/転載.md)<rt>ㄐ⼔ㄋㄐㄚㄧ</rt></ruby>: to reprint, to reproduce.
 
 ### Writing Materials
 

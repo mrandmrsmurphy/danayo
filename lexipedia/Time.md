@@ -98,6 +98,7 @@ Time vocabulary covers the qualitative and abstract side of time — age, durati
 - <ruby>[万年](../words/万年.md)<rt>ㄇㄛㄋㄋㄝㄋ</rt></ruby>: ten thousand years; eternity, all ages — a hyperbolic durational idiom (compare English "forever") rather than a literal count, sitting atop the [[百年]]/[[千年]] family.
 - <ruby>[百年](../words/百年.md)<rt>ㄅㄚㄎㄋㄝㄋ</rt></ruby>: a hundred years — a plain durational compound for a length of time (not a fixed century), parallel to [[千年]] and [[万年]], idiomatically "a very long time, a lifetime" (百年大計, a hundred-year plan).
 - <ruby>[不断](../words/不断.md)<rt>ㄅㄛㄊㄉ⺢ㄋ</rt></ruby>: continuous, unending, without interruption — describes an ongoing process with no gaps (不断の努力, "ceaseless effort"), distinct from [[永遠]]/[[永久]]'s infinite-duration sense.
+- <ruby>[時宜](../words/時宜.md)<rt>ㄙㄧ·ㄜㄧ</rt></ruby>: timely; the right time.
 
 ### Still & Continuation
 
