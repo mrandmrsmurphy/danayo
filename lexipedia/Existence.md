@@ -147,7 +147,7 @@ Existence vocabulary covers the abstract verbs and nouns of being, becoming and 
 ### Origin, Cause & Foundation
 
 - <ruby>[出身](../words/出身.md)<rt>ㄑㄨㄊㄙㄧㄋ</rt></ruby>: origin, background — where a person is from.
-- <ruby>[本来](../words/本来.md)<rt>ㄅㄛㄋㄌㄚㄧ</rt></ruby>: originally, by nature (also <ruby>[原来](../words/原来.md)<rt>⼔ㄋㄌㄚㄧ</rt></ruby>, an independently attested near-synonym built on a different first character).
+- <ruby>[本来](../words/本来.md)<rt>ㄅㄛㄋㄌㄚㄧ</rt></ruby>: the origin, the original state (also <ruby>[原来](../words/原来.md)<rt>⼔ㄋㄌㄚㄧ</rt></ruby>, an independently attested near-synonym built on a different first character).
 - <ruby>[原始](../words/原始.md)<rt>⼔ㄋㄙㄧ</rt></ruby>: primitive, original.
 - <ruby>[起源](../words/起源.md)<rt>ㄎㄧ⼔ㄋ</rt></ruby>: origin, source — where and how something began.
 - <ruby>[由来](../words/由来.md)<rt>⼜ㄛㄌㄚㄧ</rt></ruby>: origin, derivation — where a thing comes from and how it got its present form.

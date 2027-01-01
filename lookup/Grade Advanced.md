@@ -498,7 +498,7 @@ tags: [lookup]
 484. <ruby>[[跑]]<rt>ㄅ⼘ㄨ</rt></ruby> - run, trot
 485. <ruby>[[跆]]<rt>ㄊㄛㄧ</rt></ruby> - trample
 486. <ruby>[[跋]]<rt>ㄅㄚㄊ</rt></ruby> - to stride, to trample
-487. <ruby>[[跨 (char)|跨]]<rt>ㄎ⺢</rt></ruby> - straddle, ride
+487. <ruby>[[跨 (char)|跨]]<rt>ㄎ⺢</rt></ruby> - straddle, ride, step across
 488. <ruby>[[跪 (char)|跪]]<rt>ㄎ⼔ㄧ</rt></ruby> - kneel
 489. <ruby>[[蹲 (char)|蹲]]<rt>ㄐㄛㄋ</rt></ruby> - squat, crouch
 490. <ruby>[[軌 (char)|軌]]<rt>ㄎㄨㄧ</rt></ruby> - track, path, rut

@@ -20,7 +20,6 @@ skip_number: 1-3-12
 grade_level: "6"
 pos: 事詞
 english:
-  - omit
   - remove
   - withdraw
 羅馬字: ded
@@ -53,4 +52,4 @@ date-last-perfect: 2026-12-27
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅊ](../lookup/Korean/Korean%20Name%20ㅊ.md)
 
 ## Words
-- <ruby>[[撤]]<rt>ㄉㄝㄊ</rt></ruby> "omit, remove, withdraw" (stand-in for 撤)
+- <ruby>[[撤]]<rt>ㄉㄝㄊ</rt></ruby> "remove, withdraw" (stand-in for 撤)

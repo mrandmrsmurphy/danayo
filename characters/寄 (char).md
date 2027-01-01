@@ -26,9 +26,10 @@ skip_number: 2-3-8
 grade_level: "4"
 pos: 事詞
 english:
-  - approach
+  - entrust
   - send
-  - rely on
+  - lodge
+  - approach
 羅馬字: gui
 諺文: 귀
 joyo_level: "5"
@@ -59,6 +60,6 @@ boundedness: 50
 - [Grade 4](../lookup/Grade%204.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
 
 ## Words
-- <ruby>[[寄]]<rt>ㄍㄨㄧ</rt></ruby> "approach; send; rely on" (stand-in for 寄)
+- <ruby>[[寄]]<rt>ㄍㄨㄧ</rt></ruby> "entrust; send; lodge; approach" (stand-in for 寄)
 - <ruby>[[寄宿]]<rt>ㄍㄨㄧㄙㄨㄎ</rt></ruby> "lodge, board, rent"
 - <ruby>[[寄宿舎]]<rt>ㄍㄨㄧㄙㄨㄎㄙ⼘</rt></ruby> "boarding house, dormitory"

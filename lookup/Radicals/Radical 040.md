@@ -69,7 +69,7 @@ tags:
 ### +8 Strokes
 27. <ruby>[宿](../../characters/宿.md)<rt>ㄙㄨㄎ</rt></ruby> - lodging
 28. <ruby>[寂](../../characters/寂.md)<rt>ㄐㄝㄎ</rt></ruby> - silent
-29. <ruby>[寄](../../characters/寄%20(char).md)<rt>ㄍㄨㄧ</rt></ruby> - approach
+29. <ruby>[寄](../../characters/寄%20(char).md)<rt>ㄍㄨㄧ</rt></ruby> - entrust, approach
 30. <ruby>[寅](../../characters/寅.md)<rt>ㄧㄋ</rt></ruby> - respect
 31. <ruby>[密](../../characters/密%20(char).md)<rt>ㄇㄧㄊ</rt></ruby> - dense
 32. <ruby>[寇](../../characters/寇.md)<rt>ㄎㄛㄨ</rt></ruby> - bandit

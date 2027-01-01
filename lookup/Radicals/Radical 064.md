@@ -245,7 +245,7 @@ tags: [lookup]
 112. <ruby>[撇](../../characters/撇%20(char).md)<rt>ㄆㄝㄊ</rt></ruby> - throw away
 113. <ruby>[撐](../../characters/撐.md)<rt>ㄊㄚㄫ</rt></ruby> - support
 114. <ruby>[撞](../../characters/撞%20(char).md)<rt>ㄊ⺢ㄫ</rt></ruby> - hit
-115. <ruby>[撤](../../characters/撤%20(char).md)<rt>ㄉㄝㄊ</rt></ruby> - omit
+115. <ruby>[撤](../../characters/撤%20(char).md)<rt>ㄉㄝㄊ</rt></ruby> - remove
 116. <ruby>[撫](../../characters/撫.md)<rt>ㄈㄨ</rt></ruby> - pat
 117. <ruby>[播](../../characters/播.md)<rt>ㄅㄚ</rt></ruby> - sow
 118. <ruby>[撮](../../characters/撮%20(char).md)<rt>ㄐ⺢ㄊ</rt></ruby> - small amount

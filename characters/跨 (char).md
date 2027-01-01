@@ -19,6 +19,8 @@ pos: "事詞"
 english:
   - straddle
   - ride
+  - step across
+  - stride over
 羅馬字: kwa
 諺文: "콰"
 joyo_level: "日本人名用漢字"
@@ -49,6 +51,6 @@ date-last-perfect: 2026-12-27
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jinmeiyō](../lookup/Japanese/Jinmeiyō.md), [Korean Name ㄱ](../lookup/Korean/Korean%20Name%20ㄱ.md)
 
 ## Words
-- [跨](../words/跨.md) "straddle; ride" — 跨 stands alone as a word in Dan'a'yo.
+- [跨](../words/跨.md) "straddle; ride; step across" — 跨 stands alone as a word in Dan'a'yo.
 - <ruby>[[跨性別]]<rt>ㄎ⺢ㄙㄧㄫㄅㄝㄊ</rt></ruby> "transgender"
-- <ruby>[[跨]]<rt>ㄎ⺢</rt></ruby> "straddle, ride" (stand-in for 跨)
+- <ruby>[[跨]]<rt>ㄎ⺢</rt></ruby> "straddle, ride, step across" (stand-in for 跨)

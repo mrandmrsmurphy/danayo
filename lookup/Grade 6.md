@@ -178,7 +178,7 @@ Each entry shows at most its first three English meanings; the character page li
 162. <ruby>[[搬]]<rt>ㄅㄚㄋ</rt></ruby> - convey
 163. <ruby>[[携]]<rt>ㄏ⼔ㄧ</rt></ruby> - lead by hand, take with, carry
 164. <ruby>[[損]]<rt>ㄙㄛㄋ</rt></ruby> - lose
-165. <ruby>[[撤 (char)|撤]]<rt>ㄉㄝㄊ</rt></ruby> - omit, remove, withdraw
+165. <ruby>[[撤 (char)|撤]]<rt>ㄉㄝㄊ</rt></ruby> - remove, withdraw
 166. <ruby>[[播]]<rt>ㄅㄚ</rt></ruby> - sow, spread
 167. <ruby>[[撲 (char)|撲]]<rt>ㄆㄛㄎ</rt></ruby> - rush at
 168. <ruby>[[撃 (char)|撃]]<rt>ㄍㄝㄎ</rt></ruby> - strike, hit, beat
