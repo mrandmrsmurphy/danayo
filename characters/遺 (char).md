@@ -60,3 +60,4 @@ Simplified Chinese form of 遺. SKIP 3-3-9 (computed: EDRDG does not list it); 1
 - <ruby>[[遺憾]]<rt>⼶ㄧㄏㄚㄇ</rt></ruby> "regrettable; pitiable"
 - <ruby>[[遺産]]<rt>⼶ㄧㄙㄚㄋ</rt></ruby> "heritage; legacy"
 - <ruby>[[遺伝子]]<rt>⼶ㄧㄐ⼔ㄋㄐㄜ</rt></ruby> "gene"
+- <ruby>[[遺伝]]<rt>⼶ㄧㄐ⼔ㄋ</rt></ruby> "heredity; inherit (genetically)"

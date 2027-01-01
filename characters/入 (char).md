@@ -76,6 +76,7 @@ boundedness: 70
 - <ruby>[[入試]]<rt>ㄋㄧㄆㄙㄧ</rt></ruby> "entrance exam"
 - <ruby>[[出入]]<rt>ㄑㄨㄊㄋㄧㄆ</rt></ruby> "go in and out"
 - <ruby>[[潜入]]<rt>ㄐㄝㄇㄋㄧㄆ</rt></ruby> "infiltrate"
+- <ruby>[[入院]]<rt>ㄋㄧㄆ⼔ㄋ</rt></ruby> "be hospitalized; enter hospital"
 
 ## Chengyu
 - <ruby>[[単刀直入]]<rt>ㄉㄚㄋㄊㄚㄨㄐㄧㄊㄋㄧㄆ</rt></ruby> "to go straight to the point"

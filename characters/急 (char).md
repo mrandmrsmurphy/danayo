@@ -61,3 +61,4 @@ boundedness: 90
 - <ruby>[[急流]]<rt>ㄍㄧㄆㄌ⼜</rt></ruby> "rapids"
 - <ruby>[[急進]]<rt>ㄍㄧㄆㄐㄧㄋ</rt></ruby> "radical"
 - <ruby>[[緊急]]<rt>ㄍㄧㄋㄍㄧㄆ</rt></ruby> "urgent"
+- <ruby>[[救急]]<rt>ㄍ⼜ㄍㄧㄆ</rt></ruby> "emergency aid; first aid"
