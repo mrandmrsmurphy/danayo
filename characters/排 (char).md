@@ -54,3 +54,4 @@ date-last-perfect: 2026-12-27
 - <ruby>[[排斥]]<rt>ㄆㄚㄧㄑㄝㄎ</rt></ruby> "reject, exclude"
 - <ruby>[[安排]]<rt>ㄚㄋㄆㄚㄧ</rt></ruby> "arrange; schedule"
 - <ruby>[[排水溝]]<rt>ㄆㄚㄧㄙㄨㄍㄛㄨ</rt></ruby> "gutter, culvert"
+- <ruby>[[排卵]]<rt>ㄆㄚㄧㄌㄚㄋ</rt></ruby> "ovulation; to ovulate"

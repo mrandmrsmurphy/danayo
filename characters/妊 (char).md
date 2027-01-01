@@ -52,3 +52,4 @@ date-last-perfect: 2026-12-29
 ## Words
 - <ruby>[[妊]]<rt>ㄋㄧㄇ</rt></ruby> "be pregnant, conceive" (stand-in for 妊)
 - <ruby>[[妊娠]]<rt>ㄋㄧㄇㄐㄧㄋ</rt></ruby> "pregnancy"
+- <ruby>[[避妊]]<rt>ㄅㄝ·ㄋㄧㄇ</rt></ruby> "contraception; to use contraception"

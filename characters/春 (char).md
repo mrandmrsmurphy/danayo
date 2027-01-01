@@ -68,6 +68,7 @@ Archaic form of 春 (Wiktionary), written 艸 over 旾. SKIP 2-3-8 (computed: ED
 - <ruby>[[詠春拳]]<rt>ㄨㄧㄫㄑㄨㄋㄍ⼔ㄋ</rt></ruby> "Wing Chun"
 - <ruby>[[長春]]<rt>ㄐㄚㄫㄑㄨㄋ</rt></ruby> "Changchun"
 - <ruby>[[春川]]<rt>ㄑㄨㄋㄑ⺢ㄋ</rt></ruby> "Chuncheon"
+- <ruby>[[売春]]<rt>ㄇㄚㄧㄑㄨㄋ</rt></ruby> "prostitution"
 
 ## Chengyu
 - <ruby>[[春夏秋冬]]<rt>ㄑㄨㄋㄏ⼘ㄑㄨㄛㄊㄛㄫ</rt></ruby> "four seasons, all year"

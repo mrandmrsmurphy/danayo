@@ -2,8 +2,7 @@
 mandarin: yàn
 cantonese: jim6
 korean: 염
-korean_native:
-  - 고울
+korean_native: 고울
 japanese:
   - EN
 japanese_native: あで
@@ -17,14 +16,16 @@ skip_number: 1-13-6
 grade_level: "6"
 pos: 性詞
 english:
+  - glossy
+  - charming
   - plump
   - voluptuous
   - beautiful
 羅馬字: "'yem"
 諺文: 염
-joyo_level: "高等"
-hsk_level: "無"
-hanmun_edu_level: "名"
+joyo_level: 高等
+hsk_level: 無
+hanmun_edu_level: 名
 danayo_id: 6224
 mc_id: 4351
 graphemic_classification: 盍
@@ -58,5 +59,5 @@ date-last-perfect: 2026-12-27
 Traditional form of 艶, "bright and gorgeous". SKIP 1-18-10 (computed: EDRDG does not list it); 28 strokes. Radical 151 豆. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[艶]]<rt>⼶ㄇ</rt></ruby> "plump; beautiful" (stand-in for 艶)
+- <ruby>[[艶]]<rt>⼶ㄇ</rt></ruby> "glossy; charming; plump; beautiful" (stand-in for 艶)
 - <ruby>[[艶福]]<rt>⼶ㄇㄈㄨㄎ</rt></ruby> "success in love"

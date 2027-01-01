@@ -356,7 +356,7 @@ Each entry shows at most its first three English meanings; the character page li
 340. <ruby>[[舶]]<rt>ㄅㄚㄎ</rt></ruby> - oceangoing ship
 341. <ruby>[[艇 (char)|艇]]<rt>ㄉㄝㄫ</rt></ruby> - dinghy, rowboat, boat
 342. <ruby>[[艦]]<rt>ㄏㄚㄇ</rt></ruby> - warship
-343. <ruby>[[艶 (char)|艶]]<rt>⼶ㄇ</rt></ruby> - plump, voluptuous, beautiful
+343. <ruby>[[艶 (char)|艶]]<rt>⼶ㄇ</rt></ruby> - glossy, charming, voluptuous, beautiful
 344. <ruby>[[芳]]<rt>ㄈㄚㄫ</rt></ruby> - fragrant, beautiful
 345. <ruby>[[茎 (char)|茎]]<rt>ㄎㄧㄫ</rt></ruby> - stem, stalk
 346. <ruby>[[荘]]<rt>ㄐ⺢ㄫ</rt></ruby> - villa, village

@@ -52,3 +52,4 @@ date-last-perfect: 2026-12-27
 - <ruby>[[逃避]]<rt>ㄉㄚㄨㄅㄝ</rt></ruby> "shirk, evade"
 - <ruby>[[回避]]<rt>ㄏㄛㄧ·ㄅㄝ</rt></ruby> "to avoid"
 - <ruby>[[避難所]]<rt>ㄅㄝㄋㄚㄋㄙㄜ</rt></ruby> "a shelter, refuge"
+- <ruby>[[避妊]]<rt>ㄅㄝ·ㄋㄧㄇ</rt></ruby> "contraception; to use contraception"
