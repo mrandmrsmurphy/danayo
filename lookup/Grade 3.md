@@ -189,7 +189,7 @@ Each entry shows at most its first three English meanings; the character page li
 173. <ruby>[[様 (char)|様]]<rt>⼘ㄫ</rt></ruby> - -ly (adverbializer)
 174. <ruby>[[権]]<rt>ㄍ⼔ㄋ</rt></ruby> - power, right, authority
 175. <ruby>[[歓]]<rt>ㄏ⺢ㄋ</rt></ruby> - glad, happy
-176. <ruby>[[武 (char)|武]]<rt>ㄇㄨ</rt></ruby> - military
+176. <ruby>[[武 (char)|武]]<rt>ㄇㄨ</rt></ruby> - military, martial
 177. <ruby>[[歯 (char)|歯]]<rt>ㄑㄧ</rt></ruby> - teeth, gear
 178. <ruby>[[歳]]<rt>ㄙㄝ</rt></ruby> - age
 179. <ruby>[[氏]]<rt>ㄙㄧㄜ</rt></ruby> - clan

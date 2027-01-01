@@ -53,3 +53,4 @@ date-last-perfect: 2026-12-27
 
 ## Words
 - <ruby>[[撤]]<rt>ㄉㄝㄊ</rt></ruby> "remove, withdraw" (stand-in for 撤)
+- <ruby>[[撤退]]<rt>ㄉㄝㄊㄊㄧㄜ</rt></ruby> "withdraw; pull out"

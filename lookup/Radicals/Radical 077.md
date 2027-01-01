@@ -24,7 +24,7 @@ tags: [lookup]
 - 㱐 --> 武
 
 ### +4 Strokes
-4. <ruby>[武](../../characters/武%20(char).md)<rt>ㄇㄨ</rt></ruby> - military
+4. <ruby>[武](../../characters/武%20(char).md)<rt>ㄇㄨ</rt></ruby> - military, martial
 5. <ruby>[歩](../../characters/歩.md)<rt>ㄅㄛ</rt></ruby> - walk
 - 歨 --> 歩
 - 歧 --> 岐

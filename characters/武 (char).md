@@ -19,6 +19,7 @@ grade_level: "3"
 pos: 名詞
 english:
   - military
+  - martial
 羅馬字: mu
 諺文: "무"
 joyo_level: "5"
@@ -56,7 +57,7 @@ boundedness: 75
 A rare form of 武 (止 over a shortened 戈) that Wiktionary glosses only as the Japanese "hoban" military-officer rank. SKIP 3-4-3 (computed: EDRDG does not list it); 7 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[武]]<rt>ㄇㄨ</rt></ruby> "military" (stand-in for 武)
+- <ruby>[[武]]<rt>ㄇㄨ</rt></ruby> "military; martial" (stand-in for 武)
 - <ruby>[[玄武]]<rt>ㄏ⼔ㄋㄇㄨ</rt></ruby> "Black Tortoise; Xuanwu (one of the Four Symbols)"
 - <ruby>[[武将]]<rt>ㄇㄨㄐ⺢ㄫ</rt></ruby> "general, commander"
 - <ruby>[[文武]]<rt>ㄇㄨㄋㄇㄨ</rt></ruby> "civilian and military"

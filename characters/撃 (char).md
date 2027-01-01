@@ -75,6 +75,7 @@ Simplified Chinese form of 擊, written 二 over 山. SKIP 2-2-3 (computed: EDRD
 - <ruby>[[攻撃]]<rt>ㄍㄛㄫㄍㄝㄎ</rt></ruby> "attack"
 - <ruby>[[襲撃]]<rt>ㄙㄜㄆㄍㄝㄎ</rt></ruby> "raid"
 - <ruby>[[衝撃]]<rt>ㄑㄛㄫㄍㄝㄎ</rt></ruby> "shock"
+- <ruby>[[射撃]]<rt>ㄙ⼘ㄍㄝㄎ</rt></ruby> "shoot; fire; shooting"
 
 ## Derived Characters
 - <ruby>[[繋]]<rt>ㄏㄝㄧ</rt></ruby> "fasten"
