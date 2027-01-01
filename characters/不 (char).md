@@ -78,7 +78,7 @@ boundedness: 50
 - <ruby>[[不可不]]<rt>ㄅㄛㄊㄎㄜㄅㄛㄊ</rt></ruby> "cannot not (do something), i.e. must"
 - <ruby>[[不復]]<rt>ㄅㄛㄊㄅㄨㄎ</rt></ruby> "no longer; no more"
 - <ruby>[[不在]]<rt>ㄅㄛㄊㄐㄚㄧ</rt></ruby> "absence"
-- <ruby>[[不足]]<rt>ㄅㄛㄊㄐㄛㄎ</rt></ruby> "shortage"
+- <ruby>[[不足]]<rt>ㄅㄛㄊㄐㄛㄎ</rt></ruby> "insufficient; shortage"
 - <ruby>[[不久]]<rt>ㄅㄛㄊㄍ⼜</rt></ruby> "soon, before long"
 - <ruby>[[不敬]]<rt>ㄅㄛㄊㄍ⼶ㄫ</rt></ruby> "irreverence, impiety"
 - <ruby>[[不義]]<rt>ㄅㄛㄊㄜㄧ</rt></ruby> "injustice, unrighteousness"

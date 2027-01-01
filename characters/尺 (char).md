@@ -60,6 +60,7 @@ Component 睪, "to spy on; a surname". SKIP 2-5-8; 13 strokes. Radical 109 目. 
 - <ruby>[[公尺]]<rt>ㄍㄛㄫㄑㄝㄎ</rt></ruby> "meter"
 - <ruby>[[尺度]]<rt>ㄑㄝㄎㄉㄛ</rt></ruby> "measure; yardstick; criterion"
 - <ruby>[[尺八]]<rt>ㄑㄝㄎㄅㄚㄊ</rt></ruby> "shakuhachi"
+- <ruby>[[英尺]]<rt>ㄝㄫㄑㄝㄎ</rt></ruby> "foot (unit of length)"
 
 ## Derived Characters
 - <ruby>[[択]]<rt>ㄉㄚㄎ</rt></ruby> "choose; select"

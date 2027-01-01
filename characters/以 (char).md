@@ -67,7 +67,7 @@ The ancient simplified form of 以, common in pre-Qin scripts, as 以's own grap
 - <ruby>[[以外]]<rt>ㄧ⺢ㄧ</rt></ruby> "other than; except for; outside of"
 - <ruby>[[以上]]<rt>ㄧㄙ⼘ㄫ</rt></ruby> "above; more than; and up; the above"
 - <ruby>[[以内]]<rt>ㄧㄋㄛㄧ</rt></ruby> "within; less than"
-- <ruby>[[以下]]<rt>ㄧㄏㄚ</rt></ruby> "below"
+- <ruby>[[以下]]<rt>ㄧㄏㄚ</rt></ruby> "below; or less; the following"
 
 ## Chengyu
 - <ruby>[[義以立名]]<rt>ㄜㄧㄧㄌㄧㄆㄇㄧㄫ</rt></ruby> "names should be established by meaning"

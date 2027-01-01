@@ -81,7 +81,7 @@ Ancient variant form of 下. SKIP 4-2-1; 2 strokes. It has no rank of its own in
 - <ruby>[[下部]]<rt>ㄏㄚㄅㄛㄨ</rt></ruby> "lower part"
 - <ruby>[[上下]]<rt>ㄙ⼘ㄫㄏㄚ</rt></ruby> "up and down"
 - <ruby>[[下限]]<rt>ㄏㄚㄏㄚㄋ</rt></ruby> "lower limit"
-- <ruby>[[以下]]<rt>ㄧㄏㄚ</rt></ruby> "below"
+- <ruby>[[以下]]<rt>ㄧㄏㄚ</rt></ruby> "below; or less; the following"
 - <ruby>[[下載]]<rt>ㄏㄚㄐㄚㄧ</rt></ruby> "download"
 - <ruby>[[下龍湾]]<rt>ㄏㄚㄌ⼄ㄫ⺢ㄇ</rt></ruby> "Ha Long Bay"
 

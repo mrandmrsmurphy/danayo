@@ -62,6 +62,7 @@ boundedness: 80
 - <ruby>[[米粉]]<rt>ㄇㄝㄧㄈㄨㄋ</rt></ruby> "rice flour; rice noodles"
 - <ruby>[[需米]]<rt>ㄙㄨ·ㄇㄝㄧ</rt></ruby> "glutinous rice"
 - <ruby>[[更米]]<rt>ㄍㄚㄫㄇㄝㄧ</rt></ruby> "non-glutinous rice"
+- <ruby>[[厘米]]<rt>ㄌㄧㄇㄝㄧ</rt></ruby> "centimetre"
 
 ## Derived Characters
 - <ruby>[[迷]]<rt>ㄇㄝㄧ</rt></ruby> "be lost; be confused; fan"

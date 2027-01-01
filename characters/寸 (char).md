@@ -55,6 +55,7 @@ boundedness: 80
 
 ## Words
 - <ruby>[[寸]]<rt>ㄑㄛㄋ</rt></ruby> "inch; measurement" (stand-in for 寸)
+- <ruby>[[英寸]]<rt>ㄝㄫㄑㄛㄋ</rt></ruby> "inch"
 
 ## Derived Characters
 - <ruby>[[肘 (char)|肘]]<rt>ㄐㄨㄇ</rt></ruby> "elbow"

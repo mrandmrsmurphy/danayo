@@ -57,3 +57,4 @@ Traditional form of 厘, "a hundredth part". SKIP 2-9-9; 18 strokes. Radical 166
 
 ## Words
 - <ruby>[[厘]]<rt>ㄌㄧ</rt></ruby> "centi-" (stand-in for 厘)
+- <ruby>[[厘米]]<rt>ㄌㄧㄇㄝㄧ</rt></ruby> "centimetre"

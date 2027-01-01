@@ -59,7 +59,7 @@ boundedness: 70
 - <ruby>[[満足]]<rt>ㄇㄚㄋㄐㄛㄎ</rt></ruby> "satisfied; contented"
 - <ruby>[[自足]]<rt>ㄐㄧㄜㄐㄛㄎ</rt></ruby> "be self-sufficient; be satisfied with oneself"
 - <ruby>[[飽足]]<rt>ㄅ⼘ㄨㄐㄛㄎ</rt></ruby> "satisfied; satiated"
-- <ruby>[[不足]]<rt>ㄅㄛㄊㄐㄛㄎ</rt></ruby> "shortage"
+- <ruby>[[不足]]<rt>ㄅㄛㄊㄐㄛㄎ</rt></ruby> "insufficient; shortage"
 - <ruby>[[足跡]]<rt>ㄐㄛㄎㄐㄝㄎ</rt></ruby> "footprint"
 
 ## Chengyu
