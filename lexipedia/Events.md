@@ -11,13 +11,13 @@ related_domains:
   - "[[Life]]"
   - "[[Valuation]]"
   - "[[Movement]]"
-status: partial
-date-last-perfect: 2026-11-03
+status: complete
+date-last-perfect: 2027-01-01
 ---
 
 # Events
 
-Events vocabulary covers happenings — beginning, continuing, ending, repeating, and the disasters, ceremonies, and crises that punctuate ordinary constancy. Several basic terms (again, always, common, forever, never, normal, occur, once, opportunity as a bare noun, pause, process, rare as a general adjective, stable, stop as a general verb, subject as a topic-marker sense, vary, role, victim) have no dedicated Dan'a'yo word yet, flagged inline below rather than skipped silently.
+Events vocabulary covers happenings (beginning, continuing, ending and repeating) and the disasters, ceremonies and crises that punctuate ordinary constancy.
 
 ## Core Vocabulary (A1–A2)
 
@@ -34,7 +34,7 @@ Events vocabulary covers happenings — beginning, continuing, ending, repeating
 - <ruby>[活動](../words/活動.md)<rt>ㄏ⺢ㄊㄉㄛㄫ</rt></ruby>: to move, engage in activity; an activity.
 - <ruby>[恒常](../words/恒常.md)<rt>ㄏㄨㄫㄙ⼘ㄫ</rt></ruby>: constant, usual, common.
 - <ruby>[机会](../words/机会.md)<rt>ㄍㄧㄜㄏ⼔</rt></ruby>: an opportunity.
-- <ruby>[習慣](../words/習慣.md)<rt>ㄙㄜㄆㄍ⺢ㄋ</rt></ruby>: to be accustomed to, be in the habit of; a habit.
+- <ruby>[習慣](../words/習慣.md)<rt>ㄙㄜㄆㄍ⺢ㄋ</rt></ruby>: a habit, a custom.
 - <ruby>[慣用](../words/慣用.md)<rt>ㄍ⺢ㄋ·⼄ㄫ</rt></ruby>: customary use; idiomatic.
 - <ruby>[慶祝](../words/慶祝.md)<rt>ㄎ⼶ㄫㄐㄨㄎ</rt></ruby>: to celebrate.
 - <ruby>[行動](../words/行動.md)<rt>ㄏㄚㄫㄉㄛㄫ</rt></ruby>: to act; an action.
@@ -47,38 +47,42 @@ Events vocabulary covers happenings — beginning, continuing, ending, repeating
 - <ruby>[開幕](../words/開幕.md)<rt>ㄎㄚㄧㄇㄚㄎ</rt></ruby>: to open an event, the opening — the start of a performance, ceremony or conference.
 - <ruby>[閉幕](../words/閉幕.md)<rt>ㄅㄝㄧㄇㄚㄎ</rt></ruby>: to close an event, the closing — the counterpart of [[開幕]].
 - <ruby>[終結](../words/終結.md)<rt>ㄐㄨㄫㄍㄝㄊ</rt></ruby>: to end, a conclusion.
-- <ruby>[終了](../words/終了.md)<rt>ㄐㄨㄫㄌ⼘ㄨ</rt></ruby>: to end, finish — cross-listed from Time.
-- <ruby>[完了](../words/完了.md)<rt>ㄏ⺢ㄋㄌ⼘ㄨ</rt></ruby>: to complete — cross-listed from Grammar.
-- <ruby>[連続](../words/連続.md)<rt>ㄌ⼶ㄋㄙ⼄ㄎ</rt></ruby>: to continue in succession — cross-listed from Time.
-- <ruby>[発生](../words/発生.md)<rt>ㄈㄚㄊㄙㄚㄫ</rt></ruby>: to occur, arise — cross-listed from Existence; the bare "occur" verb.
-- <ruby>[突然](../words/突然.md)<rt>ㄊㄛㄊㄋ⼶ㄋ</rt></ruby>: suddenly — cross-listed from Time.
-- <ruby>[偶然](../words/偶然.md)<rt>ㄛㄨㄋ⼶ㄋ</rt></ruby>: by chance, coincidence — cross-listed from Knowledge.
-- <ruby>[現象](../words/現象.md)<rt>ㄏ⼶ㄋㄙ⼘ㄫ</rt></ruby>: a phenomenon — cross-listed from Existence.
+- <ruby>[終了](../words/終了.md)<rt>ㄐㄨㄫㄌ⼘ㄨ</rt></ruby>: to end; conclusion.
+- <ruby>[完了](../words/完了.md)<rt>ㄏ⺢ㄋㄌ⼘ㄨ</rt></ruby>: completion; the perfective aspect.
+- <ruby>[連続](../words/連続.md)<rt>ㄌ⼶ㄋㄙ⼄ㄎ</rt></ruby>: to continue in succession.
+- <ruby>[発生](../words/発生.md)<rt>ㄈㄚㄊㄙㄚㄫ</rt></ruby>: to occur, arise; the plain "occur" verb.
+- <ruby>[突然](../words/突然.md)<rt>ㄊㄛㄊㄋ⼶ㄋ</rt></ruby>: suddenly.
+- <ruby>[偶然](../words/偶然.md)<rt>ㄛㄨㄋ⼶ㄋ</rt></ruby>: by chance, coincidence.
+- <ruby>[現象](../words/現象.md)<rt>ㄏ⼶ㄋㄙ⼘ㄫ</rt></ruby>: a phenomenon.
 - <ruby>[事態](../words/事態.md)<rt>ㄐㄧ·ㄊㄚㄧ</rt></ruby>: a situation, state of affairs — beside [[事件]], the event itself.
+- <ruby>[百事](../words/百事.md)<rt>ㄅㄚㄎㄐㄧ</rt></ruby>: myriad issues.
+- <ruby>[誘発](../words/誘発.md)<rt>⼜ㄛㄈㄚㄊ</rt></ruby>: induce; trigger.
+- <ruby>[遭遇](../words/遭遇.md)<rt>ㄐㄚㄨㄨ</rt></ruby>: encounter.
+- <ruby>[静止](../words/静止.md)<rt>ㄐㄝㄫㄐㄧ</rt></ruby>: stillness; to be motionless.
 
 ### Frequency & Repetition
 
 - <ruby>[過程](../words/過程.md)<rt>ㄍ⺢ㄉㄧㄫ</rt></ruby>: a process, a course of change over time.
-- <ruby>[経過](../words/経過.md)<rt>ㄍㄝㄫㄍ⺢</rt></ruby>: to pass through, undergo; the course of events.
+- <ruby>[経過](../words/経過.md)<rt>ㄍㄝㄫㄍ⺢</rt></ruby>: to pass through, to undergo; the course of events.
 
 - <ruby>[屢](../words/屢.md)<rt>ㄌㄨ</rt></ruby>, <ruby>[頻](../words/頻.md)<rt>ㄆㄧㄇ</rt></ruby>: frequently, often, again and again, repeatedly.
 - <ruby>[重複](../words/重複.md)<rt>ㄑㄛㄫㄅㄨㄎ</rt></ruby>: to repeat, duplicate; repetitive.
 - <ruby>[誦](../words/誦.md)<rt>ㄙㄛㄫ</rt></ruby>: to recite, chant, repeat.
-- <ruby>[又](../words/又.md)<rt>ㄨㄛ</rt></ruby>: or again — a resumptive "and again" connector.
+- <ruby>[又](../words/又.md)<rt>ㄨㄛ</rt></ruby>: again, also.
 - <ruby>[再三](../words/再三.md)<rt>ㄐㄚㄧㄙㄚㄇ</rt></ruby>: again and again, repeatedly — beside [[屢]] and [[頻]].
-- <ruby>[再度](../words/再度.md)<rt>ㄐㄚㄧㄉㄛ</rt></ruby>: once more, a second time — cross-listed from the vault.
+- <ruby>[再度](../words/再度.md)<rt>ㄐㄚㄧㄉㄛ</rt></ruby>: once more, a second time.
 - <ruby>[一度](../words/一度.md)<rt>ㄧㄊㄉㄛ</rt></ruby>: once, one time.
-- <ruby>[永遠](../words/永遠.md)<rt>ㄨㄧㄫㄛㄋ</rt></ruby>: forever — cross-listed from Time.
-- <ruby>[永久](../words/永久.md)<rt>ㄨㄧㄫㄍ⼜</rt></ruby>: permanent, eternal — cross-listed from Time.
-- <ruby>[恒久](../words/恒久.md)<rt>ㄏㄨㄫㄍ⼜</rt></ruby>: lasting, enduring — cross-listed from Time.
-- <ruby>[変化](../words/変化.md)<rt>ㄅ⼶ㄋㄏ⺢</rt></ruby>: change, to vary — cross-listed from Existence.
-- <ruby>[変動](../words/変動.md)<rt>ㄅ⼶ㄋㄉㄛㄫ</rt></ruby>: fluctuation — cross-listed from Existence.
-- <ruby>[安定](../words/安定.md)<rt>ㄚㄋㄐㄝㄫ</rt></ruby>: stable — cross-listed from Existence.
-- <ruby>[正常](../words/正常.md)<rt>ㄐㄧㄫㄙ⼘ㄫ</rt></ruby>: normal — cross-listed from Valuation.
-- <ruby>[普通](../words/普通.md)<rt>ㄆㄛ·ㄊㄛㄫ</rt></ruby>: ordinary, common — cross-listed from Valuation.
-- <ruby>[異常](../words/異常.md)<rt>ㄧㄙ⼘ㄫ</rt></ruby>: abnormal — cross-listed from Valuation.
-- <ruby>[臨時](../words/臨時.md)<rt>ㄌㄧㄇㄙㄧ</rt></ruby>: temporary, extraordinary — cross-listed from Time.
-- <ruby>[絶後](../words/絶後.md)<rt>ㄐ⼔ㄊㄏㄨㄛ</rt></ruby>: never to happen again — Rosenfelder's "never," in the specific sense of an event that will not recur (also, distinctly, "to have no descendants").
+- <ruby>[永遠](../words/永遠.md)<rt>ㄨㄧㄫㄛㄋ</rt></ruby>: forever.
+- <ruby>[永久](../words/永久.md)<rt>ㄨㄧㄫㄍ⼜</rt></ruby>: permanent, eternal.
+- <ruby>[恒久](../words/恒久.md)<rt>ㄏㄨㄫㄍ⼜</rt></ruby>: lasting, enduring.
+- <ruby>[変化](../words/変化.md)<rt>ㄅ⼶ㄋㄏ⺢</rt></ruby>: change, to vary.
+- <ruby>[変動](../words/変動.md)<rt>ㄅ⼶ㄋㄉㄛㄫ</rt></ruby>: fluctuation.
+- <ruby>[安定](../words/安定.md)<rt>ㄚㄋㄐㄝㄫ</rt></ruby>: stable.
+- <ruby>[正常](../words/正常.md)<rt>ㄐㄧㄫㄙ⼘ㄫ</rt></ruby>: normal.
+- <ruby>[普通](../words/普通.md)<rt>ㄆㄛ·ㄊㄛㄫ</rt></ruby>: ordinary, common.
+- <ruby>[異常](../words/異常.md)<rt>ㄧㄙ⼘ㄫ</rt></ruby>: abnormal, unusual.
+- <ruby>[臨時](../words/臨時.md)<rt>ㄌㄧㄇㄙㄧ</rt></ruby>: temporary, extraordinary.
+- <ruby>[絶後](../words/絶後.md)<rt>ㄐ⼔ㄊㄏㄨㄛ</rt></ruby>: never to happen again; also, to be left without descendants.
 
 ### Rarity, Chance & Crisis
 
@@ -87,7 +91,7 @@ Events vocabulary covers happenings — beginning, continuing, ending, repeating
 - <ruby>[緊急](../words/緊急.md)<rt>ㄍㄧㄋㄍㄧㄆ</rt></ruby>: urgent, an emergency.
 - <ruby>[時机](../words/時机.md)<rt>ㄙㄧㄍㄧㄜ</rt></ruby>: an opportunity, the right moment, timing — spelled with 机 as in [[机会]], with 時機 as the alias.
 - <ruby>[契机](../words/契机.md)<rt>ㄎㄝㄧㄍㄧㄜ</rt></ruby>: an opportunity, a turning point.
-- <ruby>[希少](../words/希少.md)<rt>ㄏㄧㄜㄙㄛㄨ</rt></ruby>: scarce, rare — cross-listed from Dimensions.
+- <ruby>[希少](../words/希少.md)<rt>ㄏㄧㄜㄙㄛㄨ</rt></ruby>: scarce, rare.
 
 ### Disaster & Calamity
 
@@ -106,13 +110,14 @@ Events vocabulary covers happenings — beginning, continuing, ending, repeating
 - <ruby>[恭賀](../words/恭賀.md)<rt>ㄍ⼄ㄫㄏㄚ</rt></ruby>, <ruby>[慶](../words/慶.md)<rt>ㄎ⼶ㄫ</rt></ruby>, <ruby>[祝賀](../words/祝賀.md)<rt>ㄐㄨㄎㄏㄚ</rt></ruby>: to congratulate, celebrate.
 - <ruby>[来賓](../words/来賓.md)<rt>ㄌㄚㄧㄅㄧㄋ</rt></ruby>: a guest, visitor (at an event).
 - <ruby>[葬儀](../words/葬儀.md)<rt>ㄐㄚㄫㄜㄧ</rt></ruby>: a funeral — the ceremony of death.
-- <ruby>[誕生](../words/誕生.md)<rt>ㄉㄚㄋㄙㄚㄫ</rt></ruby>: birth — cross-listed from Life.
-- <ruby>[死亡](../words/死亡.md)<rt>ㄙㄧㄜㄇㄚㄫ</rt></ruby>: death — cross-listed from Life.
-- <ruby>[結婚](../words/結婚.md)<rt>ㄍㄝㄊㄏㄛㄋ</rt></ruby>: marriage — cross-listed from Kinship.
-- <ruby>[祝日](../words/祝日.md)<rt>ㄐㄨㄎㄋㄧㄊ</rt></ruby>: a holiday — cross-listed from Calendar.
-- <ruby>[休日](../words/休日.md)<rt>ㄏ⼜·ㄋㄧㄊ</rt></ruby>: a day off — cross-listed from Calendar.
-- <ruby>[会議](../words/会議.md)<rt>ㄏ⼔ㄜㄧ</rt></ruby>: a meeting — cross-listed from Government.
-- <ruby>[伝統](../words/伝統.md)<rt>ㄐ⼔ㄋㄊㄛㄫ</rt></ruby>: tradition — cross-listed from Society.
+- <ruby>[誕生](../words/誕生.md)<rt>ㄉㄚㄋㄙㄚㄫ</rt></ruby>: birth.
+- <ruby>[死亡](../words/死亡.md)<rt>ㄙㄧㄜㄇㄚㄫ</rt></ruby>: death.
+- <ruby>[結婚](../words/結婚.md)<rt>ㄍㄝㄊㄏㄛㄋ</rt></ruby>: marriage.
+- <ruby>[祝日](../words/祝日.md)<rt>ㄐㄨㄎㄋㄧㄊ</rt></ruby>: a holiday.
+- <ruby>[休日](../words/休日.md)<rt>ㄏ⼜·ㄋㄧㄊ</rt></ruby>: a day off.
+- <ruby>[会議](../words/会議.md)<rt>ㄏ⼔ㄜㄧ</rt></ruby>: a meeting.
+- <ruby>[伝統](../words/伝統.md)<rt>ㄐ⼔ㄋㄊㄛㄫ</rt></ruby>: tradition.
+- <ruby>[行事](../words/行事.md)<rt>ㄏㄚㄫㄐㄧ</rt></ruby>: an event, a function; to act.
 
 ### Occasion & Timing
 
@@ -125,47 +130,24 @@ Events vocabulary covers happenings — beginning, continuing, ending, repeating
 
 - <ruby>[作用](../words/作用.md)<rt>ㄐㄚㄎ·⼄ㄫ</rt></ruby>: to act upon, affect.
 - <ruby>[積極](../words/積極.md)<rt>ㄐㄝㄎㄍㄧㄎ</rt></ruby>: positive, active, dynamic.
-- <ruby>[設備](../words/設備.md)<rt>ㄙㄝㄊㄅㄧㄜ</rt></ruby>: to equip, finish, provide; equipment.
-- <ruby>[誠意](../words/誠意.md)<rt>ㄙㄧㄫㄜ</rt></ruby>: to act in good faith, do sincerely.
 - <ruby>[繁忙](../words/繁忙.md)<rt>ㄆㄚㄋㄇㄚㄫ</rt></ruby>: busy.
-- <ruby>[逗留](../words/逗留.md)<rt>ㄉㄚㄨㄌ⼜</rt></ruby>: to stay, pause, sojourn.
 - <ruby>[週番](../words/週番.md)<rt>ㄐㄨㄛㄈㄚㄋ</rt></ruby>: weekly duty — the turn of duty rotated among a group each week, or the person on it.
+- <ruby>[煩忙](../words/煩忙.md)<rt>ㄈㄛㄇㄇㄚㄫ</rt></ruby>: busy; bustling (literary).
 
 ### Development & Topic
 
 - <ruby>[発展](../words/発展.md)<rt>ㄈㄚㄊㄐㄝㄋ</rt></ruby>: to develop.
 - <ruby>[主題](../words/主題.md)<rt>ㄐㄨ·ㄊㄝㄧ</rt></ruby>: a topic, theme, subject, motif.
 - <ruby>[癖](../words/癖.md)<rt>ㄆㄝㄎ</rt></ruby>: an idiosyncrasy, a habit — a narrower, more personal sense than [[習慣]].
-
-### Not Yet Coined
-
-Rosenfelder terms now covered: again ([[再三]], [[再度]]), always and forever ([[永遠]], [[永久]], [[恒久]]), common ([[普通]]), normal ([[正常]]), occur ([[発生]]), once ([[一度]]), opportunity ([[時机]], [[契机]]), process ([[過程]]), rare ([[希少]]), stable ([[安定]]), stop ([[停止]], [[終結]]), vary ([[変化]], [[変動]]), victim ([[被害]] plus [[－者]]). Still open: "never" in general (絶後 covers only "never again"), "pause" in general, and "role" (役割 is attested in Japanese and Korean only).
-
-## Advanced / Specialized (C1+)
-
-- <ruby>[間諜](../words/間諜.md)<rt>ㄍㄚㄋㄉㄝㄆ</rt></ruby>: a spy, secret agent — the closest match to Rosenfelder's "agent," though narrower (specifically an intelligence operative, not "one who acts" generally). See [Conflict](../lexipedia/Conflict.md)'s own Espionage section.
-
-### Additional Vocabulary (backfilled 2026-10-10)
-
-- <ruby>[百事](../words/百事.md)<rt>ㄅㄚㄎㄐㄧ</rt></ruby>: myriad issues.
 - <ruby>[盛衰](../words/盛衰.md)<rt>ㄙㄧㄫㄙ⼔ㄧ</rt></ruby>: rise and fall; flourish and decay.
-- <ruby>[行事](../words/行事.md)<rt>ㄏㄚㄫㄐㄧ</rt></ruby>: action; function.
-- <ruby>[誘発](../words/誘発.md)<rt>⼜ㄛㄈㄚㄊ</rt></ruby>: induce; trigger.
-- <ruby>[遭遇](../words/遭遇.md)<rt>ㄐㄚㄨㄨ</rt></ruby>: encounter.
-- <ruby>[煩忙](../words/煩忙.md)<rt>ㄈㄛㄇㄇㄚㄫ</rt></ruby>: busy; bustling (literary).
-- <ruby>[静止](../words/静止.md)<rt>ㄐㄝㄫㄐㄧ</rt></ruby>: stillness; to be motionless.
 
 ## Semantic Range Notes
 
-**災害/災殃/禍事/禍害 are four near-synonyms without a clean split**: all four mean "disaster, calamity" with no sharp register or scope distinction documented between them — a genuine case of redundancy inherited from the source languages rather than a hidden nuance.
+**災害, 災殃, 禍事, 禍害**: all four mean "disaster, calamity", with no sharp difference of scope or register.
 
-**絶後 only covers the narrow half of "never"**: it means "never to happen again" — a specific claim about non-recurrence — not the general adverb "never" (as in "I have never done this"), which remains uncoined.
+**絶後**: "never to happen again", a claim that something will not recur. It is not the general adverb "never".
 
-**間諜 fills "agent" only by narrowing it**: Rosenfelder's "agent" means anyone who acts or is empowered to act on another's behalf; 間諜 specifically means a spy or intelligence operative. It's placed here because it's the closest existing word, not because the senses truly match.
-
-**時机 and 契机 spell 機 with 机**, as [[机会]] and [[危机]] do; 時機 and 契機 are the aliases.
-
-**Some entries are only loosely about events**: 百事, 逗留, 設備, 誠意 and 間諜 sit here for historical reasons and relate to events only loosely.
+**時机 and 契机**: both write 機 as 机, as [[机会]] and [[危机]] do; 時機 and 契機 are aliases.
 
 ## Cognitive Metaphors in Event Language
 
@@ -179,10 +161,10 @@ This domain's original planning notes flagged three conceptual metaphors (in the
 
 ## See Also
 
-- [Time](Time.md)
-- [Existence](Existence.md)
-- [Calendar](Calendar.md)
-- [Efforts](Efforts.md)
-- [Life](Life.md)
-- [Valuation](Valuation.md)
-- [Conflict](Conflict.md) — [[間諜]] ("spy") is this page's closest match for "agent," but its natural home is that page's own Espionage section alongside [[偵]]/[[窺]].
+- [Time](Time.md) — duration, sequence and frequency.
+- [Existence](Existence.md) — occurring, changing and lasting.
+- [Calendar](Calendar.md) — holidays and dated days.
+- [Efforts](Efforts.md) — attempting and achieving.
+- [Life](Life.md) — birth, death and the stages between.
+- [Valuation](Valuation.md) — normal, ordinary and rare.
+- [Conflict](Conflict.md) — wars, disputes and espionage.

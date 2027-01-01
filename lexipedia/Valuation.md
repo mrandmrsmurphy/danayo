@@ -190,7 +190,7 @@ Valuation vocabulary covers quality judgments — good, bad, perfect, nasty — 
 - <ruby>[狡滑](../words/狡滑.md)<rt>ㄍ⼄ㄨㄏ⺢ㄊ</rt></ruby>: cunning; crafty.
 - <ruby>[率直](../words/率直.md)<rt>ㄌㄨㄊㄐㄧㄊ</rt></ruby>: frank; candid; straightforward.
 - <ruby>[直接](../words/直接.md)<rt>ㄐㄧㄊㄐㄛㄆ</rt></ruby>: direct, immediate.
-- <ruby>[異常](../words/異常.md)<rt>ㄧㄙ⼘ㄫ</rt></ruby>: different; weird.
+- <ruby>[異常](../words/異常.md)<rt>ㄧㄙ⼘ㄫ</rt></ruby>: abnormal, unusual.
 - <ruby>[福祉](../words/福祉.md)<rt>ㄈㄨㄎㄑㄧ</rt></ruby>: welfare; well-being; happiness.
 - <ruby>[秀麗](../words/秀麗.md)<rt>ㄙㄨㄛㄌㄝ</rt></ruby>: elegant; graceful.
 - <ruby>[精彩](../words/精彩.md)<rt>ㄐㄝㄫㄑㄚㄧ</rt></ruby>: brilliant; splendid.

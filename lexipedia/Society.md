@@ -234,6 +234,7 @@ These terms are insulting or historically condescending. They are listed for rec
 - <ruby>[感恩](../words/感恩.md)<rt>ㄍㄚㄇ·ㄜㄋ</rt></ruby>: to feel thankful, be grateful.
 - <ruby>[親切](../words/親切.md)<rt>ㄑㄧㄋㄑㄝㄊ</rt></ruby>: kind, helpful, friendly.
 - <ruby>[徳沢](../words/徳沢.md)<rt>ㄊㄨㄎㄉㄚㄎ</rt></ruby>: grace, beneficence, aid.
+- <ruby>[誠意](../words/誠意.md)<rt>ㄙㄧㄫㄜ</rt></ruby>: to act in good faith, to do sincerely.
 
 ### Temperament & Manner
 

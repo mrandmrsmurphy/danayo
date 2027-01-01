@@ -17,7 +17,8 @@ skip_number: 4-2-1
 grade_level: "3"
 pos: 副詞
 english:
-  - or again
+  - again
+  - also
 羅馬字: "'uo"
 諺文: "웃"
 joyo_level: "高等"
@@ -28,7 +29,7 @@ mc_id: 147
 graphemic_classification: "象形"
 stand_in: "又"
 注音: "ㄨㄛ"
-date-last-perfect: 2026-12-27
+date-last-perfect: 2027-01-01
 kwin: false
 tags:
   - character
@@ -48,7 +49,7 @@ boundedness: 90
 - [Grade 3](../lookup/Grade%203.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
 
 ## Words
-- <ruby>[[又]]<rt>ㄨㄛ</rt></ruby> "or again"
+- <ruby>[[又]]<rt>ㄨㄛ</rt></ruby> "again; also"
 
 ## Derived Characters
 - <ruby>[[有 (char)|有]]<rt>⼜</rt></ruby> "have"

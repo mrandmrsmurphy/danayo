@@ -211,6 +211,7 @@ A real cluster in classical and religious usage, not force-differentiated where 
 - <ruby>[及](../words/及.md)<rt>ㄍㄨㄆ</rt></ruby>: to reach out to, extend to — the root of [[普及]] above.
 - <ruby>[同一](../words/同一.md)<rt>ㄉㄛㄫㄧㄊ</rt></ruby>: same, identical — ties directly to Core [[是]]'s identity sense.
 - <ruby>[差異](../words/差異.md)<rt>ㄑㄚㄧ</rt></ruby>: a difference, distinction — the noun-register word for "discrepancy."
+- <ruby>[相異](../words/相異.md)<rt>ㄙㄚㄫㄧ</rt></ruby>: different, differing.
 - <ruby>[差別](../words/差別.md)<rt>ㄑㄚㄅㄝㄊ</rt></ruby>: to discriminate.
 - <ruby>[平等](../words/平等.md)<rt>ㄅ⼶ㄫㄉㄨㄫ</rt></ruby>: equality, to be equal.
 - <ruby>[不均](../words/不均.md)<rt>ㄅㄛㄊㄍ⼜ㄋ</rt></ruby>: uneven, unequal, imbalanced — [[平等]]'s negation (貧富不均 "inequality between rich and poor," 発展不均 "uneven development").
