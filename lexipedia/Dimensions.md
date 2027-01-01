@@ -13,13 +13,13 @@ related_domains:
   - "[[Body]]"
   - "[[Grammar]]"
   - "[[Trade]]"
-status: partial
-date-last-perfect: 2026-11-02
+status: complete
+date-last-perfect: 2027-01-01
 ---
 
 # Dimensions
 
-Dimensions vocabulary covers the physical scales things are measured on — size, length, distance, weight — along with the quantifiers and degree words (few, several, only, very) that measure amounts rather than objects. Rosenfelder splits these into separate lists (Quantifiers, Valuation, Linear extent, Distance, Size); this vault keeps that same internal grouping, since it's a genuinely useful way to organize the material.
+Dimensions vocabulary covers the physical scales things are measured on (size, length, distance, weight), along with the quantifiers and degree words (few, several, only, very) that measure amounts rather than objects.
 
 ## Core Vocabulary (A1–A2)
 
@@ -68,10 +68,10 @@ Dimensions vocabulary covers the physical scales things are measured on — size
 Degree and limiting words — "only," "very," "also" — measuring the force of a statement rather than a physical dimension.
 
 - <ruby>[不但](../words/不但.md)<rt>ㄅㄛㄊㄉㄚㄋ</rt></ruby>: not only.
-- <ruby>[不過](../words/不過.md)<rt>ㄅㄛㄊㄍ⺢</rt></ruby>, <ruby>[只](../words/只.md)<rt>ㄑㄝ</rt></ruby>, <ruby>[唯](../words/唯.md)<rt>⼶ㄧ</rt></ruby>, <ruby>[僅僅](../words/僅僅.md)<rt>ㄍㄧㄋㄍㄧㄋ</rt></ruby>: only, just, merely, barely. See Semantic Range Notes.
+- <ruby>[不過](../words/不過.md)<rt>ㄅㄛㄊㄍ⺢</rt></ruby>, <ruby>[只](../words/只.md)<rt>ㄑㄝ</rt></ruby>, <ruby>[唯](../words/唯.md)<rt>⼶ㄧ</rt></ruby>, <ruby>[僅僅](../words/僅僅.md)<rt>ㄍㄧㄋㄍㄧㄋ</rt></ruby>: only, just, merely, barely. [[不過]] is also "however, but". See Semantic Range Notes.
 - <ruby>[且](../words/且.md)<rt>ㄑㄛ</rt></ruby>, <ruby>[亦](../words/亦.md)<rt>ㄜㄎ</rt></ruby>: also, too.
 - <ruby>[頗](../words/頗.md)<rt>ㄈㄚ</rt></ruby>: very.
-- <ruby>[太](../words/太.md)<rt>ㄊㄚㄧ</rt></ruby>: too, excessively (太好了, "that's too good") — the emphatic superlative of [[大]], narrowed in modern Mandarin to this degree-adverb sense.
+- <ruby>[太](../words/太.md)<rt>ㄊㄚㄧ</rt></ruby>: too, excessively (太好了, "that's too good"); also great.
 - <ruby>[太太](../words/太太.md)<rt>ㄊㄚㄧㄊㄚㄧ</rt></ruby>: really great, super-duper — 太 doubled.
 - <ruby>[太様](../words/太様.md)<rt>ㄊㄚㄧ⼘ㄫ</rt></ruby>: greatly; exceedingly.
 - <ruby>[十分](../words/十分.md)<rt>ㄙㄧㄆㄅㄨㄋ</rt></ruby>: very, extremely — also "ten minutes."
@@ -79,7 +79,7 @@ Degree and limiting words — "only," "very," "also" — measuring the force of 
 - <ruby>[弥](../words/弥.md)<rt>ㄇㄝ</rt></ruby>: all the more, increasingly — an intensifying adverb (弥漫, "to pervade," literally "increasingly spread").
 - <ruby>[最大](../words/最大.md)<rt>ㄐ⼔ㄉㄚㄧ</rt></ruby>: the maximum, greatest, largest.
 - <ruby>[最高点](../words/最高点.md)<rt>ㄐ⼔ㄍㄚㄨㄉㄝㄇ</rt></ruby>: the highest point, peak, maximum (physical or figurative) — the superlative of height, beside [[最大]]'s superlative of size.
-- <ruby>[分之](../words/分之.md)<rt>ㄅㄨㄋㄊㄧ</rt></ruby>: the fraction marker (denominator分之numerator) — Rosenfelder's "fraction."
+- <ruby>[分之](../words/分之.md)<rt>ㄅㄨㄋㄊㄧ</rt></ruby>: the fraction marker (denominator分之numerator).
 
 ### Fullness & Sufficiency
 
@@ -98,18 +98,18 @@ Degree and limiting words — "only," "very," "also" — measuring the force of 
 - <ruby>[深淵](../words/深淵.md)<rt>ㄙㄧㄇ⼔ㄋ</rt></ruby>: abyss.
 - <ruby>[崇高](../words/崇高.md)<rt>ㄐㄨㄫㄍㄚㄨ</rt></ruby>: lofty, supreme, sublime, high (figurative).
 - <ruby>[博大](../words/博大.md)<rt>ㄅㄚㄎㄉㄚㄧ</rt></ruby>, <ruby>[広範](../words/広範.md)<rt>ㄍ⺢ㄫㄈㄚㄇ</rt></ruby>, <ruby>[闊](../words/闊.md)<rt>ㄎ⺢ㄊ</rt></ruby>: broad, wide.
-- <ruby>[広](../words/広.md)<rt>ㄍ⺢ㄫ</rt></ruby>: wide, broad — the bound root behind [[広範]] above (also [[広場]] "plaza," [[広野]] "wilderness").
+- <ruby>[広](../words/広.md)<rt>ㄍ⺢ㄫ</rt></ruby>: wide, broad, as in [[広範]] above, [[広場]] "plaza" and [[広野]] "wilderness".
 - <ruby>[広野](../words/広野.md)<rt>ㄍ⺢ㄫ⼘</rt></ruby>: wilderness; wide plain.
 - <ruby>[寛大](../words/寛大.md)<rt>ㄎ⺢ㄋㄉㄚㄧ</rt></ruby>: magnanimous, lenient — figurative "broad" (of character, not physical space).
 - <ruby>[闊葉](../words/闊葉.md)<rt>ㄎ⺢ㄊ⼄ㄆ</rt></ruby>: broad-leaf.
-- <ruby>[低下](../words/低下.md)<rt>ㄉㄝㄧㄏㄚ</rt></ruby>: to lower, drop, droop, bow; also "low" (of height), the opposite of [[高]] — the bare character 低 is bound, so 低下 carries the adjective (as in 低下母音, the low vowel).
+- <ruby>[低下](../words/低下.md)<rt>ㄉㄝㄧㄏㄚ</rt></ruby>: low (of height), the opposite of [[高]] (as in 低下母音, the low vowel); also to drop, droop or lower. The character 低 is bound, so 低下 carries the adjective.
 - <ruby>[狭窄](../words/狭窄.md)<rt>ㄏㄚㄆㄐㄚㄎ</rt></ruby>: narrow, constricted.
 - <ruby>[浅薄](../words/浅薄.md)<rt>ㄑㄝㄋㄅㄚㄎ</rt></ruby>: superficial, shallow (figurative).
 - <ruby>[短期](../words/短期.md)<rt>ㄉ⺢ㄋㄎㄧ</rt></ruby>: short-term.
 - <ruby>[短音](../words/短音.md)<rt>ㄉ⺢ㄋ·ㄨㄇ</rt></ruby>: a short vowel, short tone.
 - <ruby>[密](../words/密.md)<rt>ㄇㄧㄊ</rt></ruby>: dense, thick, close, intimate, secret.
 - <ruby>[茂密](../words/茂密.md)<rt>ㄇㄛㄨㄇㄧㄊ</rt></ruby>, <ruby>[繁茂](../words/繁茂.md)<rt>ㄆㄚㄋㄇㄛㄨ</rt></ruby>: dense, thick, lush (of vegetation).
-- <ruby>[壮大](../words/壮大.md)<rt>ㄐ⺢ㄫㄉㄚㄧ</rt></ruby>: grand, thick, imposing.
+- <ruby>[壮大](../words/壮大.md)<rt>ㄐ⺢ㄫㄉㄚㄧ</rt></ruby>: grand, imposing.
 - <ruby>[希薄](../words/希薄.md)<rt>ㄏㄧㄜㄅㄚㄎ</rt></ruby>: thin, sparse, dilute.
 - <ruby>[細](../words/細.md)<rt>ㄙㄝㄧ</rt></ruby>: fine, thin, slender; quiet (of sound).
 - <ruby>[長短](../words/長短.md)<rt>ㄐㄚㄫㄉ⺢ㄋ</rt></ruby>: length, relative length, long and short.
@@ -143,16 +143,17 @@ Degree and limiting words — "only," "very," "also" — measuring the force of 
 - <ruby>[大小](../words/大小.md)<rt>ㄉㄚㄧㄙㄛ</rt></ruby>: size; the large and the small together.
 - <ruby>[規模](../words/規模.md)<rt>ㄍㄨㄧㄇㄛ</rt></ruby>: scale, scope, size.
 - <ruby>[体積](../words/体積.md)<rt>ㄊㄝㄧㄐㄝㄎ</rt></ruby>: volume, capacity.
-- <ruby>[区域](../words/区域.md)<rt>ㄎㄨ·ㄨㄧㄎ</rt></ruby>, <ruby>[圏](../words/圏.md)<rt>ㄍ⼔ㄋ</rt></ruby>: an area, encircled area.
+- <ruby>[区域](../words/区域.md)<rt>ㄎㄨ·ㄨㄧㄎ</rt></ruby>: an area, a district.
+- <ruby>[圏](../words/圏.md)<rt>ㄍ⼔ㄋ</rt></ruby>: a round thing of any number of dimensions; a zone.
 - <ruby>[巨大](../words/巨大.md)<rt>ㄍ⼄ㄉㄚㄧ</rt></ruby>, <ruby>[碩大](../words/碩大.md)<rt>ㄙㄝㄎㄉㄚㄧ</rt></ruby>, <ruby>[宏大](../words/宏大.md)<rt>ㄏ⼔ㄫㄉㄚㄧ</rt></ruby>, <ruby>[浩大](../words/浩大.md)<rt>ㄏㄚㄨㄉㄚㄧ</rt></ruby>: gigantic, huge, enormous, vast. See Semantic Range Notes.
 - <ruby>[膨大](../words/膨大.md)<rt>ㄆㄚㄫㄉㄚㄧ</rt></ruby>: huge, enormous, swollen — size that has grown past the ordinary, by expansion or accumulation ([[膨脹]] is the verb "to swell").
 - <ruby>[偉大](../words/偉大.md)<rt>ㄨㄧㄉㄚㄧ</rt></ruby>: great, extraordinary — greatness of character or achievement (a great leader, a great civilization), distinct from the cluster above's physical bigness.
 - <ruby>[巨人](../words/巨人.md)<rt>ㄍ⼄·ㄋㄧㄋ</rt></ruby>: a giant, titan.
 - <ruby>[微小](../words/微小.md)<rt>ㄇㄨㄧㄙㄛ</rt></ruby>: tiny, minute, microscopic.
-- <ruby>[杪小](../words/杪小.md)<rt>ㄇ⼄ㄙㄛ</rt></ruby>: tiny, minute, insignificant — a variant of 渺小; the stand-in word that legitimizes 杪.
+- <ruby>[杪小](../words/杪小.md)<rt>ㄇ⼄ㄙㄛ</rt></ruby>: tiny, minute, insignificant; a variant of 渺小.
 - <ruby>[魏峨](../words/魏峨.md)<rt>ㄝㄚ</rt></ruby>: towering; majestic; lofty.
 - <ruby>[茫茫](../words/茫茫.md)<rt>ㄇㄚㄫㄇㄚㄫ</rt></ruby>: vast, boundless; hazy, indistinct.
-- <ruby>[至極](../words/至極.md)<rt>ㄐㄧㄜㄍㄧㄎ</rt></ruby>: height, extremity, enormity — a doubled reinforcement of the same "extreme" concept.
+- <ruby>[至極](../words/至極.md)<rt>ㄐㄧㄜㄍㄧㄎ</rt></ruby>: the height or extremity of something.
 
 ### Growth & Change
 
@@ -160,7 +161,7 @@ Degree and limiting words — "only," "very," "also" — measuring the force of 
 - <ruby>[拡大](../words/拡大.md)<rt>ㄏ⺢ㄎㄉㄚㄧ</rt></ruby>: to expand, enlarge.
 - <ruby>[拡張](../words/拡張.md)<rt>ㄏ⺢ㄎㄑㄚㄫ</rt></ruby>, <ruby>[延長](../words/延長.md)<rt>⼶ㄋㄐㄚㄫ</rt></ruby>: an expansion; to expand, extend, prolong.
 - <ruby>[膨脹](../words/膨脹.md)<rt>ㄆㄚㄫㄑㄚㄫ</rt></ruby>: to swell, bloat, inflate, expand.
-- <ruby>[縮](../words/縮.md)<rt>ㄙㄨㄎ</rt></ruby>: to shrink, contract — the direct opposite of the expand/swell cluster above, filling a real gap in this page's own "growth" vocabulary.
+- <ruby>[縮](../words/縮.md)<rt>ㄙㄨㄎ</rt></ruby>: to shrink, contract — the direct opposite of the expand/swell cluster above.
 - <ruby>[蔓延](../words/蔓延.md)<rt>ㄇㄚㄋ·⼶ㄋ</rt></ruby>: to spread, proliferate, extend (of disease or vegetation).
 - <ruby>[加多](../words/加多.md)<rt>ㄍㄚㄉㄜ</rt></ruby>: to add, augment, increase.
 - <ruby>[漸漸](../words/漸漸.md)<rt>ㄐㄝㄇㄐㄝㄇ</rt></ruby>: gradually, little by little — the manner of a size or quantity change.
@@ -187,10 +188,10 @@ Degree and limiting words — "only," "very," "also" — measuring the force of 
 - [[Measurement]] — [[規模]], scale, and [[条]], the measure word for long things, are listed there too.
 - [[Physics]] — [[重]] and [[軽]], heavy and light, are also physical quantities.
 - [[Shape]] — [[底]], the bottom, [[区域]], an area, and [[体積]], volume, are forms and sizes.
-- [[Valuation]] — [[大]] is on that page too, and [[全盛]], at the height of prosperity, went there.
+- [[Valuation]] — [[大]] is on that page too.
 - [[Containers]] — [[満]] and [[充満]], full and brimming, measure how much a vessel holds.
 - [[Existence]] — [[全体]], [[全部]] and [[一切]], the whole, are listed there too.
 - [[Locatives]] — [[近]], [[傍]], [[周辺]] and [[遠方]] place things near and far.
 - [[Body]] — [[身長]], height, and [[肥胖]], fat, are bodily sizes.
-- [[Grammar]] — [[皆]] and [[只]] are function words; [[矣]], indeed, went there.
-- [[Trade]] — [[低廉]], [[廉価]] and [[安価]], the cheap words, went there.
+- [[Grammar]] — [[皆]] and [[只]] are function words.
+- [[Trade]] — [[低廉]], [[廉価]] and [[安価]] name low prices.

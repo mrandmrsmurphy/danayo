@@ -20,7 +20,8 @@ skip_number: 3-3-9
 grade_level: "6"
 pos: 名詞
 english:
-  - encircled area
+  - round thing
+  - zone
 羅馬字: gwen
 諺文: 권
 joyo_level: 高等
@@ -37,7 +38,7 @@ kwin: true
 tags:
   - character
 boundedness: 65
-date-last-perfect: 2026-12-27
+date-last-perfect: 2027-01-01
 ---
 >[!tip] This is a page about the character 圏.
 >For the word, see [圏](../words/圏.md)
@@ -59,7 +60,7 @@ date-last-perfect: 2026-12-27
 Traditional form (kyūjitai) of 圏, "pen, circle". SKIP 3-3-8; 11 strokes. It ranks 3579 in the Classical Chinese lists, the lowest among the page's forms.
 
 ## Words
-- <ruby>[[圏]]<rt>ㄍ⼔ㄋ</rt></ruby> "encircled area" (stand-in for 圏)
+- <ruby>[[圏]]<rt>ㄍ⼔ㄋ</rt></ruby> "round thing; zone" (stand-in for 圏)
 - <ruby>[[文化圏]]<rt>ㄇㄨㄋㄏ⺢ㄍ⼔ㄋ</rt></ruby> "cultural sphere"
 - <ruby>[[英語圏]]<rt>ㄝㄫ⼄ㄍ⼔ㄋ</rt></ruby> "Anglosphere"
 - <ruby>[[大気圏]]<rt>ㄉㄚㄧㄎㄧㄜㄍ⼔ㄋ</rt></ruby> "atmosphere"

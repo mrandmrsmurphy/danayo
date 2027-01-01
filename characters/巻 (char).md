@@ -69,6 +69,6 @@ A separate character (扌 + 卷, "to roll up; a roll") that Wiktionary's 卷 pag
 - <ruby>[[龍巻]]<rt>ㄌ⼄ㄫㄍ⼔ㄋ</rt></ruby> "twister"
 
 ## Derived Characters
-- <ruby>[[圏 (char)|圏]]<rt>ㄍ⼔ㄋ</rt></ruby> "encircled area"
+- <ruby>[[圏 (char)|圏]]<rt>ㄍ⼔ㄋ</rt></ruby> "round thing; zone"
 - <ruby>[[倦]]<rt>ㄍ⼔ㄋ</rt></ruby> "weary; tired of"
 - <ruby>[[拳]]<rt>ㄍ⼔ㄋ</rt></ruby> "fist"

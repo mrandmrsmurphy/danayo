@@ -2,6 +2,10 @@
 
 Changes to the vault, newest first. History lives here and nowhere else — pages hold only the working content. Older entries are in the archive files beside this one (`Log/log YYYY-MM-DD to YYYY-MM-DD.md`); the log rolls over to a new file at about 300 KB.
 
+## 2027-01-01
+
+- **`lexipedia/Dimensions.md` re-perfected, completed and stamped** (武明帥): 圏 is "round thing; zone", of any number of dimensions (character, word, syllable ㄍ⼔ㄋ and homophone lines); 希薄 "dilute"; 間隔, 不過, 壮大, 低下, 拡張 glosses; word types; excluded senses recorded on 大量, 壮大, 低下, 高低, 長短, 大小, 一切, 身長; 太太 note trimmed; working talk removed from the page.
+
 ## 2026-12-31
 
 - **`lexipedia/Grammar.md` re-perfected, completed and stamped** (武明帥): 為 stays "namely", introducing a verbal noun complement; 就 "about; let; just, merely; then, at once" (sentence-final particle and time marker); 特詞 keeps "particle" with "special word" added; 世界語 a world or universal language; 自我 left alone. Also 不要, 当, 仮借, 発声 glosses, word types, 以・由・至・様・故而・然後 added, working talk and "not yet coined" lines removed.
