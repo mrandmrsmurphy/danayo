@@ -61,7 +61,7 @@ Alternative form of 点 in Japanese (Wiktionary), written 大 over 占. SKIP 2-3
 
 ## Words
 - <ruby>[[点]]<rt>ㄉㄝㄇ</rt></ruby> "point" (stand-in for 点)
-- <ruby>[[点心]]<rt>ㄉㄝㄇㄙㄧㄇ</rt></ruby> "snack, dim sum (Mandarin/Cantonese/Japanese); lunch (Korean)"
+- <ruby>[[点心]]<rt>ㄉㄝㄇㄙㄧㄇ</rt></ruby> "snack; dim sum; light dish"
 - <ruby>[[一点]]<rt>ㄧㄊㄉㄝㄇ</rt></ruby> "a little; a bit"
 - <ruby>[[句点]]<rt>ㄍㄨㄉㄝㄇ</rt></ruby> "full stop, period"
 - <ruby>[[至点]]<rt>ㄐㄧㄜㄉㄝㄇ</rt></ruby> "solstice point"

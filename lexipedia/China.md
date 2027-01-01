@@ -81,7 +81,7 @@ Major cities beyond the four municipalities, grouped by region of China (north-e
 - <ruby>[呼和浩特](../words/呼和浩特.md)<rt>ㄏㄛㄏ⺢ㄏㄚㄨㄉㄜㄎ</rt></ruby>: Hohhot, capital of Inner Mongolia; a phonetic spelling of the Mongolian for "blue city".
 
 **East**
-- <ruby>[南京](../words/南京.md)<rt>ㄋㄚㄇㄍ⼶ㄫ</rt></ruby>: Nanjing, capital of Jiangsu; the same spelling is the Japanese word for a pumpkin, listed on Food.
+- <ruby>[南京](../words/南京.md)<rt>ㄋㄚㄇㄍ⼶ㄫ</rt></ruby>: Nanjing, capital of Jiangsu.
 - <ruby>[蘇州](../words/蘇州.md)<rt>ㄙㄛㄐㄨㄛ</rt></ruby>: Suzhou, a city of Jiangsu (not the capital).
 - <ruby>[抗州](../words/抗州.md)<rt>ㄏㄚㄫㄐㄨㄛ</rt></ruby>: Hangzhou, capital of Zhejiang.
 - <ruby>[済南](../words/済南.md)<rt>ㄐㄝㄧ·ㄋㄚㄇ</rt></ruby>: Jinan, capital of Shandong.

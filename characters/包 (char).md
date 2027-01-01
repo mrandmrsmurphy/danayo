@@ -67,7 +67,7 @@ The Kangxi radical 20, "to wrap", the original form of 包's upper part. SKIP 4-
 - <ruby>[[包括]]<rt>ㄅ⼘ㄨㄍ⺢ㄊ</rt></ruby> "include, consist of"
 - <ruby>[[包含]]<rt>ㄅ⼘ㄨㄏㄚㄇ</rt></ruby> "have, include, contain"
 - <ruby>[[包囲]]<rt>ㄅ⼘ㄨ·ㄨㄧ</rt></ruby> "encircle, surround"
-- <ruby>[[包子]]<rt>ㄅ⼘ㄨㄐㄜ</rt></ruby> "steamed bun"
+- <ruby>[[包子]]<rt>ㄅ⼘ㄨㄐㄜ</rt></ruby> "filled steamed bun"
 - <ruby>[[麺包]]<rt>ㄇㄝㄋㄅ⼘ㄨ</rt></ruby> "bread; baked good"
 - <ruby>[[包皮]]<rt>ㄅ⼘ㄨㄅㄧ</rt></ruby> "foreskin"
 - <ruby>[[割包皮]]<rt>ㄍㄚㄊㄅ⼘ㄨㄅㄧ</rt></ruby> "circumcision"

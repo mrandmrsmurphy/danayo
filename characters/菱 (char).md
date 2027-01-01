@@ -18,6 +18,7 @@ skip_number: 2-3-8
 grade_level: "名"
 pos: 名詞
 english:
+  - water caltrop
   - water chestnut
 羅馬字: "lǝng"
 諺文: "릉"
@@ -43,7 +44,7 @@ date-last-perfect: 2026-12-27
 ```
 
 ## Words
-- <ruby>[[菱]]<rt>ㄌㄜㄫ</rt></ruby> "water chestnut" (stand-in for 菱)
+- <ruby>[[菱]]<rt>ㄌㄜㄫ</rt></ruby> "water caltrop; water chestnut" (stand-in for 菱)
 - <ruby>[[菱形]]<rt>ㄌㄜㄫㄏㄝㄫ</rt></ruby> "rhombus, diamond shape"
 - <ruby>[[三菱]]<rt>ㄙㄚㄇㄌㄜㄫ</rt></ruby> "Mitsubishi"
 

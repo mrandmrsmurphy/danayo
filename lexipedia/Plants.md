@@ -53,7 +53,7 @@ Plants vocabulary covers the botanical world — trees, grasses, flowers, and cr
 - <ruby>[五穀](../words/五穀.md)<rt>ㄛㄍㄛㄎ</rt></ruby>: the Five Grains — the staple crops of traditional East Asian agriculture (disputed exact membership; typically millet, wheat/barley, soybeans, plus rice or hemp depending on tradition), central to imperial ritual agriculture and the Mandate of Heaven.
 - <ruby>[穂](../words/穂.md)<rt>ㄙㄨㄧ</rt></ruby>: an ear of grain — the seed-bearing spike of rice, wheat, or similar cereal (稲穂, "ear of rice").
 - <ruby>[苗圃](../words/苗圃.md)<rt>ㄇ⼘ㄨㄅㄛ</rt></ruby>: a plant nursery, seedbed — the plot where seedlings are raised from [[種子]] (seed) before being transplanted; the stand-in for the bound character 圃 (garden plot).
-- <ruby>[野菜](../words/野菜.md)<rt>⼘ㄑㄚㄧ</rt></ruby>: vegetables; edible wild herbs.
+- <ruby>[野菜](../words/野菜.md)<rt>⼘ㄑㄚㄧ</rt></ruby>: wild greens, edible wild plants.
 - <ruby>[蘿蔔](../words/蘿蔔.md)<rt>ㄌㄚㄅㄨㄎ</rt></ruby>: a radish.
 - <ruby>[慈姑](../words/慈姑.md)<rt>ㄐㄧㄍㄛ</rt></ruby>: arrowhead, Sagittaria.
 - <ruby>[菜蔬](../words/菜蔬.md)<rt>ㄑㄚㄧㄙㄜ</rt></ruby>: vegetables, greens — see [Food](../lexipedia/Food.md) for its own citation there.

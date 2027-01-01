@@ -12,13 +12,13 @@ related_domains:
   - "[[Water]]"
   - "[[Substances]]"
   - "[[Trade]]"
-status: partial
-date-last-perfect: 2026-11-01
+status: complete
+date-last-perfect: 2026-12-31
 ---
 
 # Food
 
-Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensils, the tastes and textures that describe them, drinks, and the farming and fishing that produce raw ingredients in the first place. Several Dan'a'yo food words are spelled with a stand-in character, because the usual character has no page of its own: [[沙糖]] (usually 砂糖), [[圭魚]] (usually 鮭魚), [[需米]] (usually 糯米), [[更米]] (usually 粳米) and [[馬鈴藷]] (usually 馬鈴薯); the usual spelling is each word's alias. This vault's own note on a three-part technique×ingredient×cutting-style compounding pattern for Asian cuisine terms is documented in its own section below.
+Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensils, the tastes and textures that describe them, drinks, and the farming and fishing that produce raw ingredients in the first place. Several Dan'a'yo food words are spelled with a stand-in character, because the usual character has no page of its own: [[沙糖]] (usually 砂糖), [[圭魚]] (usually 鮭魚), [[需米]] (usually 糯米), [[更米]] (usually 粳米) and [[馬鈴藷]] (usually 馬鈴薯); the usual spelling is each word's alias. Dish names built from technique, ingredient and cut have their own section below.
 
 ## Core Vocabulary (A1–A2)
 
@@ -32,7 +32,7 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 - <ruby>[米](../words/米.md)<rt>ㄇㄝㄧ</rt></ruby>: rice (uncooked).
 - <ruby>[米飯](../words/米飯.md)<rt>ㄇㄝㄧㄅㄛㄋ</rt></ruby>: rice (cooked).
 - <ruby>[茶](../words/茶.md)<rt>ㄑㄚ</rt></ruby>: tea (drink or plant).
-- <ruby>[塩](../words/塩.md)<rt>⼶ㄇ</rt></ruby>: salt.
+- <ruby>[塩](../words/塩.md)<rt>⼶ㄇ</rt></ruby>: salt; "salty" is said as "of salt".
 - <ruby>[糖](../words/糖.md)<rt>ㄉ⺢ㄫ</rt></ruby>: sugar.
 - <ruby>[甘](../words/甘.md)<rt>ㄍㄚㄇ</rt></ruby>: sweet.
 - <ruby>[酸](../words/酸.md)<rt>ㄙ⺢ㄋ</rt></ruby>: acidic, sour.
@@ -46,26 +46,26 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 ### Meals & Banquets
 
 - <ruby>[朝食](../words/朝食.md)<rt>ㄐㄚㄨㄙㄧㄎ</rt></ruby>: breakfast — the first meal of the day.
-- <ruby>[早飯](../words/早飯.md)<rt>ㄐㄚㄨㄅㄛㄋ</rt></ruby>: breakfast (Mandarin, Cantonese, Korean); in Japanese, a fast eater.
+- <ruby>[早飯](../words/早飯.md)<rt>ㄐㄚㄨㄅㄛㄋ</rt></ruby>: breakfast.
 - <ruby>[午飯](../words/午飯.md)<rt>ㄛㄅㄛㄋ</rt></ruby>, <ruby>[午餐](../words/午餐.md)<rt>ㄛㄑㄚㄋ</rt></ruby>: lunch, noon meal.
 - <ruby>[晩飯](../words/晩飯.md)<rt>ㄇㄛㄋㄅㄛㄋ</rt></ruby>, <ruby>[正餐](../words/正餐.md)<rt>ㄐㄧㄫㄑㄚㄋ</rt></ruby>: dinner, supper, evening meal.
 - <ruby>[晩餐](../words/晩餐.md)<rt>ㄇㄛㄋㄑㄚㄋ</rt></ruby>: supper.
 - <ruby>[膳食](../words/膳食.md)<rt>ㄙ⼶ㄋㄙㄧㄎ</rt></ruby>: a meal, diet, food.
-- <ruby>[点心](../words/点心.md)<rt>ㄉㄝㄇㄙㄧㄇ</rt></ruby>: a snack, dim sum, light dish. See Semantic Range Notes.
+- <ruby>[点心](../words/点心.md)<rt>ㄉㄝㄇㄙㄧㄇ</rt></ruby>: a snack, dim sum, light dish.
 - <ruby>[宴会](../words/宴会.md)<rt>ㄝㄋㄏ⼔</rt></ruby>: a banquet, dinner party, feast — the general social gathering; [[饗宴]] is more elevated and ceremonial.
 - <ruby>[饗宴](../words/饗宴.md)<rt>ㄏ⼘ㄫㄝㄋ</rt></ruby>: a banquet, feast — a grand formal meal, a state or ceremonial dinner; elevated in register compared with an ordinary [[膳食]] meal.
 
 ### Dishes
 
-- <ruby>[包子](../words/包子.md)<rt>ㄅ⼘ㄨㄐㄜ</rt></ruby>, <ruby>[饅頭](../words/饅頭.md)<rt>ㄇㄚㄋㄊㄛㄨ</rt></ruby>: a steamed bun.
+- <ruby>[包子](../words/包子.md)<rt>ㄅ⼘ㄨㄐㄜ</rt></ruby>: a filled steamed bun.
+- <ruby>[饅頭](../words/饅頭.md)<rt>ㄇㄚㄋㄊㄛㄨ</rt></ruby>: a plain steamed bun.
 - <ruby>[餃子](../words/餃子.md)<rt>ㄍ⼄ㄨㄐㄜ</rt></ruby>: a jiaozi, dumpling, gyoza — filled dough folded and boiled.
 - <ruby>[臘八粥](../words/臘八粥.md)<rt>ㄌㄚㄆㄅㄚㄊㄐㄨㄎ</rt></ruby>: Laba congee — the ritual porridge of eight or more grains, beans, nuts and fruits eaten on [[臘八節]]; a specific festival dish, not congee in general ([[粥]]).
-- <ruby>[冷麺](../words/冷麺.md)<rt>ㄌㄚㄫㄇㄝㄋ</rt></ruby>: cold noodles — a specific dish (most famously Korean naengmyeon), though the general word "noodle" itself remains uncoined.
+- <ruby>[冷麺](../words/冷麺.md)<rt>ㄌㄚㄫㄇㄝㄋ</rt></ruby>: cold noodles — a specific dish, most famously Korean naengmyeon.
 - <ruby>[拉麺](../words/拉麺.md)<rt>ㄌㄚㄆㄇㄝㄋ</rt></ruby>: ramen.
 - <ruby>[烏龍麺](../words/烏龍麺.md)<rt>ㄛㄌ⼄ㄫㄇㄝㄋ</rt></ruby>: udon noodles.
 - <ruby>[雲呑](../words/雲呑.md)<rt>ㄨㄋㄊㄚㄋ</rt></ruby>: wonton.
 - <ruby>[豆腐](../words/豆腐.md)<rt>ㄉㄛㄨㄆㄨ</rt></ruby>: tofu.
-- <ruby>[番茄](../words/番茄.md)<rt>ㄈㄚㄋㄍㄚ</rt></ruby>: a tomato.
 - <ruby>[井物](../words/井物.md)<rt>ㄐㄧㄫㄇㄨㄊ</rt></ruby>: a rice-bowl dish, the general category. See Semantic Range Notes.
 
 ### Rice Bowl Dishes
@@ -92,7 +92,7 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 - <ruby>[碗](../words/碗.md)<rt>⺢ㄋ</rt></ruby>: a bowl — a deep vessel for rice, soup and noodles.
 - <ruby>[鍋](../words/鍋.md)<rt>ㄍ⺢</rt></ruby>: a pot, pan — a vessel for cooking.
 - <ruby>[杯](../words/杯.md)<rt>ㄅㄛㄧ</rt></ruby>: a cup — a drinking vessel; also a measure.
-- <ruby>[刀刃](../words/刀刃.md)<rt>ㄊㄚㄨㄋㄧㄋ</rt></ruby>: a knife blade — Rosenfelder's "knife."
+- <ruby>[刀刃](../words/刀刃.md)<rt>ㄊㄚㄨㄋㄧㄋ</rt></ruby>: a knife blade.
 - <ruby>[刀叉](../words/刀叉.md)<rt>ㄊㄚㄨㄑㄚㄧ</rt></ruby>: fork and knife (as a set).
 - <ruby>[砥石](../words/砥石.md)<rt>ㄐㄧㄜㄙㄝㄎ</rt></ruby>: a whetstone, grindstone, for sharpening blades.
 - <ruby>[臼](../words/臼.md)<rt>ㄍ⼜ㄛ</rt></ruby>: a mortar, millstone; also a socket.
@@ -111,7 +111,7 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 - <ruby>[切](../words/切.md)<rt>ㄑㄝㄊ</rt></ruby>: to cut, mince — to divide food with a blade.
 - <ruby>[漬](../words/漬.md)<rt>ㄐㄝ</rt></ruby>: to pickle, salt, soak, steep.
 - <ruby>[醸造](../words/醸造.md)<rt>ㄋ⼘ㄫㄑㄚㄨ</rt></ruby>: to brew, ferment.
-- <ruby>[沈菜](../words/沈菜.md)<rt>ㄑㄧㄇㄑㄚㄧ</rt></ruby>: kimchi — the archaic Sino-Korean term, historical etymon of modern Korean 김치.
+- <ruby>[沈菜](../words/沈菜.md)<rt>ㄑㄧㄇㄑㄚㄧ</rt></ruby>: pickled vegetables; kimchi.
 
 ### Meat
 
@@ -138,8 +138,8 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 ### Eggs & Dairy
 
 - <ruby>[鶏卵](../words/鶏卵.md)<rt>ㄍㄝㄧㄌㄚㄋ</rt></ruby>: chicken eggs.
+- <ruby>[卵子](../words/卵子.md)<rt>ㄌㄚㄋㄐㄜ</rt></ruby>: an egg, of any animal; an ovum.
 - <ruby>[牛乳](../words/牛乳.md)<rt>ㄋ⼜·ㄋㄨ</rt></ruby>: cow's milk — "cow" + "milk."
-- <ruby>[葡萄酒](../words/葡萄酒.md)<rt>ㄅㄛㄉㄚㄨㄐㄨㄛ</rt></ruby>: wine, grape wine.
 
 ### Grains, Flour & Noodles
 
@@ -153,7 +153,7 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 - <ruby>[大麦](../words/大麦.md)<rt>ㄉㄚㄧㄇㄚㄎ</rt></ruby>: barley.
 - <ruby>[小麦](../words/小麦.md)<rt>ㄙㄛ·ㄇㄚㄎ</rt></ruby>: wheat — the grain of flour, bread and noodles.
 - <ruby>[小麦粉](../words/小麦粉.md)<rt>ㄙㄛ·ㄇㄚㄎㄈㄨㄋ</rt></ruby>: wheat flour — flour ground from wheat.
-- <ruby>[米粉](../words/米粉.md)<rt>ㄇㄝㄧㄈㄨㄋ</rt></ruby>: rice flour; in Chinese also rice vermicelli.
+- <ruby>[米粉](../words/米粉.md)<rt>ㄇㄝㄧㄈㄨㄋ</rt></ruby>: rice flour; also rice noodles.
 - <ruby>[蕎麦](../words/蕎麦.md)<rt>ㄍ⼘ㄨㄇㄚㄎ</rt></ruby>: buckwheat, soba — the grain of *Fagopyrum*, and the noodles made from it.
 - <ruby>[稗子](../words/稗子.md)<rt>ㄅㄚㄧㄐㄜ</rt></ruby>: barnyard millet (a specific grain species).
 - <ruby>[玄米](../words/玄米.md)<rt>ㄏ⼔ㄋㄇㄝㄧ</rt></ruby>: brown rice.
@@ -173,25 +173,25 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 
 ### Vegetables & Roots
 
-- <ruby>[野菜](../words/野菜.md)<rt>⼘ㄑㄚㄧ</rt></ruby>: vegetables — edible plants, including wild herbs.
+- <ruby>[野菜](../words/野菜.md)<rt>⼘ㄑㄚㄧ</rt></ruby>: wild greens, edible wild plants.
 - <ruby>[菜蔬](../words/菜蔬.md)<rt>ㄑㄚㄧㄙㄜ</rt></ruby>: vegetables, greens.
 - <ruby>[玉葱](../words/玉葱.md)<rt>⼄ㄎㄑㄛㄫ</rt></ruby>: an onion — the round bulb vegetable; a Japanese coinage "ball-shaped scallion" (玉, ball, + 葱, scallion), the stand-in for the bound character 葱.
 - <ruby>[姜](../words/姜.md)<rt>ㄍ⼘ㄋ</rt></ruby>: ginger — the pungent rhizome used widely in CJKV cuisine and medicine.
 - <ruby>[大蒜](../words/大蒜.md)<rt>ㄉㄚㄧㄙ⺢ㄇ</rt></ruby>: garlic — the pungent bulb of *Allium sativum*, used as seasoning and vegetable.
 - <ruby>[竹筍](../words/竹筍.md)<rt>ㄐㄨㄎㄙ⼜ㄊ</rt></ruby>: bamboo shoot.
-- <ruby>[菱](../words/菱.md)<rt>ㄌㄜㄫ</rt></ruby>: a water chestnut.
+- <ruby>[菱](../words/菱.md)<rt>ㄌㄜㄫ</rt></ruby>: a water caltrop, often called a water chestnut.
 - <ruby>[甘藷](../words/甘藷.md)<rt>ㄍㄚㄇㄙㄛ</rt></ruby>, <ruby>[蕃藷](../words/蕃藷.md)<rt>ㄈㄚㄋㄙㄛ</rt></ruby>: sweet potato.
 - <ruby>[山芋](../words/山芋.md)<rt>ㄙㄚㄋ·ㄨ</rt></ruby>: mountain yam — the starchy tuber of *Dioscorea*, Japanese やまいも; a different plant from the sweet potato.
 - <ruby>[馬鈴藷](../words/馬鈴藷.md)<rt>ㄇㄚㄌㄝㄫㄙㄛ</rt></ruby>: potato — the starchy tuber of *Solanum tuberosum*; the usual spelling is 馬鈴薯 (see its aliases).
 - <ruby>[里芋](../words/里芋.md)<rt>ㄌㄧㄨ</rt></ruby>: taro.
 - <ruby>[甜菜](../words/甜菜.md)<rt>ㄉㄧㄇㄑㄚㄧ</rt></ruby>: sugar beet.
 - <ruby>[椎菌](../words/椎菌.md)<rt>ㄑㄨㄧㄍ⼜ㄋ</rt></ruby>: the shiitake mushroom, echoing Japanese 椎茸 "shii-tree mushroom".
-- <ruby>[南京](../words/南京.md)<rt>ㄋㄚㄇㄍ⼶ㄫ</rt></ruby>: a pumpkin, squash — the Japanese ordinary sense of なんきん (from the Chinese city name); the same spelling is also the city of Nanjing, listed on [China](../lexipedia/China.md).
 - <ruby>[南瓜](../words/南瓜.md)<rt>ㄋㄚㄇㄍ⺢</rt></ruby>: a pumpkin, squash — the large orange-fleshed gourd.
 - <ruby>[冬瓜](../words/冬瓜.md)<rt>ㄊㄛㄫㄍ⺢</rt></ruby>: the winter melon — the large pale gourd eaten as a vegetable and in soup.
 - <ruby>[胡瓜](../words/胡瓜.md)<rt>ㄏㄛㄨㄍ⺢</rt></ruby>: cucumber.
 - <ruby>[苦瓜](../words/苦瓜.md)<rt>ㄎㄛㄍ⺢</rt></ruby>: bitter melon.
 - <ruby>[茄子](../words/茄子.md)<rt>ㄍㄚㄐㄜ</rt></ruby>: eggplant; aubergine.
+- <ruby>[番茄](../words/番茄.md)<rt>ㄈㄚㄋㄍㄚ</rt></ruby>: a tomato.
 - <ruby>[西瓜](../words/西瓜.md)<rt>ㄙㄝㄧㄍ⺢</rt></ruby>: watermelon.
 - <ruby>[甜瓜](../words/甜瓜.md)<rt>ㄉㄧㄇㄍ⺢</rt></ruby>: melon; muskmelon.
 - <ruby>[蕪青](../words/蕪青.md)<rt>ㄇㄨㄑㄝㄫ</rt></ruby>: turnip.
@@ -206,6 +206,7 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 - <ruby>[苹果](../words/苹果.md)<rt>ㄈㄝㄫㄍ⺢</rt></ruby>: an apple — the word varies across the Sinosphere.
 - <ruby>[桜桃](../words/桜桃.md)<rt>ㄚㄫㄉㄚㄨ</rt></ruby>: a cherry.
 - <ruby>[李子](../words/李子.md)<rt>ㄌㄧㄐㄜ</rt></ruby>: a plum.
+- <ruby>[梨](../words/梨.md)<rt>ㄌㄧㄜ</rt></ruby>: a pear.
 - <ruby>[杏子](../words/杏子.md)<rt>ㄏㄚㄫㄐㄜ</rt></ruby>: an apricot.
 - <ruby>[桃子](../words/桃子.md)<rt>ㄉㄚㄨㄐㄜ</rt></ruby>: a peach — the stand-in word for the bound character 桃, beside the 子-suffixed [[李子]] and [[杏子]].
 - <ruby>[桃果](../words/桃果.md)<rt>ㄉㄚㄨㄍ⺢</rt></ruby>: a peach (the fruit) — a compositional synonym of [[桃子]], built as 桃 + 果 "fruit"; no difference in sense is recorded.
@@ -228,7 +229,7 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 
 - <ruby>[調味料](../words/調味料.md)<rt>ㄐㄨㄛㄇㄨㄧㄌ⼘ㄨ</rt></ruby>: seasoning, condiment — a substance added to give food flavor.
 - <ruby>[香料](../words/香料.md)<rt>ㄏ⼘ㄫㄌ⼘ㄨ</rt></ruby>: spice — an aromatic substance used to flavor food; also perfume.
-- <ruby>[薄荷](../words/薄荷.md)<rt>ㄅㄚㄎㄏㄚ</rt></ruby>: mint (candy).
+- <ruby>[薄荷](../words/薄荷.md)<rt>ㄅㄚㄎㄏㄚ</rt></ruby>: mint.
 - <ruby>[丁香](../words/丁香.md)<rt>ㄉㄝㄫㄏ⼘ㄫ</rt></ruby>: clove.
 - <ruby>[肉桂](../words/肉桂.md)<rt>ㄋㄨㄎㄍ⼔ㄧ</rt></ruby>: cinnamon.
 - <ruby>[八角](../words/八角.md)<rt>ㄅㄚㄊㄍㄛㄎ</rt></ruby>: octagon; star anise (Illicium verum).
@@ -245,8 +246,10 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 
 - <ruby>[甘味](../words/甘味.md)<rt>ㄍㄚㄇㄇㄨㄧ</rt></ruby>: sweetness, sweet taste.
 - <ruby>[苦味](../words/苦味.md)<rt>ㄎㄛ·ㄇㄨㄧ</rt></ruby>: bitter taste, bitterness.
+- <ruby>[苦](../words/苦.md)<rt>ㄎㄛ</rt></ruby>: bitter.
+- <ruby>[辣](../words/辣.md)<rt>ㄌㄚㄊ</rt></ruby>: spicy, hot.
 - <ruby>[清淡](../words/清淡.md)<rt>ㄑㄧㄫㄉㄚㄇ</rt></ruby>: insipid, plain, dilute.
-- <ruby>[粘](../words/粘.md)<rt>ㄋㄝㄇ</rt></ruby>: sticky, glutinous — the texture of glutinous rice, its own etymological source (粘米, "sticky rice").
+- <ruby>[粘](../words/粘.md)<rt>ㄋㄝㄇ</rt></ruby>: sticky, glutinous.
 - <ruby>[辛辣](../words/辛辣.md)<rt>ㄙㄧㄋㄌㄚㄊ</rt></ruby>: spicy, pungent (also figuratively "biting, caustic" of speech or writing).
 - <ruby>[美味](../words/美味.md)<rt>ㄇㄧ·ㄇㄨㄧ</rt></ruby>: delicious, delicacy — tasting very good; fine food.
 - <ruby>[鮮美](../words/鮮美.md)<rt>ㄙ⼶ㄇㄇㄧ</rt></ruby>: delicious, tasty.
@@ -282,9 +285,10 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 - <ruby>[珈啡因](../words/珈啡因.md)<rt>ㄎㄚㄈㄧㄧㄋ</rt></ruby>: caffeine, the bitter alkaloid of coffee and tea.
 - <ruby>[茉莉](../words/茉莉.md)<rt>ㄇㄚㄊㄌㄝㄧ</rt></ruby>: white jasmine (tea-flavoring).
 - <ruby>[酒精](../words/酒精.md)<rt>ㄐㄨㄛㄐㄝㄫ</rt></ruby>: alcohol — the generic term, covering the chemical and the drink; the drinks alone are 蒸餾酒精.
-- <ruby>[焼酎](../words/焼酎.md)<rt>ㄙ⼄ㄨㄐㄨㄛ</rt></ruby>: soju, shochu, rice wine.
+- <ruby>[焼酎](../words/焼酎.md)<rt>ㄙ⼄ㄨㄐㄨㄛ</rt></ruby>: soju, shochu, distilled liquor.
 - <ruby>[麦酒](../words/麦酒.md)<rt>ㄇㄚㄎㄐㄨㄛ</rt></ruby>: beer.
 - <ruby>[清酒](../words/清酒.md)<rt>ㄑㄧㄫㄐㄨㄛ</rt></ruby>: sake.
+- <ruby>[葡萄酒](../words/葡萄酒.md)<rt>ㄅㄛㄉㄚㄨㄐㄨㄛ</rt></ruby>: wine, grape wine.
 - <ruby>[醇酒](../words/醇酒.md)<rt>ㄙㄨㄋㄐㄨㄛ</rt></ruby>: good wine.
 - <ruby>[酌酒](../words/酌酒.md)<rt>ㄐㄚㄎㄐㄨㄛ</rt></ruby>: to pour wine.
 - <ruby>[乾杯](../words/乾杯.md)<rt>ㄍ⼶ㄋㄅㄛㄧ</rt></ruby>: a toast, cheers — to raise a glass and drink to someone.
@@ -301,7 +305,7 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 - <ruby>[農業](../words/農業.md)<rt>ㄋㄛㄫㄝㄆ</rt></ruby>: agriculture; farming.
 - <ruby>[水田](../words/水田.md)<rt>ㄙㄨㄉㄝㄋ</rt></ruby>: a rice paddy, paddy field — the land [[水稲]] grows in.
 - <ruby>[収穫](../words/収穫.md)<rt>ㄙㄨㄛㄏ⺢ㄎ</rt></ruby>: to harvest; a crop, yield.
-- <ruby>[畝](../words/畝.md)<rt>ㄇㄛㄨ</rt></ruby>: a furrow — a plowed field-row.
+- <ruby>[畝](../words/畝.md)<rt>ㄇㄛㄨ</rt></ruby>: a furrow, a plowed field-row; also the mu, a measure of land.
 - <ruby>[産量](../words/産量.md)<rt>ㄙㄚㄋㄌ⼘ㄫ</rt></ruby>: output, yield.
 
 ### Fishing
@@ -313,7 +317,7 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 - <ruby>[禁漁](../words/禁漁.md)<rt>ㄍㄧㄇ·⼄</rt></ruby>: a fishing ban.
 - <ruby>[釣漁](../words/釣漁.md)<rt>ㄑㄛㄨ⼄</rt></ruby>: to fish, angling.
 - <ruby>[釣竿](../words/釣竿.md)<rt>ㄑㄛㄨㄍㄚㄋ</rt></ruby>: a fishing pole.
-- <ruby>[網](../words/網.md)<rt>ㄇㄚㄫ</rt></ruby>: netting, a net — also, by extension, "a network" (internet senses); cited here for the fishing-net sense, the one real tool-vocabulary home this word has in this vault.
+- <ruby>[網](../words/網.md)<rt>ㄇㄚㄫ</rt></ruby>: a net; also a network.
 
 ### Nutrition, Hunger & Appetite
 
@@ -327,7 +331,7 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 - <ruby>[飢餓](../words/飢餓.md)<rt>ㄍㄧㄜㄚ</rt></ruby>: hungry, starving.
 - <ruby>[空腹](../words/空腹.md)<rt>ㄎㄛㄫㄈㄨㄎ</rt></ruby>: an empty stomach, hunger — having eaten nothing.
 - <ruby>[飢饉](../words/飢饉.md)<rt>ㄍㄧㄜㄍㄨㄋ</rt></ruby>: a famine, crop failure.
-- <ruby>[断食](../words/断食.md)<rt>ㄉ⺢ㄋㄙㄧㄎ</rt></ruby>: fast.
+- <ruby>[断食](../words/断食.md)<rt>ㄉ⺢ㄋㄙㄧㄎ</rt></ruby>: to fast.
 - <ruby>[食欲](../words/食欲.md)<rt>ㄙㄧㄎ·⼄ㄎ</rt></ruby>: appetite — the desire to eat.
 
 ## Advanced / Specialized (C1+)
@@ -339,14 +343,12 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 
 ## Asian Cuisine Naming: Technique × Ingredient × Cutting-Style
 
-Dan'a'yo names a stir-fry/pan-fry/deep-fry dish productively by concatenating three morphemes in a fixed order — **technique + ingredient + cutting-style** — the same compounding logic real Chinese dish names use (宮保雞丁 "Kung Pao diced chicken," 糖醋魚片 "sweet and sour fish slices"). With 3 techniques, 4 ingredients, and 5 cutting-styles, this generates 3×4×5 = 60 possible compounds. All 60 are shown below as compositional readings — none are independently created word files, and none are linked, since this is a demonstrated generative pattern rather than 60 individually coined entries.
+Dan'a'yo names a stir-fried, pan-fried or deep-fried dish by joining three words in a fixed order, **technique + ingredient + cut**, as in Chinese dish names. With 3 techniques, 4 ingredients and 5 cuts, this makes 60 dishes, each read from its parts.
 
 **The twelve base morphemes:**
 - Technique: <ruby>炒<rt>ㄑㄚㄨ</rt></ruby> (stir-fry), <ruby>煎<rt>ㄐㄝㄋ</rt></ruby> (pan-fry), <ruby>炸<rt>ㄐㄚㄎ</rt></ruby> (deep-fry)
 - Ingredient: <ruby>肉<rt>ㄋㄨㄎ</rt></ruby> (meat), <ruby>魚<rt>⼄</rt></ruby> (fish), <ruby>鶏<rt>ㄍㄝㄧ</rt></ruby> (chicken), <ruby>蝦<rt>ㄏㄚ</rt></ruby> (shrimp)
 - Cutting-style: <ruby>丁<rt>ㄉㄝㄫ</rt></ruby> (cubes/diced), <ruby>片<rt>ㄆㄝㄋ</rt></ruby> (slices), <ruby>条<rt>ㄐㄛ</rt></ruby> (strips), <ruby>糸<rt>ㄙㄚ</rt></ruby> (shredded), <ruby>球<rt>ㄍ⼜</rt></ruby> (bites/balls)
-
-Two of the three technique characters (煎, 炸) are marked `名専字` (name/transliteration-only) on their own character pages, with no independent legitimizing word — that status doesn't block their use here. This grid itself is their substantive, non-transliteration use.
 
 ### 炒 Dishes (stir-fried)
 
@@ -377,7 +379,7 @@ Two of the three technique characters (煎, 炸) are marked `名専字` (name/tr
 
 ## Semantic Range Notes
 
-**井物 is filed under Japanese vocabulary, not a genuine Chinese compound**: this vault's own convention already uses 井 as a substitute glyph for the real character 丼 (donburi, "rice bowl") — 井+物 has no compositional "bowl of food" meaning of its own, the same pattern documented on [[井戸]]. It's the general category name that [[牛井]]/[[親子井]]/[[豚井]] (Rice Bowl Dishes above) are specific members of.
+**井物 is the donburi**: 井 stands for 丼, "rice bowl", and 井物 is the general name for [[牛井]], [[親子井]] and [[豚井]].
 
 **点心 covers different meals in different languages**: in Mandarin, Cantonese, and Japanese it names a snack or light dish (most famously "dim sum," Cantonese teahouse small plates). In Korean, the same compound instead means lunch, the midday meal — a real cross-linguistic sense split, not an error.
 
@@ -385,7 +387,7 @@ Two of the three technique characters (煎, 炸) are marked `名専字` (name/tr
 
 **醍醐 keeps a real Buddhist idiom alive**: beyond the literal "ghee, finest cream" sense, it figuratively names "the essence of Buddhism" — the same image as English "the cream of the crop," but specifically theological, from the traditional five-stage refinement of milk into ghee used as a metaphor for stages of Buddhist teaching.
 
-**The technique×ingredient×cutting-style grid is a generative pattern, not a word list**: unlike every other citation on this page, none of its 60 cells are individually created word files, and 名専字-status on 煎/炸 is not a barrier to their use here — a bound, name-only character can still appear productively inside a larger compound. The point of the grid is to show that the *pattern itself* is fully specified (any of 3 techniques × 4 ingredients × 5 cutting-styles yields a well-formed dish name), not to claim that all 60 specific dishes are independently attested vocabulary.
+**The dish grid is a pattern**: its 60 names are built from their parts as needed, and are not separate dictionary words.
 
 **酒精 is the generic word for alcohol; the drinks are 蒸餾酒精**: [[酒精]] covers alcohol as a substance, including in chemistry, as well as the drink. The phrase 蒸餾酒精, "distilled alcohol", names the drinks alone. The character 酒 has 酒精 as its stand-in. Particular drinks are [[焼酎]], [[麦酒]], [[清酒]] and [[醇酒]], the act is [[飲酒]], and the process is [[蒸溜]], distillation.
 
@@ -410,7 +412,7 @@ Two of the three technique characters (煎, 炸) are marked `名専字` (name/tr
 ## See Also
 
 **Related domains**:
-- [[Plants]] — the plants that become food: [[野菜]], vegetables, and [[豆]], beans, are listed here and there.
+- [[Plants]] — the plants that become food: [[菜蔬]], vegetables, and [[豆]], beans, are listed here and there.
 - [[Animals]] — the animals that become food: [[魚]], [[蟹]], [[烏賊]], [[鶏卵]] and [[蜂蜜]] are listed here too.
 - [[Sensation]] — taste is a sense, and [[甘味]], sweetness, and [[辛辣]], pungency, belong to both.
 - [[Body]] — [[飢餓]], hunger, and [[食欲]], appetite, are the body's side of eating.

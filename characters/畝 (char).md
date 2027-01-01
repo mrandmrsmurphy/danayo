@@ -19,6 +19,7 @@ grade_level: "6"
 pos: 名詞
 english:
   - furrow
+  - mu (a measure of land)
 羅馬字: mou
 諺文: "못"
 joyo_level: "高等"
@@ -57,4 +58,4 @@ date-last-perfect: 2026-12-27
 Simplified Chinese form of 畝. SKIP 2-2-5 (computed: EDRDG does not list it); 7 strokes. Radical 008 亠. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[畝]]<rt>ㄇㄛㄨ</rt></ruby> "furrow" (stand-in for 畝)
+- <ruby>[[畝]]<rt>ㄇㄛㄨ</rt></ruby> "furrow; mu (a measure of land)" (stand-in for 畝)

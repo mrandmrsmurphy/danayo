@@ -67,7 +67,7 @@ The simplified Chinese form of 頭 (丶丶 over 大, from the cursive form); Wik
 - <ruby>[[白頭就]]<rt>ㄅㄚㄎㄊㄛㄨㄑ⺢ㄧ</rt></ruby> "bald eagle"
 - <ruby>[[乳頭]]<rt>ㄋㄨ·ㄊㄛㄨ</rt></ruby> "nipple"
 - <ruby>[[額頭]]<rt>ㄚㄎㄊㄛㄨ</rt></ruby> "forehead; plaque"
-- <ruby>[[饅頭]]<rt>ㄇㄚㄋㄊㄛㄨ</rt></ruby> "steamed bun"
+- <ruby>[[饅頭]]<rt>ㄇㄚㄋㄊㄛㄨ</rt></ruby> "plain steamed bun"
 - <ruby>[[亀頭]]<rt>ㄍㄨㄛㄊㄛㄨ</rt></ruby> "glans penis"
 - <ruby>[[羊頭]]<rt>⼘ㄫㄊㄛㄨ</rt></ruby> "goat's head"
 - <ruby>[[拳頭]]<rt>ㄍ⼔ㄋㄊㄛㄨ</rt></ruby> "fist"

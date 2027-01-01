@@ -83,7 +83,7 @@ boundedness: 50
 - <ruby>[[某物]]<rt>ㄇㄛㄨㄇㄨㄊ</rt></ruby> "something; a certain object"
 - <ruby>[[毎物]]<rt>ㄇㄛㄧㄇㄨㄊ</rt></ruby> "each thing; for every object"
 - <ruby>[[皆物]]<rt>ㄍ⼶·ㄇㄨㄊ</rt></ruby> "everything; every object; all things"
-- <ruby>[[井物]]<rt>ㄐㄧㄫㄇㄨㄊ</rt></ruby> "bowl of food"
+- <ruby>[[井物]]<rt>ㄐㄧㄫㄇㄨㄊ</rt></ruby> "rice-bowl dish"
 - <ruby>[[放物線]]<rt>ㄈㄚㄫㄇㄨㄊㄙ⼶ㄋ</rt></ruby> "parabola"
 - <ruby>[[物種]]<rt>ㄇㄨㄊㄐㄛㄫ</rt></ruby> "species"
 - <ruby>[[人物]]<rt>ㄋㄧㄋㄇㄨㄊ</rt></ruby> "figure; personage"

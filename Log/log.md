@@ -4,6 +4,7 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2026-12-31
 
+- **`lexipedia/Food.md` re-perfected, completed and stamped** (武明帥 approved): 野菜 is now "wild greens" and 菜蔬 is the stand-in for 菜; 包子 filled, 饅頭 plain; 南京 no longer "pumpkin"; 苦, 辣, 梨, 卵子 added; "salty" is "of salt"; glosses, excluded senses and word types fixed; working talk removed.
 - **New word 矮人** "dwarf; short person" (武明帥): on Dimensions beside 侏儒, linked from 矮 and 人.
 - **倭 no longer glossed "dwarf"** (武明帥: "dwarf" is 矮人; 倭人 is an old derogatory term for the Japanese): character lists and lookup pages now say "Wajin"; 倭猩 explains its 倭 as "small".
 - **`lexipedia/Society.md` re-perfected and stamped** (武明帥 approved): new word 反語 "irony"; 皮肉 now "skin and flesh; the body" and moved to Body; 医生 moved to Body; 倭人 moved to the pejorative terms and 倭 reglossed "Wajin"; 結束 "bind together; unity", 客気 "polite, ceremonious", 三綱, 握窄, 翻身, 人望, 援交 reglossed; excluded senses noted; broken 土着 link fixed; working talk removed; word types.
