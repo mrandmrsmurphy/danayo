@@ -190,7 +190,7 @@ Each entry shows at most its first three English meanings; the character page li
 174. <ruby>[[旨]]<rt>ㄐㄧㄜ</rt></ruby> - purpose, intent
 175. <ruby>[[昆 (char)|昆]]<rt>ㄍㄛㄋ</rt></ruby> - swarm, descendants
 176. <ruby>[[昧 (char)|昧]]<rt>ㄇㄚㄧ</rt></ruby> - dark, benighted
-177. <ruby>[[昭 (char)|昭]]<rt>ㄐㄛㄨ</rt></ruby> - shine, luminous
+177. <ruby>[[昭 (char)|昭]]<rt>ㄐㄛㄨ</rt></ruby> - bright, evident, make clear
 178. <ruby>[[映 (char)|映]]<rt>⼶ㄫ</rt></ruby> - reflect, project
 179. <ruby>[[晶]]<rt>ㄐㄧㄫ</rt></ruby> - crystal
 180. <ruby>[[暇]]<rt>ㄏㄚ</rt></ruby> - spare time

@@ -19,7 +19,9 @@ skip_number: 1-3-9
 grade_level: "3"
 pos: 名詞
 english:
-  - shine
+  - sun
+  - sunlight
+  - yang
 羅馬字: "'yang"
 諺文: "양"
 joyo_level: "3"
@@ -58,7 +60,7 @@ Simplified Chinese form of 陽, with 日 for 昜; it is also used as a variant i
 
 ## Words
 - <ruby>[[太陽]]<rt>ㄊㄚㄧ⼘ㄫ</rt></ruby> "sun, Sol"
-- <ruby>[[陽]]<rt>⼘ㄫ</rt></ruby> "shine" (stand-in for 陽)
+- <ruby>[[陽]]<rt>⼘ㄫ</rt></ruby> "sun; sunlight; yang" (stand-in for 陽)
 - <ruby>[[陽光]]<rt>⼘ㄫㄎ⺢ㄫ</rt></ruby> "sunshine, sunlight"
 - <ruby>[[陽性]]<rt>⼘ㄫㄙㄧㄫ</rt></ruby> "positivity, masculine gender"
 - <ruby>[[陽子]]<rt>⼘ㄫㄐㄜ</rt></ruby> "proton"

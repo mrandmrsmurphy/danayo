@@ -17,8 +17,9 @@ skip_number: 1-4-5
 grade_level: "6"
 pos: 性詞
 english:
-  - shine
-  - luminous
+  - bright
+  - evident
+  - make clear
 羅馬字: jou
 諺文: 좃
 joyo_level: "3"
@@ -49,7 +50,7 @@ boundedness: 80
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
 
 ## Words
-- <ruby>[[昭]]<rt>ㄐㄛㄨ</rt></ruby> "shine; luminous" (stand-in for 昭)
+- <ruby>[[昭]]<rt>ㄐㄛㄨ</rt></ruby> "bright; evident; make clear" (stand-in for 昭)
 - <ruby>[[昭明]]<rt>ㄐㄛㄨㄇ⼶ㄫ</rt></ruby> "shining and bright; luminous"
 - <ruby>[昭和](../words/昭和.md)<rt>ㄐㄛㄨㄏ⺢</rt></ruby> "Shōwa"
 
@@ -57,4 +58,4 @@ boundedness: 80
 - <ruby>[[覧昭和決]]<rt>ㄌㄚㄇㄐㄛㄨㄏ⺢·ㄎ⼔ㄊ</rt></ruby> "Japan picks the looks"
 
 ## Derived Characters
-- <ruby>[[照 (char)|照]]<rt>ㄐㄛㄨ</rt></ruby> "shine"
+- <ruby>[[照 (char)|照]]<rt>ㄐㄛㄨ</rt></ruby> "shine on; illuminate; reflect"

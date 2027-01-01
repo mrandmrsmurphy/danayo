@@ -57,3 +57,4 @@ date-last-perfect: 2026-12-27
 - <ruby>[[消滅]]<rt>ㄙ⼄ㄨ·ㄇㄝㄊ</rt></ruby> "vanish; die out; become extinct; annihilate"
 - <ruby>[[消防局]]<rt>ㄙ⼄ㄨㄅㄚㄫㄍ⼄ㄎ</rt></ruby> "fire department"
 - <ruby>[[消失]]<rt>ㄙ⼄ㄨㄙㄧㄊ</rt></ruby> "vanish"
+- <ruby>[[消火]]<rt>ㄙ⼄ㄨㄏ⺢</rt></ruby> "put out a fire; extinguish"

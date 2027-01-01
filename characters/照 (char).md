@@ -19,7 +19,9 @@ skip_number: 2-9-4
 grade_level: "4"
 pos: 事詞
 english:
-  - shine
+  - shine on
+  - illuminate
+  - reflect
 羅馬字: jou
 諺文: "좃"
 joyo_level: "4"
@@ -50,10 +52,12 @@ date-last-perfect: 2026-12-27
 - [Grade 4](../lookup/Grade%204.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
 
 ## Words
-- <ruby>[[照]]<rt>ㄐㄛㄨ</rt></ruby> "shine" (stand-in for 照)
+- <ruby>[[照]]<rt>ㄐㄛㄨ</rt></ruby> "shine on; illuminate; reflect" (stand-in for 照)
 - <ruby>[[参照]]<rt>ㄙㄚㄇㄐㄛㄨ</rt></ruby> "cross-reference"
 - <ruby>[[照耀]]<rt>ㄐㄛㄨ⼄ㄨ</rt></ruby> "to shine upon, to illuminate"
 - <ruby>[[対照]]<rt>ㄉㄛㄧㄐㄛㄨ</rt></ruby> "contrast; compare"
 - <ruby>[[照顧]]<rt>ㄐㄛㄨㄍㄛ</rt></ruby> "care for, look after"
 - <ruby>[[照相机]]<rt>ㄐㄛㄨㄙㄚㄫㄍㄧㄜ</rt></ruby> "camera"
 - <ruby>[[駕照]]<rt>ㄍㄚㄐㄛㄨ</rt></ruby> "driver's license"
+- <ruby>[[照明]]<rt>ㄐㄛㄨㄇ⼶ㄫ</rt></ruby> "lighting; illumination"
+- <ruby>[[照射]]<rt>ㄐㄛㄨㄙ⼘</rt></ruby> "irradiate; shine on; irradiation"

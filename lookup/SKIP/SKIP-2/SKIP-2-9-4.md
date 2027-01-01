@@ -16,7 +16,7 @@ tags: [lookup]
 4. <ruby>[感](/characters/感.md)<rt>ㄍㄚㄇ</rt></ruby> "feel; sense"
 5. <ruby>[暋](/characters/暋.md)<rt>ㄇㄧㄋ</rt></ruby> "strong; robust; tough"
 6. <ruby>[楽](/characters/楽.md)<rt>ㄌㄚㄎ</rt></ruby> "pleasure"
-7. <ruby>[照](characters/照%20(char).md)<rt>ㄐㄛㄨ</rt></ruby> "shine"
+7. <ruby>[照](characters/照%20(char).md)<rt>ㄐㄛㄨ</rt></ruby> "shine on; illuminate; reflect"
 8. <ruby>[聖](/characters/聖.md)<rt>ㄙㄧㄫ</rt></ruby> "holy"
 9. <ruby>[腎](/characters/腎.md)<rt>ㄙㄧㄋ</rt></ruby> "kidney"
 

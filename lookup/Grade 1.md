@@ -147,7 +147,7 @@ Each entry shows at most its first three English meanings; the character page li
 131. <ruby>[[所 (char)|所]]<rt>ㄙㄜ</rt></ruby> - -ee
 132. <ruby>[[妹]]<rt>ㄇㄛㄧ</rt></ruby> - younger sister
 133. <ruby>[[国]]<rt>ㄍㄛㄎ</rt></ruby> - nation
-134. <ruby>[[明 (char)|明]]<rt>ㄇ⼶ㄫ</rt></ruby> - bright
+134. <ruby>[[明 (char)|明]]<rt>ㄇ⼶ㄫ</rt></ruby> - bright, clear
 135. <ruby>[[東]]<rt>ㄉㄛㄫ</rt></ruby> - east
 136. <ruby>[[育 (char)|育]]<rt>⼜ㄎ</rt></ruby> - nurture, educate
 137. <ruby>[[長 (char)|長]]<rt>ㄐㄚㄫ</rt></ruby> - long

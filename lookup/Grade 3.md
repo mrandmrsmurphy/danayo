@@ -291,7 +291,7 @@ Each entry shows at most its first three English meanings; the character page li
 275. <ruby>[[降]]<rt>ㄍㄚㄫ</rt></ruby> - descend
 276. <ruby>[[除]]<rt>ㄐㄝㄧ</rt></ruby> - exclude
 277. <ruby>[[陰 (char)|陰]]<rt>ㄧㄇ</rt></ruby> - Yin, shade
-278. <ruby>[[陽 (char)|陽]]<rt>⼘ㄫ</rt></ruby> - shine
+278. <ruby>[[陽 (char)|陽]]<rt>⼘ㄫ</rt></ruby> - sun, sunlight, yang
 279. <ruby>[[雄 (char)|雄]]<rt>ㄨㄫ</rt></ruby> - manly, male
 280. <ruby>[[霜 (char)|霜]]<rt>ㄙ⺢ㄫ</rt></ruby> - frost
 281. <ruby>[[露 (char)|露]]<rt>ㄌㄛ</rt></ruby> - dew

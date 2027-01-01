@@ -86,7 +86,7 @@ tags: [lookup]
 29. <ruby>[煙](../../characters/煙.md)<rt>ㄝㄋ</rt></ruby> - smoke
 30. <ruby>[煤](../../characters/煤%20(char).md)<rt>ㄇㄛㄧ</rt></ruby> - soot
 31. <ruby>[煥](../../characters/煥.md)<rt>ㄏ⺢ㄋ</rt></ruby> - blaze
-32. <ruby>[照](../../characters/照%20(char).md)<rt>ㄐㄛㄨ</rt></ruby> - shine
+32. <ruby>[照](../../characters/照%20(char).md)<rt>ㄐㄛㄨ</rt></ruby> - shine on, illuminate, reflect
 33. <ruby>[煩](../../characters/煩%20(char).md)<rt>ㄈㄛㄇ</rt></ruby> - troublesome
 - 煇 --> 暈
 - 煖 --> 暖

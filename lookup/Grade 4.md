@@ -197,7 +197,7 @@ Each entry shows at most its first three English meanings; the character page li
 181. <ruby>[[災]]<rt>ㄐㄚㄧ</rt></ruby> - disaster, catastrophe
 182. <ruby>[[炎]]<rt>ㄝㄇ</rt></ruby> - flame, inflammation
 183. <ruby>[[焼]]<rt>ㄙ⼄ㄨ</rt></ruby> - burn
-184. <ruby>[[照 (char)|照]]<rt>ㄐㄛㄨ</rt></ruby> - shine
+184. <ruby>[[照 (char)|照]]<rt>ㄐㄛㄨ</rt></ruby> - shine on, illuminate, reflect
 185. <ruby>[[煩 (char)|煩]]<rt>ㄈㄛㄇ</rt></ruby> - troublesome
 186. <ruby>[[熟 (char)|熟]]<rt>ㄙㄨㄎ</rt></ruby> - ripen
 187. <ruby>[[燃]]<rt>ㄋ⼶ㄋ</rt></ruby> - burn

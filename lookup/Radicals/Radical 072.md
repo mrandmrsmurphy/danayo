@@ -37,7 +37,7 @@ tags: [lookup]
 13. <ruby>[昇](../../characters/昇.md)<rt>ㄙㄨㄫ</rt></ruby> - ascend
 14. <ruby>[昊](../../characters/昊.md)<rt>ㄏㄚㄨ</rt></ruby> - summertime
 15. <ruby>[昌](../../characters/昌.md)<rt>ㄑ⺢ㄫ</rt></ruby> - prosperous
-16. <ruby>[明](../../characters/明%20(char).md)<rt>ㄇ⼶ㄫ</rt></ruby> - bright
+16. <ruby>[明](../../characters/明%20(char).md)<rt>ㄇ⼶ㄫ</rt></ruby> - bright, clear
 17. <ruby>[昏](../../characters/昏.md)<rt>ㄏㄛㄋ</rt></ruby> - dusk
 18. <ruby>[易](../../characters/易.md)<rt>⼶ㄎ</rt></ruby> - easy
 19. <ruby>[昔](../../characters/昔.md)<rt>ㄙㄝㄎ</rt></ruby> - long ago
@@ -52,7 +52,7 @@ tags: [lookup]
 24. <ruby>[春](../../characters/春%20(char).md)<rt>ㄑㄨㄋ</rt></ruby> - springtime
 25. <ruby>[昧](../../characters/昧%20(char).md)<rt>ㄇㄚㄧ</rt></ruby> - dark
 26. <ruby>[昨](../../characters/昨%20(char).md)<rt>ㄐㄚㄎ</rt></ruby> - last
-27. <ruby>[昭](../../characters/昭%20(char).md)<rt>ㄐㄛㄨ</rt></ruby> - shine
+27. <ruby>[昭](../../characters/昭%20(char).md)<rt>ㄐㄛㄨ</rt></ruby> - bright, evident, make clear
 28. <ruby>[是](../../characters/是%20(char).md)<rt>ㄙㄝ</rt></ruby> - is
 29. <ruby>[昴](../../characters/昴.md)<rt>ㄇ⼘ㄨ</rt></ruby> - Pleiades
 30. <ruby>[昷](../../characters/昷.md)<rt>ㄛㄆ</rt></ruby> - feed a prisoner

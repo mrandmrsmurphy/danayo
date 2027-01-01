@@ -25,6 +25,7 @@ grade_level: "1"
 pos: 性詞
 english:
   - bright
+  - clear
 羅馬字: myeng
 諺文: 명
 joyo_level: "2"
@@ -69,7 +70,7 @@ A separate character, 䳟 (明 + 鳥), a legendary bird like the fenghuang; Dan'
 Variant form of 明 (Wiktionary), 目 + 月, attested only in the oracle bone collection Heji (19411). SKIP 1-5-4; 9 strokes. Radical 109 目. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[明]]<rt>ㄇ⼶ㄫ</rt></ruby> "bright" (stand-in for 明)
+- <ruby>[[明]]<rt>ㄇ⼶ㄫ</rt></ruby> "bright; clear" (stand-in for 明)
 - <ruby>[[光明]]<rt>ㄎ⺢ㄫㄇ⼶ㄫ</rt></ruby> "brightness; hope; light; radiance"
 - <ruby>[[明白]]<rt>ㄇ⼶ㄫㄅㄚㄎ</rt></ruby> "clear; obvious; evident"
 - <ruby>[[明瞭]]<rt>ㄇ⼶ㄫㄌ⼘ㄨ</rt></ruby> "apparent; clear"
@@ -105,6 +106,7 @@ Variant form of 明 (Wiktionary), 目 + 月, attested only in the oracle bone co
 - <ruby>[[透明]]<rt>ㄊㄛㄨㄇ⼶ㄫ</rt></ruby> "transparent"
 - <ruby>[[明度]]<rt>ㄇ⼶ㄫㄉㄛ</rt></ruby> "lightness"
 - <ruby>[[明族]]<rt>ㄇ⼶ㄫㄐㄛㄎ</rt></ruby> "the Bright Tribe, Issachar"
+- <ruby>[[照明]]<rt>ㄐㄛㄨㄇ⼶ㄫ</rt></ruby> "lighting; illumination"
 
 ## Chengyu
 - <ruby>[[旗幟鮮明]]<rt>ㄎㄧㄑㄧㄙ⼶ㄇㄇ⼶ㄫ</rt></ruby> "to take a clear and unmistakable stand"

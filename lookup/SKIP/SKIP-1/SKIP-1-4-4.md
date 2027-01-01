@@ -13,7 +13,7 @@ tags:
 1. <ruby>[所](characters/所%20(char).md)<rt>ㄙㄜ</rt></ruby> "-ee"
 2. <ruby>[放](characters/放.md)<rt>ㄈㄚㄫ</rt></ruby> "release"
 3. <ruby>[於](characters/於%20(char).md)<rt>ㄛ</rt></ruby> "in"
-4. <ruby>[明](characters/明%20(char).md)<rt>ㄇ⼶ㄫ</rt></ruby> "bright"
+4. <ruby>[明](characters/明%20(char).md)<rt>ㄇ⼶ㄫ</rt></ruby> "bright; clear"
 5. <ruby>[旺](characters/旺.md)<rt>⺢ㄫ</rt></ruby> "flourish"
 6. <ruby>[朋](characters/朋.md)<rt>ㄅㄨㄫ</rt></ruby> "friend"
 7. <ruby>[服](characters/服.md)<rt>ㄅㄨㄎ</rt></ruby> "clothes"

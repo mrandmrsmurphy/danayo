@@ -71,7 +71,7 @@ tags: [lookup]
 - 隈 --> 畏
 
 ### +4 Strokes
-25. <ruby>[陽](../../characters/陽%20(char).md)<rt>⼘ㄫ</rt></ruby> - shine
+25. <ruby>[陽](../../characters/陽%20(char).md)<rt>⼘ㄫ</rt></ruby> - sun, sunlight, yang
 26. <ruby>[隅](../../characters/隅%20(char).md)<rt>ㄨㄛ</rt></ruby> - nook
 27. <ruby>[隊](../../characters/隊%20(char).md)<rt>ㄉㄛㄧ</rt></ruby> - group
 28. <ruby>[階](../../characters/階.md)<rt>ㄍ⼶ㄧ</rt></ruby> - storey

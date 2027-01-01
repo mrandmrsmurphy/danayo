@@ -4,6 +4,7 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2027-01-01
 
+- **`lexipedia/Light.md` re-perfected and stamped** (武明帥 approved): new words 照明, 照射, 光線, 光源, 燃料, 点火, 消火, 火災; added 昧, 焦, 反射, 反映, 放射, 透明, 日光, 月光, 閃電, 彩虹, 火焰, 烈火, 灰, 炭; 陽 is now a noun "sun; sunlight; yang"; 照, 昭, 明, 焼灼, 虹霓 glosses (character pages and lists); word types on twelve words; exclusions on 光, 火, 照, 陽; page reorganized, working talk removed.
 - **Swadesh "child" is now 孩子, replacing 児子**, and **知 is typed 事詞**, from the Leipzig–Jakarta check (武明帥 approved).
 - **`lexipedia/Leipzig–Jakarta List.md` checked and stamped**: all 100 prompts match Tadmor 2009 on Concepticon; brief commentary added or tightened on twelve rows.
 - **`lexipedia/Physical.md` re-perfected and stamped** (武明帥 approved): new words 切断, 固定, 圧縮, 粉砕, 研磨; added 接触, 擦, 磨, 削, 推, 引, 投, 持, 包, 貼, 破壊; 印章 taken off; 滑 "slippery; smooth; to slide" (Movement no longer lists "slide" as uncoined), 綴 "stitch; join; bind (books); spell" (drops "stop"), 交 adds "cross", 刺 "thorn", 険 "steep; dangerous" (character pages and lists); 締, 残害, 差額, 混合 glosses; word types on 混合, 溶化, 溶融, 除湿; exclusions on 敲, 汚, 滑; page reorganized, working talk removed.

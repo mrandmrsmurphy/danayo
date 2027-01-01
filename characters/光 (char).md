@@ -69,6 +69,8 @@ boundedness: 90
 - <ruby>[[光盤]]<rt>ㄎ⺢ㄫㄅㄚㄋ</rt></ruby> "CD, optical disc"
 - <ruby>[[激光]]<rt>ㄍㄝㄎㄎ⺢ㄫ</rt></ruby> "laser"
 - <ruby>[[発光]]<rt>ㄈㄚㄊㄎ⺢ㄫ</rt></ruby> "to emit light, shine"
+- <ruby>[[光線]]<rt>ㄎ⺢ㄫㄙ⼶ㄋ</rt></ruby> "ray of light; beam"
+- <ruby>[[光源]]<rt>ㄎ⺢ㄫ⼔ㄋ</rt></ruby> "light source"
 
 ## Chengyu
 - <ruby>[[電光石火]]<rt>ㄉㄝㄋㄎ⺢ㄫㄙㄝㄎㄏ⺢</rt></ruby> "gone in a flash, in the blink of an eye"

@@ -74,6 +74,10 @@ The Kangxi radical 86 in its lower form. SKIP 1-1-3; 4 strokes. It has no rank o
 - <ruby>[[放火]]<rt>ㄈㄚㄫㄏ⺢</rt></ruby> "set on fire; arson"
 - <ruby>[[防火]]<rt>ㄅㄚㄫㄏ⺢</rt></ruby> "fire prevention; fireproofing"
 - <ruby>[[火曜日]]<rt>ㄏ⺢⼄ㄨㄋㄧㄊ</rt></ruby> "Tuesday"
+- <ruby>[[点火]]<rt>ㄉㄝㄇㄏ⺢</rt></ruby> "ignite; light a fire; ignition"
+- <ruby>[[消火]]<rt>ㄙ⼄ㄨㄏ⺢</rt></ruby> "put out a fire; extinguish"
+- <ruby>[[火災]]<rt>ㄏ⺢ㄐㄚㄧ</rt></ruby> "fire (disaster); conflagration"
+
 ## Chengyu
 - <ruby>[[雲昼火夜]]<rt>ㄨㄋㄐㄨㄛㄏ⺢·⼘</rt></ruby> "cloud by day, fire by night"
 - <ruby>[[電光石火]]<rt>ㄉㄝㄋㄎ⺢ㄫㄙㄝㄎㄏ⺢</rt></ruby> "gone in a flash, in the blink of an eye"

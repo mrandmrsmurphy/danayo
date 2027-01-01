@@ -15,7 +15,7 @@ tags:
 3. <ruby>[映](characters/映%20(char).md)<rt>⼶ㄫ</rt></ruby> "reflect"
 4. <ruby>[昧](characters/昧%20(char).md)<rt>ㄇㄚㄧ</rt></ruby> "dark"
 5. <ruby>[昨](characters/昨%20(char).md)<rt>ㄐㄚㄎ</rt></ruby> "last"
-6. <ruby>[昭](characters/昭%20(char).md)<rt>ㄐㄛㄨ</rt></ruby> "shine"
+6. <ruby>[昭](characters/昭%20(char).md)<rt>ㄐㄛㄨ</rt></ruby> "bright; evident; make clear"
 7. <ruby>[枯](characters/枯%20(char).md)<rt>ㄎㄛ</rt></ruby> "withered"
 8. <ruby>[柄](characters/柄%20(char).md)<rt>ㄅ⼶ㄫ</rt></ruby> "design"
 9. <ruby>[柏](characters/柏%20(char).md)<rt>ㄅ⼘ㄎ</rt></ruby> "cypress"
