@@ -235,7 +235,7 @@ The entries are grouped by Korean reading, one entry per line, numbered through 
 167. [斷](../../characters/断.md) (끊을 단)
 168. [團](../../characters/団.md) (둥글 단)
 #### 담
-169. [淡](../../characters/淡.md) (묽을 담)
+169. [淡](../../characters/淡%20(char).md) (묽을 담)
 170. [擔](../../characters/担.md) (멜 담)
 #### 답
 171. !!畓!! (논 답)

@@ -1242,7 +1242,7 @@ tags: [lookup]
 [[堤]]: 1
 [[滴 (char)]]: 1
 [[板]]: 1
-[毯](../../characters/淡.md): 1
+[毯](../../characters/淡%20(char).md): 1
 [铃](../../characters/鈴%20(char).md): 1
 [垫](../../characters/墊%20(char).md): 1
 [[墊 (char)]]: 1

@@ -26,7 +26,7 @@ tags: [lookup]
 23.  [[描]]
 24.  [[毫 (char)]]
 25.  [插](../../characters/挿.md)
-26.  [毯](../../characters/淡.md)
+26.  [毯](../../characters/淡%20(char).md)
 27.  [粮](../../characters/糧%20(char).md)
 28.  嚷
 29.  [[碍]]
@@ -323,7 +323,7 @@ tags: [lookup]
 320.  [[独]]
 321.  [俱](../../characters/倶%20(char).md)
 322.  [讽](../../characters/風%20(char).md)
-323.  [[淡]]
+323.  [[淡 (char)|淡]]
 324.  [诊](../../characters/診.md)
 325.  [诗](../../characters/詩.md)
 326.  [纯](../../characters/純.md)

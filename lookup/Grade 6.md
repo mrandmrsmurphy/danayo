@@ -232,7 +232,7 @@ Each entry shows at most its first three English meanings; the character page li
 216. <ruby>[[渋]]<rt>ㄙㄧㄆ</rt></ruby> - astringent, harsh, rough
 217. <ruby>[[涯 (char)|涯]]<rt>⼘ㄧ</rt></ruby> - horizon, shore, border
 218. <ruby>[[液]]<rt>⼶ㄎ</rt></ruby> - fluid, sap
-219. <ruby>[[淡]]<rt>ㄉㄚㄇ</rt></ruby> - diluted, watered down, insipid
+219. <ruby>[[淡 (char)|淡]]<rt>ㄉㄚㄇ</rt></ruby> - diluted, watered down, insipid
 220. <ruby>[[淫 (char)|淫]]<rt>ㄧㄇ</rt></ruby> - lewd, obscene
 221. <ruby>[[渦]]<rt>ㄍ⺢</rt></ruby> - swirl, whirlpool, eddy
 222. <ruby>[[滋]]<rt>ㄐㄜ</rt></ruby> - thrive

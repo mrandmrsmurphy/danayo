@@ -84,3 +84,4 @@ boundedness: 80
 - <ruby>[[学年]]<rt>ㄏㄚㄎㄋㄝㄋ</rt></ruby> "school year"
 - <ruby>[[年鑑]]<rt>ㄋㄝㄋㄍㄚㄇ</rt></ruby> "yearbook"
 - <ruby>[[光年]]<rt>ㄎ⺢ㄫㄋㄝㄋ</rt></ruby> "light-year"
+- <ruby>[[年少]]<rt>ㄋㄝㄋㄙㄛㄨ</rt></ruby> "young"

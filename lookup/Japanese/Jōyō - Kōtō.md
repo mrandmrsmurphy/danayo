@@ -675,7 +675,7 @@ Each line gives the character, then its gloss, with the kyūjitai (old form) in 
 1692. [丹](../../characters/丹.md) : cinnabar ; tan
 1693. [旦](../../characters/旦.md) : daybreak ; tan / dan
 1694. [胆](../../characters/胆.md) : 膽 gall bladder ; tan
-1695. [淡](../../characters/淡.md) : thin ; tan (awa-i)
+1695. [淡](../../characters/淡%20(char).md) : thin ; tan (awa-i)
 1696. [嘆 (char)](../../characters/嘆%20(char).md) : 嘆 sigh ; tan (nage-ku, nage-kawashiǝ)
 1697. [端](../../characters/端.md) : edge ; tan (hashi, ha, hata)
 1698. [綻](../../characters/綻.md) : rip ; tan (hokoro-biru)

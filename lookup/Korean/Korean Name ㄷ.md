@@ -13,7 +13,7 @@ Checked for redirect.
 [[撻]] [[澾]] [[獺]] [[疸]]
 
 ### 담  
-[譚](characters/譚.md) [膽](characters/胆.md) [澹](characters/淡.md) [覃](characters/湛.md) [啖](characters/啖.md) [[坍]] [[憺]] [曇 (char)](characters/曇%20(char).md) [湛](characters/湛.md) [痰 (char)](characters/痰%20(char).md) [[聃]] [[蕁]] [[錟]] [潭](characters/湛.md) [[倓]]
+[譚](characters/譚.md) [膽](characters/胆.md) [澹](characters/淡%20(char).md) [覃](characters/湛.md) [啖](characters/啖.md) [[坍]] [[憺]] [曇 (char)](characters/曇%20(char).md) [湛](characters/湛.md) [痰 (char)](characters/痰%20(char).md) [[聃]] [[蕁]] [[錟]] [潭](characters/湛.md) [[倓]]
 
 ### 답  
 [沓](characters/沓.md) [[遝]]

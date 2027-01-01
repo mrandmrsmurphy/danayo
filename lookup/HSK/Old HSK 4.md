@@ -574,7 +574,7 @@ tags: [lookup]
 [稳](../../characters/穏.md): 4
 [穩](../../characters/穏.md): 4
 [[按]]: 4
-[[淡]]: 4
+[[淡 (char)]]: 4
 [杀](../../characters/殺%20(char).md): 4
 [[殺 (char)]]: 4
 [[昂]]: 4

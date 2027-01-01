@@ -92,7 +92,7 @@ tags:
 58. <ruby>[淀](/characters/淀.md)<rt>ㄉㄝㄋ</rt></ruby> - sediment; shallow lake
 59. <ruby>[淋](/characters/淋%20(char).md)<rt>ㄌㄧㄇ</rt></ruby> - drench, pour over
 60. <ruby>[淑](/characters/淑.md)<rt>ㄙㄨㄎ</rt></ruby> - good, pure, virtuous
-61. <ruby>[淡](/characters/淡.md)<rt>ㄉㄚㄇ</rt></ruby> - light, bland, pale; indifferent
+61. <ruby>[淡](/characters/淡%20(char).md)<rt>ㄉㄚㄇ</rt></ruby> - light, bland, pale; indifferent
 62. <ruby>[淫](/characters/淫%20(char).md)<rt>ㄧㄇ</rt></ruby> - excessive; licentious, lewd
 63. <ruby>[淮](/characters/淮.md)<rt>ㄏ⺢ㄧ</rt></ruby> - Huai River
 64. <ruby>[深](/characters/深.md)<rt>ㄙㄧㄇ</rt></ruby> - deep; dark (colour); profound

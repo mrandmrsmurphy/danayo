@@ -161,7 +161,7 @@ tags: [lookup]
 86. <ruby>[淀](../../characters/淀.md)<rt>ㄉㄝㄋ</rt></ruby> - sediment
 87. <ruby>[淋](../../characters/淋%20(char).md)<rt>ㄌㄧㄇ</rt></ruby> - drain
 88. <ruby>[淑](../../characters/淑.md)<rt>ㄙㄨㄎ</rt></ruby> - pure
-89. <ruby>[淡](../../characters/淡.md)<rt>ㄉㄚㄇ</rt></ruby> - diluted
+89. <ruby>[淡](../../characters/淡%20(char).md)<rt>ㄉㄚㄇ</rt></ruby> - diluted
 90. <ruby>[淫](../../characters/淫%20(char).md)<rt>ㄧㄇ</rt></ruby> - lewd
 91. <ruby>[淮](../../characters/淮.md)<rt>ㄏ⺢ㄧ</rt></ruby> - Huai River
 92. <ruby>[深](../../characters/深.md)<rt>ㄙㄧㄇ</rt></ruby> - deep

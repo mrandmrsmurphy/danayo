@@ -31,7 +31,7 @@ hanmun_edu_level: "高等"
 danayo_id: 6375
 mc_id: 2803
 graphemic_classification: "炎"
-stand_in: "清淡"
+stand_in: "淡"
 注音: "ㄉㄚㄇ"
 kwin: true
 tags:
@@ -56,3 +56,4 @@ date-last-perfect: 2026-12-27
 - <ruby>[[淡麻]]<rt>ㄉㄚㄇㄇㄚ</rt></ruby> "nettle"
 - <ruby>[[冷淡]]<rt>ㄌㄚㄫㄉㄚㄇ</rt></ruby> "indifferent"
 - <ruby>[[暗淡]]<rt>ㄚㄇㄉㄚㄇ</rt></ruby> "dim, dull, gloomy"
+- <ruby>[[淡]]<rt>ㄉㄚㄇ</rt></ruby> "pale; light (of colour); mild" (stand-in for 淡)

@@ -935,7 +935,7 @@ tags: [lookup]
 [[但 (char)]]: 1
 [弹](../../characters/弾.md): 1
 [彈](../../characters/弾.md): 1
-[[淡]]: 1
+[[淡 (char)]]: 1
 [[挡]]: 1
 擋: 1
 [岛](../../characters/島%20(char).md): 1
@@ -1537,7 +1537,7 @@ tags: [lookup]
 [損](../../characters/損.md): 1
 [谓](../../characters/謂.md): 1
 [[謂]]: 1
-[毯](../../characters/淡.md): 1
+[毯](../../characters/淡%20(char).md): 1
 [讨](../../characters/討.md): 1
 [厌](../../characters/嫌.md): 1
 [[討]]: 1
