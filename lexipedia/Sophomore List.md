@@ -3,253 +3,253 @@ language: English
 date-last-perfect: 2026-11-06
 ---
 
-Mark Rosenfelder, in his ''Language Construction Kit'', has a list that comes after Swadesh, which he calls his "Sophomore List".  For more words, see [Lexipedia](lexipedia/Lexipedia.md).
+Mark Rosenfelder, in his *Language Construction Kit*, has a list that comes after Swadesh, which he calls his "Sophomore List".  For more words, see [Lexipedia](Lexipedia.md).
 
 ## Adjectives 
 - Numbers
-	- zero - <ruby>[零](words/零.md)<rt>ㄌㄝㄫ</rt></ruby>
-	- half - <ruby>[半](words/半.md)<rt>ㄅㄚㄋ</rt></ruby>
-	- quarter - <ruby>[四分之一](/words/四分之一.md)<rt>ㄙㄧㄜㄅㄨㄋㄊㄧㄧㄊ</rt></ruby>
-	- six - <ruby>[六](/words/六.md)<rt>ㄌㄨㄎ</rt></ruby>
-	- seven - <ruby>[七](/words/七.md)<rt>ㄑㄧㄊ</rt></ruby>
-	- eight - <ruby>[八](/words/八.md)<rt>ㄅㄚㄊ</rt></ruby>
-	- nine - <ruby>[九](/words/九.md)<rt>ㄎ⼜</rt></ruby>
-	- ten - <ruby>[十](../words/十.md)<rt>ㄧㄊㄙㄧㄆ</rt></ruby>
-	- hundred - <ruby>[一百](/words/一百.md)<rt>ㄧㄊㄅㄚㄎ</rt></ruby>
+	- zero - <ruby>[零](../words/零.md)<rt>ㄌㄝㄫ</rt></ruby>
+	- half - <ruby>[半](../words/半.md)<rt>ㄅㄚㄋ</rt></ruby>
+	- quarter - <ruby>[四分之一](../words/四分之一.md)<rt>ㄙㄧㄜㄅㄨㄋㄊㄧㄧㄊ</rt></ruby>
+	- six - <ruby>[六](../words/六.md)<rt>ㄌㄨㄎ</rt></ruby>
+	- seven - <ruby>[七](../words/七.md)<rt>ㄑㄧㄊ</rt></ruby>
+	- eight - <ruby>[八](../words/八.md)<rt>ㄅㄚㄊ</rt></ruby>
+	- nine - <ruby>[九](../words/九.md)<rt>ㄎ⼜</rt></ruby>
+	- ten - <ruby>[十](../words/十.md)<rt>ㄙㄧㄆ</rt></ruby>
+	- hundred - <ruby>[一百](../words/一百.md)<rt>ㄧㄊㄅㄚㄎ</rt></ruby>
 - Colors : 
-	- blue - <ruby>[紺](/words/紺.md)<rt>ㄍㄚㄇ</rt></ruby>
-	- brown/dark - <ruby>[褐](/words/褐.md)<rt>ㄏㄚㄊ</rt></ruby>
-	- light - <ruby>[柔軟](/words/柔軟.md)<rt>ㄋ⼜ㄋㄧㄋ</rt></ruby>
+	- blue - <ruby>[青](../words/青.md)<rt>ㄑㄝㄫ</rt></ruby>
+	- brown/dark - <ruby>[褐](../words/褐.md)<rt>ㄏㄚㄊ</rt></ruby>
+	- light - <ruby>[淡](../words/淡.md)<rt>ㄉㄚㄇ</rt></ruby>
 ### Opposites
-* beautiful - <ruby>[[美]]<rt>ㄇㄧ</rt></ruby> , ugly - <ruby>[[醜悪]]<rt>ㄑㄨㄛㄚㄎ</rt></ruby>
-* fast - <ruby>[[速]]<rt>ㄙㄛㄎ</rt></ruby>, slow - <ruby>[[緩慢]]<rt>ㄏ⺢ㄋㄇㄚㄋ</rt></ruby>
-* first - <ruby>[[第一]]<rt>ㄉㄝㄧㄧㄊ</rt></ruby> , last - <ruby>[[最後]]<rt>ㄐ⼔ㄏㄨㄛ</rt></ruby>
-* hard - <ruby>[[硬]]<rt>ㄚㄫ</rt></ruby>, soft - <ruby>[[柔]]<rt>ㄋ⼜</rt></ruby>
-* full - <ruby>[[満]]<rt>ㄇㄚㄋ</rt></ruby>, empty - <ruby>[[空]]<rt>ㄎㄛㄫ</rt></ruby>
-* smart - <ruby>[[聡明]]<rt>ㄑㄛㄫㄇ⼶ㄫ</rt></ruby>, stupid - <ruby>[[愚]]<rt>ㄨ</rt></ruby>
-* real - <ruby>[[真]]<rt>ㄐㄧㄋ</rt></ruby> , fake - <ruby>[[贋]]<rt>ㄚㄋ</rt></ruby> *or [[不真]]*
-* upper - <ruby>[[上]]<rt>ㄙ⼘ㄫ</rt></ruby> , lower - <ruby>[[下]]<rt>ㄏㄚ</rt></ruby>
-* expensive - <ruby>[[高価]]<rt>ㄍㄚㄨㄍㄚ</rt></ruby> , cheap - <ruby>[[../words/便|便]]<rt>ㄅ⼶ㄋ</rt></ruby>
-* sweet - <ruby>[[甘]]<rt>ㄍㄚㄇ</rt></ruby> , sour - <ruby>[[酸]]<rt>ㄙ⺢ㄋ</rt></ruby>
-* strong - <ruby>[[強]]<rt>ㄍ⼘ㄫ</rt></ruby> , weak - <ruby>[[柔]]<rt>ㄋ⼜</rt></ruby>
-* different - <ruby>[[不同]]<rt>ㄅㄛㄊㄉㄛㄫ</rt></ruby> , same - <ruby>[[同一]]<rt>ㄉㄛㄫㄧㄊ</rt></ruby>
+* beautiful - <ruby>[美](../words/美.md)<rt>ㄇㄧ</rt></ruby> , ugly - <ruby>[醜悪](../words/醜悪.md)<rt>ㄑㄨㄛㄚㄎ</rt></ruby>
+* fast - <ruby>[速](../words/速.md)<rt>ㄙㄛㄎ</rt></ruby>, slow - <ruby>[緩慢](../words/緩慢.md)<rt>ㄏ⺢ㄋㄇㄚㄋ</rt></ruby>
+* first - <ruby>[第一](../words/第一.md)<rt>ㄉㄝㄧㄧㄊ</rt></ruby> , last - <ruby>[最後](../words/最後.md)<rt>ㄐ⼔ㄏㄨㄛ</rt></ruby>
+* hard - <ruby>[硬](../words/硬.md)<rt>ㄚㄫ</rt></ruby>, soft - <ruby>[柔](../words/柔.md)<rt>ㄋ⼜</rt></ruby>
+* full - <ruby>[満](../words/満.md)<rt>ㄇㄚㄋ</rt></ruby>, empty - <ruby>[空](../words/空.md)<rt>ㄎㄛㄫ</rt></ruby>
+* smart - <ruby>[聡明](../words/聡明.md)<rt>ㄑㄛㄫㄇ⼶ㄫ</rt></ruby>, stupid - <ruby>[愚](../words/愚.md)<rt>ㄨ</rt></ruby>
+* real - <ruby>[真](../words/真.md)<rt>ㄐㄧㄋ</rt></ruby> , fake - <ruby>[贋](../words/贋.md)<rt>ㄚㄋ</rt></ruby> *or [不真](../words/不真.md)*
+* upper - <ruby>[上](../words/上.md)<rt>ㄙ⼘ㄫ</rt></ruby> , lower - <ruby>[下](../words/下.md)<rt>ㄏㄚ</rt></ruby>
+* expensive - <ruby>[高価](../words/高価.md)<rt>ㄍㄚㄨㄍㄚ</rt></ruby> , cheap - <ruby>[便](../words/便.md)<rt>ㄅ⼶ㄋ</rt></ruby>
+* sweet - <ruby>[甘](../words/甘.md)<rt>ㄍㄚㄇ</rt></ruby> , sour - <ruby>[酸](../words/酸.md)<rt>ㄙ⺢ㄋ</rt></ruby>
+* strong - <ruby>[強](../words/強.md)<rt>ㄍ⼘ㄫ</rt></ruby> , weak - <ruby>[弱](../words/弱.md)<rt>ㄋ⼘ㄎ</rt></ruby>
+* different - <ruby>[不同](../words/不同.md)<rt>ㄅㄛㄊㄉㄛㄫ</rt></ruby> , same - <ruby>[同一](../words/同一.md)<rt>ㄉㄛㄫㄧㄊ</rt></ruby>
 - Swadesh forgot :
-	- young - <ruby>[[幼稚]]<rt>⼜ㄛㄉㄧㄜ</rt></ruby>
-	- hot - <ruby>[[熱]]<rt>ㄋ⼶ㄊ</rt></ruby>
-	- clean - <ruby>[[清潔]]<rt>ㄑㄧㄫㄍㄝㄊ</rt></ruby>
-	- wrong - <ruby>[[弊]]<rt>ㄆㄝㄧ</rt></ruby>
-	- rough - <ruby>[[苦渋]]<rt>ㄎㄛㄙㄧㄆ</rt></ruby>
-	- crooked - <ruby>[[弯曲]]<rt>⺢ㄇㄎ⼄ㄎ</rt></ruby>
+	- young - <ruby>[年少](../words/年少.md)<rt>ㄋㄝㄋㄙㄛㄨ</rt></ruby>
+	- hot - <ruby>[熱](../words/熱.md)<rt>ㄋ⼶ㄊ</rt></ruby>
+	- clean - <ruby>[清潔](../words/清潔.md)<rt>ㄑㄧㄫㄍㄝㄊ</rt></ruby>
+	- wrong - <ruby>[錯誤](../words/錯誤.md)<rt>ㄑㄚㄎ·ㄛ</rt></ruby>
+	- rough - <ruby>[粗造](../words/粗造.md)<rt>ㄐㄛㄑㄚㄨ</rt></ruby>
+	- crooked - <ruby>[弯曲](../words/弯曲.md)<rt>⺢ㄇㄎ⼄ㄎ</rt></ruby>
 - Emotions :
-	- glad - <ruby>[[高興]]<rt>ㄍㄚㄨㄏㄜㄫ</rt></ruby>
-	- happy - <ruby>[[歓喜]]<rt>ㄏ⺢ㄋㄏㄧ</rt></ruby>
-	- sad - <ruby>[[哀傷]]<rt>ㄚㄧㄙ⼘ㄫ</rt></ruby>
-	- tired - <ruby>[[疲労]]<rt>ㄆㄧㄌㄚㄨ</rt></ruby>
-	- angry - <ruby>[[怒]]<rt>ㄋㄛ</rt></ruby>
-	- crazy - <ruby>[[風狂]]<rt>ㄈㄨㄫㄍ⺢ㄫ</rt></ruby>
+	- glad - <ruby>[高興](../words/高興.md)<rt>ㄍㄚㄨㄏㄜㄫ</rt></ruby>
+	- happy - <ruby>[歓喜](../words/歓喜.md)<rt>ㄏ⺢ㄋㄏㄧ</rt></ruby>
+	- sad - <ruby>[哀傷](../words/哀傷.md)<rt>ㄚㄧㄙ⼘ㄫ</rt></ruby>
+	- tired - <ruby>[疲労](../words/疲労.md)<rt>ㄆㄧㄌㄚㄨ</rt></ruby>
+	- angry - <ruby>[怒](../words/怒.md)<rt>ㄋㄛ</rt></ruby>
+	- crazy - <ruby>[風狂](../words/風狂.md)<rt>ㄈㄨㄫㄍ⺢ㄫ</rt></ruby>
 - Character :
-	- careful - <ruby>[[操心]]<rt>ㄑㄚㄨㄙㄧㄇ</rt></ruby>
-	- lucky - <ruby>[[幸運]]<rt>ㄏㄚㄫㄨㄋ</rt></ruby>
-	- wise - <ruby>[[賢明]]<rt>ㄏㄝㄋㄇ⼶ㄫ</rt></ruby>
-	- healthy - <ruby>[[健康]]<rt>ㄍㄝㄋㄎㄚㄫ</rt></ruby>
-	- sick(ness) - <ruby>[[疾病]]<rt>ㄐㄧㄊㄅ⼶ㄫ</rt></ruby> *("disease," — see <ruby>[[生病]]<rt>ㄙㄚㄫㄅ⼶ㄫ</rt></ruby> for the verb "to get sick")*
+	- careful - <ruby>[謹慎](../words/謹慎.md)<rt>ㄍㄧㄋㄙㄧㄋ</rt></ruby>
+	- lucky - <ruby>[幸運](../words/幸運.md)<rt>ㄏㄚㄫㄨㄋ</rt></ruby>
+	- wise - <ruby>[賢明](../words/賢明.md)<rt>ㄏㄝㄋㄇ⼶ㄫ</rt></ruby>
+	- healthy - <ruby>[健康](../words/健康.md)<rt>ㄍㄝㄋㄎㄚㄫ</rt></ruby>
+	- sick(ness) - <ruby>[疾病](../words/疾病.md)<rt>ㄐㄧㄊㄅ⼶ㄫ</rt></ruby>; to fall ill - <ruby>[生病](../words/生病.md)<rt>ㄙㄚㄫㄅ⼶ㄫ</rt></ruby>
 - Value :
-	- important - <ruby>[[重要]]<rt>ㄑㄛㄫ⼄ㄨ</rt></ruby>
-	- interesting - <ruby>[[有趣]]<rt>⼜ㄑㄨ</rt></ruby> *(Mandarin/Cantonese only, not pan-CJKV)*
-	- boring - <ruby>[[無聊]]<rt>ㄇㄜㄌ⼘ㄨ</rt></ruby> *(pan-CJKV; cp. <ruby>[[支離]]<rt>ㄐㄝㄌㄝㄧ</rt></ruby>, whose primary sense is "fragmented, disjointed" but which independently narrowed to "boring" in Korean 지루하다)*
-	- wonderful — several senses:
-		- fantastic(al) - <ruby>[[奇妙]]<rt>ㄍㄨㄧㄇ⼄ㄨ</rt></ruby>
-		- startling/arresting - <ruby>[[喫驚]]<rt>ㄎㄝㄎㄍ⼶ㄫ</rt></ruby>
-		- perfect - <ruby>[[完璧]]<rt>ㄏ⺢ㄋㄅㄝㄎ</rt></ruby>
-		- outstanding (literary) - <ruby>[[出色]]<rt>ㄑㄨㄊㄙㄧㄎ</rt></ruby>
-		- excellent - <ruby>[[優秀]]<rt>ㄨㄛㄙㄨㄛ</rt></ruby>
-	- strange - <ruby>[[奇妙]]<rt>ㄍㄨㄧㄇ⼄ㄨ</rt></ruby>
+	- important - <ruby>[重要](../words/重要.md)<rt>ㄑㄛㄫ⼄ㄨ</rt></ruby>
+	- interesting - <ruby>[有趣](../words/有趣.md)<rt>⼜ㄑㄨ</rt></ruby>
+	- boring - <ruby>[無聊](../words/無聊.md)<rt>ㄇㄜㄌ⼘ㄨ</rt></ruby>
+	- wonderful:
+		- fantastic(al) - <ruby>[奇妙](../words/奇妙.md)<rt>ㄍㄨㄧㄇ⼄ㄨ</rt></ruby>
+		- startling/arresting - <ruby>[喫驚](../words/喫驚.md)<rt>ㄎㄝㄎㄍ⼶ㄫ</rt></ruby>
+		- perfect - <ruby>[完璧](../words/完璧.md)<rt>ㄏ⺢ㄋㄅㄝㄎ</rt></ruby>
+		- outstanding (literary) - <ruby>[出色](../words/出色.md)<rt>ㄑㄨㄊㄙㄧㄎ</rt></ruby>
+		- excellent - <ruby>[優秀](../words/優秀.md)<rt>ㄨㄛㄙㄨㄛ</rt></ruby>
+	- strange - <ruby>[奇妙](../words/奇妙.md)<rt>ㄍㄨㄧㄇ⼄ㄨ</rt></ruby>
 - Abstractions :
-	- funny - <ruby>[[可笑]]<rt>ㄎㄜㄙ⼄ㄨ</rt></ruby>
-	- easy - <ruby>[[容易]]<rt>⼄ㄫ⼶ㄎ</rt></ruby>
-	- difficult - <ruby>[[困難]]<rt>ㄎㄛㄋㄋㄚㄋ</rt></ruby>
-	- alone - <ruby>[[単独]]<rt>ㄉㄚㄋㄉㄛㄎ</rt></ruby>
-	- free - <ruby>[[自由]]<rt>ㄐㄧㄜ⼜ㄛ</rt></ruby>
-	- normal - <ruby>[[正常]]<rt>ㄐㄧㄫㄙ⼘ㄫ</rt></ruby>
-	- special - <ruby>[[特別]]<rt>ㄉㄜㄎㄅㄝㄊ</rt></ruby>
-	- probable - <ruby>[[蓋然]]<rt>ㄍㄚㄧㄋ⼶ㄋ</rt></ruby> *("highly probable, likely, plausible"; cp. <ruby>[[或然]]<rt>ㄏㄛㄎㄋ⼶ㄋ</rt></ruby> "probable, contingent")*
-	- secret - <ruby>[[密]]<rt>ㄇㄧㄊ</rt></ruby>
+	- funny - <ruby>[可笑](../words/可笑.md)<rt>ㄎㄜㄙ⼄ㄨ</rt></ruby>
+	- easy - <ruby>[容易](../words/容易.md)<rt>⼄ㄫ⼶ㄎ</rt></ruby>
+	- difficult - <ruby>[困難](../words/困難.md)<rt>ㄎㄛㄋㄋㄚㄋ</rt></ruby>
+	- alone - <ruby>[単独](../words/単独.md)<rt>ㄉㄚㄋㄉㄛㄎ</rt></ruby>
+	- free - <ruby>[自由](../words/自由.md)<rt>ㄐㄧㄜ⼜ㄛ</rt></ruby>
+	- normal - <ruby>[正常](../words/正常.md)<rt>ㄐㄧㄫㄙ⼘ㄫ</rt></ruby>
+	- special - <ruby>[特別](../words/特別.md)<rt>ㄉㄜㄎㄅㄝㄊ</rt></ruby>
+	- probable - <ruby>[蓋然](../words/蓋然.md)<rt>ㄍㄚㄧㄋ⼶ㄋ</rt></ruby>; contingent - <ruby>[或然](../words/或然.md)<rt>ㄏㄛㄎㄋ⼶ㄋ</rt></ruby>
+	- secret - <ruby>[秘密](../words/秘密.md)<rt>ㄅㄧㄜㄇㄧㄊ</rt></ruby>
 
 ## Nouns
 - Natural substances
-	- air - <ruby>[[空気]]<rt>ㄎㄛㄫㄎㄧㄜ</rt></ruby>, 
-	- glass - <ruby>[[璃]]<rt>ㄌㄝ</rt></ruby>, 
-	- iron - <ruby>[[words/鉄]]<rt>ㄊㄝㄊ</rt></ruby>, 
-	- gold - <ruby>[[黄金]]<rt>ㄏ⺢ㄫㄍㄧㄇ</rt></ruby>, 
-	- silver - <ruby>[[words/銀]]<rt>ㄧㄋ</rt></ruby>
+	- air - <ruby>[空気](../words/空気.md)<rt>ㄎㄛㄫㄎㄧㄜ</rt></ruby>
+	- glass - <ruby>[玻璃](../words/玻璃.md)<rt>ㄆㄚㄌㄜ</rt></ruby>
+	- iron - <ruby>[鉄](../words/鉄.md)<rt>ㄊㄝㄊ</rt></ruby>
+	- gold - <ruby>[黄金](../words/黄金.md)<rt>ㄏ⺢ㄫㄍㄧㄇ</rt></ruby>
+	- silver - <ruby>[銀](../words/銀.md)<rt>ㄧㄋ</rt></ruby>
 - Territory : 
-	- nature - <ruby>[[自然]]<rt>ㄐㄧㄜㄋ⼶ㄋ</rt></ruby>, 
-	- world - <ruby>[[世界]]<rt>ㄙㄝㄍ⼶</rt></ruby>, 
-	- land - <ruby>[[土地]]<rt>ㄊㄛㄉㄧㄜ</rt></ruby>
+	- nature - <ruby>[自然](../words/自然.md)<rt>ㄐㄧㄜㄋ⼶ㄋ</rt></ruby>
+	- world - <ruby>[世界](../words/世界.md)<rt>ㄙㄝㄍ⼶</rt></ruby>
+	- land - <ruby>[土地](../words/土地.md)<rt>ㄊㄛㄉㄧㄜ</rt></ruby>
 - Time: 
-	- week - <ruby>[[週日]]<rt>ㄐㄨㄛㄋㄧㄊ</rt></ruby>, 
-	- month - <ruby>[月](words/月.md)<rt>⼔ㄊ</rt></ruby>, 
-	- yesterday - <ruby>[[昨日]]<rt>ㄐㄚㄎㄋㄧㄊ</rt></ruby>, 
-	- today - <ruby>[[今日]]<rt>ㄍㄧㄇㄋㄧㄊ</rt></ruby>, 
-	- tomorrow - <ruby>[[来日]]<rt>ㄌㄚㄧㄋㄧㄊ</rt></ruby>, 
-	- morning - <ruby>[[朝]]<rt>ㄐㄚㄨ</rt></ruby>, 
-	- afternoon - <ruby>[[午後]]<rt>ㄛㄏㄨㄛ</rt></ruby>
+	- week - <ruby>[週日](../words/週日.md)<rt>ㄐㄨㄛㄋㄧㄊ</rt></ruby>
+	- month - <ruby>[月](../words/月.md)<rt>⼔ㄊ</rt></ruby>
+	- yesterday - <ruby>[昨日](../words/昨日.md)<rt>ㄐㄚㄎㄋㄧㄊ</rt></ruby>
+	- today - <ruby>[今日](../words/今日.md)<rt>ㄍㄧㄇㄋㄧㄊ</rt></ruby>
+	- tomorrow - <ruby>[来日](../words/来日.md)<rt>ㄌㄚㄧㄋㄧㄊ</rt></ruby>
+	- morning - <ruby>[朝](../words/朝.md)<rt>ㄐㄚㄨ</rt></ruby>
+	- afternoon - <ruby>[午後](../words/午後.md)<rt>ㄛㄏㄨㄛ</rt></ruby>
 - Season : 
-	- spring - <ruby>[[春]]<rt>ㄑㄨㄋ</rt></ruby>, 
-	- summer - <ruby>[[夏]]<rt>ㄏ⼘</rt></ruby>, 
-	- fall - <ruby>[[秋]]<rt>ㄑㄨㄛ</rt></ruby>, 
-	- winter - <ruby>[[冬]]<rt>ㄊㄛㄫ</rt></ruby>
+	- spring - <ruby>[春](../words/春.md)<rt>ㄑㄨㄋ</rt></ruby>
+	- summer - <ruby>[夏](../words/夏.md)<rt>ㄏ⼘</rt></ruby>
+	- fall - <ruby>[秋](../words/秋.md)<rt>ㄑㄨㄛ</rt></ruby>
+	- winter - <ruby>[冬](../words/冬.md)<rt>ㄊㄛㄫ</rt></ruby>
 - Geographical : 
-	- hill - <ruby>[[丘]]<rt>ㄎ⼜</rt></ruby>, 
-	- farm - <ruby>[[農場]]<rt>ㄋㄛㄫㄐㄚㄫ</rt></ruby>
-	- field - <ruby>[[田野]]<rt>ㄉㄝㄋ·⼘</rt></ruby>, 
-	- island - <ruby>[[島]]<rt>ㄊㄚㄨ</rt></ruby>
+	- hill - <ruby>[丘](../words/丘.md)<rt>ㄎ⼜</rt></ruby>
+	- farm - <ruby>[農場](../words/農場.md)<rt>ㄋㄛㄫㄐㄚㄫ</rt></ruby>
+	- field - <ruby>[田野](../words/田野.md)<rt>ㄉㄝㄋ·⼘</rt></ruby>
+	- island - <ruby>[島](../words/島.md)<rt>ㄊㄚㄨ</rt></ruby>
 - Body Parts : 
-	- body - <ruby>[[身体]]<rt>ㄙㄧㄋㄊㄝㄧ</rt></ruby>, 
-	- lip - <ruby>[[唇]]<rt>ㄙㄨㄋ</rt></ruby>, 
-	- breast - <ruby>[[乳房]]<rt>ㄋㄨㄅㄚㄫ</rt></ruby>,  
-	- butt - <ruby>[[尻]]<rt>ㄎㄚㄨ</rt></ruby>, 
-	- muscle - <ruby>[[筋肉]]<rt>ㄍㄧㄋㄋㄨㄎ</rt></ruby>, 
-	- brain - <ruby>[[脳]]<rt>ㄋㄚㄨ</rt></ruby>
+	- body - <ruby>[身体](../words/身体.md)<rt>ㄙㄧㄋㄊㄝㄧ</rt></ruby>
+	- lip - <ruby>[唇](../words/唇.md)<rt>ㄙㄨㄋ</rt></ruby>
+	- breast - <ruby>[乳房](../words/乳房.md)<rt>ㄋㄨㄅㄚㄫ</rt></ruby>
+	- butt - <ruby>[尻](../words/尻.md)<rt>ㄎㄚㄨ</rt></ruby>
+	- muscle - <ruby>[筋肉](../words/筋肉.md)<rt>ㄍㄧㄋㄋㄨㄎ</rt></ruby>
+	- brain - <ruby>[脳](../words/脳.md)<rt>ㄋㄚㄨ</rt></ruby>
 - Animals : 
-	- cat - <ruby>[猫](/words/猫.md)<rt>ㄇ⼘ㄨ</rt></ruby>
-	- cow - <ruby>[牛](/words/牛.md)<rt>ㄋ⼜</rt></ruby>
-	- chicken - <ruby>[鶏](/words/鶏.md)<rt>ㄍㄝㄧ</rt></ruby>
-	- horse - <ruby>[馬](/words/馬.md)<rt>ㄇㄚ</rt></ruby>
-	- pig - <ruby>[豚](/words/豚.md)<rt>ㄊㄨㄋ</rt></ruby>
-	- mouse - <ruby>[小鼠](/words/小鼠.md)<rt>ㄙㄛㄙ⼄</rt></ruby>
-	- monkey - <ruby>[猿猩](/words/猿猩.md)<rt>ㄛㄋㄙㄝㄫ</rt></ruby>
-	- lion - <ruby>[獅子](/words/獅子.md)<rt>ㄙㄧㄜㄐㄜ</rt></ruby>
-	- bug - <ruby>[昆虫](/words/昆虫.md)<rt>ㄍㄛㄋㄐㄨㄫ</rt></ruby>
-	- wolf - <ruby>[狼](/words/狼.md)<rt>ㄌㄚㄫ</rt></ruby>
+	- cat - <ruby>[猫](../words/猫.md)<rt>ㄇ⼘ㄨ</rt></ruby>
+	- cow - <ruby>[牛](../words/牛.md)<rt>ㄋ⼜</rt></ruby>
+	- chicken - <ruby>[鶏](../words/鶏.md)<rt>ㄍㄝㄧ</rt></ruby>
+	- horse - <ruby>[馬](../words/馬.md)<rt>ㄇㄚ</rt></ruby>
+	- pig - <ruby>[豚](../words/豚.md)<rt>ㄊㄨㄋ</rt></ruby>
+	- mouse - <ruby>[小鼠](../words/小鼠.md)<rt>ㄙㄛㄙ⼄</rt></ruby>
+	- monkey - <ruby>[猿猩](../words/猿猩.md)<rt>ㄛㄋㄙㄝㄫ</rt></ruby>
+	- lion - <ruby>[獅子](../words/獅子.md)<rt>ㄙㄧㄜㄐㄜ</rt></ruby>
+	- bug - <ruby>[昆虫](../words/昆虫.md)<rt>ㄍㄛㄋㄐㄨㄫ</rt></ruby>
+	- wolf - <ruby>[狼](../words/狼.md)<rt>ㄌㄚㄫ</rt></ruby>
 - Plants :
-	- grain - <ruby>[[穀物]]<rt>ㄍㄛㄎㄇㄨㄊ</rt></ruby>
-	- bread - <ruby>[[麺包]]<rt>ㄇㄝㄋㄅ⼘ㄨ</rt></ruby>
-	- branch - <ruby>[[支部]]<rt>ㄐㄝㄅㄛㄨ</rt></ruby>
+	- grain - <ruby>[穀物](../words/穀物.md)<rt>ㄍㄛㄎㄇㄨㄊ</rt></ruby>
+	- bread - <ruby>[麺包](../words/麺包.md)<rt>ㄇㄝㄋㄅ⼘ㄨ</rt></ruby>
+	- branch - <ruby>[樹枝](../words/樹枝.md)<rt>ㄙㄨㄐㄝ</rt></ruby>
 - People :
-	- girl - <ruby>[[少女]]<rt>ㄙㄛㄨㄋㄜ</rt></ruby>
-	- boy - <ruby>[[少年]]<rt>ㄙㄛㄨㄋㄝㄋ</rt></ruby>
-	- girlfriend - <ruby>[[愛女]]<rt>ㄚㄧㄋㄜ</rt></ruby> *(Dan'a'yo coinage, disambiguating from <ruby>[[愛人]]<rt>ㄚㄧㄋㄧㄋ</rt></ruby>)*
-	- boyfriend - <ruby>[[愛男]]<rt>ㄚㄧㄋㄚㄇ</rt></ruby> *(Dan'a'yo coinage, disambiguating from <ruby>[[愛人]]<rt>ㄚㄧㄋㄧㄋ</rt></ruby>)*
-	- friend - <ruby>[[朋友]]<rt>ㄅㄨㄫ⼜ㄛ</rt></ruby>
-	- baby - <ruby>[[嬰児]]<rt>ㄧㄫㄝㄧ</rt></ruby>
+	- girl - <ruby>[少女](../words/少女.md)<rt>ㄙㄛㄨㄋㄜ</rt></ruby>
+	- boy - <ruby>[少年](../words/少年.md)<rt>ㄙㄛㄨㄋㄝㄋ</rt></ruby>
+	- girlfriend - <ruby>[愛女](../words/愛女.md)<rt>ㄚㄧㄋㄜ</rt></ruby>
+	- boyfriend - <ruby>[愛男](../words/愛男.md)<rt>ㄚㄧㄋㄚㄇ</rt></ruby>
+	- friend - <ruby>[朋友](../words/朋友.md)<rt>ㄅㄨㄫ⼜ㄛ</rt></ruby>
+	- baby - <ruby>[嬰児](../words/嬰児.md)<rt>ㄧㄫㄝㄧ</rt></ruby>
 - Family :
-	- family - <ruby>[[家族]]<rt>ㄍㄚㄐㄛㄎ</rt></ruby>
-	- sister *(only age-marked terms exist: [[姉]] "elder sister" / 妹 "younger sister" — no unmarked "sister")*
-	- brother *(same gap: [[兄 (char)|兄]] "elder brother" / [[弟 (char)|弟]] "younger brother", and [[兄弟]] only covers the plural "brothers" — no unmarked singular "brother")*
-	- son - <ruby>[[児子]]<rt>ㄝㄧㄐㄜ</rt></ruby>
-	- daughter - <ruby>[[女児]]<rt>ㄋㄜㄝㄧ</rt></ruby>
+	- family - <ruby>[家族](../words/家族.md)<rt>ㄍㄚㄐㄛㄎ</rt></ruby>
+	- sister - <ruby>[姉](../words/姉.md)<rt>ㄐㄚ</rt></ruby> (elder); sisters - <ruby>[姉妹](../words/姉妹.md)<rt>ㄐㄚ·ㄇㄛㄧ</rt></ruby>
+	- brother - <ruby>[兄](../words/兄.md)<rt>ㄏ⼄ㄫ</rt></ruby> (elder), <ruby>[弟](../words/弟.md)<rt>ㄉㄝ</rt></ruby> (younger); brothers - <ruby>[兄弟](../words/兄弟.md)<rt>ㄏ⼄ㄫㄉㄝ</rt></ruby>
+	- son - <ruby>[児子](../words/児子.md)<rt>ㄝㄧㄐㄜ</rt></ruby>
+	- daughter - <ruby>[女児](../words/女児.md)<rt>ㄋㄜㄝㄧ</rt></ruby>
 - Hierarchy :
-	- king - <ruby>[[王]]<rt>⺢ㄫ</rt></ruby>
-	- boss - <ruby>[[上司]]<rt>ㄙ⼘ㄫㄙㄚ</rt></ruby>
-	- leader - <ruby>[[首長]]<rt>ㄙ⼜ㄐㄚㄫ</rt></ruby>
-	- servant - <ruby>[[侍者]]<rt>ㄙㄧㄑㄚ</rt></ruby>
+	- king - <ruby>[王](../words/王.md)<rt>⺢ㄫ</rt></ruby>
+	- boss - <ruby>[上司](../words/上司.md)<rt>ㄙ⼘ㄫㄙㄚ</rt></ruby>
+	- leader - <ruby>[首長](../words/首長.md)<rt>ㄙ⼜ㄐㄚㄫ</rt></ruby>
+	- servant - <ruby>[侍者](../words/侍者.md)<rt>ㄙㄧㄑㄚ</rt></ruby>
 - Religion :
-	- god - <ruby>[[上帝]]<rt>ㄙ⼘ㄫㄊㄝㄧ</rt></ruby>
-	- devil - <ruby>[[悪魔]]<rt>ㄚㄎㄇㄚ</rt></ruby>
-	- temple - <ruby>[[寺院]]<rt>ㄙㄚ⼔ㄋ</rt></ruby>
-	- holy - <ruby>[[神聖]]<rt>ㄙㄧㄋㄙㄧㄫ</rt></ruby>
-	- evil - <ruby>[[悪]]<rt>ㄚㄎ</rt></ruby>
-	- soul - <ruby>[[魂]]<rt>ㄏㄛㄋ</rt></ruby>
-	- sin - <ruby>[[罪]]<rt>ㄐㄛㄧ</rt></ruby>
+	- god - <ruby>[上帝](../words/上帝.md)<rt>ㄙ⼘ㄫㄊㄝㄧ</rt></ruby>
+	- devil - <ruby>[悪魔](../words/悪魔.md)<rt>ㄚㄎㄇㄚ</rt></ruby>
+	- temple - <ruby>[寺院](../words/寺院.md)<rt>ㄙㄚ⼔ㄋ</rt></ruby>
+	- holy - <ruby>[神聖](../words/神聖.md)<rt>ㄙㄧㄋㄙㄧㄫ</rt></ruby>
+	- evil - <ruby>[悪](../words/悪.md)<rt>ㄚㄎ</rt></ruby>
+	- soul - <ruby>[魂](../words/魂.md)<rt>ㄏㄛㄋ</rt></ruby>
+	- sin - <ruby>[罪](../words/罪.md)<rt>ㄐㄛㄧ</rt></ruby>
 - Settlement :
-	- city - <ruby>[[都市]]<rt>ㄉㄛㄙㄧ</rt></ruby>
-	- street - <ruby>[[街道]]<rt>ㄍ⼘ㄧㄉㄚㄨ</rt></ruby>
-	- tavern - <ruby>[[酒館]]<rt>ㄐㄨㄛㄍ⺢ㄋ</rt></ruby>
+	- city - <ruby>[都市](../words/都市.md)<rt>ㄉㄛㄙㄧ</rt></ruby>
+	- street - <ruby>[街道](../words/街道.md)<rt>ㄍ⼘ㄧㄉㄚㄨ</rt></ruby>
+	- tavern - <ruby>[酒館](../words/酒館.md)<rt>ㄐㄨㄛㄍ⺢ㄋ</rt></ruby>
 - Houses :
-	- house - <ruby>[[房室]]<rt>ㄅㄚㄫㄙㄧㄊ</rt></ruby>
-	- room - <ruby>[[房]]<rt>ㄅㄚㄫ</rt></ruby>
-	- wall - <ruby>[[壁]]<rt>ㄅㄝㄎ</rt></ruby>
-	- window - <ruby>[[窓口]]<rt>ㄑ⺢ㄫㄎㄛㄨ</rt></ruby>
-	- door - <ruby>[[門戸]]<rt>ㄇㄛㄋㄏㄛ</rt></ruby>
+	- house - <ruby>[住宅](../words/住宅.md)<rt>ㄐㄨㄐㄚㄎ</rt></ruby>
+	- room - <ruby>[房](../words/房.md)<rt>ㄅㄚㄫ</rt></ruby>
+	- wall - <ruby>[壁](../words/壁.md)<rt>ㄅㄝㄎ</rt></ruby>
+	- window - <ruby>[窓口](../words/窓口.md)<rt>ㄑ⺢ㄫㄎㄛㄨ</rt></ruby>
+	- door - <ruby>[門戸](../words/門戸.md)<rt>ㄇㄛㄋㄏㄛ</rt></ruby>
 - Furniture :
-	- table - <ruby>[[桌]]<rt>ㄊㄚㄎ</rt></ruby>
-	- chair - <ruby>[[椅子]]<rt>ㄜㄧㄐㄜ</rt></ruby>
-	- bed - <ruby>[[床]]<rt>ㄙ⼘ㄇ</rt></ruby>
-	- corner - <ruby>[[隅]]<rt>ㄨㄛ</rt></ruby>
+	- table - <ruby>[桌](../words/桌.md)<rt>ㄊㄚㄎ</rt></ruby>
+	- chair - <ruby>[椅子](../words/椅子.md)<rt>ㄜㄧㄐㄜ</rt></ruby>
+	- bed - <ruby>[床](../words/床.md)<rt>ㄙ⼘ㄇ</rt></ruby>
+	- corner - <ruby>[隅](../words/隅.md)<rt>ㄨㄛ</rt></ruby>
 - School :
-	- school - <ruby>[[学校]]<rt>ㄏㄚㄎㄏ⼘ㄨ</rt></ruby>
-	- university - <ruby>[[大学校]]<rt>ㄉㄚㄧㄏㄚㄎㄏ⼘ㄨ</rt></ruby>
-	- class - <ruby>[[班級]]<rt>ㄆㄚㄋㄍㄧㄆ</rt></ruby>
-	- lesson - <ruby>[[課]]<rt>ㄎ⺢ㄇ</rt></ruby>
-	- teacher - <ruby>[[教師]]<rt>ㄍ⼄ㄨㄙㄧㄜ</rt></ruby>
-	- test - <ruby>[[試験]]<rt>ㄙㄧㄝㄇ</rt></ruby>
+	- school - <ruby>[学校](../words/学校.md)<rt>ㄏㄚㄎㄏ⼘ㄨ</rt></ruby>
+	- university - <ruby>[大学校](../words/大学校.md)<rt>ㄉㄚㄧㄏㄚㄎㄏ⼘ㄨ</rt></ruby>
+	- class - <ruby>[班級](../words/班級.md)<rt>ㄆㄚㄋㄍㄧㄆ</rt></ruby>
+	- lesson - <ruby>[課](../words/課.md)<rt>ㄎ⺢ㄇ</rt></ruby>
+	- teacher - <ruby>[教師](../words/教師.md)<rt>ㄍ⼄ㄨㄙㄧㄜ</rt></ruby>
+	- test - <ruby>[試験](../words/試験.md)<rt>ㄙㄧㄝㄇ</rt></ruby>
 - Dining :
-	- food - <ruby>[[食物]]<rt>ㄙㄧㄎㄇㄨㄊ</rt></ruby>
-	- lunch - <ruby>[[午餐]]<rt>ㄛㄑㄚㄋ</rt></ruby>
-	- dinner - <ruby>[[正餐]]<rt>ㄐㄧㄫㄑㄚㄋ</rt></ruby>
-	- wine - <ruby>[[葡萄酒]]<rt>ㄅㄛㄉㄚㄨㄐㄨㄛ</rt></ruby>
-	- milk - <ruby>[[牛乳]]<rt>ㄋ⼜·ㄋㄨ</rt></ruby>
+	- food - <ruby>[食物](../words/食物.md)<rt>ㄙㄧㄎㄇㄨㄊ</rt></ruby>
+	- lunch - <ruby>[午餐](../words/午餐.md)<rt>ㄛㄑㄚㄋ</rt></ruby>
+	- dinner - <ruby>[晩餐](../words/晩餐.md)<rt>ㄇㄛㄋㄑㄚㄋ</rt></ruby>
+	- wine - <ruby>[葡萄酒](../words/葡萄酒.md)<rt>ㄅㄛㄉㄚㄨㄐㄨㄛ</rt></ruby>
+	- milk - <ruby>[牛乳](../words/牛乳.md)<rt>ㄋ⼜·ㄋㄨ</rt></ruby>
 - Clothing :
-	- clothes - <ruby>[[衣服]]<rt>ㄧㄜㄅㄨㄎ</rt></ruby>
-	- pants - <ruby>[[袴]]<rt>ㄎㄛ</rt></ruby>
-	- dress - <ruby>[[服装]]<rt>ㄅㄨㄎㄐ⺢ㄫ</rt></ruby>
-	- shoe - <ruby>[[鞋]]<rt>ㄏ⼘ㄧ</rt></ruby>
-	- hat - <ruby>[[帽子]]<rt>ㄇㄚㄨㄐㄜ</rt></ruby>
+	- clothes - <ruby>[衣服](../words/衣服.md)<rt>ㄧㄜㄅㄨㄎ</rt></ruby>
+	- pants - <ruby>[袴](../words/袴.md)<rt>ㄎㄛ</rt></ruby>
+	- dress - <ruby>[服装](../words/服装.md)<rt>ㄅㄨㄎㄐ⺢ㄫ</rt></ruby>
+	- shoe - <ruby>[鞋](../words/鞋.md)<rt>ㄏ⼘ㄧ</rt></ruby>
+	- hat - <ruby>[帽子](../words/帽子.md)<rt>ㄇㄚㄨㄐㄜ</rt></ruby>
 - Technology :
-	- machine - <ruby>[[机器]]<rt>ㄍㄧㄜㄎㄧㄜ</rt></ruby>
-	- tool - <ruby>[[工具]]<rt>ㄍㄛㄫㄍㄨ</rt></ruby>
-	- boat - <ruby>[[船舶]]<rt>ㄙ⼔ㄇㄅㄚㄎ</rt></ruby>
-	- clock - <ruby>[[時計]]<rt>ㄙㄧㄍㄝㄧ</rt></ruby>
-	- key - <ruby>[[鍵]]<rt>ㄍ⼶ㄋ</rt></ruby>
-	- net - <ruby>[[網]]<rt>ㄇㄚㄫ</rt></ruby>
-	- wagon - <ruby>[[馬車]]<rt>ㄇㄚㄑ⺢</rt></ruby>
-	- wheel - <ruby>[[輪]]<rt>ㄌㄨㄋ</rt></ruby>
-	- wire - <ruby>[[鉄線]]<rt>ㄊㄝㄊㄙ⼶ㄋ</rt></ruby> *(the general word for physical wire; current-carrying wire is <ruby>[[電線]]<rt>ㄉㄝㄋㄙ⼶ㄋ</rt></ruby>)*
+	- machine - <ruby>[机器](../words/机器.md)<rt>ㄍㄧㄜㄎㄧㄜ</rt></ruby>
+	- tool - <ruby>[工具](../words/工具.md)<rt>ㄍㄛㄫㄍㄨ</rt></ruby>
+	- boat - <ruby>[船舶](../words/船舶.md)<rt>ㄙ⼔ㄇㄅㄚㄎ</rt></ruby>
+	- clock - <ruby>[時計](../words/時計.md)<rt>ㄙㄧㄍㄝㄧ</rt></ruby>
+	- key - <ruby>[鍵](../words/鍵.md)<rt>ㄍ⼶ㄋ</rt></ruby>
+	- net - <ruby>[網](../words/網.md)<rt>ㄇㄚㄫ</rt></ruby>
+	- wagon - <ruby>[馬車](../words/馬車.md)<rt>ㄇㄚㄑ⺢</rt></ruby>
+	- wheel - <ruby>[輪](../words/輪.md)<rt>ㄌㄨㄋ</rt></ruby>
+	- wire - <ruby>[鉄線](../words/鉄線.md)<rt>ㄊㄝㄊㄙ⼶ㄋ</rt></ruby>; electric wire - <ruby>[電線](../words/電線.md)<rt>ㄉㄝㄋㄙ⼶ㄋ</rt></ruby>
 - Containers :
-	- box - <ruby>[[箱]]<rt>ㄙㄚㄫ</rt></ruby>
-	- bag - <ruby>[[袋]]<rt>ㄉㄚㄧ</rt></ruby>
-	- bottle - <ruby>[[瓶]]<rt>ㄅㄝㄫ</rt></ruby>
-	- cup - <ruby>[[杯]]<rt>ㄅㄛㄧ</rt></ruby>
-	- plate - <ruby>[[皿]]<rt>ㄇ⼶ㄫ</rt></ruby> *(general "dish, container" — no word dedicated specifically to a flat plate as opposed to a bowl)*
-	- knife - <ruby>[[刀剣]]<rt>ㄊㄚㄨㄍㄛㄇ</rt></ruby>
+	- box - <ruby>[箱](../words/箱.md)<rt>ㄙㄚㄫ</rt></ruby>
+	- bag - <ruby>[袋](../words/袋.md)<rt>ㄉㄚㄧ</rt></ruby>
+	- bottle - <ruby>[瓶](../words/瓶.md)<rt>ㄅㄝㄫ</rt></ruby>
+	- cup - <ruby>[杯](../words/杯.md)<rt>ㄅㄛㄧ</rt></ruby>
+	- plate - <ruby>[皿](../words/皿.md)<rt>ㄇ⼶ㄫ</rt></ruby>
+	- knife - <ruby>[小刀](../words/小刀.md)<rt>ㄙㄛㄊㄚㄨ</rt></ruby>
 - Avocations :
-	- music - <ruby>[[音楽]]<rt>ㄨㄇㄌㄚㄎ</rt></ruby>
-	- art - <ruby>[[芸術]]<rt>ㄝㄙㄨㄊ</rt></ruby>
-	- science - <ruby>[[科学]]<rt>ㄎ⺢ㄏㄚㄎ</rt></ruby>
-	- vacation - <ruby>[[休暇]]<rt>ㄏ⼜ㄏㄚ</rt></ruby>
-	- picture - <ruby>[[図画]]<rt>ㄉㄛㄏ⺢ㄎ</rt></ruby>
-	- game - <ruby>[[遊戯]]<rt>⼜ㄛㄏㄨㄧ</rt></ruby>
+	- music - <ruby>[音楽](../words/音楽.md)<rt>ㄨㄇㄌㄚㄎ</rt></ruby>
+	- art - <ruby>[芸術](../words/芸術.md)<rt>ㄝㄙㄨㄊ</rt></ruby>
+	- science - <ruby>[科学](../words/科学.md)<rt>ㄎ⺢ㄏㄚㄎ</rt></ruby>
+	- vacation - <ruby>[休暇](../words/休暇.md)<rt>ㄏ⼜ㄏㄚ</rt></ruby>
+	- picture - <ruby>[図画](../words/図画.md)<rt>ㄉㄛㄏ⺢ㄎ</rt></ruby>
+	- game - <ruby>[遊戯](../words/遊戯.md)<rt>⼜ㄛㄏㄨㄧ</rt></ruby>
 - Language :
-	- word - <ruby>[[単語]]<rt>ㄉㄚㄋ·⼄</rt></ruby>
-	- book - <ruby>[[書本]]<rt>ㄙ⼄ㄅㄛㄋ</rt></ruby>
-	- pen - <ruby>[[筆]]<rt>ㄆㄨㄊ</rt></ruby>
-	- paper - <ruby>[[紙]]<rt>ㄐㄝ</rt></ruby>
-	- page - <ruby>[[頁]]<rt>ㄏㄝㄊ</rt></ruby>
+	- word - <ruby>[単語](../words/単語.md)<rt>ㄉㄚㄋ·⼄</rt></ruby>
+	- book - <ruby>[書本](../words/書本.md)<rt>ㄙ⼄ㄅㄛㄋ</rt></ruby>
+	- pen - <ruby>[筆](../words/筆.md)<rt>ㄆㄨㄊ</rt></ruby>
+	- paper - <ruby>[紙](../words/紙.md)<rt>ㄐㄝ</rt></ruby>
+	- page - <ruby>[頁](../words/頁.md)<rt>ㄏㄝㄊ</rt></ruby>
 - Abstract :
-	- idea - <ruby>[[思想]]<rt>ㄙㄚㄙㄚㄫ</rt></ruby>
-	- message - <ruby>[[消息]]<rt>ㄙ⼄ㄨㄙㄧㄎ</rt></ruby>
-	- story - <ruby>[[故事]]<rt>ㄍㄛㄐㄧ</rt></ruby>
-	- symbol - <ruby>[[標識]]<rt>ㄅ⼄ㄙㄧㄎ</rt></ruby>
-	- example - <ruby>[[実例]]<rt>ㄙㄧㄊㄌㄝ</rt></ruby>
+	- idea - <ruby>[思想](../words/思想.md)<rt>ㄙㄚㄙㄚㄫ</rt></ruby>
+	- message - <ruby>[消息](../words/消息.md)<rt>ㄙ⼄ㄨㄙㄧㄎ</rt></ruby>
+	- story - <ruby>[故事](../words/故事.md)<rt>ㄍㄛㄐㄧ</rt></ruby>
+	- symbol - <ruby>[標識](../words/標識.md)<rt>ㄅ⼄ㄙㄧㄎ</rt></ruby>
+	- example - <ruby>[実例](../words/実例.md)<rt>ㄙㄧㄊㄌㄝ</rt></ruby>
 - Analysis :
-	- system - <ruby>[[制度]]<rt>ㄐㄝㄧㄉㄛ</rt></ruby>
-	- list - <ruby>[[書籍]]<rt>ㄙ⼄ㄐㄝㄎ</rt></ruby>
-	- event - <ruby>[[事件]]<rt>ㄐㄧㄍ⼶ㄋ</rt></ruby>
-	- reason - <ruby>[[原因]]<rt>⼔ㄋ·ㄧㄋ</rt></ruby>
-	- fact - <ruby>[[事実]]<rt>ㄐㄧㄙㄧㄊ</rt></ruby>
-	- space - <ruby>[[空間]]<rt>ㄎㄛㄫㄍㄚㄋ</rt></ruby>
-	- time - <ruby>[[期]]<rt>ㄎㄧ</rt></ruby>
-	- map - <ruby>[[地図]]<rt>ㄉㄧㄜㄉㄛ</rt></ruby>
+	- system - <ruby>[制度](../words/制度.md)<rt>ㄐㄝㄧㄉㄛ</rt></ruby>
+	- list - <ruby>[目録](../words/目録.md)<rt>ㄇㄨㄎㄌㄛㄎ</rt></ruby>
+	- event - <ruby>[事件](../words/事件.md)<rt>ㄐㄧㄍ⼶ㄋ</rt></ruby>
+	- reason - <ruby>[理由](../words/理由.md)<rt>ㄌㄧ⼜ㄛ</rt></ruby>
+	- fact - <ruby>[事実](../words/事実.md)<rt>ㄐㄧㄙㄧㄊ</rt></ruby>
+	- space - <ruby>[空間](../words/空間.md)<rt>ㄎㄛㄫㄍㄚㄋ</rt></ruby>
+	- time - <ruby>[時間](../words/時間.md)<rt>ㄙㄧㄍㄚㄋ</rt></ruby>
+	- map - <ruby>[地図](../words/地図.md)<rt>ㄉㄧㄜㄉㄛ</rt></ruby>
 - Money :
-	- money - <ruby>[[金銭]]<rt>ㄍㄧㄇㄐㄝㄋ</rt></ruby>
-	- price - <ruby>[[価格]]<rt>ㄍㄚㄍㄚㄎ</rt></ruby>
-	- worth - <ruby>[[価値]]<rt>ㄍㄚㄉㄧ</rt></ruby>
-	- debt - <ruby>[[負債]]<rt>ㄅ⼜ㄐㄚㄧ</rt></ruby>
-	- shop - <ruby>[[商店]]<rt>ㄙ⼘ㄫㄉㄝㄇ</rt></ruby>
+	- money - <ruby>[金銭](../words/金銭.md)<rt>ㄍㄧㄇㄐㄝㄋ</rt></ruby>
+	- price - <ruby>[価格](../words/価格.md)<rt>ㄍㄚㄍㄚㄎ</rt></ruby>
+	- worth - <ruby>[価値](../words/価値.md)<rt>ㄍㄚㄉㄧ</rt></ruby>
+	- debt - <ruby>[負債](../words/負債.md)<rt>ㄅ⼜ㄐㄚㄧ</rt></ruby>
+	- shop - <ruby>[商店](../words/商店.md)<rt>ㄙ⼘ㄫㄉㄝㄇ</rt></ruby>
 - Respect :
-	- honor - <ruby>[[名誉]]<rt>ㄇㄧㄫ⼄</rt></ruby>
-	- shame - <ruby>[[羞恥]]<rt>ㄙㄨㄛㄑㄧ</rt></ruby>
+	- honor - <ruby>[名誉](../words/名誉.md)<rt>ㄇㄧㄫ⼄</rt></ruby>
+	- shame - <ruby>[羞恥](../words/羞恥.md)<rt>ㄙㄨㄛㄑㄧ</rt></ruby>
 - Politics :
-	- war - <ruby>[[戦争]]<rt>ㄐㄝㄋㄐㄚㄫ</rt></ruby>
-	- peace - <ruby>[[太平]]<rt>ㄊㄚㄧㄅ⼶ㄫ</rt></ruby>
-	- sword - <ruby>[[剣]]<rt>ㄍㄛㄇ</rt></ruby>
-	- government - <ruby>[[政府]]<rt>ㄐㄧㄫㄈㄨ</rt></ruby>
-	- law - <ruby>[[法律]]<rt>ㄈㄚㄆㄌㄨㄊ</rt></ruby>
-	- council - <ruby>[[議会]]<rt>ㄜㄧㄏ⼔</rt></ruby> *("assembly, legislature, council")*
-	- tax - <ruby>[[税金]]<rt>ㄙㄝㄍㄧㄇ</rt></ruby>
-	- prison - <ruby>[[監獄]]<rt>ㄍㄚㄇ·⼄ㄎ</rt></ruby>
-	- minister - <ruby>[[大臣]]<rt>ㄉㄚㄧㄙㄧㄋ</rt></ruby>
+	- war - <ruby>[戦争](../words/戦争.md)<rt>ㄐㄝㄋㄐㄚㄫ</rt></ruby>
+	- peace - <ruby>[和平](../words/和平.md)<rt>ㄏ⺢ㄅ⼶ㄫ</rt></ruby>
+	- sword - <ruby>[剣](../words/剣.md)<rt>ㄍㄛㄇ</rt></ruby>
+	- government - <ruby>[政府](../words/政府.md)<rt>ㄐㄧㄫㄈㄨ</rt></ruby>
+	- law - <ruby>[法律](../words/法律.md)<rt>ㄈㄚㄆㄌㄨㄊ</rt></ruby>
+	- council - <ruby>[議会](../words/議会.md)<rt>ㄜㄧㄏ⼔</rt></ruby>
+	- tax - <ruby>[税金](../words/税金.md)<rt>ㄙㄝㄍㄧㄇ</rt></ruby>
+	- prison - <ruby>[監獄](../words/監獄.md)<rt>ㄍㄚㄇ·⼄ㄎ</rt></ruby>
+	- minister - <ruby>[大臣](../words/大臣.md)<rt>ㄉㄚㄧㄙㄧㄋ</rt></ruby>
 
 ## Verbs
 - Life and Death :

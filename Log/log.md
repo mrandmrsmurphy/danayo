@@ -4,6 +4,7 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2027-01-01
 
+- **`lexipedia/Sophomore List.md`, first third (Adjectives, Nouns)** (武明帥 approved): new words 淡, 樹枝, 年少, 小刀 (the character 淡 is now "淡 (char)", with the word as its stand-in); 13 entries moved to better words; 清潔, 自然, 疲労 retyped; links, readings and commentary cleaned. 来日 stays "tomorrow". Not yet stamped.
 - **`lexipedia/Locatives.md` re-perfected and stamped** (武明帥 approved): new words 場所, 室内, 室外, 地上, 地下, 国内, 国外, 海外, 郊外, 現場, 近隣, 両側; 34 existing words added; 以下, 以後, 之間 typed 副用名詞, 配置 and 定位 事詞, 傍 名詞; 傍, 奥, 裏面, 定位, 安置 glosses (character pages and lists); exclusions on 占, 亙, 処; page reorganized, working talk removed.
 - **`lexipedia/Sin.md` re-perfected and stamped** (武明帥 approved): new words 悪徳, 悪人, 悪行, 不倫, 偶像崇拝; 36 existing words added; 暗殺, 赦免, 貪林, 没, 溺 retyped; 刻薄, 強欲, 欺𥈞, 野獣, 激怒 glosses; exclusions on 不義, 自白, 羞恥; page reorganized, working talk removed.
 - **`lexipedia/Life.md` re-perfected and stamped** (武明帥 approved): new words 患者, 出産, 長寿, 遺伝, 感染, 免疫, 注射, 診察, 薬局, 入院, 退院, 救急; added 寿命, 成長, 育, 老, 老人, 嬰児, 生日, 妊娠, 繁殖, 健康, 衰弱, 症状, 細菌, 病菌, 呼吸, 睡眠, 栄養, 墓地; 挽回 taken off; intransitives typed 性詞 and generic 実詞 converted; 養生, 殺身, 昇天, 存亡, 医院 glosses; exclusions on 活, 感冒, 腐敗, 故人, 悪心; page reorganized, working talk removed.
