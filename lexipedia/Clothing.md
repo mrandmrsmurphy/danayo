@@ -11,8 +11,8 @@ related_domains:
   - "[[Water]]"
   - "[[Shape]]"
   - "[[Tools]]"
-status: partial
-date-last-perfect: 2026-11-02
+status: complete
+date-last-perfect: 2026-12-31
 ---
 
 # Clothing
@@ -23,7 +23,7 @@ Clothing vocabulary covers garments, the materials they're made from, and the te
 
 - <ruby>[衣服](../words/衣服.md)<rt>ㄧㄜㄅㄨㄎ</rt></ruby>: clothes.
 - <ruby>[衣類](../words/衣類.md)<rt>ㄧㄜㄌㄨㄧ</rt></ruby>: clothing, clothes, garments (the collective noun, e.g. on a laundry label or customs form).
-- <ruby>[服装](../words/服装.md)<rt>ㄅㄨㄎㄐ⺢ㄫ</rt></ruby>: clothing; dress; outfit.
+- <ruby>[服装](../words/服装.md)<rt>ㄅㄨㄎㄐ⺢ㄫ</rt></ruby>: clothing, dress, outfit.
 - <ruby>[衣装](../words/衣装.md)<rt>ㄧㄜㄐ⺢ㄫ</rt></ruby>: costume, clothing.
 - <ruby>[着](../words/着.md)<rt>ㄐ⺢ㄎ</rt></ruby>: to wear.
 - <ruby>[戴](../words/戴.md)<rt>ㄊㄚㄧ</rt></ruby>: to wear on top (specifically a hat, crown, or accessory).
@@ -38,7 +38,7 @@ Clothing vocabulary covers garments, the materials they're made from, and the te
 - <ruby>[手袋](../words/手袋.md)<rt>ㄙ⼜ㄉㄚㄧ</rt></ruby>: a glove, a mitten. See Semantic Range Notes.
 - <ruby>[腰帯](../words/腰帯.md)<rt>⼄ㄨㄊㄚㄧ</rt></ruby>: a belt.
 - <ruby>[帯](../words/帯.md)<rt>ㄊㄚㄧ</rt></ruby>: a sash, a belt.
-- <ruby>[布帛](../words/布帛.md)<rt>ㄅㄛㄅㄚㄎ</rt></ruby>: cloth.
+- <ruby>[布帛](../words/布帛.md)<rt>ㄅㄛㄅㄚㄎ</rt></ruby>: cloth and silk, textiles.
 - <ruby>[装](../words/装.md)<rt>ㄐ⺢ㄫ</rt></ruby>, <ruby>[扮](../words/扮.md)<rt>ㄈㄧㄋ</rt></ruby>: to dress up, adorn.
 - <ruby>[絹](../words/絹.md)<rt>ㄍ⼔ㄋ</rt></ruby>: silk.
 - <ruby>[綿花](../words/綿花.md)<rt>ㄇ⼶ㄋㄏ⺢</rt></ruby>: cotton.
@@ -55,45 +55,45 @@ Clothing vocabulary covers garments, the materials they're made from, and the te
 - <ruby>[兜当布](../words/兜当布.md)<rt>ㄉㄨㄉㄚㄫㄅㄛ</rt></ruby>: a loincloth, a fundoshi.
 - <ruby>[裙](../words/裙.md)<rt>ㄍ⼜ㄫ</rt></ruby>: a skirt. See Semantic Range Notes.
 - <ruby>[袂](../words/袂.md)<rt>ㄇㄝ</rt></ruby>, <ruby>[袖](../words/袖.md)<rt>ㄙㄨㄛ</rt></ruby>: a sleeve.
-- <ruby>[衣襟](../words/衣襟.md)<rt>ㄧㄜㄍㄧㄇ</rt></ruby>: a collar.
+- <ruby>[衣襟](../words/衣襟.md)<rt>ㄧㄜㄍㄧㄇ</rt></ruby>: a lapel, collar.
 - <ruby>[袴](../words/袴.md)<rt>ㄎㄛ</rt></ruby>: pants.
 - <ruby>[笠帽](../words/笠帽.md)<rt>ㄌㄧㄆㄇㄚㄨ</rt></ruby>: a conical bamboo hat, straw hat.
 - <ruby>[乳押](../words/乳押.md)<rt>ㄋㄨㄚㄆ</rt></ruby>: a bra, brassiere.
 - <ruby>[浴衣](../words/浴衣.md)<rt>⼄ㄎ·ㄧㄜ</rt></ruby>: a yukata, light cotton kimono.
 - <ruby>[校服](../words/校服.md)<rt>ㄏ⼘ㄨㄅㄨㄎ</rt></ruby>: a school uniform — the prescribed dress of a school, beside the general [[衣服]] "clothes."
-- <ruby>[蝉冠](../words/蝉冠.md)<rt>ㄙㄝㄋㄍ⺢ㄋ</rt></ruby>: an ancient hat.
+- <ruby>[蝉冠](../words/蝉冠.md)<rt>ㄙㄝㄋㄍ⺢ㄋ</rt></ruby>: an ancient official's cap with a cicada ornament.
 - <ruby>[陽傘](../words/陽傘.md)<rt>⼘ㄫㄙㄚㄋ</rt></ruby>: a parasol.
-- <ruby>[加沙](../words/加沙.md)<rt>ㄍㄚㄙㄚ</rt></ruby>: kāṣāya, Buddhist robes.
+- <ruby>[加沙](../words/加沙.md)<rt>ㄍㄚㄙㄚ</rt></ruby>: kāṣāya, Buddhist robes; also Gaza.
+- <ruby>[肩章](../words/肩章.md)<rt>ㄍㄝㄋㄐㄚㄫ</rt></ruby>: an epaulet, shoulder decoration.
 
-### Collar as Social Metaphor
+### White- and Blue-Collar
 
 - <ruby>[白領](../words/白領.md)<rt>ㄅㄚㄎㄌㄧㄫ</rt></ruby>: white-collar (an office/professional worker).
 - <ruby>[藍領](../words/藍領.md)<rt>ㄌㄚㄇㄌㄧㄫ</rt></ruby>: blue-collar (a manual laborer).
-- <ruby>[肩章](../words/肩章.md)<rt>ㄍㄝㄋㄐㄚㄫ</rt></ruby>: an epaulet, shoulder decoration.
 
 ### Cosmetics
 
 - <ruby>[化粧](../words/化粧.md)<rt>ㄏ⺢ㄐ⺢ㄫ</rt></ruby>: to put on make-up.
-- <ruby>[白粉](../words/白粉.md)<rt>ㄅㄚㄎㄈㄨㄋ</rt></ruby>: face powder, white powder — also drug slang for heroin in Chinese.
+- <ruby>[白粉](../words/白粉.md)<rt>ㄅㄚㄎㄈㄨㄋ</rt></ruby>: face powder, white powder.
 - <ruby>[口紅](../words/口紅.md)<rt>ㄎㄛㄨㄏㄛㄫ</rt></ruby>: lipstick.
 
 ### Textile Production & Care
 
-- <ruby>[縫製](../words/縫製.md)<rt>ㄅㄛㄫㄐㄝ</rt></ruby>, <ruby>[裁縫](../words/裁縫.md)<rt>ㄑㄚㄧㄅㄛㄫ</rt></ruby>: to sew; a tailor.
+- <ruby>[縫製](../words/縫製.md)<rt>ㄅㄛㄫㄐㄝ</rt></ruby>: to sew, make garments.
+- <ruby>[裁縫](../words/裁縫.md)<rt>ㄑㄚㄧㄅㄛㄫ</rt></ruby>: to tailor; a tailor.
 - <ruby>[紡](../words/紡.md)<rt>ㄈㄚㄫ</rt></ruby>: to spin (thread, yarn).
 - <ruby>[絞捻](../words/絞捻.md)<rt>ㄍ⼄ㄨㄋㄝㄆ</rt></ruby>: to twist, wring.
-- <ruby>[編織](../words/編織.md)<rt>ㄅ⼶ㄋㄐㄧㄎ</rt></ruby>: to weave.
+- <ruby>[編織](../words/編織.md)<rt>ㄅ⼶ㄋㄐㄧㄎ</rt></ruby>: to weave, knit, braid.
 - <ruby>[織机](../words/織机.md)<rt>ㄐㄧㄎㄍㄧㄜ</rt></ruby>: a loom.
 - <ruby>[繰](../words/繰.md)<rt>ㄐㄚㄨ</rt></ruby>: a reel, bolt of cloth.
 - <ruby>[針](../words/針.md)<rt>ㄐㄧㄇ</rt></ruby>: a pin; a needle.
-- <ruby>[糸線](../words/糸線.md)<rt>ㄙㄚㄙ⼶ㄋ</rt></ruby>: thread.
+- <ruby>[糸線](../words/糸線.md)<rt>ㄙㄚㄙ⼶ㄋ</rt></ruby>: silk thread.
 - <ruby>[染色](../words/染色.md)<rt>ㄋ⼄ㄇㄙㄧㄎ</rt></ruby>: to dye.
 - <ruby>[染料](../words/染料.md)<rt>ㄋ⼄ㄇㄌ⼘ㄨ</rt></ruby>: a dye.
 - <ruby>[刺繍](../words/刺繍.md)<rt>ㄑㄧㄎㄙ⼜</rt></ruby>: embroidery.
 - <ruby>[浣衣](../words/浣衣.md)<rt>ㄏ⺢ㄎ·ㄧㄜ</rt></ruby>: to wash clothes, do laundry.
 - <ruby>[洗濯](../words/洗濯.md)<rt>ㄙㄝㄋㄉㄚㄎ</rt></ruby>: to launder, to wash clothes.
-- <ruby>[熨斗](../words/熨斗.md)<rt>⼜ㄊㄉㄛㄨ</rt></ruby>: a flatiron — the old pan-shaped press for cloth.
-- <ruby>[包装](../words/包装.md)<rt>ㄅ⼘ㄨㄐ⺢ㄫ</rt></ruby>: to wrap.
+- <ruby>[熨斗](../words/熨斗.md)<rt>⼜ㄊㄉㄛㄨ</rt></ruby>: an iron for pressing clothes.
 
 ### Materials
 
@@ -108,12 +108,12 @@ Clothing vocabulary covers garments, the materials they're made from, and the te
 
 ## Advanced / Specialized (C1+)
 
-- <ruby>[錦繍](../words/錦繍.md)<rt>ㄎㄛㄇㄙ⼜</rt></ruby>: brocade, tapestry.
+- <ruby>[錦繍](../words/錦繍.md)<rt>ㄎㄛㄇㄙ⼜</rt></ruby>: brocade and embroidery; splendor.
 - <ruby>[黼黻](../words/黼黻.md)<rt>ㄈㄨㄈㄨㄊ</rt></ruby>: ornate embroidered patterns — specifically the axe- and 亞-shaped Twelve Ornaments on an official's ceremonial robe.
 
 ## Semantic Range Notes
 
-**裸 does double duty for "naked" and "to strip"**: the same word covers both the state (naked) and the verb (to undress) — Rosenfelder lists these as separate entries, but Dan'a'yo doesn't distinguish them.
+**裸 does double duty for "naked" and "to strip"**: the same word covers both the state (naked) and the verb (to undress).
 
 **着 vs. 戴 vs. 佩戴 — wear**: [[着]] is the general verb "to wear", and [[戴]] is to wear something on top, as a hat or a crown. [[佩戴]] is to wear an accessory, or to bear a badge or ornament.
 
@@ -125,13 +125,11 @@ Clothing vocabulary covers garments, the materials they're made from, and the te
 
 **外套 vs. 衣服 vs. 衣装 vs. 服装 — coat, clothes, costume, outfit**: [[外套]] is a coat, an overcoat. [[衣服]] is clothes in general, [[衣装]] is costume or clothing, and [[服装]] is clothing, dress or an outfit.
 
-**黼黻 is a genuine `#cranberry` pair**: both halves are independently bound characters legitimized only by this exact compound — neither 黼 nor 黻 stands alone anywhere else in the vault.
-
 ## See Also
 
 **Related domains**:
 - [[Society]] — [[白領]] and [[藍領]] name social classes of worker; that page's own status and rank vocabulary covers the same territory from a different angle, and [[流行]], fashion, is listed on both.
-- [[Containers]] — [[包装]], wrapping, is listed on both, and [[袋]] is the bag beside [[手袋]].
+- [[Containers]] — [[袋]], a bag, sits beside [[手袋]].
 - [[Art]] — [[衣装]], costume, and [[刺繍]], embroidery, are listed on both.
 - [[Animals]] — [[羊毛]], wool, and [[毛皮]], fur, come from the animals.
 - [[Color]] — [[染色]], to dye, and [[染料]], dye, are listed on both.

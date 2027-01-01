@@ -80,7 +80,7 @@ date-last-perfect: 2026-12-27
 - <ruby>[[丹沙]]<rt>ㄉㄚㄋㄙㄚ</rt></ruby> "cinnabar"
 - <ruby>[[朱沙]]<rt>ㄐㄨㄙㄚ</rt></ruby> "cinnabar"
 - <ruby>[[硼沙]]<rt>ㄅㄛㄫㄙㄚ</rt></ruby> "borax"
-- <ruby>[[加沙]]<rt>ㄍㄚㄙㄚ</rt></ruby> "kāṣāya (Buddhist robes)"
+- <ruby>[[加沙]]<rt>ㄍㄚㄙㄚ</rt></ruby> "kāṣāya (Buddhist robes); Gaza"
 - <ruby>[[沙羅双樹]]<rt>ㄙㄚㄌㄛㄙ⺢ㄫㄙㄨ</rt></ruby> "sal tree; shala; sakhua"
 - <ruby>[[沙悟浄]]<rt>ㄙㄚㄛㄐㄝㄫ</rt></ruby> "Sha Wujing"
 - <ruby>[[長沙]]<rt>ㄐㄚㄫㄙㄚ</rt></ruby> "Changsha"

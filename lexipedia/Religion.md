@@ -173,7 +173,7 @@ The broader fate/destiny/luck cluster ([[命運]], [[運命]], [[運数]]) is pr
 ### Additional Vocabulary (backfilled 2026-10-10)
 
 - <ruby>[修道院](../words/修道院.md)<rt>ㄙㄨㄛㄉㄚㄨ⼔ㄋ</rt></ruby>: monastery; abbey; convent.
-- <ruby>[加沙](../words/加沙.md)<rt>ㄍㄚㄙㄚ</rt></ruby>: kāṣāya (Buddhist robes).
+- <ruby>[加沙](../words/加沙.md)<rt>ㄍㄚㄙㄚ</rt></ruby>: kāṣāya (Buddhist robes); also Gaza.
 - <ruby>[基督教](../words/基督教.md)<rt>ㄍㄧㄉㄛㄎㄍ⼄ㄨ</rt></ruby>: Christianity.
 - <ruby>[猶太教](../words/猶太教.md)<rt>⼜ㄛㄊㄚㄧㄍ⼄ㄨ</rt></ruby>: Judaism.
 - <ruby>[神諭](../words/神諭.md)<rt>ㄙㄧㄋ·⼜ㄇ</rt></ruby>: an oracle, divine message.

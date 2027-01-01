@@ -19,7 +19,7 @@ date-last-perfect: 2026-11-02
 
 # Grammar
 
-Grammar vocabulary describes Dan'a'yo's own structure: the closed-class function words (conjunctions, modals, particles, pronouns, deictics, interrogatives) that don't fit a difficulty ladder the way content vocabulary does, alongside the metalanguage for talking about grammar, phonology, and the writing system itself. Rather than the usual Core/Intermediate/Advanced tiers, this page keeps the topic-based structure Rosenfelder's own grammar chapter uses — closed-class systems like the correlative pronoun grid or the 12-case system are inherently paradigmatic, not gradable by proficiency level.
+Grammar vocabulary covers Dan'a'yo's function words (conjunctions, modals, particles, pronouns, deictics, interrogatives) and the words for talking about grammar, phonology and the writing system. It is arranged by topic.
 
 ## Main Words
 ### Comparatives
@@ -37,6 +37,8 @@ Grammar vocabulary describes Dan'a'yo's own structure: the closed-class function
 - <ruby>[与](../words/与.md)<rt>⼄</rt></ruby>: and, with (nominal conjunction, joining nouns/noun phrases)
 - <ruby>[而](../words/而.md)<rt>ㄋㄧ</rt></ruby>: and, but, yet (clausal conjunction, joining clauses or predicates)
 - <ruby>[而且](../words/而且.md)<rt>ㄋㄧㄑㄛ</rt></ruby>: moreover, furthermore, and also (additive-reinforcing; stronger than 而 alone)
+- <ruby>[故而](../words/故而.md)<rt>ㄍㄛ·ㄋㄧ</rt></ruby>: therefore, and so.
+- <ruby>[然後](../words/然後.md)<rt>ㄋ⼶ㄋㄏㄨㄛ</rt></ruby>: then, afterwards.
 - <ruby>[但](../words/但.md)<rt>ㄉㄚㄋ</rt></ruby>: but, however, yet, only
 - <ruby>[乃](../words/乃.md)<rt>ㄋㄚㄧ</rt></ruby>: but (classical/literary register)
 - <ruby>[若](../words/若.md)<rt>ㄋ⼘</rt></ruby>: if, supposing that
@@ -47,7 +49,7 @@ Grammar vocabulary describes Dan'a'yo's own structure: the closed-class function
 - <ruby>[焉](../words/焉.md)<rt>ㄝㄋ</rt></ruby>, <ruby>[所以](../words/所以.md)<rt>ㄙㄜㄧ</rt></ruby>: therefore, so, consequently, thus
 - <ruby>[即](../words/即.md)<rt>ㄐㄜㄎ</rt></ruby>: namely, in other words, that is to say (introduces a restatement/clarification rather than new information)
 - <ruby>[以便](../words/以便.md)<rt>ㄧㄅ⼶ㄋ</rt></ruby>: in order that, so as to (introduces a purpose clause)
-- <ruby>[当](../words/当.md)<rt>ㄉㄚㄫ</rt></ruby>: while, during, at the time of
+- <ruby>[当](../words/当.md)<rt>ㄉㄚㄫ</rt></ruby>: that very, the one in question; while, at the time of.
 - <ruby>[雖](../words/雖.md)<rt>ㄙㄨㄧ</rt></ruby>: although, even though, even if (concessive)
 - <ruby>[因為](../words/因為.md)<rt>ㄧㄋ⼔ㄋ</rt></ruby>: because, since
 - <ruby>[除非](../words/除非.md)<rt>ㄐㄝㄧㄈㄧ</rt></ruby>: unless
@@ -58,7 +60,6 @@ Grammar vocabulary describes Dan'a'yo's own structure: the closed-class function
 - <ruby>[而後](../words/而後.md)<rt>ㄋㄧㄏㄨㄛ</rt></ruby>: after that; only then
 - <ruby>[致使](../words/致使.md)<rt>ㄑㄧㄜㄙㄧ</rt></ruby>: that; resulting in
 - <ruby>[総之](../words/総之.md)<rt>ㄐㄛㄫㄊㄧ</rt></ruby>: in short; in sum
-- nor: not yet coined.
 - <ruby>[連接詞](../words/連接詞.md)<rt>ㄌ⼶ㄋㄐㄛㄆㄙㄚ</rt></ruby>, <ruby>[接続助詞](../words/接続助詞.md)<rt>ㄐㄛㄆㄙ⼄ㄎㄐㄛㄙㄚ</rt></ruby>: linker/conjunction (general term) (conjunctive particle)
 
 ### Deictics
@@ -77,11 +78,11 @@ Grammar vocabulary describes Dan'a'yo's own structure: the closed-class function
 - <ruby>[不可以](../words/不可以.md)<rt>ㄅㄛㄊㄎㄜㄧ</rt></ruby>: cannot, may not (impermissive) — the direct negation of [[可以]] above.
 - <ruby>[可能](../words/可能.md)<rt>ㄎㄜ·ㄋㄜㄫ</rt></ruby>: might/perhaps
 - <ruby>[不可不](../words/不可不.md)<rt>ㄅㄛㄊㄎㄜㄅㄛㄊ</rt></ruby>: must — literally "cannot not"
-- <ruby>[不要](../words/不要.md)<rt>ㄅㄛㄊ⼄ㄨ</rt></ruby>: don't! (the prohibitive, as in Chinese 不要) / unnecessary (the Japanese sense)
+- <ruby>[不要](../words/不要.md)<rt>ㄅㄛㄊ⼄ㄨ</rt></ruby>: don't; unnecessary.
 - <ruby>[勿](../words/勿.md)<rt>ㄇㄨㄊ</rt></ruby>: do not ever (a more emphatic, formal/classical prohibition than [[不要]])
 - <ruby>[該](../words/該.md)<rt>ㄍㄛㄧ</rt></ruby>: ought, should, have to
 - <ruby>[将](../words/将.md)<rt>ㄐ⺢ㄫ</rt></ruby>: shall/will
-- could, would: not coined, by design. CJKV verbs carry no tense or past-modal forms; "could" is [[可]] and "would" is [[将]], with [[若]] marking the conditional or counterfactual (see Moods in 文法 - 97品詞).
+- Verbs carry no tense or past-modal forms: "could" is [[可]] and "would" is [[将]], with [[若]] marking the conditional or counterfactual (see Moods in 文法 - 97品詞).
 - <ruby>[意志](../words/意志.md)<rt>ㄜㄐㄧ</rt></ruby>: will, intent (noun)
 
 ### Particles
@@ -98,7 +99,6 @@ Grammar vocabulary describes Dan'a'yo's own structure: the closed-class function
 - <ruby>[竟](../words/竟.md)<rt>ㄍ⼶ㄫ</rt></ruby>: finally, after all, at last (often with a note of surprise or contrary-to-expectation outcome)
 - <ruby>[稍](../words/稍.md)<rt>ㄙ⼘ㄨ</rt></ruby>: rather, slightly (degree modifier)
 - <ruby>[過](../words/過.md)<rt>ㄍ⺢</rt></ruby>: than
-- instead, whatever: not yet coined.
 
 ### Contrastives
 - <ruby>[他](../words/他.md)<rt>ㄊㄜ</rt></ruby>: another
@@ -108,14 +108,12 @@ Grammar vocabulary describes Dan'a'yo's own structure: the closed-class function
 - <ruby>[以内](../words/以内.md)<rt>ㄧㄋㄛㄧ</rt></ruby>: within; less than
 - <ruby>[以上](../words/以上.md)<rt>ㄧㄙ⼘ㄫ</rt></ruby>: above; more than; and up (inclusive of the stated number: 二年以上, "two years or more"); also "the above."
 - <ruby>[相互](../words/相互.md)<rt>ㄙㄚㄫㄏㄛ</rt></ruby>: mutual; reciprocal
-- either, neither: not yet coined.
 
 ### Pronoun
 - <ruby>[我](../words/我.md)<rt>ㄚ</rt></ruby>: I
 - <ruby>[君](../words/君.md)<rt>ㄍㄨㄋ</rt></ruby>: thou
 - <ruby>[汝](../words/汝.md)<rt>ㄋㄛㄧ</rt></ruby>: thou (intimate)
 - <ruby>[其人](../words/其人.md)<rt>ㄍㄜ·ㄋㄧㄋ</rt></ruby>: he/she
-- it: not yet coined — no dedicated inanimate third-person pronoun distinct from the demonstratives [[此]]/[[其]].
 - <ruby>[我等](../words/我等.md)<rt>ㄚㄉㄨㄫ</rt></ruby>: we
 - <ruby>[君等](../words/君等.md)<rt>ㄍㄨㄋㄉㄨㄫ</rt></ruby>: you
 - <ruby>[爾等](../words/爾等.md)<rt>ㄋㄝㄉㄨㄫ</rt></ruby>: ye, y'all — the plural second person in old-fashioned speech; a neologism of an anachronism. See Semantic Range Notes.
@@ -127,10 +125,10 @@ Grammar vocabulary describes Dan'a'yo's own structure: the closed-class function
 - <ruby>[代名詞](../words/代名詞.md)<rt>ㄉㄚㄧㄇㄧㄫㄙㄚ</rt></ruby>, <ruby>[代詞](../words/代詞.md)<rt>ㄉㄚㄧㄙㄚ</rt></ruby>: pronoun (general term)
 - <ruby>[人人](../words/人人.md)<rt>ㄋㄧㄋㄋㄧㄋ</rt></ruby>: everyone — reduplicated 人 "person."
 - <ruby>[人等](../words/人等.md)<rt>ㄋㄧㄋㄉㄨㄫ</rt></ruby>: persons, et al. (formal/classical collective plural, "the persons concerned; of that class") — same 等-suffix pattern as [[我等]]/[[君等]]/[[其人等]] above.
-- <ruby>[某](../words/某.md)<rt>ㄇㄛㄨ</rt></ruby>: a certain, some — a base of the correlative grid above
-- <ruby>[皆](../words/皆.md)<rt>ㄍ⼶</rt></ruby>: all, every — a base of the correlative grid above
+- <ruby>[某](../words/某.md)<rt>ㄇㄛㄨ</rt></ruby>: a certain, some — a base of the correlative grid below
+- <ruby>[皆](../words/皆.md)<rt>ㄍ⼶</rt></ruby>: all, every — a base of the correlative grid below
 - <ruby>[或者](../words/或者.md)<rt>ㄏㄛㄎㄑㄚ</rt></ruby>: some people
-- <ruby>[等](../words/等.md)<rt>ㄉㄨㄫ</rt></ruby>: etc.; rank, class — the bound plural/collective suffix itself, behind [[我等]]/[[君等]]/[[其人等]]/[[人等]] above; also the root of [[等級]] ("grade, rank"), housed on [[Mind]] instead.
+- <ruby>[等](../words/等.md)<rt>ㄉㄨㄫ</rt></ruby>: etc.; rank, class — the bound plural/collective suffix itself, behind [[我等]]/[[君等]]/[[其人等]]/[[人等]] above; also the root of [[等級]] ("grade, rank").
 
 ### Interrogatives
 - <ruby>[何時](../words/何時.md)<rt>ㄏㄚㄙㄧ</rt></ruby>: when
@@ -144,7 +142,7 @@ Grammar vocabulary describes Dan'a'yo's own structure: the closed-class function
 - <ruby>[奚](../words/奚.md)<rt>ㄏㄝㄧ</rt></ruby>: how, why, what, where (classical register) — patterns with [[何]]/[[如何]] above, but skews adverbial.
 
 ## Correlative Pronoun System
-Dan'a'yo builds a closed paradigm of correlatives by crossing a deictic/interrogative/quantifier base with a bound noun class. All 63 combinations exist as real words.
+Dan'a'yo builds a closed paradigm of correlatives by crossing a deictic/interrogative/quantifier base with a bound noun class.
 
 | Base | 事 (matter) | 物 (thing) | 人 (person) | 名 (person, polite) | <ruby>[処](../words/処.md)<rt>ㄑㄛ</rt></ruby> (place) | 時 (time) | 様 (manner) | 多 (amount) | 類 (kind) |
 |---|---|---|---|---|---|---|---|---|---|
@@ -173,11 +171,17 @@ Dan'a'yo marks 12 grammatical cases with dedicated particles; the nominative, be
 - <ruby>[処格](../words/処格.md)<rt>ㄑㄛㄍㄚㄎ</rt></ruby>: locative case
 - <ruby>[様態格](../words/様態格.md)<rt>⼘ㄫㄊㄚㄧㄍㄚㄎ</rt></ruby>: manner case, adverbial case
 
+The particles for these cases include:
+- <ruby>[以](../words/以.md)<rt>ㄧ</rt></ruby>: by, using (instrumental).
+- <ruby>[由](../words/由.md)<rt>⼜ㄛ</rt></ruby>: from, since (ablative).
+- <ruby>[至](../words/至.md)<rt>ㄐㄧㄜ</rt></ruby>: to, until (terminative).
+- <ruby>[様](../words/様.md)<rt>⼘ㄫ</rt></ruby>: -ly, in the manner of (adverbial).
+
 ### Grammatical Categories
 - <ruby>[時制](../words/時制.md)<rt>ㄙㄧㄐㄝㄧ</rt></ruby>: tense (grammatical)
 - <ruby>[時相](../words/時相.md)<rt>ㄙㄧㄙㄚㄫ</rt></ruby>: tense-aspect, grammatical aspect
 - <ruby>[有生](../words/有生.md)<rt>⼜ㄙㄚㄫ</rt></ruby>: animate (grammatical category)
-- <ruby>[情態](../words/情態.md)<rt>ㄑㄧㄫㄊㄚㄧ</rt></ruby>: mood, modality (grammatical category); also a person\'s manner.
+- <ruby>[情態](../words/情態.md)<rt>ㄑㄧㄫㄊㄚㄧ</rt></ruby>: mood, modality (grammatical category); also a person's manner.
 - <ruby>[将然](../words/将然.md)<rt>ㄐ⺢ㄫㄋ⼶ㄋ</rt></ruby>: prospective (aspect), about-to-happen
 - <ruby>[被](../words/被.md)<rt>ㄆㄧ</rt></ruby>: passive marker, -ee (marks the patient of an action: 被教, 'be taught')
 - <ruby>[受動](../words/受動.md)<rt>ㄙ⼜ㄉㄛㄫ</rt></ruby>: passive (voice), receptive
@@ -203,10 +207,10 @@ Dan'a'yo marks 12 grammatical cases with dedicated particles; the nominative, be
 - <ruby>[後置](../words/後置.md)<rt>ㄏㄨㄛㄑㄧ</rt></ruby>: place after, postposition (verb)
 - <ruby>[前置詞](../words/前置詞.md)<rt>ㄐㄝㄋㄑㄧㄙㄚ</rt></ruby>: preposition
 - <ruby>[後置詞](../words/後置詞.md)<rt>ㄏㄨㄛㄑㄧㄙㄚ</rt></ruby>: postposition
-- <ruby>[代表之](../words/代表之.md)<rt>ㄉㄚㄧㄅ⼘ㄨㄊㄧ</rt></ruby>: on behalf of (a Dan'a'yo-internal co-verb coinage modeled on classical 爲 wéi, not an attested compound in any source language)
+- <ruby>[代表之](../words/代表之.md)<rt>ㄉㄚㄧㄅ⼘ㄨㄊㄧ</rt></ruby>: on behalf of (a co-verb)
 - <ruby>[副詞](../words/副詞.md)<rt>ㄈㄨㄎㄙㄚ</rt></ruby>: adverb
 - <ruby>[感詞](../words/感詞.md)<rt>ㄍㄚㄇㄙㄚ</rt></ruby>: interjection
-- <ruby>[副用](../words/副用.md)<rt>ㄈㄨㄎ·⼄ㄫ</rt></ruby>: auxiliary (a Dan'a'yo-internal grammatical term)
+- <ruby>[副用](../words/副用.md)<rt>ㄈㄨㄎ·⼄ㄫ</rt></ruby>: auxiliary
 - <ruby>[擬詞](../words/擬詞.md)<rt>ㄧㄙㄚ</rt></ruby>: ideophone
 - <ruby>[向](../words/向.md)<rt>ㄏ⼘ㄫ</rt></ruby>: toward, -ward
 - <ruby>[依](../words/依.md)<rt>ㄧㄜ</rt></ruby>: according to, in accordance with (co-verb: 依法, 'in accordance with the law')
@@ -265,7 +269,7 @@ Terms of grammatical description. Dan'a'yo itself may not have every feature the
 - <ruby>[迂回語](../words/迂回語.md)<rt>ㄨㄏㄛㄧ⼄</rt></ruby>: periphrasis, circumlocution (the expression used where a word cannot be reduplicated)
 - <ruby>[活用](../words/活用.md)<rt>ㄏ⺢ㄊ⼄ㄫ</rt></ruby>: inflection, conjugation
 - <ruby>[屈折](../words/屈折.md)<rt>ㄎㄨㄊㄐㄝㄊ</rt></ruby>: inflection
-- <ruby>[派生辞](../words/派生辞.md)<rt>ㄆㄚㄧㄙㄚㄫㄑㄧ</rt></ruby>: derivational affix, fully productive (a bound element that derives a new lexical item from a stem; any transparent stem + affix is valid without its own page; filed under the fullwidth hyphen, －X)
+- <ruby>[派生辞](../words/派生辞.md)<rt>ㄆㄚㄧㄙㄚㄫㄑㄧ</rt></ruby>: derivational affix, fully productive (a bound element that derives a new lexical item from a stem; any clear stem takes it, written －X)
 	- <ruby>[化](../words/－化.md)<rt>ㄏ⺢</rt></ruby> "-ification; to become or render X"
 	- <ruby>[者](../words/－者.md)<rt>ㄑㄚ</rt></ruby> "-er, -ist; one who does or practices X"
 	- <ruby>[論](../words/－論.md)<rt>ㄌㄛㄋ</rt></ruby> "the theory of X"
@@ -291,13 +295,11 @@ Terms of grammatical description. Dan'a'yo itself may not have every feature the
 - <ruby>[国際語](../words/国際語.md)<rt>ㄍㄛㄎㄐㄝ⼄</rt></ruby>: international language, lingua franca, koine
 - <ruby>[単亜語](../words/単亜語.md)<rt>ㄉㄚㄋ·ㄚ⼄</rt></ruby>: Dan'a'yo, this language itself (zonal auxiliary language of the East Asian sphere)
 - <ruby>[原言語](../words/原言語.md)<rt>⼔ㄋ·ㄝㄋ·⼄</rt></ruby>: source language (the language whose phonology shapes a speaker's Dan'a'yo; also "original language" or "protolanguage")
-- <ruby>[中日韓越](../words/中日韓越.md)<rt>ㄐㄨㄫㄋㄧㄊㄏㄚㄋ⼔ㄊ</rt></ruby>: CJKV (Chinese, Japanese, Korean, Vietnamese — the standard Sinographic initialism for the four cultures/languages this vault's own project is built around)
-- accusative: genuinely absent, not a gap — see Semantic Range Notes.
-- alphabet
-	- <ruby>[文字](../words/文字.md)<rt>ㄇㄨㄋㄐㄧ</rt></ruby> = writing system
-- <ruby>[代用字](../words/代用字.md)<rt>ㄉㄚㄧ⼄ㄫㄐㄧ</rt></ruby>: substitute character (one pressed into service in place of another, absent/rare/unavailable one)
-- <ruby>[名専字](../words/名専字.md)<rt>ㄇㄧㄫㄐ⼔ㄋㄐㄧ</rt></ruby>: name-only character (one used only in proper names, with no semantic load of its own)
-	- <ruby>[字母](../words/字母.md)<rt>ㄐㄧ·ㄇㄛㄨ</rt></ruby> = letter, grapheme
+- <ruby>[中日韓越](../words/中日韓越.md)<rt>ㄐㄨㄫㄋㄧㄊㄏㄚㄋ⼔ㄊ</rt></ruby>: CJKV (Chinese, Japanese, Korean, Vietnamese)
+- <ruby>[文字](../words/文字.md)<rt>ㄇㄨㄋㄐㄧ</rt></ruby>: writing, script; a writing system.
+- <ruby>[字母](../words/字母.md)<rt>ㄐㄧ·ㄇㄛㄨ</rt></ruby>: a letter of an alphabet, a grapheme.
+- <ruby>[代用字](../words/代用字.md)<rt>ㄉㄚㄧ⼄ㄫㄐㄧ</rt></ruby>: a substitute character, one used in place of another that is rare or unavailable.
+- <ruby>[名専字](../words/名専字.md)<rt>ㄇㄧㄫㄐ⼔ㄋㄐㄧ</rt></ruby>: a name-only character, used only in proper names.
 - <ruby>[字典](../words/字典.md)<rt>ㄐㄧㄉㄝㄋ</rt></ruby>: dictionary
 
 ## Writing System & Characters
@@ -328,7 +330,7 @@ Terms of grammatical description. Dan'a'yo itself may not have every feature the
 - <ruby>[識字](../words/識字.md)<rt>ㄙㄧㄎㄐㄧ</rt></ruby>: literacy, know how to read
 - <ruby>[拼音](../words/拼音.md)<rt>ㄅㄚㄫㄨㄇ</rt></ruby>: pinyin, phonetic spelling
 - <ruby>[注音](../words/注音.md)<rt>ㄐㄨㄨㄇ</rt></ruby>: zhuyin, bopomofo, phonetic notation
-- <ruby>[音訓標](../words/音訓標.md)<rt>ㄨㄇㄏㄨㄋㄅ⼄</rt></ruby>: ruby, the phonetic line written above each character (a Dan'a'yo coinage; in 注音符号, set in 振り仮名 style)
+- <ruby>[音訓標](../words/音訓標.md)<rt>ㄨㄇㄏㄨㄋㄅ⼄</rt></ruby>: ruby, the phonetic line written above each character (in 注音符号, set in 振り仮名 style)
 - <ruby>[部首](../words/部首.md)<rt>ㄅㄛㄨㄙ⼜</rt></ruby>: radical
 - <ruby>[部品](../words/部品.md)<rt>ㄅㄛㄨ·ㄆㄨㄇ</rt></ruby>: part, component — the general class of sub-shapes a character is built from; [[部首]] is the one a dictionary indexes by
 - <ruby>[表記](../words/表記.md)<rt>ㄅ⼘ㄨㄍㄧ</rt></ruby>: notation, orthography, written representation
@@ -409,7 +411,7 @@ The traditional classification of Chinese character formation.
 ## Lexicon & Language
 - <ruby>[字彙](../words/字彙.md)<rt>ㄐㄧㄏㄨ</rt></ruby>: lexicon, vocabulary
 - <ruby>[詞彙](../words/詞彙.md)<rt>ㄙㄚㄏㄨ</rt></ruby>: vocabulary, lexicon
-- <ruby>[連綿詞](../words/連綿詞.md)<rt>ㄌ⼶ㄋㄇ⼶ㄋㄙㄚ</rt></ruby>: bisyllabic morpheme whose two characters mean nothing apart from the pair (徘徊, 蜘蛛) — the term the `#cranberry` tag is named after
+- <ruby>[連綿詞](../words/連綿詞.md)<rt>ㄌ⼶ㄋㄇ⼶ㄋㄙㄚ</rt></ruby>: bisyllabic morpheme whose two characters mean nothing apart from the pair (徘徊, 蜘蛛)
 - <ruby>[語彙](../words/語彙.md)<rt>⼄ㄏㄨ</rt></ruby>: lexicon
 - <ruby>[古語](../words/古語.md)<rt>ㄍㄛ⼄</rt></ruby>: archaism, an old or obsolete word
 - <ruby>[形態](../words/形態.md)<rt>ㄏㄝㄫㄊㄚㄧ</rt></ruby>: morphology
@@ -442,7 +444,7 @@ The traditional classification of Chinese character formation.
 
 **若/苟 both mean "if," split by register**: 若 is the general conditional conjunction. 苟 is narrower and more formal and literary, closer to "if only" or "provided that". [[一旦]] sits beside both but is not a duplicate: it is temporal-conditional, "once/as soon as X happens," distinct from 若/苟's purely hypothetical "if."
 
-**因為/除非/否則/然而/是否 — the Chinese-only conjunctions**: English Wiktionary has entries for these only in Chinese, so their Japanese and Korean fields are built from the characters. [[因為]] is the clause-linking "because" that [[為]], the co-verb "for, because of", was said to lack. [[除非]] is "unless", [[否則]] is "otherwise, or else", [[然而]] is "however, but, yet", beside the plain "but" [[但]] and the clausal "and, but" [[而]], and [[是否]] is "whether". "Although" and "even if" are already [[雖]].
+**因為/除非/否則/然而/是否 — linking words**: [[因為]] is the clause-linking "because", [[除非]] is "unless", [[否則]] is "otherwise, or else", [[然而]] is "however, but, yet", beside the plain "but" [[但]] and the clausal "and, but" [[而]], and [[是否]] is "whether". "Although" and "even if" are [[雖]].
 
 **最/最少/至少/更少 — degree poles**: [[最]] is "most" and [[最少]] is "least, the fewest"; [[更]] is "more" and [[更少]] is "less, fewer". [[至少]] is "at least", a lower bound rather than a degree.
 
