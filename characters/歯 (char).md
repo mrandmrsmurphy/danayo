@@ -62,6 +62,7 @@ Simplified Chinese form of 齒. SKIP 2-4-4 (computed: EDRDG does not list it); 8
 - <ruby>[[歯齦]]<rt>ㄑㄧ·ㄎㄚㄋ</rt></ruby> "gingiva, gums"
 - <ruby>[[歯痛]]<rt>ㄑㄧ·ㄊㄛㄫ</rt></ruby> "toothache"
 - <ruby>[[歯茎]]<rt>ㄑㄧ·ㄎㄧㄫ</rt></ruby> "alveolar ridge; alveolar"
+- <ruby>[[歯輪]]<rt>ㄑㄧㄌㄨㄋ</rt></ruby> "gear; cogwheel"
 
 ## Chengyu
 - <ruby>[[唇亡歯寒]]<rt>ㄙㄨㄋㄇㄚㄫㄑㄧㄏㄚㄋ</rt></ruby> "when the lips are gone, the teeth feel cold"

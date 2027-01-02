@@ -57,4 +57,4 @@ Traditional form of 蚕, "silkworm". SKIP 2-12-12 (computed: EDRDG does not list
 
 ## Words
 - <ruby>[[蚕]]<rt>ㄐㄚㄇ</rt></ruby> "silkworm" (stand-in for 蚕 (char))
-- <ruby>[[蚕箔]]<rt>ㄐㄚㄇㄅㄚㄎ</rt></ruby> "bamboo tray, sheet (for silkworm rearing)"
+- <ruby>[[蚕箔]]<rt>ㄐㄚㄇㄅㄚㄎ</rt></ruby> "silkworm tray"

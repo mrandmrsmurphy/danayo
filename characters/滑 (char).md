@@ -62,3 +62,4 @@ date-last-perfect: 2026-12-27
 - <ruby>[[滑鼠]]<rt>ㄏ⺢ㄊㄙ⼄</rt></ruby> “mouse (computer)”
 - <ruby>[[滑音]]<rt>ㄏ⺢ㄊ·ㄨㄇ</rt></ruby> “glide”
 - <ruby>[[圓滑]]<rt>⼔ㄋㄏ⺢ㄊ</rt></ruby> “slick, glib, smooth (of a person)”
+- <ruby>[[滑車]]<rt>ㄏ⺢ㄊㄑ⺢</rt></ruby> "pulley"

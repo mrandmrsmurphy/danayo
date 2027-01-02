@@ -69,3 +69,4 @@ Japanese jinmeiyō kanji (艹 + 雉), read てい as "to shave" besides its main
 
 ## Words
 - <ruby>[[剃]]<rt>ㄊㄝㄧ</rt></ruby> "shave"
+- <ruby>[[剃刀]]<rt>ㄊㄝㄧㄊㄚㄨ</rt></ruby> "razor"

@@ -19,8 +19,9 @@ skip_number: 4-7-3
 grade_level: "1"
 pos: 名詞
 english:
-  - cart
+  - vehicle
   - car
+  - cart
 羅馬字: cwa
 諺文: 촤
 joyo_level: "1"
@@ -59,7 +60,7 @@ boundedness: 90
 Simplified Chinese form of 車 (Wiktionary). SKIP 4-4-3 (computed: EDRDG does not list it); 4 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[車]]<rt>ㄑ⺢</rt></ruby> "cart; car" (stand-in for 車)
+- <ruby>[[車]]<rt>ㄑ⺢</rt></ruby> "vehicle; car, cart (stand-in for 車)" (stand-in for 車)
 - <ruby>[[汽車]]<rt>ㄎㄧㄜㄑ⺢</rt></ruby> "steam train; locomotive"
 - <ruby>[[電車]]<rt>ㄉㄝㄋㄑ⺢</rt></ruby> "trolley; tram"
 - <ruby>[[列車]]<rt>ㄌㄝㄊㄑ⺢</rt></ruby> "train"
@@ -75,6 +76,9 @@ Simplified Chinese form of 車 (Wiktionary). SKIP 4-4-3 (computed: EDRDG does no
 - <ruby>[[計程車]]<rt>ㄍㄝㄧㄉㄧㄫㄑ⺢</rt></ruby> "taxi"
 - <ruby>[[馬車]]<rt>ㄇㄚㄑ⺢</rt></ruby> "wagon, carriage"
 - <ruby>[[駐車場]]<rt>ㄉㄨㄑ⺢ㄐㄚㄫ</rt></ruby> "parking lot"
+- <ruby>[[滑車]]<rt>ㄏ⺢ㄊㄑ⺢</rt></ruby> "pulley"
+- <ruby>[[救護車]]<rt>ㄍ⼜ㄏㄛㄑ⺢</rt></ruby> "ambulance"
+- <ruby>[[消防車]]<rt>ㄙ⼄ㄨㄅㄚㄫㄑ⺢</rt></ruby> "fire engine; fire truck"
 
 ## Derived Characters
 - <ruby>[[庫]]<rt>ㄎㄛ</rt></ruby> "storehouse"

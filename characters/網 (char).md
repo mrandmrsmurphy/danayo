@@ -67,6 +67,8 @@ A variant form of 網 (also Vietnamese). SKIP 1-3-7 (computed: EDRDG does not li
 - <ruby>[[網站]]<rt>ㄇㄚㄫㄐㄚㄇ</rt></ruby> "website"
 - <ruby>[[網絡]]<rt>ㄇㄚㄫㄌㄚㄎ</rt></ruby> "web, network"
 - <ruby>[[蜘蛛網]]<rt>ㄐㄧㄐㄨㄇㄚㄫ</rt></ruby> "a spider's web"
+- <ruby>[[漁網]]<rt>⼄ㄇㄚㄫ</rt></ruby> "fishing net"
+- <ruby>[[網誌]]<rt>ㄇㄚㄫㄐㄧ</rt></ruby> "blog"
 
 ## Chengyu
 - <ruby>[[一網打尽]]<rt>ㄧㄊㄇㄚㄫㄉㄚㄐㄧㄋ</rt></ruby> "roundup, wholesale arrest; rounding up the herd with one throw"

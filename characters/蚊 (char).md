@@ -49,4 +49,4 @@ date-last-perfect: 2026-12-27
 
 ## Words
 - <ruby>[[蚊]]<rt>ㄇㄨㄋ</rt></ruby> "mosquito, gnat" (stand-in for 蚊)
-- <ruby>[[蚊帳]]<rt>ㄇㄨㄋㄐ⺢ㄫ</rt></ruby> "mosquito net, tent screen"
+- <ruby>[[蚊帳]]<rt>ㄇㄨㄋㄐ⺢ㄫ</rt></ruby> "mosquito net"

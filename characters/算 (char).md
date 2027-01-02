@@ -60,6 +60,7 @@ boundedness: 80
 - <ruby>[[計算]]<rt>ㄍㄝㄧㄙ⺢ㄋ</rt></ruby> "calculate"
 - <ruby>[[概算]]<rt>ㄍㄚㄧㄙ⺢ㄋ</rt></ruby> "rough estimate"
 - <ruby>[[予算]]<rt>⼄ㄙ⺢ㄋ</rt></ruby> "budget"
+- <ruby>[[算盤]]<rt>ㄙ⺢ㄋㄅㄚㄋ</rt></ruby> "abacus"
 
 ## Derived Characters
 - <ruby>[[纂]]<rt>ㄐ⺢ㄋ</rt></ruby> "to compile; edit"

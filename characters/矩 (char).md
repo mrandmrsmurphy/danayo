@@ -16,8 +16,8 @@ skip_number: 1-5-5
 grade_level: "先進"
 pos: 名詞
 english:
-  - moment (physics)
   - carpenter's square
+  - moment (physics)
   - quadrature
 羅馬字: kyo
 諺文: "쿄"
@@ -56,7 +56,7 @@ date-last-perfect: 2026-12-27
 A variant form of 矩, "carpenter's square". SKIP 2-10-4; 13 strokes. Radical 075 木. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[矩]]<rt>ㄎ⼄</rt></ruby> "moment (physics); carpenter's square; quadrature" (stand-in for 矩 (char))
+- <ruby>[[矩]]<rt>ㄎ⼄</rt></ruby> "carpenter's square; moment (physics); quadrature (stand-in for 矩 (char))" (stand-in for 矩 (char))
 
 ## Derived Characters
 - <ruby>[[渠]]<rt>ㄍ⼄</rt></ruby> "canal; gutter; he, him (literary third-person pronoun)"

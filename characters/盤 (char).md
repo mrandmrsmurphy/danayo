@@ -74,6 +74,7 @@ An alternative form of 盤. SKIP 2-10-4; 14 strokes. Radical 075 木. It ranks 2
 - <ruby>[[硬盤]]<rt>ㄚㄫㄅㄚㄋ</rt></ruby> "hard drive"
 - <ruby>[[磁盤]]<rt>ㄐㄧㄅㄚㄋ</rt></ruby> "disk"
 - <ruby>[[光盤]]<rt>ㄎ⺢ㄫㄅㄚㄋ</rt></ruby> "CD, optical disc"
+- <ruby>[[算盤]]<rt>ㄙ⺢ㄋㄅㄚㄋ</rt></ruby> "abacus"
 
 ## Chengyu
 - <ruby>[[涅盤寂静]]<rt>ㄋㄝㄊㄅㄚㄋㄐㄝㄎㄐㄝㄫ</rt></ruby> "nirvana is peace"

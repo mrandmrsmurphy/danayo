@@ -4,6 +4,7 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2027-01-02
 
+- **`lexipedia/Tools.md`** (武明帥 approved): regrouped; 44 existing words added; new words 器具, 農具, 漁網, 剃刀, 担架, 歯輪, 発条, 滑車, 起重机, 顕微鏡, 温度計, 指南針, 算盤, 手表, 扇風机, 吸塵器, 石鹸, 手机, 印刷机, 打印机, 軟件, 硬件, 上載, 網誌, 汽船, 救護車, 消防車, 輪椅. 看, 養成, 甄選, 浪費, 準備 and 部落格 taken off the page; 車 "vehicle; car, cart", 柄 "handle", 矩 square first; 蚊帳, 蚕箔 glosses trimmed; 善用 事詞; excluded senses recorded; stamped. 武明帥: 犂 stays a 名専字 for now (no plow word).
 - **`lexipedia/Buildings.md`** (武明帥 approved): 37 existing words added; new words 寝室, 書斎, 客室, 出口, 露台, 毛布, 書架, 煙突, 屋頂, 天花板, 城門, 灯台, 歩道, 交差点, 駐車場, 書店, 運動場, 動物園, 植物園, 研究所, 講堂, 市庁, 議事堂, 消防署, 領事館, 阿片窟. 兵站 listed as a military depot, 城郭 city walls, 宮廷 royal court, 望楼 watchtower; 別荘 no longer "village"; 窓口 "window"; 屋 "house, building" (roof is 屋頂); 層 + storey, floor; 扉 "door leaf"; 塔 "tower, pagoda"; 食堂 "dining hall"; 飯店 "restaurant" (hotel is 旅館); 地下道 no longer "tunnel"; excluded senses recorded; stale and history notes removed; stamped.
 - **Grammar consistency** (武明帥 approved): morphology chapter (both versions) examples given objects, 描→猫, 可以 called a prefix; syntax chapter (both) lets 性詞 modify without 之, 走之馬 gloss fixed; 撮 added to the classifier list; 嬉遊 事詞→性詞; Linguistics Features aligned on copula, TAM suffixes, focus, sentence force and wording.
 

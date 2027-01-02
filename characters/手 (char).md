@@ -70,6 +70,8 @@ boundedness: 90
 - <ruby>[[歌手]]<rt>ㄍㄜㄙ⼜</rt></ruby> "singer"
 - <ruby>[[手袋]]<rt>ㄙ⼜ㄉㄚㄧ</rt></ruby> "glove"
 - <ruby>[[手術]]<rt>ㄙ⼜ㄙㄨㄊ</rt></ruby> "surgery, a surgical operation"
+- <ruby>[[手表]]<rt>ㄙ⼜ㄅ⼘ㄨ</rt></ruby> "wristwatch"
+- <ruby>[[手机]]<rt>ㄙ⼜ㄍㄧㄜ</rt></ruby> "mobile phone; cellphone"
 
 ## Derived Characters
 - <ruby>[[失]]<rt>ㄙㄧㄊ</rt></ruby> "lose"

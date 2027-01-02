@@ -85,6 +85,7 @@ A separate character, 諷 (言 + 風, "to satirize, to criticize indirectly"), b
 - <ruby>[[風俗]]<rt>ㄈㄨㄫㄙㄛㄎ</rt></ruby> "customs"
 - <ruby>[[微風]]<rt>ㄇㄨㄧㄈㄨㄫ</rt></ruby> "breeze; gentle wind"
 - <ruby>[[旋風]]<rt>ㄙ⼔ㄋㄈㄨㄫ</rt></ruby> "whirlwind"
+- <ruby>[[扇風机]]<rt>ㄙ⼶ㄋㄈㄨㄫㄍㄧㄜ</rt></ruby> "electric fan"
 
 ## Chengyu
 - <ruby>[[弱不禁風]]<rt>ㄋ⼘ㄎㄅㄛㄊㄍㄧㄇㄈㄨㄫ</rt></ruby> "so frail as to be unable to withstand the wind"

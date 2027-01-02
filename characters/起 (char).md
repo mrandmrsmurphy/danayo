@@ -56,6 +56,7 @@ boundedness: 100
 - <ruby>[[起死]]<rt>ㄎㄧㄙㄧㄜ</rt></ruby> "to bring the dead back to life (medically)"
 - <ruby>[[起訴]]<rt>ㄎㄧㄙㄛ</rt></ruby> "indict"
 - <ruby>[[起源]]<rt>ㄎㄧ⼔ㄋ</rt></ruby> "origin"
+- <ruby>[[起重机]]<rt>ㄎㄧㄑㄛㄫㄍㄧㄜ</rt></ruby> "crane (machine); hoist"
 
 ## Chengyu
 - <ruby>[[起死回生]]<rt>ㄎㄧㄙㄧㄜㄏㄛㄧㄙㄚㄫ</rt></ruby> "to rescue a hopeless situation, to revive what seemed already lost"

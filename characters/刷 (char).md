@@ -57,3 +57,4 @@ boundedness: 90
 ## Words
 - <ruby>[[刷]]<rt>ㄙ⺢ㄊ</rt></ruby> "brush; scrub" (stand-in for 刷)
 - <ruby>[[刷子]]<rt>ㄙ⺢ㄊㄐㄜ</rt></ruby> "brush"
+- <ruby>[[印刷机]]<rt>ㄧㄋㄙ⺢ㄊㄍㄧㄜ</rt></ruby> "printing press"

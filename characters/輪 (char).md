@@ -64,3 +64,5 @@ Simplified Chinese form of 輪. SKIP 1-4-4 (computed: EDRDG does not list it); 8
 - <ruby>[[輪回]]<rt>ㄌㄨㄋㄏㄛㄧ</rt></ruby> "saṃsāra; cycle of rebirth"
 - <ruby>[[法輪]]<rt>ㄈㄚㄆㄌㄨㄋ</rt></ruby> "wheel of dharma"
 - <ruby>[[輪番]]<rt>ㄌㄨㄋㄈㄚㄋ</rt></ruby> "rotating duty"
+- <ruby>[[歯輪]]<rt>ㄑㄧㄌㄨㄋ</rt></ruby> "gear; cogwheel"
+- <ruby>[[輪椅]]<rt>ㄌㄨㄋ·ㄜㄧ</rt></ruby> "wheelchair"

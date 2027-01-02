@@ -74,6 +74,7 @@ boundedness: 90
 - <ruby>[[重力]]<rt>ㄑㄛㄫㄌㄧㄎ</rt></ruby> "gravity"
 - <ruby>[[重量]]<rt>ㄑㄛㄫㄌ⼘ㄫ</rt></ruby> "weight"
 - <ruby>[[重罪]]<rt>ㄑㄛㄫㄐㄛㄧ</rt></ruby> "felony"
+- <ruby>[[起重机]]<rt>ㄎㄧㄑㄛㄫㄍㄧㄜ</rt></ruby> "crane (machine); hoist"
 
 ## Chengyu
 - <ruby>[[義重於音]]<rt>ㄜㄧㄑㄛㄫㄛㄨㄇ</rt></ruby> "Meaning is more important than sound"

@@ -62,3 +62,4 @@ Simplified Chinese form of 載. SKIP 3-6-4 (computed: EDRDG does not list it); 1
 - <ruby>[[転載]]<rt>ㄐ⼔ㄋㄐㄚㄧ</rt></ruby> "reprint, reproduce, forward"
 - <ruby>[[搭載]]<rt>ㄊㄚㄆㄐㄚㄧ</rt></ruby> "transport"
 - <ruby>[[下載]]<rt>ㄏㄚㄐㄚㄧ</rt></ruby> "download"
+- <ruby>[[上載]]<rt>ㄙ⼘ㄫㄐㄚㄧ</rt></ruby> "upload"

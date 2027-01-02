@@ -64,3 +64,4 @@ Traditional form of 鹸, "alkali, lye". SKIP 1-11-13; 24 strokes. It has no rank
 ## Words
 - <ruby>[[鹸]]<rt>ㄑㄝㄇ</rt></ruby> "base, alkali"
 - <ruby>[[鹸素]]<rt>ㄑㄝㄇㄙㄛ</rt></ruby> "sodium"
+- <ruby>[[石鹸]]<rt>ㄙㄝㄎㄑㄝㄇ</rt></ruby> "soap"

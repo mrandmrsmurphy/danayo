@@ -67,6 +67,7 @@ Simplified Chinese form of 鏡. SKIP 1-5-11 (computed: EDRDG does not list it); 
 - <ruby>[[三稜鏡]]<rt>ㄙㄚㄇㄌㄨㄫㄍ⼶ㄫ</rt></ruby> "prism"
 - <ruby>[[咸鏡]]<rt>ㄏㄚㄇㄍ⼶ㄫ</rt></ruby> "Hamgyong"
 - <ruby>[[望遠鏡]]<rt>ㄇㄚㄫㄛㄋㄍ⼶ㄫ</rt></ruby> "telescope"
+- <ruby>[[顕微鏡]]<rt>ㄏㄝㄋㄇㄨㄧㄍ⼶ㄫ</rt></ruby> "microscope"
 
 ## Chengyu
 - <ruby>[[鏡花水月]]<rt>ㄍ⼶ㄫㄏ⺢ㄙㄨ⼔ㄊ</rt></ruby> "je ne sais quoi, fantasy, illusion"

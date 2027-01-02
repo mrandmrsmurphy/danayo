@@ -17,7 +17,6 @@ skip_number: 1-4-5
 grade_level: "6"
 pos: 名詞
 english:
-  - design
   - handle
 羅馬字: byeng
 諺文: "병"
@@ -49,5 +48,5 @@ date-last-perfect: 2026-12-27
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 3](../lookup/HSK/Old%20HSK%203.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅂ](../lookup/Korean/Korean%20Name%20ㅂ.md)
 
 ## Words
-- <ruby>[[柄]]<rt>ㄅ⼶ㄫ</rt></ruby> "design, handle" (stand-in for 柄)
+- <ruby>[[柄]]<rt>ㄅ⼶ㄫ</rt></ruby> "handle (stand-in for 柄)" (stand-in for 柄)
 - <ruby>[[柄国]]<rt>ㄅ⼶ㄫㄍㄛㄎ</rt></ruby> "to rule (literary)"

@@ -58,3 +58,4 @@ boundedness: 90
 - <ruby>[[架空]]<rt>ㄍㄚ·ㄎㄛㄫ</rt></ruby> "imaginary"
 - <ruby>[[十字架]]<rt>ㄙㄧㄆㄐㄧㄍㄚ</rt></ruby> "the cross, a crucifix"
 - <ruby>[[書架]]<rt>ㄙ⼄ㄍㄚ</rt></ruby> "bookshelf; bookcase"
+- <ruby>[[担架]]<rt>ㄉㄚㄇㄍㄚ</rt></ruby> "stretcher; litter"

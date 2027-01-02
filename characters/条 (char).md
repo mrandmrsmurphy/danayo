@@ -67,6 +67,7 @@ Traditional form (kyūjitai) of 条, "strip, twig". SKIP 1-2-9; 11 strokes. It r
 - <ruby>[[条件]]<rt>ㄐㄛㄍ⼶ㄋ</rt></ruby> "condition, prerequisite"
 - <ruby>[[条約]]<rt>ㄐㄛ⼘ㄎ</rt></ruby> "pact, treaty"
 - <ruby>[[星条旗]]<rt>ㄙㄝㄫㄐㄛ·ㄎㄧ</rt></ruby> "stars and stripes"
+- <ruby>[[発条]]<rt>ㄈㄚㄊㄐㄛ</rt></ruby> "spring (mechanical)"
 
 ## Derived Characters
 - <ruby>[[篠]]<rt>ㄙㄛㄨ</rt></ruby> "dwarf bamboo"

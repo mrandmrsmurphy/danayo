@@ -73,4 +73,4 @@ Simplified Chinese form of 針. SKIP 1-5-2 (computed: EDRDG does not list it); 7
 - <ruby>[[懸針豎]]<rt>ㄏ⼔ㄋㄐㄧㄇㄙㄨ</rt></ruby> "hanging-needle vertical (calligraphy stroke)"
 - <ruby>[[針葉樹]]<rt>ㄐㄧㄇ⼄ㄆㄙㄨ</rt></ruby> "a conifer, softwood tree"
 - <ruby>[[針葉林]]<rt>ㄐㄧㄇ⼄ㄆㄌㄧㄇ</rt></ruby> "the taiga, a conifer forest"
-
+- <ruby>[[指南針]]<rt>ㄐㄧㄜ·ㄋㄚㄇㄐㄧㄇ</rt></ruby> "compass (magnetic)"
