@@ -75,6 +75,7 @@ boundedness: 80
 - <ruby>[[指小詞]]<rt>ㄐㄧㄜㄙㄛㄙㄚ</rt></ruby> "diminutive"
 - <ruby>[[小刀]]<rt>ㄙㄛㄊㄚㄨ</rt></ruby> "small knife; knife"
 - <ruby>[[狭小]]<rt>ㄏㄚㄆㄙㄛ</rt></ruby> "narrow; cramped"
+- <ruby>[[小売]]<rt>ㄙㄛㄇㄚㄧ</rt></ruby> "retail"
 
 ## Chengyu
 - <ruby>[[大同小異]]<rt>ㄉㄚㄧㄉㄛㄫㄙㄛㄧ</rt></ruby> "broadly the same with minor differences; essentially alike"

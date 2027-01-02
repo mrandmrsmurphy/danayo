@@ -74,6 +74,7 @@ An obsolete Singapore simplified form of 開 (门 + 开), kept as a bare mention
 - <ruby>[[開]]<rt>ㄎㄚㄧ</rt></ruby> "open"
 - <ruby>[[開幕]]<rt>ㄎㄚㄧㄇㄚㄎ</rt></ruby> "opening"
 - <ruby>[[開関]]<rt>ㄎㄚㄧㄍ⺢ㄇ</rt></ruby> "a switch"
+- <ruby>[[開店]]<rt>ㄎㄚㄧㄉㄝㄇ</rt></ruby> "open a shop; open for the day"
 
 ## Chengyu
 - <ruby>[[開天辟地]]<rt>ㄎㄚㄧㄊㄝㄋㄆㄧㄎㄉㄧㄜ</rt></ruby> "Open Heaven, Crack the Earth"

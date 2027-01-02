@@ -75,3 +75,4 @@ The simplified Chinese form of 關 (丷 over 天); Wiktionary lists 關, 関 and
 - <ruby>[[税関]]<rt>ㄙㄝㄍ⺢ㄇ</rt></ruby> "customs, a customs house"
 - <ruby>[[開関]]<rt>ㄎㄚㄧㄍ⺢ㄇ</rt></ruby> "a switch"
 - <ruby>[[関節炎]]<rt>ㄍ⺢ㄇㄐㄝㄊㄝㄇ</rt></ruby> "arthritis"
+- <ruby>[[関税]]<rt>ㄍ⺢ㄇㄙㄝ</rt></ruby> "tariff; customs duty"

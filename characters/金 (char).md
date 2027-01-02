@@ -152,6 +152,7 @@ boundedness: 90
 - <ruby>[[現金]]<rt>ㄏ⼶ㄋㄍㄧㄇ</rt></ruby> "cash — money in notes and coins"
 - <ruby>[[金字塔]]<rt>ㄍㄧㄇㄐㄧㄊㄚㄆ</rt></ruby> "a pyramid"
 - <ruby>[[金剛山]]<rt>ㄍㄧㄇㄍㄚㄫㄙㄚㄋ</rt></ruby> "Mount Kumgang"
+- <ruby>[[借金]]<rt>ㄐㄚㄍㄧㄇ</rt></ruby> "borrowed money; debt"
 
 ## Chengyu
 - <ruby>[[一刻千金]]<rt>ㄧㄊㄎㄨㄎㄑㄝㄋㄍㄧㄇ</rt></ruby> "each moment is precious because time passes quickly"

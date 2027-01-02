@@ -62,6 +62,7 @@ Simplified Chinese form of 閉. SKIP 3-3-3 (computed: EDRDG does not list it); 6
 - <ruby>[[自閉]]<rt>ㄐㄧㄜㄅㄝㄧ</rt></ruby> "autistic; self-isolating"
 - <ruby>[[自閉症]]<rt>ㄐㄧㄜㄅㄝㄧㄐㄧㄫ</rt></ruby> "autism"
 - <ruby>[[閉幕]]<rt>ㄅㄝㄧㄇㄚㄎ</rt></ruby> "closing"
+- <ruby>[[閉店]]<rt>ㄅㄝㄧㄉㄝㄇ</rt></ruby> "close a shop; closing time"
 
 ## Chengyu
 - <ruby>[[先填後閉]]<rt>ㄙㄝㄋㄉㄝㄋㄏㄨㄛㄅㄝㄧ</rt></ruby> "fill first, close after"

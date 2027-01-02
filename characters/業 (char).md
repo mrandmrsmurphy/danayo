@@ -76,6 +76,7 @@ Simplified Chinese form of 業, and also used as a variant of 丘 and of 北 ([W
 - <ruby>[[業報]]<rt>ㄝㄆㄅㄚㄨ</rt></ruby> "the consequence of a sin"
 - <ruby>[[罪業]]<rt>ㄐㄛㄧㄝㄆ</rt></ruby> "sin as a deed; a sinful act"
 - <ruby>[[業力]]<rt>ㄝㄆㄌㄧㄎ</rt></ruby> "the power of sin"
+- <ruby>[[営業]]<rt>⼶ㄫ·ㄝㄆ</rt></ruby> "do business; be open for business"
 
 ## Chengyu
 - <ruby>[[成家立業]]<rt>ㄙㄧㄫㄍㄚㄌㄧㄆ·ㄝㄆ</rt></ruby> "Get married and start a job"

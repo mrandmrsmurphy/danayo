@@ -58,6 +58,7 @@ boundedness: 75
 - <ruby>[[部品]]<rt>ㄅㄛㄨ·ㄆㄨㄇ</rt></ruby> "part, component"
 - <ruby>[[作品]]<rt>ㄐㄚㄎㄆㄨㄇ</rt></ruby> "work"
 - <ruby>[[食品]]<rt>ㄙㄧㄎㄆㄨㄇ</rt></ruby> "food"
+- <ruby>[[商品]]<rt>ㄙ⼘ㄫㄆㄨㄇ</rt></ruby> "merchandise; goods"
 
 ## Derived Characters
 - <ruby>[[臨]]<rt>ㄌㄧㄇ</rt></ruby> "draw near; approach"

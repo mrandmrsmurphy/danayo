@@ -11,7 +11,7 @@ tags: [lookup]
 
 ## Characters
 
-1. <ruby>[乎](characters/乎%20(char).md)<rt>ㄏㄛ</rt></ruby> "did"
+1. <ruby>[乎](characters/乎%20(char).md)<rt>ㄏㄛ</rt></ruby> "question particle"
 2. <ruby>[未](characters/未%20(char).md)<rt>ㄇㄨㄧ</rt></ruby> "not yet"
 3. <ruby>[本](characters/本%20(char).md)<rt>ㄅㄛㄋ</rt></ruby> "foundation"
 4. <ruby>[禾](characters/禾%20(char).md)<rt>ㄏ⺢</rt></ruby> "grain"

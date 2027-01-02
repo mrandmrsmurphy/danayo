@@ -77,6 +77,7 @@ The simplified Chinese form of 節 (艹 over 卩); Wiktionary's 节 page names �
 - <ruby>[[双節棍]]<rt>ㄙ⺢ㄫㄐㄝㄊㄏㄛㄋ</rt></ruby> "nunchucks"
 - <ruby>[[関節]]<rt>ㄍ⺢ㄇㄐㄝㄊ</rt></ruby> "joint (anatomical)"
 - <ruby>[[関節炎]]<rt>ㄍ⺢ㄇㄐㄝㄊㄝㄇ</rt></ruby> "arthritis"
+- <ruby>[[節約]]<rt>ㄐㄝㄊ·⼘ㄎ</rt></ruby> "economize; save; thrift"
 
 ## Derived Characters
 - <ruby>[[櫛 (char)|櫛]]<rt>ㄐㄜㄊ</rt></ruby> "comb"

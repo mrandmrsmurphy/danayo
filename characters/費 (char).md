@@ -64,3 +64,4 @@ Simplified Chinese form of 費. SKIP 2-5-4 (computed: EDRDG does not list it); 9
 - <ruby>[[費用]]<rt>ㄈㄚㄧ⼄ㄫ</rt></ruby> "expense; cost; fee"
 - <ruby>[[婚費]]<rt>ㄏㄛㄋㄈㄚㄧ</rt></ruby> "marriage expenses"
 - <ruby>[[浪費]]<rt>ㄌㄚㄫㄈㄚㄧ</rt></ruby> "to waste, squander"
+- <ruby>[[消費]]<rt>ㄙ⼄ㄨㄈㄚㄧ</rt></ruby> "consume; consumption"

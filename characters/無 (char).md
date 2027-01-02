@@ -93,6 +93,7 @@ No link to 無 found on Wiktionary beyond its structure (忄 + 無, "regretful, 
 - <ruby>[[無視]]<rt>ㄇㄜㄙㄧㄜ</rt></ruby> "to ignore, disregard"
 - <ruby>[[無神論]]<rt>ㄇㄜㄙㄧㄋㄌㄛㄋ</rt></ruby> "atheism"
 - <ruby>[[無色界]]<rt>ㄇㄜㄙㄧㄎㄍ⼶</rt></ruby> "formless realm"
+- <ruby>[[無料]]<rt>ㄇㄜㄌ⼘ㄨ</rt></ruby> "free of charge"
 
 ## Chengyu
 - <ruby>[[国士無双]]<rt>ㄍㄛㄎㄙㄚㄧㄇㄜㄙ⺢ㄫ</rt></ruby> "exceptional gentleman"

@@ -55,6 +55,6 @@ date-last-perfect: 2026-12-27
 "Tired"; a variant of 券. SKIP 2-6-2; 8 strokes. Radical 019 力. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[券]]<rt>ㄎㄛㄋ</rt></ruby> "bond, certificate" (stand-in for 券)
+- <ruby>[[券]]<rt>ㄎㄛㄋ</rt></ruby> "ticket, certificate, bond (stand-in for 券)" (stand-in for 券)
 - <ruby>[[証券]]<rt>ㄐㄧㄫㄎㄛㄋ</rt></ruby> "security"
 - <ruby>[[旅券]]<rt>ㄌ⼄ㄎㄛㄋ</rt></ruby> "passport"

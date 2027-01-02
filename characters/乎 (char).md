@@ -17,8 +17,7 @@ skip_number: 4-5-3
 grade_level: "2"
 pos: 感詞
 english:
-  - did
-  - do
+  - question particle (do…? did…?)
 羅馬字: ho
 諺文: 호
 joyo_level: 日本人名用漢字
@@ -59,7 +58,7 @@ A rare variant form of 乎; Wiktionary's 𠂞 page redirects to 乎, and 乎 lis
 A rare variant form of 乎, listed beside 𠂞 on 乎's Wiktionary page. Kept as a bare mention. SKIP 4-5-3 (computed: EDRDG does not list it); 5 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[乎]]<rt>ㄏㄛ</rt></ruby> "did; do" (stand-in for 乎)
+- <ruby>[[乎]]<rt>ㄏㄛ</rt></ruby> "question particle (do…? did…?)" (stand-in for 乎)
 - <ruby>[[不亦V乎]]<rt>ㄅㄛㄊ·ㄜㄎㄏㄛ</rt></ruby> "circumfix for rhetorical questions"
 - <ruby>[[幾乎]]<rt>ㄍㄧㄜㄏㄛ</rt></ruby> "almost"
 

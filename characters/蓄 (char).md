@@ -53,3 +53,4 @@ date-last-perfect: 2026-12-27
 ## Words
 - <ruby>[[蓄]]<rt>ㄑㄨㄎ</rt></ruby> "store; save; hoard; gather" (stand-in for 蓄)
 - <ruby>[[蓄積]]<rt>ㄑㄨㄎㄐㄝㄎ</rt></ruby> "to accumulate; accumulation"
+- <ruby>[[貯蓄]]<rt>ㄐㄛㄑㄨㄎ</rt></ruby> "savings"

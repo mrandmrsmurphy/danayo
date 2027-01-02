@@ -246,7 +246,7 @@ These 135 bring your total to 200.  They are grouped by shape, using the first n
 - <ruby>生<rt>ㄙㄚㄫ</rt></ruby> - life (5 strokes, 4-5-2)
 - <ruby>出<rt>ㄑㄨㄊ</rt></ruby> - exit (5 strokes, 4-5-2)
 - <ruby>未<rt>ㄇㄨㄧ</rt></ruby> - not yet (5 strokes, 4-5-3)
-- <ruby>乎<rt>ㄏㄛ</rt></ruby> - did, do (5 strokes, 4-5-3)
+- <ruby>乎<rt>ㄏㄛ</rt></ruby> - question particle (do…? did…?) (5 strokes, 4-5-3)
 - <ruby>死<rt>ㄙㄧㄜ</rt></ruby> - die (6 strokes, 4-6-1)
 - <ruby>両<rt>ㄌ⼘ㄫ</rt></ruby> - both (6 strokes, 4-6-1)
 - <ruby>里<rt>ㄌㄧ</rt></ruby> - village (7 strokes, 4-7-1)

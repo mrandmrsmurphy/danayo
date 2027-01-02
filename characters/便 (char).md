@@ -52,9 +52,9 @@ boundedness: 80
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
 
 ## Words
-- <ruby>[[便]]<rt>ㄅ⼶ㄋ</rt></ruby> "cheap" (stand-in for 便)
+- <ruby>[[便]]<rt>ㄅ⼶ㄋ</rt></ruby> "cheap, shoddy (stand-in for 便)" (stand-in for 便)
 - <ruby>[[方便]]<rt>ㄈㄚㄫㄅ⼶ㄋ</rt></ruby> "suitable, convenient (Mandarin/Cantonese); expedient means (Korean/Japanese); means, vehicle (Vietnamese)"
-- <ruby>[[便宜]]<rt>ㄅ⼶ㄋㄜㄧ</rt></ruby> "cheap; inexpensive"
+- <ruby>[[便宜]]<rt>ㄅ⼶ㄋㄜㄧ</rt></ruby> "good bargain; advantageous; convenient"
 - <ruby>[[大便]]<rt>ㄉㄚㄧㄅ⼶ㄋ</rt></ruby> "shit; feces"
 - <ruby>[[以便]]<rt>ㄧㄅ⼶ㄋ</rt></ruby> "in order that"
 - <ruby>[[郵便]]<rt>ㄨㄛㄅ⼶ㄋ</rt></ruby> "mail; post"

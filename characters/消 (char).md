@@ -58,3 +58,4 @@ date-last-perfect: 2026-12-27
 - <ruby>[[消防局]]<rt>ㄙ⼄ㄨㄅㄚㄫㄍ⼄ㄎ</rt></ruby> "fire department"
 - <ruby>[[消失]]<rt>ㄙ⼄ㄨㄙㄧㄊ</rt></ruby> "vanish"
 - <ruby>[[消火]]<rt>ㄙ⼄ㄨㄏ⺢</rt></ruby> "put out a fire; extinguish"
+- <ruby>[[消費]]<rt>ㄙ⼄ㄨㄈㄚㄧ</rt></ruby> "consume; consumption"

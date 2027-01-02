@@ -16,7 +16,7 @@ Each entry shows at most its first three English meanings; the character page li
 
 1. <ruby>[[不 (char)|不]]<rt>ㄅㄛㄊ</rt></ruby> - not
 2. <ruby>[[久 (char)|久]]<rt>ㄍ⼜</rt></ruby> - long time (ago)
-3. <ruby>[[乎 (char)|乎]]<rt>ㄏㄛ</rt></ruby> - did, do
+3. <ruby>[[乎 (char)|乎]]<rt>ㄏㄛ</rt></ruby> - question particle (do…? did…?)
 4. <ruby>[[乗 (char)|乗]]<rt>ㄙㄨㄫ</rt></ruby> - ride
 5. <ruby>[[争]]<rt>ㄐㄚㄫ</rt></ruby> - fight, dispute
 6. <ruby>[[京]]<rt>ㄍ⼶ㄫ</rt></ruby> - capitol

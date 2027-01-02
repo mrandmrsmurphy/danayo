@@ -59,3 +59,4 @@ Simplified Chinese form of 訂. SKIP 1-2-2 (computed: EDRDG does not list it); 4
 ## Words
 - <ruby>[[訂]]<rt>ㄊㄝㄫ</rt></ruby> "revise, correct" (stand-in for 訂)
 - <ruby>[[校訂]]<rt>ㄏ⼘ㄨㄊㄝㄫ</rt></ruby> "revise"
+- <ruby>[[訂購]]<rt>ㄊㄝㄫㄍㄛㄨ</rt></ruby> "order (goods)"

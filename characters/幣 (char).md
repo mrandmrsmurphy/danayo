@@ -56,8 +56,9 @@ date-last-perfect: 2026-12-27
 Simplified Chinese form of 幣. SKIP 2-1-3 (computed: EDRDG does not list it); 4 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[幣]]<rt>ㄆㄝ</rt></ruby> "cash" (stand-in for 幣)
+- <ruby>[[幣]]<rt>ㄆㄝ</rt></ruby> "currency (stand-in for 幣)" (stand-in for 幣)
 - <ruby>[[貨幣]]<rt>ㄏ⺢·ㄆㄝ</rt></ruby> "currency; money"
 - <ruby>[[造幣局]]<rt>ㄑㄚㄨ·ㄆㄝㄍ⼄ㄎ</rt></ruby> "mint"
 - <ruby>[[紙幣]]<rt>ㄐㄝ·ㄆㄝ</rt></ruby> "banknote"
 - <ruby>[[人民幣]]<rt>ㄋㄧㄋㄇㄧㄋㄆㄝ</rt></ruby> "yuan, renminbi"
+- <ruby>[[硬幣]]<rt>ㄚㄫㄆㄝ</rt></ruby> "coin"

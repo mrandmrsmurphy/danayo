@@ -228,7 +228,7 @@ The particles for these cases include:
 - <ruby>[所謂](../words/所謂.md)<rt>ㄙㄜㄨㄧ</rt></ruby>: so-called
 - <ruby>[于](../words/于.md)<rt>ㄨ</rt></ruby>: to (dative particle, 与格): marks the animate goal of a verb
 - <ruby>[只](../words/只.md)<rt>ㄑㄝ</rt></ruby>: only (restrictive topic-retaining particle, suffixed to a noun phrase: 一人只, 'only one person') — contrasts with additive [[且]]; see also [[唯]], the prefixing modifier
-- <ruby>[乎](../words/乎.md)<rt>ㄏㄛ</rt></ruby>: did, do (sentence-final question particle, classical register)
+- <ruby>[乎](../words/乎.md)<rt>ㄏㄛ</rt></ruby>: sentence-final question particle (do…? did…?).
 - <ruby>[也](../words/也.md)<rt>⼘</rt></ruby>: as for; EMPHASIS (topic marker / assertive sentence-final particle, classical register)
 - <ruby>[公](../words/公.md)<rt>ㄍㄛㄫ</rt></ruby>: sir (honorific suffix): attaches to a personal name or title to add a respectful, deferential nuance, paralleling Japanese -さん and Korean -님
 

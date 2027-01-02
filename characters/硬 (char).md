@@ -56,3 +56,4 @@ date-last-perfect: 2026-12-27
 - <ruby>[[硬口蓋]]<rt>ㄚㄫ·ㄎㄛㄨ·ㄍㄚㄧ</rt></ruby> "hard palate; palatal"
 - <ruby>[[硬度]]<rt>ㄚㄫㄉㄛ</rt></ruby> "hardness"
 - <ruby>[[硬盤]]<rt>ㄚㄫㄅㄚㄋ</rt></ruby> "hard drive"
+- <ruby>[[硬幣]]<rt>ㄚㄫㄆㄝ</rt></ruby> "coin"

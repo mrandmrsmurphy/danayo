@@ -63,4 +63,4 @@ Simplified Chinese form of 險. SKIP 1-3-6 (computed: EDRDG does not list it); 9
 - <ruby>[[険]]<rt>ㄏㄝㄇ</rt></ruby> "precipitous; steep; dangerous" (stand-in for 険 (char))
 - <ruby>[[危険]]<rt>⼔ㄧㄏㄝㄇ</rt></ruby> "dangerous, risky, perilous"
 - <ruby>[[冒険]]<rt>ㄇㄚㄨㄏㄝㄇ</rt></ruby> "adventure; risk"
-- <ruby>[[保険]]<rt>ㄅㄚㄨㄏㄝㄇ</rt></ruby> "insure"
+- <ruby>[[保険]]<rt>ㄅㄚㄨㄏㄝㄇ</rt></ruby> "insurance; insure"

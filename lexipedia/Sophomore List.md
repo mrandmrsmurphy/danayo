@@ -29,7 +29,7 @@ Mark Rosenfelder, in his *Language Construction Kit*, has a list that comes afte
 * smart - <ruby>[聡明](../words/聡明.md)<rt>ㄑㄛㄫㄇ⼶ㄫ</rt></ruby>, stupid - <ruby>[愚](../words/愚.md)<rt>ㄨ</rt></ruby>
 * real - <ruby>[真](../words/真.md)<rt>ㄐㄧㄋ</rt></ruby> , fake - <ruby>[贋](../words/贋.md)<rt>ㄚㄋ</rt></ruby> *or [不真](../words/不真.md)*
 * upper - <ruby>[上](../words/上.md)<rt>ㄙ⼘ㄫ</rt></ruby> , lower - <ruby>[下](../words/下.md)<rt>ㄏㄚ</rt></ruby>
-* expensive - <ruby>[高価](../words/高価.md)<rt>ㄍㄚㄨㄍㄚ</rt></ruby> , cheap - <ruby>[便](../words/便.md)<rt>ㄅ⼶ㄋ</rt></ruby>
+* expensive - <ruby>[高価](../words/高価.md)<rt>ㄍㄚㄨㄍㄚ</rt></ruby> , cheap - <ruby>[便宜](../words/便宜.md)<rt>ㄅ⼶ㄋㄜㄧ</rt></ruby>
 * sweet - <ruby>[甘](../words/甘.md)<rt>ㄍㄚㄇ</rt></ruby> , sour - <ruby>[酸](../words/酸.md)<rt>ㄙ⺢ㄋ</rt></ruby>
 * strong - <ruby>[強](../words/強.md)<rt>ㄍ⼘ㄫ</rt></ruby> , weak - <ruby>[弱](../words/弱.md)<rt>ㄋ⼘ㄎ</rt></ruby>
 * different - <ruby>[不同](../words/不同.md)<rt>ㄅㄛㄊㄉㄛㄫ</rt></ruby> , same - <ruby>[同一](../words/同一.md)<rt>ㄉㄛㄫㄧㄊ</rt></ruby>

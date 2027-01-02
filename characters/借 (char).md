@@ -60,6 +60,7 @@ A separate character (艹 + 耤, "mat, pad; to rely on"); Wiktionary's 藉 page 
 - <ruby>[[借]]<rt>ㄐㄚ</rt></ruby> "to borrow; lend" (stand-in for 借)
 - <ruby>[[仮借]]<rt>ㄍㄚㄐㄚ</rt></ruby> "to make use of; borrow"
 - <ruby>[[借鑑]]<rt>ㄐㄚㄍㄚㄇ</rt></ruby> "draw lessons from; learn from"
+- <ruby>[[借金]]<rt>ㄐㄚㄍㄧㄇ</rt></ruby> "borrowed money; debt"
 
 ## Derived Characters
 - <ruby>[[措]]<rt>ㄑㄛ</rt></ruby> "to arrange"

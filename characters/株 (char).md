@@ -52,6 +52,7 @@ date-last-perfect: 2026-12-27
 
 ## Words
 - <ruby>[[株]]<rt>ㄉㄨ</rt></ruby> "stock, root, stump" (stand-in for 株)
+- <ruby>[[株式]]<rt>ㄉㄨㄙㄧㄎ</rt></ruby> "shares; stock"
 
 ## Chengyu
 - <ruby>[[守株待兎]]<rt>ㄙ⼜ㄉㄨㄉㄚㄧㄊㄛ</rt></ruby> "guarding the stump, waiting for luck to repeat"
