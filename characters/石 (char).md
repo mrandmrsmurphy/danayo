@@ -81,6 +81,7 @@ boundedness: 90
 - <ruby>[[員石]]<rt>ㄨㄋㄙㄝㄎ</rt></ruby> "meteorite"
 - <ruby>[[大理石]]<rt>ㄉㄚㄧㄌㄧㄙㄝㄎ</rt></ruby> "marble"
 - <ruby>[[宝石]]<rt>ㄅㄚㄨㄙㄝㄎ</rt></ruby> "a jewel, gem"
+- <ruby>[[化石]]<rt>ㄏ⺢ㄙㄝㄎ</rt></ruby> "fossil"
 
 ## Chengyu
 - <ruby>[[電光石火]]<rt>ㄉㄝㄋㄎ⺢ㄫㄙㄝㄎㄏ⺢</rt></ruby> "gone in a flash, in the blink of an eye"

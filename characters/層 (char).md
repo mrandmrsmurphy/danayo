@@ -61,3 +61,4 @@ Simplified Chinese form of 層, written 尸 around 云. SKIP 3-3-4 (computed: ED
 ## Words
 - <ruby>[[層]]<rt>ㄑㄜㄫ</rt></ruby> "stratum" (stand-in for 層)
 - <ruby>[[古層]]<rt>ㄍㄛㄑㄜㄫ</rt></ruby> "ancient stratum, archaic layer"
+- <ruby>[[地層]]<rt>ㄉㄧㄜㄑㄜㄫ</rt></ruby> "stratum; geological layer"

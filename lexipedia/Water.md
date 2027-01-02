@@ -115,7 +115,7 @@ Cross-listed from [Movement](../lexipedia/Movement.md) and [Sin](../lexipedia/Si
 Cross-listed from [Nature](../lexipedia/Nature.md).
 
 - <ruby>[沼沢](../words/沼沢.md)<rt>ㄐㄛㄨㄉㄚㄎ</rt></ruby>: swamp, bog.
-- <ruby>[薮沢](../words/薮沢.md)<rt>ㄙㄛㄨㄉㄚㄎ</rt></ruby>: marsh, swamp.
+- <ruby>[薮沢](../words/薮沢.md)<rt>ㄙㄛㄨㄉㄚㄎ</rt></ruby>: a reedy marsh.
 
 ### Tides, Currents & Floods
 

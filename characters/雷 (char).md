@@ -68,6 +68,7 @@ Listed among 雷's forms on Wiktionary as an alternate form of 雷 ("thunder"), 
 - <ruby>[[佛雷素]]<rt>ㄅㄨㄊㄌㄛㄧㄙㄛ</rt></ruby> "flerovium"
 - <ruby>[[雷金]]<rt>ㄌㄛㄧㄍㄧㄇ</rt></ruby> "thorium"
 - <ruby>[[味雷]]<rt>ㄇㄨㄧㄌㄛㄧ</rt></ruby> "taste bud"
+- <ruby>[[雷雨]]<rt>ㄌㄛㄧㄨ</rt></ruby> "thunderstorm"
 
 ## Derived Characters
 - <ruby>[[儡]]<rt>ㄌㄛㄧ</rt></ruby> "puppet"

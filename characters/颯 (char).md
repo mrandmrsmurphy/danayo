@@ -56,4 +56,4 @@ date-last-perfect: 2026-12-27
 Simplified Chinese form of 颯. SKIP 1-5-4 (computed: EDRDG does not list it); 9 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[颯]]<rt>ㄙㄚㄆ</rt></ruby> "sound of wind, gale" (stand-in for 颯)
+- <ruby>[[颯]]<rt>ㄙㄚㄆ</rt></ruby> "sound of wind" (stand-in for 颯)

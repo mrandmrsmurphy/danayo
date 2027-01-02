@@ -137,6 +137,7 @@ boundedness: 90
 - <ruby>[[大帝]]<rt>ㄉㄚㄧㄊㄝㄧ</rt></ruby> "the Great; great emperor"
 - <ruby>[[大同江]]<rt>ㄉㄚㄧㄉㄛㄫㄍㄚㄫ</rt></ruby> "Taedong River"
 - <ruby>[[大越]]<rt>ㄉㄚㄧ⼔ㄊ</rt></ruby> "Dai Viet"
+- <ruby>[[大雨]]<rt>ㄉㄚㄧㄨ</rt></ruby> "heavy rain"
 
 ## Chengyu
 - <ruby>[[大同小異]]<rt>ㄉㄚㄧㄉㄛㄫㄙㄛㄧ</rt></ruby> "broadly the same with minor differences; essentially alike"

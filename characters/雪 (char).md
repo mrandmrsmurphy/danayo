@@ -57,3 +57,5 @@ boundedness: 80
 - <ruby>[[雪]]<rt>ㄙ⼔ㄊ</rt></ruby> "snow" (stand-in for 雪)
 - <ruby>[[雪崩]]<rt>ㄙ⼔ㄊㄅㄨㄫ</rt></ruby> "avalanche"
 - <ruby>[[雪魚]]<rt>ㄙ⼔ㄊ⼄</rt></ruby> "whiting; cod"
+- <ruby>[[雪花]]<rt>ㄙ⼔ㄊㄏ⺢</rt></ruby> "snowflake"
+- <ruby>[[積雪]]<rt>ㄐㄝㄎㄙ⼔ㄊ</rt></ruby> "fallen snow; snow cover"

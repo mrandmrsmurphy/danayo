@@ -56,3 +56,4 @@ date-last-perfect: 2026-12-27
 ## Words
 - <ruby>[[盆]]<rt>ㄆㄨㄋ</rt></ruby> "basin" (stand-in for 盆)
 - <ruby>[[盆栽]]<rt>ㄆㄨㄋㄐㄚㄧ</rt></ruby> "bonsai"
+- <ruby>[[盆地]]<rt>ㄆㄨㄋㄉㄧㄜ</rt></ruby> "basin"

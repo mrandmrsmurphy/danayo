@@ -91,7 +91,10 @@ boundedness: 90
 - <ruby>[[地上]]<rt>ㄉㄧㄜㄙ⼘ㄫ</rt></ruby> "above ground; on the ground"
 - <ruby>[[地下]]<rt>ㄉㄧㄜㄏㄚ</rt></ruby> "underground; basement"
 - <ruby>[[地下鉄]]<rt>ㄉㄧㄜㄏㄚㄊㄝㄊ</rt></ruby> "subway; underground railway; metro"
-- <ruby>[[湿地]]<rt>ㄙㄧㄆㄉㄧㄜ</rt></ruby> "marsh; wetland"
+- <ruby>[[湿地]]<rt>ㄙㄧㄆㄉㄧㄜ</rt></ruby> "wetland"
+- <ruby>[[地面]]<rt>ㄉㄧㄜㄇ⼶ㄋ</rt></ruby> "ground; surface of the ground"
+- <ruby>[[盆地]]<rt>ㄆㄨㄋㄉㄧㄜ</rt></ruby> "basin"
+- <ruby>[[地層]]<rt>ㄉㄧㄜㄑㄜㄫ</rt></ruby> "stratum; geological layer"
 
 ## Chengyu
 - <ruby>[[塩地光世]]<rt>⼶ㄇㄉㄧㄜㄎ⺢ㄫㄙㄝ</rt></ruby> "salt of the earth and light of the world"

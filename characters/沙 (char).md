@@ -86,3 +86,4 @@ date-last-perfect: 2026-12-27
 - <ruby>[[長沙]]<rt>ㄐㄚㄫㄙㄚ</rt></ruby> "Changsha"
 - <ruby>[[沙里院]]<rt>ㄙㄚㄌㄧ⼔ㄋ</rt></ruby> "Sariwon"
 - <ruby>[[沙糖]]<rt>ㄙㄚㄉ⺢ㄫ</rt></ruby> "sugar"
+- <ruby>[[沙丘]]<rt>ㄙㄚㄎ⼜</rt></ruby> "dune"

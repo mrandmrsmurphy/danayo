@@ -60,7 +60,7 @@ The Kangxi radical 47, "river"; the original form of 川. SKIP 1-1-2; 3 strokes.
 - <ruby>[[川]]<rt>ㄑ⺢ㄋ</rt></ruby> "river" (stand-in for 川)
 - <ruby>[[徳川]]<rt>ㄊㄨㄎㄑ⺢ㄋ</rt></ruby> "Tokugawa"
 - <ruby>[[河川]]<rt>ㄏㄚㄑ⺢ㄋ</rt></ruby> "rivers"
-- <ruby>[[山川]]<rt>ㄙㄚㄋㄑ⺢ㄋ</rt></ruby> "scenery"
+- <ruby>[[山川]]<rt>ㄙㄚㄋㄑ⺢ㄋ</rt></ruby> "mountains and rivers; landscape"
 - <ruby>[[四川]]<rt>ㄙㄧㄜㄑ⺢ㄋ</rt></ruby> "Sichuan"
 - <ruby>[[川口]]<rt>ㄑ⺢ㄋㄎㄛㄨ</rt></ruby> "Kawaguchi"
 - <ruby>[[川埼]]<rt>ㄑ⺢ㄋㄎㄧㄜ</rt></ruby> "Kawasaki"

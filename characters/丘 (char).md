@@ -63,6 +63,7 @@ The traditional form of which 丘 is the PRC second-round simplified form (二�
 - <ruby>[[丘]]<rt>ㄎ⼜</rt></ruby> "hill"
 - <ruby>[[丘引]]<rt>ㄎ⼜ㄧㄋ</rt></ruby> "earthworm"
 - <ruby>[[丘陵]]<rt>ㄎ⼜ㄌㄜㄫ</rt></ruby> "hills, rolling hills"
+- <ruby>[[沙丘]]<rt>ㄙㄚㄎ⼜</rt></ruby> "dune"
 
 ## Derived Characters
 - <ruby>[[邱]]<rt>ㄍㄨ</rt></ruby> "hill"

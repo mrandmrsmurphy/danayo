@@ -54,8 +54,8 @@ boundedness: 75
 - <ruby>[[山地]]<rt>ㄙㄚㄋㄉㄧㄜ</rt></ruby> "mountain"
 - <ruby>[[山岡]]<rt>ㄙㄚㄋㄍㄚㄫ</rt></ruby> "hill"
 - <ruby>[[山桃]]<rt>ㄙㄚㄋㄉㄚㄨ</rt></ruby> "Chinese wild peach, David's peach (Prunus davidiana)"
-- <ruby>[[山岳]]<rt>ㄙㄚㄋ·ㄚㄎ</rt></ruby> "mountain peak"
-- <ruby>[[山川]]<rt>ㄙㄚㄋㄑ⺢ㄋ</rt></ruby> "scenery"
+- <ruby>[[山岳]]<rt>ㄙㄚㄋ·ㄚㄎ</rt></ruby> "mountains"
+- <ruby>[[山川]]<rt>ㄙㄚㄋㄑ⺢ㄋ</rt></ruby> "mountains and rivers; landscape"
 - <ruby>[[山脈]]<rt>ㄙㄚㄋㄇㄚㄎ</rt></ruby> "mountain range"
 - <ruby>[[山嶺]]<rt>ㄙㄚㄋㄌㄧㄫ</rt></ruby> "ridge of hills"
 - <ruby>[[山崩]]<rt>ㄙㄚㄋㄅㄨㄫ</rt></ruby> "landslide (not snow)"
@@ -91,6 +91,8 @@ boundedness: 75
 - <ruby>[[金剛山]]<rt>ㄍㄧㄇㄍㄚㄫㄙㄚㄋ</rt></ruby> "Mount Kumgang"
 - <ruby>[[西山朝]]<rt>ㄙㄝㄧㄙㄚㄋㄐㄚㄨ</rt></ruby> "Tay Son dynasty"
 - <ruby>[[山荘]]<rt>ㄙㄚㄋㄐ⺢ㄫ</rt></ruby> "mountain lodge; mountain villa"
+- <ruby>[[山頂]]<rt>ㄙㄚㄋㄐㄝㄫ</rt></ruby> "summit; mountaintop"
+- <ruby>[[氷山]]<rt>ㄅㄧㄫㄙㄚㄋ</rt></ruby> "iceberg"
 
 ## Chengyu
 - <ruby>[[千山萬水]]<rt>ㄑㄝㄋㄙㄚㄋㄇㄛㄋㄙㄨ</rt></ruby> "countless mountains and rivers; a long, arduous journey"

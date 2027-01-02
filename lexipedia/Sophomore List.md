@@ -647,7 +647,7 @@ _These are for place names, not the words themselves_
 	- canyon - <ruby>[峡谷](../words/峡谷.md)<rt>ㄏㄚㄆㄍㄛㄎ</rt></ruby>
 	- cliff - <ruby>[崖](../words/崖.md)<rt>ㄚㄧ</rt></ruby>
 - Harsh :
-	- marsh - <ruby>[湿地](../words/湿地.md)<rt>ㄙㄧㄆㄉㄧㄜ</rt></ruby>
+	- wetland - <ruby>[湿地](../words/湿地.md)<rt>ㄙㄧㄆㄉㄧㄜ</rt></ruby>
 	- swamp - <ruby>[沼沢](../words/沼沢.md)<rt>ㄐㄛㄨㄉㄚㄎ</rt></ruby>
 	- desert - <ruby>[沙漠](../words/沙漠.md)<rt>ㄙㄚ·ㄇㄚㄎ</rt></ruby>
 	- wilderness - <ruby>[荒野](../words/荒野.md)<rt>ㄏ⺢ㄫ⼘</rt></ruby>

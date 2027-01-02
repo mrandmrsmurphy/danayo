@@ -64,6 +64,8 @@ boundedness: 90
 - <ruby>[[雨包]]<rt>ㄨㄅ⼘ㄨ</rt></ruby> "hail"
 - <ruby>[[驟雨]]<rt>ㄙㄚㄨㄨ</rt></ruby> "sudden rain shower; downpour"
 - <ruby>[[熱帯雨林]]<rt>ㄋ⼶ㄊㄊㄚㄧㄨㄌㄧㄇ</rt></ruby> "a rain forest"
+- <ruby>[[大雨]]<rt>ㄉㄚㄧㄨ</rt></ruby> "heavy rain"
+- <ruby>[[雷雨]]<rt>ㄌㄛㄧㄨ</rt></ruby> "thunderstorm"
 
 ## Chengyu
 - <ruby>[[五風十雨]]<rt>ㄛㄈㄨㄫㄙㄧㄆ·ㄨ</rt></ruby> "favorable climate leading to prosperity"

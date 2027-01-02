@@ -57,6 +57,8 @@ boundedness: 40
 - <ruby>[[北氷洋]]<rt>ㄅㄨㄎㄅㄧㄫ⼘ㄫ</rt></ruby> "Arctic Ocean"
 - <ruby>[[南氷洋]]<rt>ㄋㄚㄇㄅㄧㄫ⼘ㄫ</rt></ruby> "Southern Ocean"
 - <ruby>[[氷]]<rt>ㄅㄧㄫ</rt></ruby> "ice"
+- <ruby>[[氷河]]<rt>ㄅㄧㄫㄏㄚ</rt></ruby> "glacier"
+- <ruby>[[氷山]]<rt>ㄅㄧㄫㄙㄚㄋ</rt></ruby> "iceberg"
 
 ## Derived Characters
 - <ruby>[[馮]]<rt>ㄈㄧㄫ</rt></ruby> "gallop"

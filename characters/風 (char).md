@@ -75,7 +75,7 @@ A separate character, 諷 (言 + 風, "to satirize, to criticize indirectly"), b
 - <ruby>[[風刺]]<rt>ㄈㄨㄫㄑㄧㄎ</rt></ruby> "to satirize; to mock"
 - <ruby>[[風景]]<rt>ㄈㄨㄫㄍ⼶ㄫ</rt></ruby> "scenery, landscape, view"
 - <ruby>[[風笛]]<rt>ㄈㄨㄫㄉㄝㄎ</rt></ruby> "bagpipes"
-- <ruby>[[風潮]]<rt>ㄈㄨㄫㄑㄚㄨ</rt></ruby> "tempest"
+- <ruby>[[風潮]]<rt>ㄈㄨㄫㄑㄚㄨ</rt></ruby> "trend"
 - <ruby>[[古風]]<rt>ㄍㄛㄈㄨㄫ</rt></ruby> "elegant classical"
 - <ruby>[[暴風]]<rt>ㄅㄛㄎㄈㄨㄫ</rt></ruby> "windstorm; violent storm; gale"
 - <ruby>[[風水]]<rt>ㄈㄨㄫㄙㄨ</rt></ruby> "feng shui"
@@ -83,6 +83,8 @@ A separate character, 諷 (言 + 風, "to satirize, to criticize indirectly"), b
 - <ruby>[[風采]]<rt>ㄈㄨㄫㄑㄚㄧ</rt></ruby> "demeanor; appearance; bearing"
 - <ruby>[[太陽風]]<rt>ㄊㄚㄧ⼘ㄫㄈㄨㄫ</rt></ruby> "solar wind"
 - <ruby>[[風俗]]<rt>ㄈㄨㄫㄙㄛㄎ</rt></ruby> "customs"
+- <ruby>[[微風]]<rt>ㄇㄨㄧㄈㄨㄫ</rt></ruby> "breeze; gentle wind"
+- <ruby>[[旋風]]<rt>ㄙ⼔ㄋㄈㄨㄫ</rt></ruby> "whirlwind"
 
 ## Chengyu
 - <ruby>[[弱不禁風]]<rt>ㄋ⼘ㄎㄅㄛㄊㄍㄧㄇㄈㄨㄫ</rt></ruby> "so frail as to be unable to withstand the wind"
