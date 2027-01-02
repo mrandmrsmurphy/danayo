@@ -1,6 +1,6 @@
 ---
 language: English
-date-last-perfect: 2026-11-04
+date-last-perfect: 2027-1-1
 ---
 < [[単亜語之文法書.en]]
 # Typology
