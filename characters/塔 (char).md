@@ -14,6 +14,7 @@ skip_number: 1-3-9
 grade_level: "4"
 pos: 名詞
 english:
+  - tower
   - pagoda
 羅馬字: tab
 諺文: 탑
@@ -56,5 +57,5 @@ A variant form of 塔, "tower, pagoda". SKIP 1-3-12 (computed: EDRDG does not li
 A variant form of 塔, "pagoda". SKIP 1-3-11; 14 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[塔]]<rt>ㄊㄚㄆ</rt></ruby> "pagoda" (stand-in for 塔 (char))
+- <ruby>[[塔]]<rt>ㄊㄚㄆ</rt></ruby> "tower, pagoda (stand-in for 塔 (char))" (stand-in for 塔 (char))
 - <ruby>[[金字塔]]<rt>ㄍㄧㄇㄐㄧㄊㄚㄆ</rt></ruby> "a pyramid"

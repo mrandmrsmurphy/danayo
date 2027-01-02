@@ -73,7 +73,7 @@ A separate character, 彆 (敝 over 弓, "awkward"), merged into 别 in simplifi
 - <ruby>[[別人]]<rt>ㄅㄝㄊㄋㄧㄋ</rt></ruby> "different person; other people"
 - <ruby>[[別字]]<rt>ㄅㄝㄊㄐㄧ</rt></ruby> "typo; misspelt or variant character"
 - <ruby>[[判別式]]<rt>ㄆㄚㄋㄅㄝㄊㄙㄧㄎ</rt></ruby> "discriminant"
-- <ruby>[[別荘]]<rt>ㄅㄝㄊㄐ⺢ㄫ</rt></ruby> "villa; village"
+- <ruby>[[別荘]]<rt>ㄅㄝㄊㄐ⺢ㄫ</rt></ruby> "villa"
 - <ruby>[[別野]]<rt>ㄅㄝㄊ⼘</rt></ruby> "villa, country house"
 - <ruby>[[国別]]<rt>ㄍㄛㄎㄅㄝㄊ</rt></ruby> "by country; country-by-country"
 - <ruby>[[天地之別]]<rt>ㄊㄝㄋㄉㄧㄜㄊㄧㄅㄝㄊ</rt></ruby> "a world of difference"

@@ -86,7 +86,7 @@ Food vocabulary spans meals, dishes, ingredients, cooking techniques and utensil
 ### Kitchen, Table & Utensils
 
 - <ruby>[厨房](../words/厨房.md)<rt>ㄑㄨㄛㄅㄚㄫ</rt></ruby>: a kitchen — the room where food is cooked.
-- <ruby>[食堂](../words/食堂.md)<rt>ㄙㄧㄎㄉㄚㄫ</rt></ruby>: a restaurant, dining hall — a place where meals are served.
+- <ruby>[食堂](../words/食堂.md)<rt>ㄙㄧㄎㄉㄚㄫ</rt></ruby>: a dining hall, canteen — a place where meals are served.
 - <ruby>[食器](../words/食器.md)<rt>ㄙㄧㄎㄎㄧㄜ</rt></ruby>: tableware — the vessels and implements food is served and eaten from.
 - <ruby>[皿](../words/皿.md)<rt>ㄇ⼶ㄫ</rt></ruby>: a dish, plate — a flat vessel food is served on.
 - <ruby>[碗](../words/碗.md)<rt>⺢ㄋ</rt></ruby>: a bowl — a deep vessel for rice, soup and noodles.

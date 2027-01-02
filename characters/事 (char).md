@@ -94,6 +94,8 @@ Alternative form of 事 (Wiktionary). SKIP 4-7-3; 7 strokes. It has no rank of i
 - <ruby>[[事態]]<rt>ㄐㄧ·ㄊㄚㄧ</rt></ruby> "situation"
 - <ruby>[[事例]]<rt>ㄐㄧㄌㄝ</rt></ruby> "case"
 - <ruby>[[執事]]<rt>ㄐㄧㄆㄐㄧ</rt></ruby> "a deacon"
+- <ruby>[[議事堂]]<rt>ㄜㄧㄐㄧㄉㄚㄫ</rt></ruby> "assembly hall; parliament building; capitol"
+- <ruby>[[領事館]]<rt>ㄌㄧㄫㄐㄧㄍ⺢ㄋ</rt></ruby> "consulate"
 
 ## Chengyu
 - <ruby>[[事事皆旧]]<rt>ㄐㄧㄐㄧㄍ⼶ㄍ⼜ㄛ</rt></ruby> "all things are old, nothing is new"

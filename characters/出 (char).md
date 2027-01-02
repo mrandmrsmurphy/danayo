@@ -86,6 +86,7 @@ Traditional form of 出 in its "scene of a play" sense; Chinese simplified it to
 - <ruby>[[出産]]<rt>ㄑㄨㄊㄙㄚㄋ</rt></ruby> "childbirth; give birth"
 - <ruby>[[支出]]<rt>ㄐㄝㄑㄨㄊ</rt></ruby> "expenditure; outlay"
 - <ruby>[[輸出]]<rt>ㄙㄨㄇㄑㄨㄊ</rt></ruby> "export"
+- <ruby>[[出口]]<rt>ㄑㄨㄊㄎㄛㄨ</rt></ruby> "exit; way out"
 
 ## Chengyu
 - <ruby>[[引出奴家]]<rt>ㄧㄋㄑㄨㄊㄋㄛㄍㄚ</rt></ruby> "I lead you out of slavery"

@@ -86,6 +86,7 @@ Alternative form of 点 in Japanese (Wiktionary), written 大 over 占. SKIP 2-3
 - <ruby>[[点頭]]<rt>ㄉㄝㄇㄊㄛㄨ</rt></ruby> "nod"
 - <ruby>[[点数]]<rt>ㄉㄝㄇㄙㄨ</rt></ruby> "score"
 - <ruby>[[点火]]<rt>ㄉㄝㄇㄏ⺢</rt></ruby> "ignite; light a fire; ignition"
+- <ruby>[[交差点]]<rt>ㄍ⼄ㄨㄑㄚㄉㄝㄇ</rt></ruby> "intersection; crossroads"
 
 ## Chengyu
 - <ruby>[[画龍点睛]]<rt>ㄏ⺢ㄎㄌ⼄ㄫㄉㄝㄇㄐㄧㄫ</rt></ruby> "finishing touches, one step away from perfection"

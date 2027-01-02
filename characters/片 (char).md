@@ -55,6 +55,7 @@ boundedness: 100
 - <ruby>[[唱片]]<rt>ㄑ⺢ㄫㄆㄝㄋ</rt></ruby> "record"
 - <ruby>[[膠片]]<rt>ㄍ⼄ㄨ·ㄆㄝㄋ</rt></ruby> "film (photographic)"
 - <ruby>[[砕片]]<rt>ㄙㄛㄧㄆㄝㄋ</rt></ruby> "a scrap, fragment"
+- <ruby>[[阿片窟]]<rt>ㄚ·ㄆㄝㄋㄎㄛㄊ</rt></ruby> "opium den"
 
 ## Derived Characters
 - <ruby>[[版]]<rt>ㄆㄚㄋ</rt></ruby> "edition; version"

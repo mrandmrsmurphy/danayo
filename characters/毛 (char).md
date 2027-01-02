@@ -54,6 +54,8 @@ boundedness: 100
 - <ruby>[[羽毛]]<rt>ㄨ·ㄇㄚㄨ</rt></ruby> "feathers; plumage"
 - <ruby>[[睫毛]]<rt>ㄑㄝㄆㄇㄚㄨ</rt></ruby> "eyelash"
 - <ruby>[[毛父]]<rt>ㄇㄚㄨㄅㄨ</rt></ruby> "Esau, the twin brother of Jacob"
+- <ruby>[[毛布]]<rt>ㄇㄚㄨㄅㄛ</rt></ruby> "blanket"
+
 ## Derived Characters
 - <ruby>[[芼]]<rt>ㄇㄚㄨ</rt></ruby> "cook"
 - <ruby>[[耗]]<rt>ㄏㄚㄨ</rt></ruby> "deplete, waste"

@@ -60,3 +60,4 @@ Traditional form (kyūjitai) of 灯: 火 + 登 as phonetic where 灯 uses 丁; W
 - <ruby>[[灯心]]<rt>ㄉㄨㄫㄙㄧㄇ</rt></ruby> "wick; lamp wick"
 - <ruby>[[灯籠]]<rt>ㄉㄨㄫㄌㄛㄫ</rt></ruby> "lantern"
 - <ruby>[[電灯]]<rt>ㄉㄝㄋㄉㄨㄫ</rt></ruby> "lamp; electric light"
+- <ruby>[[灯台]]<rt>ㄉㄨㄫㄉㄚㄧ</rt></ruby> "lighthouse"

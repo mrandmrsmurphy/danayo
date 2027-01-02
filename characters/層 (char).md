@@ -22,6 +22,7 @@ grade_level: "4"
 pos: 名詞
 english:
   - stratum
+  - storey
 羅馬字: cǝng
 諺文: 층
 joyo_level: "6"
@@ -59,6 +60,6 @@ boundedness: 90
 Simplified Chinese form of 層, written 尸 around 云. SKIP 3-3-4 (computed: EDRDG does not list it); 7 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[層]]<rt>ㄑㄜㄫ</rt></ruby> "stratum" (stand-in for 層)
+- <ruby>[[層]]<rt>ㄑㄜㄫ</rt></ruby> "stratum, storey (stand-in for 層)" (stand-in for 層)
 - <ruby>[[古層]]<rt>ㄍㄛㄑㄜㄫ</rt></ruby> "ancient stratum, archaic layer"
 - <ruby>[[地層]]<rt>ㄉㄧㄜㄑㄜㄫ</rt></ruby> "stratum; geological layer"

@@ -63,7 +63,7 @@ boundedness: 90
 - <ruby>[[食]]<rt>ㄙㄧㄎ</rt></ruby> "eat" (stand-in for 食)
 - <ruby>[[食物]]<rt>ㄙㄧㄎㄇㄨㄊ</rt></ruby> "food"
 - <ruby>[[飲食]]<rt>ㄨㄇㄙㄧㄎ</rt></ruby> "eat and drink"
-- <ruby>[[食堂]]<rt>ㄙㄧㄎㄉㄚㄫ</rt></ruby> "restaurant"
+- <ruby>[[食堂]]<rt>ㄙㄧㄎㄉㄚㄫ</rt></ruby> "dining hall, canteen"
 - <ruby>[[飲食物]]<rt>ㄨㄇㄙㄧㄎㄇㄨㄊ</rt></ruby> "foods and drinks"
 - <ruby>[[食欲]]<rt>ㄙㄧㄎ·⼄ㄎ</rt></ruby> "appetite"
 - <ruby>[[食指]]<rt>ㄙㄧㄎㄐㄧㄜ</rt></ruby> "index finger, first toe"

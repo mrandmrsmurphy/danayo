@@ -59,3 +59,4 @@ date-last-perfect: 2026-12-27
 - <ruby>[[消失]]<rt>ㄙ⼄ㄨㄙㄧㄊ</rt></ruby> "vanish"
 - <ruby>[[消火]]<rt>ㄙ⼄ㄨㄏ⺢</rt></ruby> "put out a fire; extinguish"
 - <ruby>[[消費]]<rt>ㄙ⼄ㄨㄈㄚㄧ</rt></ruby> "consume; consumption"
+- <ruby>[[消防署]]<rt>ㄙ⼄ㄨㄅㄚㄫㄙ⼄</rt></ruby> "fire station"

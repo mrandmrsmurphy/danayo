@@ -62,7 +62,7 @@ Ancient variant form of 下. SKIP 4-2-1; 2 strokes. It has no rank of its own in
 - <ruby>[[天下]]<rt>ㄊㄝㄋㄏㄚ</rt></ruby> "the world"
 - <ruby>[[陛下]]<rt>ㄅㄝㄧㄏㄚ</rt></ruby> "your majesty"
 - <ruby>[[低下]]<rt>ㄉㄝㄧㄏㄚ</rt></ruby> "to lower, to droop"
-- <ruby>[[地下道]]<rt>ㄉㄧㄜㄏㄚㄉㄚㄨ</rt></ruby> "tunnel, underpass"
+- <ruby>[[地下道]]<rt>ㄉㄧㄜㄏㄚㄉㄚㄨ</rt></ruby> "underground passage, underpass"
 - <ruby>[[地下室]]<rt>ㄉㄧㄜㄏㄚㄙㄧㄊ</rt></ruby> "basement, cellar"
 - <ruby>[[地下牢]]<rt>ㄉㄧㄜㄏㄚㄌㄚㄨ</rt></ruby> "dungeon"
 - <ruby>[[下顎]]<rt>ㄏㄚㄚㄎ</rt></ruby> "jaw, chin"

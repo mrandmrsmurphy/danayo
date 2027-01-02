@@ -51,3 +51,4 @@ date-last-perfect: 2026-12-27
 - <ruby>[[窟]]<rt>ㄎㄛㄊ</rt></ruby> "cavern" (stand-in for 窟)
 - <ruby>[[洞窟]]<rt>ㄉㄛㄫㄎㄛㄊ</rt></ruby> "cave; cavern"
 - <ruby>[[巣窟]]<rt>ㄐㄚㄨㄎㄛㄊ</rt></ruby> "den, hangout"
+- <ruby>[[阿片窟]]<rt>ㄚ·ㄆㄝㄋㄎㄛㄊ</rt></ruby> "opium den"

@@ -58,3 +58,4 @@ Traditional form (kyūjitai) of 寝, "to sleep". SKIP 2-3-11; 14 strokes. It ran
 ## Words
 - <ruby>[[寝]]<rt>ㄑㄧㄇ</rt></ruby> "sleep, lie down, rest" (stand-in for 寝)
 - <ruby>[[就寝]]<rt>ㄑ⺢ㄧㄑㄧㄇ</rt></ruby> "go to bed"
+- <ruby>[[寝室]]<rt>ㄑㄧㄇㄙㄧㄊ</rt></ruby> "bedroom"

@@ -83,6 +83,8 @@ Listed among 臺's alternative forms (Wiktionary); in Southern Min it means "to 
 - <ruby>[[天文台]]<rt>ㄊㄝㄋㄇㄨㄋㄉㄚㄧ</rt></ruby> "observatory"
 - <ruby>[[舞台]]<rt>ㄇㄨㄉㄚㄧ</rt></ruby> "stage"
 - <ruby>[[台詞]]<rt>ㄉㄚㄧㄙㄚ</rt></ruby> "lines"
+- <ruby>[[露台]]<rt>ㄌㄛㄉㄚㄧ</rt></ruby> "balcony; terrace"
+- <ruby>[[灯台]]<rt>ㄉㄨㄫㄉㄚㄧ</rt></ruby> "lighthouse"
 
 ## Derived Characters
 - <ruby>[[苔 (char)|苔]]<rt>ㄊㄛㄧ</rt></ruby> "moss"

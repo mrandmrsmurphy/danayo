@@ -16,8 +16,8 @@ skip_number: 2-1-11
 grade_level: "先進"
 pos: "名詞"
 english:
-  - front door
-  - cover
+  - door leaf
+  - title page
 羅馬字: fui
 諺文: "쀠"
 joyo_level: "高等"
@@ -48,4 +48,4 @@ date-last-perfect: 2026-12-27
 - [Grade Advanced](../lookup/Grade%20Advanced.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅂ](../lookup/Korean/Korean%20Name%20ㅂ.md)
 
 ## Words
-- <ruby>[[扉]]<rt>ㄈㄨㄧ</rt></ruby> "front door" (stand-in for 扉)
+- <ruby>[[扉]]<rt>ㄈㄨㄧ</rt></ruby> "door leaf (stand-in for 扉)" (stand-in for 扉)

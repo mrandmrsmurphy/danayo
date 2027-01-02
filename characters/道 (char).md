@@ -84,7 +84,7 @@ boundedness: 70
 - <ruby>[[道徳経]]<rt>ㄉㄚㄨㄊㄨㄎㄍㄝㄫ</rt></ruby> "Tao Te Ching"
 - <ruby>[[国道]]<rt>ㄍㄛㄎㄉㄚㄨ</rt></ruby> "national highway"
 - <ruby>[[天道]]<rt>ㄊㄝㄋㄉㄚㄨ</rt></ruby> "law of nature; god of heaven"
-- <ruby>[[地下道]]<rt>ㄉㄧㄜㄏㄚㄉㄚㄨ</rt></ruby> "tunnel; underpass"
+- <ruby>[[地下道]]<rt>ㄉㄧㄜㄏㄚㄉㄚㄨ</rt></ruby> "underground passage, underpass"
 - <ruby>[[北海道]]<rt>ㄅㄨㄎㄏㄚㄧㄉㄚㄨ</rt></ruby> "Hokkaido Prefecture"
 - <ruby>[[下水道]]<rt>ㄏㄚㄙㄨㄉㄚㄨ</rt></ruby> "sewer"
 - <ruby>[[道徳]]<rt>ㄉㄚㄨㄊㄨㄎ</rt></ruby> "morality"
@@ -94,6 +94,7 @@ boundedness: 70
 - <ruby>[[水道]]<rt>ㄙㄨㄉㄚㄨ</rt></ruby> "channel, waterway"
 - <ruby>[[伝道]]<rt>ㄐ⼔ㄋㄉㄚㄨ</rt></ruby> "to preach, evangelize"
 - <ruby>[[合気道]]<rt>ㄍㄛㄆㄎㄧㄜㄉㄚㄨ</rt></ruby> "aikido, hapkido"
+- <ruby>[[歩道]]<rt>ㄅㄛㄉㄚㄨ</rt></ruby> "sidewalk; pavement"
 
 ## Chengyu
 - <ruby>[[道活墨殺]]<rt>ㄉㄚㄨㄏ⺢ㄊㄇㄨㄎㄙㄚㄊ</rt></ruby> "The Spirit gives life, but the Letter Kills"

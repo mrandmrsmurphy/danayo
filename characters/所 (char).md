@@ -67,3 +67,4 @@ boundedness: 90
 - <ruby>[[醸造所]]<rt>ㄋ⼘ㄫㄑㄚㄨㄙㄜ</rt></ruby> "a brewery"
 - <ruby>[[場所]]<rt>ㄐㄚㄫㄙㄜ</rt></ruby> "place; location"
 - <ruby>[[製粉所]]<rt>ㄐㄝㄈㄨㄋㄙㄜ</rt></ruby> "flour mill; mill"
+- <ruby>[[研究所]]<rt>ㄝㄋㄍ⼜ㄙㄜ</rt></ruby> "research institute"

@@ -59,3 +59,4 @@ boundedness: 100
 - <ruby>[[露斯亜語]]<rt>ㄌㄛㄙㄧㄚ⼄</rt></ruby> "Russian language"
 - <ruby>[[垂露豎]]<rt>ㄐㄨㄧㄌㄛㄙㄨ</rt></ruby> "dewdrop vertical (calligraphy stroke)"
 - <ruby>[[魚露]]<rt>⼄ㄌㄛ</rt></ruby> "fish sauce"
+- <ruby>[[露台]]<rt>ㄌㄛㄉㄚㄧ</rt></ruby> "balcony; terrace"

@@ -57,6 +57,7 @@ date-last-perfect: 2026-12-27
 - <ruby>[[阿]]<rt>ㄚ</rt></ruby> "ah" (stand-in for 阿)
 - <ruby>[[阿鼻]]<rt>ㄚㄅㄧ</rt></ruby> "Avīci, lowest hell"
 - <ruby>[[阿僧祇]]<rt>ㄚㄙㄜㄫㄍㄧ</rt></ruby> "asankhyeya"
+- <ruby>[[阿片窟]]<rt>ㄚ·ㄆㄝㄋㄎㄛㄊ</rt></ruby> "opium den"
 
 ## Chengyu
 - <ruby>[[阿鼻叫喚]]<rt>ㄚㄅㄧㄍ⼘ㄏ⺢ㄋ</rt></ruby> "agonized cries in the midst of tragedy"

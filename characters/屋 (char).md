@@ -18,7 +18,8 @@ skip_number: 3-3-6
 grade_level: "2"
 pos: 名詞
 english:
-  - roof
+  - house
+  - building
 羅馬字: "'og"
 諺文: "옥"
 joyo_level: "3"
@@ -50,10 +51,11 @@ boundedness: 30
 - [Grade 2](../lookup/Grade%202.md), [HSK Beginner](../lookup/HSK/HSK%20Beginner.md), [Jōyō - Kyōiku](../lookup/Japanese/Jōyō%20-%20Kyōiku.md), [Korean MS](../lookup/Korean/Korean%20MS.md)
 
 ## Words
-- <ruby>[[屋]]<rt>ㄛㄎ</rt></ruby> "roof" (stand-in for 屋)
+- <ruby>[[屋]]<rt>ㄛㄎ</rt></ruby> "house, building (stand-in for 屋)" (stand-in for 屋)
 - <ruby>[[草屋]]<rt>ㄑㄚㄨㄛㄎ</rt></ruby> "thatched hut"
 - <ruby>[[小屋]]<rt>ㄙㄛㄛㄎ</rt></ruby> "a shed, hut"
 - <ruby>[[韓屋]]<rt>ㄏㄚㄋㄛㄎ</rt></ruby> "hanok"
+- <ruby>[[屋頂]]<rt>ㄛㄎㄐㄝㄫ</rt></ruby> "roof"
 
 ## Derived Characters
 - <ruby>[[握]]<rt>ㄚㄎ</rt></ruby> "grasp, hold"

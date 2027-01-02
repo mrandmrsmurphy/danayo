@@ -58,13 +58,14 @@ boundedness: 80
 - <ruby>[[瘡口]]<rt>ㄑ⺢ㄫㄎㄛㄨ</rt></ruby> "wound opening"
 - <ruby>[[川口]]<rt>ㄑ⺢ㄋㄎㄛㄨ</rt></ruby> "Kawaguchi"
 - <ruby>[[口紅]]<rt>ㄎㄛㄨㄏㄛㄫ</rt></ruby> "lipstick"
-- <ruby>[[窓口]]<rt>ㄑ⺢ㄫㄎㄛㄨ</rt></ruby> "window; service counter"
+- <ruby>[[窓口]]<rt>ㄑ⺢ㄫㄎㄛㄨ</rt></ruby> "window; service window"
 - <ruby>[[硬口蓋]]<rt>ㄚㄫ·ㄎㄛㄨ·ㄍㄚㄧ</rt></ruby> "hard palate; palatal"
 - <ruby>[[軟口蓋]]<rt>ㄋㄝㄋ·ㄎㄛㄨ·ㄍㄚㄧ</rt></ruby> "soft palate; velar"
 - <ruby>[[海口]]<rt>ㄏㄚㄧ·ㄎㄛㄨ</rt></ruby> "Haikou; estuary"
 - <ruby>[[山口]]<rt>ㄙㄚㄋㄎㄛㄨ</rt></ruby> "Yamaguchi Prefecture"
 - <ruby>[[口論]]<rt>ㄎㄛㄨㄌㄛㄋ</rt></ruby> "quarrel"
 - <ruby>[[口音]]<rt>ㄎㄛㄨㄨㄇ</rt></ruby> "an accent"
+- <ruby>[[出口]]<rt>ㄑㄨㄊㄎㄛㄨ</rt></ruby> "exit; way out"
 
 ## Derived Characters
 - <ruby>[[叩]]<rt>ㄎㄛㄨ</rt></ruby> "kowtow, knock"

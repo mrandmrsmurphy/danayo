@@ -74,6 +74,7 @@ Simplified Chinese form of 車 (Wiktionary). SKIP 4-4-3 (computed: EDRDG does no
 - <ruby>[[戦車]]<rt>ㄐㄝㄋㄑ⺢</rt></ruby> "tank"
 - <ruby>[[計程車]]<rt>ㄍㄝㄧㄉㄧㄫㄑ⺢</rt></ruby> "taxi"
 - <ruby>[[馬車]]<rt>ㄇㄚㄑ⺢</rt></ruby> "wagon, carriage"
+- <ruby>[[駐車場]]<rt>ㄉㄨㄑ⺢ㄐㄚㄫ</rt></ruby> "parking lot"
 
 ## Derived Characters
 - <ruby>[[庫]]<rt>ㄎㄛ</rt></ruby> "storehouse"

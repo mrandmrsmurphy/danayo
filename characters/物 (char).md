@@ -94,6 +94,8 @@ boundedness: 50
 - <ruby>[[廃物]]<rt>ㄈㄝㄇㄨㄊ</rt></ruby> "waste, discarded material"
 - <ruby>[[農作物]]<rt>ㄋㄛㄫㄐㄚㄎㄇㄨㄊ</rt></ruby> "a crop, farm produce"
 - <ruby>[[着物]]<rt>ㄐ⺢ㄎㄇㄨㄊ</rt></ruby> "kimono"
+- <ruby>[[動物園]]<rt>ㄉㄛㄫㄇㄨㄊ·ㄛㄋ</rt></ruby> "zoo"
+- <ruby>[[植物園]]<rt>ㄙㄧㄎㄇㄨㄊ·ㄛㄋ</rt></ruby> "botanical garden"
 
 ## Chengyu
 - <ruby>[[万物生長]]<rt>ㄇㄛㄋㄇㄨㄊㄙㄚㄫㄐㄚㄫ</rt></ruby> "all the universe grows and develops"

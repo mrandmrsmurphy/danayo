@@ -89,6 +89,7 @@ The simplified form of 膠 ("glue"), with 交 replacing the phonetic 翏; Wiktio
 - <ruby>[[交代制]]<rt>ㄍ⼄ㄨㄉㄚㄧㄐㄝㄧ</rt></ruby> "shift work system"
 - <ruby>[[交響曲]]<rt>ㄍ⼄ㄨㄏ⼘ㄫㄎ⼄ㄎ</rt></ruby> "symphony"
 - <ruby>[[乱交]]<rt>ㄌㄚㄋㄍ⼄ㄨ</rt></ruby> "an orgy; promiscuity"
+- <ruby>[[交差点]]<rt>ㄍ⼄ㄨㄑㄚㄉㄝㄇ</rt></ruby> "intersection; crossroads"
 
 ## Chengyu
 - <ruby>[[遠交近攻]]<rt>ㄛㄋㄍ⼄ㄨㄍㄧㄋㄍㄛㄫ</rt></ruby> "ally with the distant, attack the near"
