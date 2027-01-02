@@ -4,6 +4,10 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2027-01-01
 
+- **`grammar/文法 - 94日本語小冊子.md`** (武明帥 approved): corrected (aspiration, ㄨ/ㄜ, glide letters, pitch accent, one reading per character, 食未, objects, 此書本, topic and comment, prefixes, no stacking, classifiers, 了); stamped. Mandarin and Vietnamese booklets: pitch accent stated in place of level syllables.
+- **`grammar/文法 - 96越南語小冊子.md`** (武明帥 approved): corrected (pronunciation guide rewritten: ㄊ th, aspirates, hard ㄍ, ㄐ, ㄧ, ㄜ ư, ê/ô, glide letters; 食未 is a suffix; objects; 此書本; topic and comment, statives, prefixes, no case stacking, 撮 added; 了 is "over, copy"); stamped.
+- **`grammar/文法 - 93粤語小冊子.md`** (武明帥 approved): converted to traditional Chinese and corrected (Jyutping-based initials; glide letters; 食未 is a suffix; objects; 父親, 贈与, 此書本; topic and comment, statives, prefixes, classifiers added; 了 is "over, copy"); stamped.
+- **`grammar/文法 - 92普通話小冊子.md`** (武明帥 approved): corrected (no tone marks; glide letters; voiced stops; 食未 is a suffix; 食 takes an object; 此書本; topic and comment, statives, 乎, prefixes, postpositions, classifier order and 撮 added); stamped. Korean booklet: weak voicing of ㄅㄉㄍㄐ allowed again.
 - **乎** (武明帥 approved): gloss "did, do" → "question particle (do…? did…?)" on the word, character, syllable, lookup, Lesson 03 and Grammar entries; the "classical style" limit removed.
 - **`grammar/文法 - 95韓国語小冊子.md`** (武明帥 approved): corrected (no tone marks; glide letters; 食未 is a suffix; 食 takes an object; 시제·상; topic and comment added; copula, statives, 乎, prefixes, 就, no case stacking added; Korean style); stamped.
 - **`lexipedia/Trade.md`** (武明帥 approved): regrouped; 26 existing words added; new words 商品, 店員, 小売, 開店, 閉店, 営業, 売買, 訂購, 定価, 無料, 消費, 硬幣, 支出, 節約, 貯蓄, 借金, 利息, 予算, 輸入, 輸出, 関税, 投資, 株式, 損害, 破産. 武明帥: 便 alone is cheap and shoddy, 便宜 the positive (bargain, advantageous, convenient). Also 幣 "currency", 券 "ticket", 安価 "cheap, shoddy", 保険 noun, 大器 "great talent", 破綻 "breakdown"; 廉, 大器, 祭典, 顕示, 顕現, 成績, 功績 off the page; word types of 成功, 騰貴, 発財, 龍断, 辞退, 融資, 約束 corrected; stamped.
