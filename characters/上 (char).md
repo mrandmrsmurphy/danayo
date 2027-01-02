@@ -73,7 +73,7 @@ The ancient form of 上, "above" ([Wiktionary: 丄](https://en.wiktionary.org/wi
 - <ruby>[[上帝]]<rt>ㄙ⼘ㄫㄊㄝㄧ</rt></ruby> "Shangdi; God"
 - <ruby>[[上弦]]<rt>ㄙ⼘ㄫㄏㄝㄋ</rt></ruby> "first quarter moon"
 - <ruby>[[上旬]]<rt>ㄙ⼘ㄫㄙ⼜ㄋ</rt></ruby> "beginning of the month"
-- <ruby>[[上面]]<rt>ㄙ⼘ㄫㄇ⼶ㄋ</rt></ruby> "surface, outward appearance"
+- <ruby>[[上面]]<rt>ㄙ⼘ㄫㄇ⼶ㄋ</rt></ruby> "top, upper surface"
 - <ruby>[[上知]]<rt>ㄙ⼘ㄫㄐㄨㄧ</rt></ruby> "those wise from birth; innate wisdom"
 - <ruby>[[上述]]<rt>ㄙ⼘ㄫㄙㄨㄊ</rt></ruby> "the aforementioned"
 - <ruby>[[献上]]<rt>ㄏㄝㄋㄙ⼘ㄫ</rt></ruby> "offer as tribute; present"

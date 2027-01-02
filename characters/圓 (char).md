@@ -78,6 +78,8 @@ The Japanese simplified form of 圓, "circle, yen". SKIP 3-2-2; 4 strokes. Radic
 - <ruby>[[日圓]]<rt>ㄋㄧㄊ·⼔ㄋ</rt></ruby> "yen"
 - <ruby>[[美圓]]<rt>ㄇㄧ⼔ㄋ</rt></ruby> "dollar"
 - <ruby>[[韓圓]]<rt>ㄏㄚㄋ·⼔ㄋ</rt></ruby> "won"
+- <ruby>[[半圓]]<rt>ㄅㄚㄋ·⼔ㄋ</rt></ruby> "semicircle"
+- <ruby>[[圓柱]]<rt>⼔ㄋㄐㄨ</rt></ruby> "cylinder"
 
 ## Chengyu
 - <ruby>[[天圓地方]]<rt>ㄊㄝㄋ⼔ㄋㄉㄧㄜㄈㄚㄫ</rt></ruby> "Heaven is Round, Earth is Square"

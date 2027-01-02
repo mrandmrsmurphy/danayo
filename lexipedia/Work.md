@@ -202,7 +202,7 @@ The 番 family is a systematic schema for shift work: 番 is the root, and each 
 - <ruby>[会議](../words/会議.md)<rt>ㄏ⼔ㄜㄧ</rt></ruby>: meeting, conference.
 - <ruby>[共同](../words/共同.md)<rt>ㄍ⼄ㄫㄉㄛㄫ</rt></ruby>: joint, common, mutual — also, verbally, "to cooperate, collaborate" (共同作業, "joint work"; 共同体, "a community").
 - <ruby>[協力](../words/協力.md)<rt>ㄏㄝㄆㄌㄧㄎ</rt></ruby>: to join forces, work together.
-- <ruby>[組合](../words/組合.md)<rt>ㄐㄜㄍㄛㄆ</rt></ruby>: a union or cooperative; also to combine.
+- <ruby>[組合](../words/組合.md)<rt>ㄐㄜㄍㄛㄆ</rt></ruby>: a union or cooperative.
 - <ruby>[提出](../words/提出.md)<rt>ㄙㄝㄑㄨㄊ</rt></ruby>: to submit, to put forward.
 - <ruby>[監督](../words/監督.md)<rt>ㄍㄚㄇㄉㄛㄎ</rt></ruby>: to supervise, to direct, to manage.
 

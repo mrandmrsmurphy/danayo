@@ -52,6 +52,8 @@ boundedness: 80
 - <ruby>[[夜半]]<rt>⼘ㄅㄚㄋ</rt></ruby> "midnight"
 - <ruby>[[半月]]<rt>ㄅㄚㄋ⼔ㄊ</rt></ruby> "half-moon"
 - <ruby>[[半族]]<rt>ㄅㄚㄋㄐㄛㄎ</rt></ruby> "a half-tribe"
+- <ruby>[[半圓]]<rt>ㄅㄚㄋ·⼔ㄋ</rt></ruby> "semicircle"
+- <ruby>[[半径]]<rt>ㄅㄚㄋㄍㄝㄫ</rt></ruby> "radius"
 
 ## Derived Characters
 - <ruby>[[絆]]<rt>ㄅㄚㄋ</rt></ruby> "band, fetter"

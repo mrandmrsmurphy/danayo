@@ -58,7 +58,7 @@ date-last-perfect: 2026-12-27
 - <ruby>[[棟梁]]<rt>ㄉㄛㄫㄌ⼘ㄫ</rt></ruby> "ridgepole; mainstay"
 - <ruby>[[跳梁]]<rt>ㄊㄛㄨㄌ⼘ㄫ</rt></ruby> "to run rampant, to jump about wildly"
 - <ruby>[[梁州]]<rt>ㄌ⼘ㄫㄐㄨㄛ</rt></ruby> "Liang Province, one of the Nine Provinces"
-- <ruby>[[橋梁]]<rt>ㄍ⼘ㄨㄌ⼘ㄫ</rt></ruby> "beam; bridge"
+- <ruby>[[橋梁]]<rt>ㄍ⼘ㄨㄌ⼘ㄫ</rt></ruby> "bridge"
 
 ## Chengyu
 - <ruby>[[跳梁跋扈]]<rt>ㄊㄛㄨㄌ⼘ㄫㄅㄚㄊㄏㄛ</rt></ruby> "running rampant; domineering and lawless"

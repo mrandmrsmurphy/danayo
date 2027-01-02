@@ -112,6 +112,8 @@ boundedness: 75
 - <ruby>[[十二宮]]<rt>ㄙㄧㄆㄋㄧㄜㄍㄨㄫ</rt></ruby> "zodiac"
 - <ruby>[[十字架]]<rt>ㄙㄧㄆㄐㄧㄍㄚ</rt></ruby> "the cross, a crucifix"
 - <ruby>[[十戒]]<rt>ㄙㄧㄆㄍ⼶</rt></ruby> "the Ten Commandments"
+- <ruby>[[十角形]]<rt>ㄙㄧㄆㄍㄛㄎㄏㄝㄫ</rt></ruby> "decagon"
+- <ruby>[[十字]]<rt>ㄙㄧㄆㄐㄧ</rt></ruby> "cross (shape)"
 
 ## Chengyu
 - <ruby>[[十人不滅]]<rt>ㄙㄧㄆㄋㄧㄋㄅㄛㄊㄇㄝㄊ</rt></ruby> "for ten people I will not destroy, quorum, minyan"

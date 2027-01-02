@@ -74,6 +74,17 @@ boundedness: 80
 - <ruby>[[隠形]]<rt>ㄜㄋㄏㄝㄫ</rt></ruby> "invisible"
 - <ruby>[[山形]]<rt>ㄙㄚㄋㄏㄝㄫ</rt></ruby> "Yamagata Prefecture"
 - <ruby>[[形式]]<rt>ㄏㄝㄫㄙㄧㄎ</rt></ruby> "form"
+- <ruby>[[四角形]]<rt>ㄙㄧㄜㄍㄛㄎㄏㄝㄫ</rt></ruby> "quadrilateral"
+- <ruby>[[長方形]]<rt>ㄐㄚㄫㄈㄚㄫㄏㄝㄫ</rt></ruby> "rectangle; oblong"
+- <ruby>[[梯形]]<rt>ㄊㄝㄏㄝㄫ</rt></ruby> "trapezoid; trapezium"
+- <ruby>[[六角形]]<rt>ㄌㄨㄎㄍㄛㄎㄏㄝㄫ</rt></ruby> "hexagon"
+- <ruby>[[八角形]]<rt>ㄅㄚㄊㄍㄛㄎㄏㄝㄫ</rt></ruby> "octagon"
+- <ruby>[[九角形]]<rt>ㄎ⼜ㄍㄛㄎㄏㄝㄫ</rt></ruby> "nonagon; enneagon"
+- <ruby>[[十角形]]<rt>ㄙㄧㄆㄍㄛㄎㄏㄝㄫ</rt></ruby> "decagon"
+- <ruby>[[多角形]]<rt>ㄉㄜㄍㄛㄎㄏㄝㄫ</rt></ruby> "polygon"
+- <ruby>[[扇形]]<rt>ㄙ⼶ㄋㄏㄝㄫ</rt></ruby> "sector; fan shape"
+- <ruby>[[星形]]<rt>ㄙㄝㄫㄏㄝㄫ</rt></ruby> "star shape"
+- <ruby>[[図形]]<rt>ㄉㄛㄏㄝㄫ</rt></ruby> "geometric figure; diagram"
 
 ## Chengyu
 - <ruby>[[声形和決]]<rt>ㄙㄧㄫㄏㄝㄫㄏ⺢·ㄎ⼔ㄊ</rt></ruby> "the harmony of sound and form, settled as principle; the rule that phonology and character are displayed together"

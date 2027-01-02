@@ -17,10 +17,9 @@ skip_number: 1-3-12
 grade_level: "5"
 pos: 性詞
 english:
-  - soft
-  - smooth
-  - wet
-  - increasing
+  - moist
+  - sleek
+  - glossy
 羅馬字: nun
 諺文: "눈"
 joyo_level: "高等"
@@ -58,5 +57,5 @@ date-last-perfect: 2026-12-27
 Simplified Chinese form of 潤. SKIP 1-3-7 (computed: EDRDG does not list it); 10 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[潤]]<rt>ㄋㄨㄋ</rt></ruby> "soft, smooth, wet, increasing" (stand-in for 潤 (char))
+- <ruby>[[潤]]<rt>ㄋㄨㄋ</rt></ruby> "moist, sleek" (stand-in for 潤 (char))
 - <ruby>[[利潤]]<rt>ㄌㄧㄜㄋㄨㄋ</rt></ruby> "profit"

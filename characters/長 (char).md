@@ -101,6 +101,8 @@ The radical form of 長 (Radical 168, written 镸 when it stands alone), kept as
 - <ruby>[[長衣]]<rt>ㄐㄚㄫㄧㄜ</rt></ruby> "ao dai"
 - <ruby>[[波長]]<rt>ㄅㄚㄐㄚㄫ</rt></ruby> "wavelength"
 - <ruby>[[長寿]]<rt>ㄐㄚㄫㄙ⼜</rt></ruby> "long life; longevity"
+- <ruby>[[長方形]]<rt>ㄐㄚㄫㄈㄚㄫㄏㄝㄫ</rt></ruby> "rectangle; oblong"
+- <ruby>[[長方体]]<rt>ㄐㄚㄫㄈㄚㄫㄊㄝㄧ</rt></ruby> "cuboid; rectangular solid"
 
 ## Chengyu
 - <ruby>[[意味深長]]<rt>ㄜ·ㄇㄨㄧㄙㄧㄇㄐㄚㄫ</rt></ruby> "full of deep significance; profound and thought-provoking"

@@ -72,6 +72,7 @@ boundedness: 75
 - <ruby>[[九百]]<rt>ㄎ⼜ㄅㄚㄎ</rt></ruby> "nine hundred"
 - <ruby>[[九万]]<rt>ㄎ⼜ㄇㄛㄋ</rt></ruby> "ninety thousand"
 - <ruby>[[第九]]<rt>ㄉㄝㄧㄎ⼜</rt></ruby> "ninth"
+- <ruby>[[九角形]]<rt>ㄎ⼜ㄍㄛㄎㄏㄝㄫ</rt></ruby> "nonagon; enneagon"
 
 ## Derived Characters
 - <ruby>[[仇]]<rt>ㄍ⼜</rt></ruby> "enemy, foe"

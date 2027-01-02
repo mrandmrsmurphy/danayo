@@ -20,6 +20,8 @@ skip_number: 1-3-1
 grade_level: "5"
 pos: 名詞
 english:
+  - hole
+  - opening
   - cavity
 羅馬字: kong
 諺文: "콩"
@@ -51,7 +53,7 @@ date-last-perfect: 2026-12-27
 - [Grade 5](../lookup/Grade%205.md), [Old HSK 2](../lookup/HSK/Old%20HSK%202.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean HS](../lookup/Korean/Korean%20HS.md)
 
 ## Words
-- <ruby>[[孔]]<rt>ㄎㄛㄫ</rt></ruby> "cavity" (stand-in for 孔)
+- <ruby>[[孔]]<rt>ㄎㄛㄫ</rt></ruby> "hole, opening, cavity" (stand-in for 孔)
 - <ruby>[[孔子]]<rt>ㄎㄛㄫㄐㄜ</rt></ruby> "Confucius"
 - <ruby>[[孔教]]<rt>ㄎㄛㄫㄍ⼄ㄨ</rt></ruby> "Confucianism"
 - <ruby>[[孔明]]<rt>ㄎㄛㄫㄇ⼶ㄫ</rt></ruby> "bright"

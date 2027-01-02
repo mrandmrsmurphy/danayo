@@ -71,6 +71,7 @@ boundedness: 50
 - <ruby>[[六千]]<rt>ㄌㄨㄎㄑㄝㄋ</rt></ruby> "six thousand"
 - <ruby>[[六百]]<rt>ㄌㄨㄎㄅㄚㄎ</rt></ruby> "six hundred"
 - <ruby>[[六万]]<rt>ㄌㄨㄎㄇㄛㄋ</rt></ruby> "sixty thousand"
+- <ruby>[[六角形]]<rt>ㄌㄨㄎㄍㄛㄎㄏㄝㄫ</rt></ruby> "hexagon"
 
 ## Chengyu
 - <ruby>[[五臓六府]]<rt>ㄛㄐㄚㄫㄌㄨㄎㄈㄨ</rt></ruby> "internal organs"

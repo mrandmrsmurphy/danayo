@@ -51,6 +51,7 @@ boundedness: 75
 - <ruby>[[緑柱石]]<rt>ㄌㄛㄎㄐㄨㄙㄝㄎ</rt></ruby> "beryl"
 - <ruby>[[緑柱素]]<rt>ㄌㄛㄎㄐㄨㄙㄛ</rt></ruby> "beryllium"
 - <ruby>[[鉄柱]]<rt>ㄊㄝㄊㄐㄨ</rt></ruby> "iron pillar"
+- <ruby>[[圓柱]]<rt>⼔ㄋㄐㄨ</rt></ruby> "cylinder"
 
 ## Chengyu
 - <ruby>[[膠柱鼓瑟]]<rt>ㄍ⼄ㄨㄐㄨㄍㄛㄙㄜㄊ</rt></ruby> "rigid and inflexible"

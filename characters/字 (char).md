@@ -90,6 +90,7 @@ boundedness: 90
 - <ruby>[[打字机]]<rt>ㄉㄚㄐㄧㄍㄧㄜ</rt></ruby> "typewriter"
 - <ruby>[[金字塔]]<rt>ㄍㄧㄇㄐㄧㄊㄚㄆ</rt></ruby> "a pyramid"
 - <ruby>[[十字架]]<rt>ㄙㄧㄆㄐㄧㄍㄚ</rt></ruby> "the cross, a crucifix"
+- <ruby>[[十字]]<rt>ㄙㄧㄆㄐㄧ</rt></ruby> "cross (shape)"
 
 ## Chengyu
 - <ruby>[[一字一音]]<rt>ㄧㄊㄐㄧㄧㄊ·ㄨㄇ</rt></ruby> "One Character, One Sound"

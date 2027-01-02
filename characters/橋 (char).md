@@ -60,4 +60,4 @@ The simplified Chinese form of 橋 (木 + 乔); Wiktionary's 桥 page redirects 
 
 ## Words
 - <ruby>[[橋]]<rt>ㄍ⼘ㄨ</rt></ruby> "bridge" (stand-in for 橋)
-- <ruby>[[橋梁]]<rt>ㄍ⼘ㄨㄌ⼘ㄫ</rt></ruby> "beam, bridge"
+- <ruby>[[橋梁]]<rt>ㄍ⼘ㄨㄌ⼘ㄫ</rt></ruby> "bridge"

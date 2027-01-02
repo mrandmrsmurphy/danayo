@@ -20,9 +20,9 @@ skip_number: 1-6-4
 grade_level: "6"
 pos: 名詞
 english:
-  - mark
+  - pattern
   - line
-  - symbol
+  - crest
 羅馬字: mun
 諺文: "문"
 joyo_level: "高等"
@@ -60,5 +60,6 @@ date-last-perfect: 2026-12-27
 Simplified Chinese form of 紋. SKIP 1-3-4 (computed: EDRDG does not list it); 7 strokes. It has no rank of its own in the Classical Chinese lists.
 
 ## Words
-- <ruby>[[紋]]<rt>ㄇㄨㄋ</rt></ruby> "mark, line, symbol" (stand-in for 紋)
+- <ruby>[[紋]]<rt>ㄇㄨㄋ</rt></ruby> "pattern, line, crest" (stand-in for 紋)
 - <ruby>[[皺紋]]<rt>ㄐㄨ·ㄇㄨㄋ</rt></ruby> "wrinkles"
+- <ruby>[[条紋]]<rt>ㄐㄛㄇㄨㄋ</rt></ruby> "stripes; striped pattern"

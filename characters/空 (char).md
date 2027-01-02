@@ -83,6 +83,8 @@ Variant form of 空 (Wiktionary); a rare glyph with no use of its own. SKIP 1-3-
 - <ruby>[[空調]]<rt>ㄎㄛㄫㄐㄨㄛ</rt></ruby> "air conditioning"
 - <ruby>[[空間]]<rt>ㄎㄛㄫㄍㄚㄋ</rt></ruby> "space"
 - <ruby>[[真空]]<rt>ㄐㄧㄋㄎㄛㄫ</rt></ruby> "vacuum"
+- <ruby>[[空洞]]<rt>ㄎㄛㄫㄉㄛㄫ</rt></ruby> "cavity; hollow; hole"
+- <ruby>[[中空]]<rt>ㄐㄨㄫㄎㄛㄫ</rt></ruby> "hollow"
 
 ## Chengyu
 - <ruby>[[空前絶後]]<rt>ㄎㄛㄫㄐㄝㄋㄐ⼔ㄊㄏㄨㄛ</rt></ruby> "unprecedented and unrepeatable; without parallel before or after"

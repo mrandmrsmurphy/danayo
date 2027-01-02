@@ -102,6 +102,7 @@ A variant form of 星, "star". SKIP 2-5-13; 18 strokes. Radical 106 白. It has 
 - <ruby>[[星辰]]<rt>ㄙㄝㄫㄙㄧㄋ</rt></ruby> "stars"
 - <ruby>[[星宿]]<rt>ㄙㄝㄫㄙㄨㄎ</rt></ruby> "constellation (classical)"
 - <ruby>[[三星]]<rt>ㄙㄚㄇㄙㄝㄫ</rt></ruby> "Samsung"
+- <ruby>[[星形]]<rt>ㄙㄝㄫㄏㄝㄫ</rt></ruby> "star shape"
 
 ## Chengyu
 - <ruby>[[日月星辰]]<rt>ㄋㄧㄊ⼔ㄊㄙㄝㄫㄙㄧㄋ</rt></ruby> "heavenly bodies"

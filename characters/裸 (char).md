@@ -22,9 +22,8 @@ skip_number: 1-5-8
 grade_level: "6"
 pos: 性詞
 english:
-  - strip
-  - undress
-  - be naked
+  - bare
+  - naked
 羅馬字: la
 諺文: 라
 joyo_level: 高等
@@ -55,4 +54,4 @@ date-last-perfect: 2026-12-27
 - [Grade 6](../lookup/Grade%206.md), [HSK No](../lookup/HSK/HSK%20No.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㄹ](../lookup/Korean/Korean%20Name%20ㄹ.md)
 
 ## Words
-- <ruby>[[裸]]<rt>ㄌㄚ</rt></ruby> "strip, undress, be naked" (stand-in for 裸)
+- <ruby>[[裸]]<rt>ㄌㄚ</rt></ruby> "bare, naked" (stand-in for 裸)

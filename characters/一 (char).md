@@ -71,7 +71,7 @@ In compounds, 一 is often prefixed to a large-number unit (溝, 兆, 億, 万, 
 - <ruby>[[一日]]<rt>ㄧㄊㄋㄧㄊ</rt></ruby> "one day, day one"
 - <ruby>[[一旦]]<rt>ㄧㄊㄉㄚㄋ</rt></ruby> "once"
 - <ruby>[[一点]]<rt>ㄧㄊㄉㄝㄇ</rt></ruby> "a little; a bit"
-- <ruby>[[一端]]<rt>ㄧㄊㄉ⺢ㄋ</rt></ruby> "one aspect, competent"
+- <ruby>[[一端]]<rt>ㄧㄊㄉ⺢ㄋ</rt></ruby> "one end; one aspect"
 - <ruby>[[一般]]<rt>ㄧㄊㄅㄚㄋ</rt></ruby> "average; common; general; ordinary"
 - <ruby>[[一瞬]]<rt>ㄧㄊㄙ⼜ㄋ</rt></ruby> "wink, instant"
 - <ruby>[[一朝]]<rt>ㄧㄊㄐㄚㄨ</rt></ruby> "a short time"

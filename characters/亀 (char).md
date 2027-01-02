@@ -71,3 +71,4 @@ Alternative form of 龜 (Wiktionary); a rare glyph with no use of its own. SKIP 
 - <ruby>[[亀頭]]<rt>ㄍㄨㄛㄊㄛㄨ</rt></ruby> "glans penis"
 - <ruby>[[海亀]]<rt>ㄏㄚㄧㄍㄨㄛ</rt></ruby> "sea turtle"
 - <ruby>[[陸亀]]<rt>ㄌㄨㄎㄍㄨㄛ</rt></ruby> "land turtle; tortoise"
+- <ruby>[[亀裂]]<rt>ㄍㄨㄛㄌㄝㄊ</rt></ruby> "crack; fissure"

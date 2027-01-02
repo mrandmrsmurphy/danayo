@@ -89,6 +89,7 @@ An archaic form of 四, "four" (four horizontal strokes). SKIP 2-1-3; 4 strokes.
 - <ruby>[[四百]]<rt>ㄙㄧㄜㄅㄚㄎ</rt></ruby> "four hundred"
 - <ruby>[[四万]]<rt>ㄙㄧㄜㄇㄛㄋ</rt></ruby> "forty thousand"
 - <ruby>[[四方]]<rt>ㄙㄧㄜㄈㄚㄫ</rt></ruby> "four directions"
+- <ruby>[[四角形]]<rt>ㄙㄧㄜㄍㄛㄎㄏㄝㄫ</rt></ruby> "quadrilateral"
 
 ## Chengyu
 - <ruby>[[四面楚歌]]<rt>ㄙㄧㄜㄇ⼶ㄋㄑㄛㄍㄜ</rt></ruby> "surrounded by the singing of Chu"

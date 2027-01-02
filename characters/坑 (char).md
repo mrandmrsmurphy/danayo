@@ -51,7 +51,7 @@ date-last-perfect: 2026-12-27
 
 ## Words
 - <ruby>[[坑]]<rt>ㄎㄚㄫ</rt></ruby> "pit, hole" (stand-in for 坑)
-- <ruby>[[坑道]]<rt>ㄎㄚㄫㄉㄚㄨ</rt></ruby> "tunnel"
+- <ruby>[[坑道]]<rt>ㄎㄚㄫㄉㄚㄨ</rt></ruby> "mine gallery"
 
 ## Chengyu
 - <ruby>[[焚書坑儒]]<rt>ㄅㄨㄋㄙ⼄·ㄎㄚㄫㄋㄨ</rt></ruby> "the burning of books and burial of scholars; ideological repression and the destruction of intellectual culture"
