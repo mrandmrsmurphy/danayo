@@ -4,6 +4,7 @@ Changes to the vault, newest first. History lives here and nowhere else — page
 
 ## 2027-01-01
 
+- **`lexipedia/Sensation.md`** (武明帥 approved): rebuilt around the five senses, with a new Touch section; new word 嗅 (approved as a single-character word; the character is now "嗅 (char)" and it is its own stand-in); also 五感, 知覚, 聴覚, 触覚, 騒音, 悪臭, 錯覚, 幻覚, 鮮明, 模糊; 16 existing words added; 8 word types and the glosses of 温暖, 影像, 気息 corrected; 気息 moved off the page; stamped.
 - **`lexipedia/Sophomore List.md`, last third (Place Names)** (武明帥 approved): new words 高速, 海岸, 湿地, 岬角, 村落, 城壁, 神殿, 礼拝堂, 山荘, 製粉所, 狭小, 高貴, 黒豹, 雄羊; entries moved to better words; 高速道路 written as a phrase; 旧 retyped 性詞; links, readings and commentary cleaned; **whole page stamped**. Rule recorded in `AIOS/memory/`: a four-character phrase needs no entry of its own.
 - **`lexipedia/Sophomore List.md`, second third (Verbs, Grammar, Courtesy, Modern)** (武明帥 approved): new words 地下鉄, 再見, 過度, 意図, 指示, 計略, 筆戦, 管理者, 中毒者, 揺滾; entries moved to better words; 了 kept as radio "over"; DVD, jeans and pizza dropped; 習得, 使用, 維持 retyped 事詞; links, readings and commentary cleaned. Rule recorded in `AIOS/memory/`: no single-character words without permission. Not yet stamped.
 - **`lexipedia/Sophomore List.md`, first third (Adjectives, Nouns)** (武明帥 approved): new words 淡, 樹枝, 年少, 小刀 (the character 淡 is now "淡 (char)", with the word as its stand-in); 13 entries moved to better words; 清潔, 自然, 疲労 retyped; links, readings and commentary cleaned. 来日 stays "tomorrow". Not yet stamped.

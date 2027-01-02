@@ -14,7 +14,7 @@ stroke_count: 13
 radical: 口
 skip_number: 1-3-10
 grade_level: "6"
-pos: 名詞
+pos: 事詞
 english:
   - smell
 羅馬字: hyu
@@ -25,7 +25,7 @@ hanmun_edu_level: "名"
 danayo_id: 6082
 mc_id: 6158
 graphemic_classification: 臭
-stand_in: 嗅覚
+stand_in: "嗅"
 注音: ㄏ⼜
 kwin: false
 tags:
@@ -44,5 +44,6 @@ date-last-perfect: 2026-12-27
 - [Grade 6](../lookup/Grade%206.md), [Old HSK 4](../lookup/HSK/Old%20HSK%204.md), [Jōyō - Kōtō](../lookup/Japanese/Jōyō%20-%20Kōtō.md), [Korean Name ㅎ](../lookup/Korean/Korean%20Name%20ㅎ.md)
 
 ## Words
-- <ruby>[[嗅覚]]<rt>ㄏ⼜ㄍㄚㄎ</rt></ruby> "sense of smell" (stand-in for 嗅)
+- <ruby>[[嗅覚]]<rt>ㄏ⼜ㄍㄚㄎ</rt></ruby> "sense of smell"
 - <ruby>[[嗅金]]<rt>ㄏ⼜ㄍㄧㄇ</rt></ruby> "osmium"
+- <ruby>[[嗅]]<rt>ㄏ⼜</rt></ruby> "smell; sniff" (stand-in for 嗅)

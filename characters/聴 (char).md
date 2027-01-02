@@ -63,6 +63,7 @@ The Chinese form of 聽 (and an obsolete form meaning "laughing"). SKIP 1-3-4 (c
 - <ruby>[[聴取]]<rt>ㄑㄝㄫㄑㄛㄨ</rt></ruby> "listen to; take in"
 - <ruby>[[聴族]]<rt>ㄑㄝㄫㄐㄛㄎ</rt></ruby> "the Listening Tribe, Simeon"
 - <ruby>[[神聴]]<rt>ㄙㄧㄋㄑㄝㄫ</rt></ruby> "Ishmael, the son of Abraham and Hagar"
+- <ruby>[[聴覚]]<rt>ㄑㄝㄫㄍㄚㄎ</rt></ruby> "hearing; sense of hearing"
 
 ## Derived Characters
 - <ruby>[[庁]]<rt>ㄑㄝㄫ</rt></ruby> "hall; room"

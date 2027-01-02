@@ -90,6 +90,7 @@ An alternative form of 五 in Japanese. SKIP 4-4-1 (computed: EDRDG does not lis
 - <ruby>[[五百]]<rt>ㄛㄅㄚㄎ</rt></ruby> "five hundred"
 - <ruby>[[五万]]<rt>ㄛ·ㄇㄛㄋ</rt></ruby> "fifty thousand"
 - <ruby>[[五味]]<rt>ㄛ·ㄇㄨㄧ</rt></ruby> "five flavors"
+- <ruby>[[五感]]<rt>ㄛㄍㄚㄇ</rt></ruby> "the five senses"
 
 ## Chengyu
 - <ruby>[[五風十雨]]<rt>ㄛㄈㄨㄫㄙㄧㄆ·ㄨ</rt></ruby> "favorable climate leading to prosperity"

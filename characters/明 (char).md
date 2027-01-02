@@ -107,6 +107,7 @@ Variant form of 明 (Wiktionary), 目 + 月, attested only in the oracle bone co
 - <ruby>[[明度]]<rt>ㄇ⼶ㄫㄉㄛ</rt></ruby> "lightness"
 - <ruby>[[明族]]<rt>ㄇ⼶ㄫㄐㄛㄎ</rt></ruby> "the Bright Tribe, Issachar"
 - <ruby>[[照明]]<rt>ㄐㄛㄨㄇ⼶ㄫ</rt></ruby> "lighting; illumination"
+- <ruby>[[鮮明]]<rt>ㄙ⼶ㄇㄇ⼶ㄫ</rt></ruby> "vivid; clear; distinct"
 
 ## Chengyu
 - <ruby>[[旗幟鮮明]]<rt>ㄎㄧㄑㄧㄙ⼶ㄇㄇ⼶ㄫ</rt></ruby> "to take a clear and unmistakable stand"

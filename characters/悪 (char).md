@@ -77,6 +77,7 @@ Simplified Chinese form of 惡. SKIP 2-7-3 (computed: EDRDG does not list it); 1
 - <ruby>[[悪徳]]<rt>ㄚㄎㄊㄨㄎ</rt></ruby> "vice; immorality"
 - <ruby>[[悪人]]<rt>ㄚㄎㄋㄧㄋ</rt></ruby> "wicked person; villain; evildoer"
 - <ruby>[[悪行]]<rt>ㄚㄎㄏㄚㄫ</rt></ruby> "evil deed; wrongdoing"
+- <ruby>[[悪臭]]<rt>ㄚㄎㄑㄨ</rt></ruby> "stench; bad smell"
 
 ## Chengyu
 - <ruby>[[邪心常悪]]<rt>ㄙ⼘ㄙㄧㄇㄙ⼘ㄫㄚㄎ</rt></ruby> "evil hearts, evil intents"

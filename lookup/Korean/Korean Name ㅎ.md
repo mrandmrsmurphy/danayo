@@ -115,7 +115,7 @@ This have all be checked for redirects.
 ## ㅜ
 
 ### 후
-[后](characters/後%20(char).md) [[逅]] [吼 (char)](characters/吼%20(char).md) [嗅](characters/嗅.md) [[帿]] [朽](characters/朽.md) [[煦]] [[珝]] [喉](characters/喉.md) 
+[后](characters/後%20(char).md) [[逅]] [吼 (char)](characters/吼%20(char).md) [嗅](characters/嗅%20(char).md) [[帿]] [朽](characters/朽.md) [[煦]] [[珝]] [喉](characters/喉.md) 
 
 ### 훈
 [勳](characters/勲%20(char).md) [[焄]] [熏](characters/薫%20(char).md) [薰](characters/薫%20(char).md) [[壎]] [[燻]] [[鑂]] 暈 (done) || [[壎]] ([[塤]]) 

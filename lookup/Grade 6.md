@@ -72,7 +72,7 @@ Each entry shows at most its first three English meanings; the character page li
 56. <ruby>[[喩]]<rt>⼜ㄇ</rt></ruby> - metaphor
 57. <ruby>[[喚 (char)|喚]]<rt>ㄏ⺢ㄋ</rt></ruby> - summon, invite
 58. <ruby>[[喫 (char)|喫]]<rt>ㄎㄝㄎ</rt></ruby> - devour, ingest
-59. <ruby>[[嗅]]<rt>ㄏ⼜</rt></ruby> - smell
+59. <ruby>[[嗅 (char)|嗅]]<rt>ㄏ⼜</rt></ruby> - smell
 60. <ruby>[[嗚]]<rt>ㄛ</rt></ruby> - sob, whimper
 61. <ruby>[[噴]]<rt>ㄆㄛㄋ</rt></ruby> - erupt
 62. <ruby>[[嚇 (char)|嚇]]<rt>ㄏㄚㄎ</rt></ruby> - scare, frighten

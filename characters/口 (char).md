@@ -85,7 +85,7 @@ boundedness: 80
 - <ruby>[[唆]]<rt>ㄙ⺢</rt></ruby> "incite"
 - <ruby>[[唾]]<rt>ㄊㄚ</rt></ruby> "spit"
 - <ruby>[[喩]]<rt>⼜ㄇ</rt></ruby> "metaphor"
-- <ruby>[[嗅]]<rt>ㄏ⼜</rt></ruby> "smell"
+- <ruby>[[嗅 (char)|嗅]]<rt>ㄏ⼜</rt></ruby> "smell"
 - <ruby>[[嘩]]<rt>ㄏ⺢</rt></ruby> "thump"
 - <ruby>[[噌]]<rt>ㄑㄨㄫ</rt></ruby> "whoosh"
 - <ruby>[[噫]]<rt>ㄜ</rt></ruby> "alas"

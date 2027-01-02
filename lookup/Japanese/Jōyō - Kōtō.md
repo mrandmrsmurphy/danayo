@@ -201,7 +201,7 @@ Each line gives the character, then its gloss, with the kyūjitai (old form) in 
 1219. [朽](../../characters/朽.md) : decay ; kyū (ku-chiru)
 1220. [臼 (char)](../../characters/臼%20(char).md) : mortar ; kyū (usu)
 1221. [糾 (char)](../../characters/糾%20(char).md) : twist ; kyū
-1222. [嗅](../../characters/嗅.md) : smell ; kyū (ka-gu)
+1222. [嗅](../../characters/嗅%20(char).md) : smell ; kyū (ka-gu)
 1223. [窮](../../characters/窮.md) : hard up ; kyū (kiwa-meru, kiwa-maru)
 1224. [巨](../../characters/巨.md) : gigantic ; kyo
 1225. [拒](../../characters/拒.md) : repel ; kyo (koba-mu)

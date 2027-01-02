@@ -56,6 +56,7 @@ date-last-perfect: 2026-12-27
 - <ruby>[[臭素]]<rt>ㄑㄨㄙㄛ</rt></ruby> "bromine"
 - <ruby>[[口臭]]<rt>ㄎㄛㄨㄑㄨ</rt></ruby> "halitosis, bad breath"
 - <ruby>[[臭膣]]<rt>ㄑㄨㄐㄧㄊ</rt></ruby> "bitch" (neologism)
+- <ruby>[[悪臭]]<rt>ㄚㄎㄑㄨ</rt></ruby> "stench; bad smell"
 
 ## Derived Characters
-- <ruby>[[嗅]]<rt>ㄏ⼜</rt></ruby> "smell"
+- <ruby>[[嗅 (char)|嗅]]<rt>ㄏ⼜</rt></ruby> "smell"

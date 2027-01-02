@@ -716,7 +716,7 @@ Eventually, this will be only the characters not covered by previous HSK levels:
 711.  [[镶]]
 712.  [[川 (char)]]
 713.  [州 (char)](../../characters/州%20(char).md)
-714.  [[嗅]]
+714.  [[嗅 (char)|嗅]]
 715.  [衍](../../characters/延.md)
 716.  [[巡]]
 717.  [[胞]]

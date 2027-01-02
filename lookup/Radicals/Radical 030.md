@@ -212,7 +212,7 @@ tags: [lookup]
 
 ### +10 Strokes
 104. <ruby>[喿](../../characters/喿.md)<rt>ㄙ⺢ㄨ</rt></ruby> - chirp
-105. <ruby>[嗅](../../characters/嗅.md)<rt>ㄏ⼜</rt></ruby> - smell
+105. <ruby>[嗅](../../characters/嗅%20(char).md)<rt>ㄏ⼜</rt></ruby> - smell
 106. <ruby>[嗚](../../characters/嗚.md)<rt>ㄛ</rt></ruby> - sob
 107. <ruby>[嗣](../../characters/嗣.md)<rt>ㄙㄜ</rt></ruby> - heir
 108. <ruby>[嘆](../../characters/嘆%20(char).md)<rt>ㄊㄚㄋ</rt></ruby> - moan

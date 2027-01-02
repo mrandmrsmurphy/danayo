@@ -55,3 +55,4 @@ Traditional form (kyūjitai) of 騒, "to disturb, to be noisy"; this is the form
 
 ## Words
 - <ruby>[[騒]]<rt>ㄙㄚㄨ</rt></ruby> "boisterous" (stand-in for 騒 (char))
+- <ruby>[[騒音]]<rt>ㄙㄚㄨㄨㄇ</rt></ruby> "noise; din"
