@@ -2,6 +2,10 @@
 
 Changes to the vault, newest first. History lives here and nowhere else — pages hold only the working content. Older entries are in the archive files beside this one (`Log/log YYYY-MM-DD to YYYY-MM-DD.md`); the log rolls over to a new file at about 300 KB.
 
+## 2027-01-02
+
+- **Grammar consistency** (武明帥 approved): morphology chapter (both versions) examples given objects, 描→猫, 可以 called a prefix; syntax chapter (both) lets 性詞 modify without 之, 走之馬 gloss fixed; 撮 added to the classifier list; 嬉遊 事詞→性詞; Linguistics Features aligned on copula, TAM suffixes, focus, sentence force and wording.
+
 ## 2027-01-01
 
 - **`grammar/文法 - 94日本語小冊子.md`** (武明帥 approved): corrected (aspiration, ㄨ/ㄜ, glide letters, pitch accent, one reading per character, 食未, objects, 此書本, topic and comment, prefixes, no stacking, classifiers, 了); stamped. Mandarin and Vietnamese booklets: pitch accent stated in place of level syllables.

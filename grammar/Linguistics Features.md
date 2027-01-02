@@ -1,6 +1,6 @@
 ---
 language: English
-date-last-perfect: 2027-1-1
+date-last-perfect: 2027-01-02
 ---
 < [[単亜語之文法書.en]]
 # Typology
@@ -205,7 +205,7 @@ This is a **postpositional case-marking system**, typologically similar to:
     
     - **obligatorily ordered**
         
-    - **suffixal** for tense and aspect: -已 (perfective), -未 (negative perfective), -将 (prospective) and -中 (continuous)
+    - **suffixal**, the four TAM suffixes: -已 (perfective), -未 (negative perfective), -将 (prospective) and -中 (continuous)
         
     - **prefixal** for mood and the verbal prefixes: 可–, 不– (mood), 有–/無– (experiential) and 在–/莫– (progressive)
         
@@ -253,7 +253,7 @@ Key properties:
 
 - In **classical register**, copula may be omitted
     
-- In standard usage, it is typically present
+- In **Literary style**, it is required between two nouns
     
 
 ## 8. Head Directionality
@@ -318,7 +318,7 @@ This is a **structurally explicit coordination system**, unlike Classical Chines
 
 - **Topic = primary discourse anchor**
     
-- Focus is not separately grammaticalized
+- Focus has no marking beyond these particles
     
 - Four topic-retaining particles operate within the topic/comment structure: 只 (“only”, exclusive), 且 (“also”, additional), 就 (“just”, delimitative) and 公 (politeness suffix)
     
@@ -367,7 +367,7 @@ The best model is not “Latin becoming French.” It is more like a fusion of:
 So the history should be one of **literary continuity plus slow contact-induced restructuring**.
 
 ## 1. The central premise
-In this hypothesis, from about 1000 onward the Sinosphere never gives up on a shared classical written medium, but that this medium is increasingly used not as frozen Classical Chinese proper, but as a **readable transregional high language**. It is still written in characters. It is still anchored in Tang literature and commentary. But over the centuries it is spoken aloud in schools, courts, monasteries, examinations, diplomatic settings, and annotated texts in ways that gradually converge.
+In this hypothesis, from about 1000 onward the Sinosphere never gives up on a shared classical written medium, but this medium is increasingly used not as frozen Classical Chinese proper, but as a **readable transregional high language**. It is still written in characters. It is still anchored in Tang literature and commentary. But over the centuries it is spoken aloud in schools, courts, monasteries, examinations, diplomatic settings, and annotated texts in ways that gradually converge.
 
 The speakers do not natively speak it. They bring into it:
 - Korean topic marking and clause-final organization
@@ -434,7 +434,7 @@ Now kanbun-like reading is no longer a merely local Japanese technique. Similar 
 - identify the topic first
 - hold modifiers before heads
 - interpret relational morphemes after the noun phrase they govern
-- place TAM and illocutionary force near the end of the predicate
+- attach aspect suffixes to the verb and express sentence force with final particles
 - prefer one overt marker per function
 
 The result is that Classical Chinese is no longer being read as a fluid archaic code. It is being read as a **structured analytic language with recoverable slots**.
@@ -485,7 +485,7 @@ But more importantly, the grammar now looks like a natural endpoint of a millenn
 - stable lexical categories in formal prose
 - classical register preserved as an elevated archaism within the same tradition
 
-So the “classical mode” and “modern mode” are not two separate inventions. They are earlier and later states of the same literary civilization.
+So the “classical mode” and “Literary mode” are not two separate inventions. They are earlier and later states of the same literary civilization.
 
 ## 4. What steers it toward CGVC
 The main historic, phonological pressures are not random sound changes. They are **literacy-driven syllable discipline**.
@@ -530,7 +530,7 @@ Sentence-final elements such as 矣 harden as clause-final force markers, becaus
 
 In short, the language evolves not by affixes eroding phonologically, but by **independent words freezing into fixed grammatical positions**. Since word boundaries remain clear, they feel suffix-like or particle-like without becoming clitics.
 
-That is exactly the sort of agglutinative tendency Dan'a'yo language has.
+That is exactly the sort of agglutinative tendency the Dan'a'yo language has.
 
 ## 6. Why topic prominence survives the entire millennium
 
@@ -563,7 +563,7 @@ Japanese and Korean readers then interpret ambiguous classical clauses in ways t
 1. Set the scene first.  
 2. Name the topic.  
 3. State modifiers and oblique/adjunct arguments (locative, dative, instrumental, etc.) before the main predication.  
-4. Finish with the predicate — verb before its direct object, if any — plus mood/TAM.
+4. Finish with the predicate — verb before its direct object, if any — with any aspect suffix on the verb and any sentence-final particle at the end.
 
 That is enough to give you a strongly head-final language without forcing a fully Japonic or Koreanic structure.
 
@@ -610,7 +610,7 @@ That is the believable bridge between Tang and Dan’a’yo.
 # Kanbun Writ Large
 The pieces fit together unusually well because they all solve the same problem: how to make a compact, under-specified classical text speakable inside a very different native grammar. Once that activity is shared across regions and persists for centuries, it stops being a reading technique and starts acting like a slow grammatical engine.
 
-These traditions as **four distinct pressures that converge**
+These traditions act as **four distinct pressures that converge**
 
 ## Korea
 First, the Korean layer, especially 석독구결 and later 음독구결, contributes **explicit syntactic disambiguation**. Korean readers need case and clause structure to be visible. So they habitually interpret classical strings as:
